@@ -98,7 +98,7 @@ function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m
 function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
-const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
+const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,keepN:10,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
 if(!cfg.chapters) cfg.chapters = CH.map(c=>c.id);
 
 function pool(){
@@ -116,7 +116,6 @@ function renderSetup(){
   $("#hdrhome").classList.add("hide");
   $("#hdrinfo").textContent = Q.length.toLocaleString()+" previous-year questions · "+CH.length+" chapters";
   const cnt = counts();
-  const hist = LS.get("history",[]);
   let h = `<div class="card"><h2>1 · Subjects</h2><div class="row">`+
     SUBJ.map((s,i)=>`<span class="pill ${cfg.subjects.includes(i)?"on":""}" data-subj="${i}">${s}</span>`).join("")+`</div></div>`;
   h += `<div class="card"><h2>2 · Topics (chapters)</h2>`;
@@ -134,6 +133,7 @@ function renderSetup(){
     <label class="f">Total time (minutes, 0 = untimed)<input type="number" id="minutes" min="0" max="300" value="${cfg.minutes}"></label>
     <label class="f">Time per question (seconds, 0 = off)<input type="number" id="perq" min="0" max="600" value="${cfg.perQ}"></label>
     <label class="f">Negative marks per wrong<input type="number" id="neg" min="0" max="2" step="0.25" value="${cfg.neg}"></label>
+    <label class="f">Past tests to keep<input type="number" id="keepn" min="1" max="100" value="${cfg.keepN}"></label>
   </div>
   <div style="margin-top:12px;display:flex;flex-direction:column;gap:6px">
     <label><input type="checkbox" id="auto" ${cfg.auto?"checked":""}> Set total time automatically (questions × time per question; 72 s matches the real exam's 1.2 min)</label>
@@ -146,10 +146,18 @@ function renderSetup(){
     <span class="muted">${p.toLocaleString()} questions match your selection${p&&p<cfg.n?` — the test will use all ${p}`:""}.</span>
     <span class="sp"></span><button id="resetseen" class="sm">Forget attempted questions</button></div>
     <p class="muted" style="margin:10px 0 0">Questions are drawn at random, split evenly across the chosen subjects, and each shows its original exam and year after you submit. Answer keys come from the source PDFs and have not been checked against the official CET Cell key.</p></div>`;
-  if(hist.length){
-    h += `<div class="card"><h2>Recent tests</h2><table><tr><th>When</th><th>Subjects</th><th class="num">Questions</th><th class="num">Score</th><th class="num">Accuracy</th></tr>`+
-      hist.slice().reverse().slice(0,8).map(r=>`<tr><td>${esc(r.when)}</td><td>${esc(r.subjects)}</td><td class="num">${r.n}</td><td class="num">${r.score} / ${r.max}</td><td class="num">${r.acc}%</td></tr>`).join("")+`</table></div>`;
+  const tests = getTests();
+  h += `<div class="card" id="pasttests"><h2>Past tests <span class="muted" style="font-weight:400">· the last ${cfg.keepN} are kept in this browser</span></h2>`;
+  if(!tests.length){
+    h += `<p class="muted" style="margin:0">No saved tests yet. Each test you submit is saved here with every answer, so you can reopen its full analysis and review any time.</p>`;
+  } else {
+    h += `<div style="display:flex;align-items:flex-end;gap:6px;height:84px;margin-bottom:12px" title="Score of each saved test, oldest to newest">`+
+      tests.map(t=>{const p=t.max?Math.max(0,t.score/t.max):0;return `<div title="${esc(t.when)}: ${t.score} / ${t.max}" style="flex:1;max-width:40px;background:var(--pri2);border:1px solid var(--pri);border-radius:4px 4px 0 0;height:${Math.round(p*76)+4}px"></div>`}).join("")+`</div>`+
+      `<table><tr><th>When</th><th>Subjects</th><th class="num">Qs</th><th class="num">Score</th><th class="num">Accuracy</th><th class="num">Time</th><th></th></tr>`+
+      tests.slice().reverse().map(t=>`<tr><td>${esc(t.when)}</td><td>${esc(t.subjects)}</td><td class="num">${t.n}</td><td class="num">${t.score} / ${t.max}</td><td class="num">${t.acc}%</td><td class="num">${fmt(t.elapsed||0)}</td><td class="num" style="white-space:nowrap"><button class="sm pri" data-open="${t.id}">Review</button> <button class="sm" data-del="${t.id}">Delete</button></td></tr>`).join("")+`</table>`+
+      `<p style="margin:10px 0 0"><button class="sm" id="clearpast">Delete all saved tests</button> <span class="muted" style="font-size:13px">When a new test is saved and there are more than ${cfg.keepN}, the oldest ones are dropped.</span></p>`;
   }
+  h += `</div>`;
   app.innerHTML = h;
   // wire
   app.querySelectorAll("[data-subj]").forEach(e=>e.onclick=()=>{const i=+e.dataset.subj;const k=cfg.subjects.indexOf(i);k>=0?cfg.subjects.splice(k,1):cfg.subjects.push(i);save();renderSetup()});
@@ -162,6 +170,10 @@ function renderSetup(){
   bind("#minutes",()=>{cfg.minutes=Math.max(0,+$("#minutes").value||0);cfg.auto=false;$("#auto").checked=false;save()});
   bind("#perq",()=>{cfg.perQ=Math.max(0,Math.min(600,+$("#perq").value||0));autoMin();save()});
   bind("#neg",()=>{cfg.neg=Math.max(0,+$("#neg").value||0);save()});
+  $("#keepn").onchange=()=>{cfg.keepN=Math.max(1,Math.min(100,Math.round(+$("#keepn").value)||10));$("#keepn").value=cfg.keepN;save();renderSetup();const e=document.getElementById("keepn");if(e)e.focus()};
+  app.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>openPast(+e.dataset.open));
+  app.querySelectorAll("[data-del]").forEach(e=>e.onclick=()=>{if(confirm("Delete this saved test?")){saveTests(getTests().filter(t=>t.id!==+e.dataset.del));renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()}});
+  const cp=$("#clearpast"); if(cp) cp.onclick=()=>{if(confirm("Delete all saved tests?")){saveTests([]);renderSetup()}};
   $("#from").onchange=()=>{cfg.from=+$("#from").value;if(cfg.to<cfg.from){cfg.to=cfg.from}save();renderSetup()};
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
@@ -296,22 +308,43 @@ function finish(timeUp){
   T.score=Math.round(score*100)/100; T.max=max;
   LS.set("attempted",[...attempted]);
   const att=T.res.filter(r=>r.st!=="skip").length, ok=T.res.filter(r=>r.st==="ok").length;
-  const hist=LS.get("history",[]);
-  hist.push({when:new Date().toLocaleString(),subjects:[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0});
-  LS.set("history",hist.slice(-30));
+  const tests=getTests();
+  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
+    elapsed:Math.round(T.elapsed),limit:T.limit,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
+    items:T.qs.map((q,i)=>({k:key(q),a:T.ans[i],t:Math.round(T.time[i]),m:T.mark[i]?1:0}))});
+  saveTests(tests.slice(-Math.max(1,cfg.keepN)));
+  renderResult("all");
+}
+/* ---------------- Saved (past) tests ---------------- */
+function getTests(){ return LS.get("tests",[]) }
+function saveTests(a){ LS.set("tests",a) }
+function gradeInto(t){
+  let score=0,max=0;
+  t.res=t.qs.map((q,i)=>{const m=(t.mht&&q.subj===2)?2:1;max+=m;const a=t.ans[i];const st=!a?"skip":(a===q.ans?"ok":"bad");
+    if(st==="ok")score+=m;else if(st==="bad")score-=t.neg*m;return {q,a,st,m}});
+  t.score=Math.round(score*100)/100;t.max=max;
+}
+function openPast(id){
+  const rec=getTests().find(t=>t.id===id); if(!rec) return;
+  const items=rec.items.map(it=>({it,q:byKey.get(it.k)})).filter(x=>x.q);
+  stopTimer(); window.onbeforeunload=null;
+  T={qs:items.map(x=>x.q),ans:items.map(x=>x.it.a),mark:items.map(x=>!!x.it.m),time:items.map(x=>x.it.t),i:0,started:0,limit:rec.limit,done:true,
+     neg:rec.neg,mht:rec.mht,perQ:rec.perQ,warned:[],last:0,elapsed:rec.elapsed,timeUp:rec.timeUp,past:true,when:rec.when};
+  gradeInto(T);
+  $("#hdrhome").classList.remove("hide");
   renderResult("all");
 }
 function renderResult(filter){
   const R=T.res, tot=R.length;
   const ok=R.filter(r=>r.st==="ok").length, bad=R.filter(r=>r.st==="bad").length, sk=R.filter(r=>r.st==="skip").length, att=ok+bad;
-  $("#hdrinfo").textContent="Result";
+  $("#hdrinfo").textContent=T.past?"Past test":"Result";
   const subjRows = SUBJ.map((s,i)=>{const r=R.filter(x=>x.q.subj===i); if(!r.length) return ""; const o=r.filter(x=>x.st==="ok").length,b=r.filter(x=>x.st==="bad").length,k=r.filter(x=>x.st==="skip").length,sc=r.reduce((t,x)=>t+(x.st==="ok"?x.m:x.st==="bad"?-T.neg*x.m:0),0),mx=r.reduce((t,x)=>t+x.m,0);
     return `<tr><td>${s}</td><td class="num">${r.length}</td><td class="num">${o}</td><td class="num">${b}</td><td class="num">${k}</td><td class="num">${Math.round(sc*100)/100} / ${mx}</td><td class="num">${(o+b)?Math.round(o/(o+b)*100):0}%</td></tr>`}).join("");
   const cm=new Map(); R.forEach(r=>{const k=r.q.ch;const o=cm.get(k)||{n:0,ok:0,bad:0};o.n++;if(r.st==="ok")o.ok++;if(r.st==="bad")o.bad++;cm.set(k,o)});
   const chRows=[...cm.entries()].sort((a,b)=>(a[1].ok/a[1].n)-(b[1].ok/b[1].n)).map(([k,o])=>`<tr><td>${esc(CH[k].name)} <span class="muted">· ${SUBJ[CH[k].subj]}</span></td><td class="num">${o.n}</td><td class="num">${o.ok}</td><td class="num">${o.bad}</td><td><div class="bar"><i style="width:${Math.round(o.ok/o.n*100)}%"></i></div></td></tr>`).join("");
   const tavg = T.time.reduce((a,b)=>a+b,0)/tot;
   const list = R.map((r,i)=>({r,i})).filter(({r})=>filter==="all"||(filter==="wrong"&&r.st==="bad")||(filter==="skip"&&r.st==="skip")||(filter==="ok"&&r.st==="ok")||(filter==="flag"&&flags.has(key(r.q))));
-  app.innerHTML = `<div class="card"><h2>Result ${T.timeUp?'<span class="chip bad">time up</span>':""}</h2>
+  app.innerHTML = `<div class="card"><h2>${T.past?"Past test":"Result"}${T.past?` <span class="muted" style="font-weight:400">· ${esc(T.when)}</span>`:""} ${T.timeUp?'<span class="chip bad">time up</span>':""}</h2>
     <div class="stats"><div class="stat"><span class="muted">Score</span><b>${T.score} / ${T.max}</b></div>
     <div class="stat"><span class="muted">Correct</span><b style="color:var(--ok)">${ok}</b></div>
     <div class="stat"><span class="muted">Wrong</span><b style="color:var(--bad)">${bad}</b></div>
@@ -320,7 +353,7 @@ function renderResult(filter){
     <div class="stat"><span class="muted">Time used</span><b>${fmt(T.elapsed)}</b></div>
     <div class="stat"><span class="muted">Avg per question</span><b>${fmt(tavg)}</b></div>
     ${T.perQ>0?`<div class="stat"><span class="muted">Over ${fmt(T.perQ)} limit</span><b>${T.time.filter(x=>x>T.perQ).length}</b></div>`:""}</div>
-    <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button><button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
+    <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button>${T.past?'<button id="backpast">← Past tests</button>':""}<button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
     <div class="card"><h2>By subject</h2><table><tr><th>Subject</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Accuracy</th></tr>${subjRows}</table></div>
     <div class="card"><h2>By chapter <span class="muted" style="font-weight:400">(weakest first)</span></h2><table><tr><th>Chapter</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th>Right %</th></tr>${chRows}</table></div>
     <div class="card"><h2>Review</h2><div class="row" style="margin-bottom:12px">
@@ -334,6 +367,7 @@ function renderResult(filter){
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
   app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{const k=e.dataset.flag;flags.has(k)?flags.delete(k):flags.add(k);LS.set("flags",[...flags]);renderResult(filter)});
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
+  const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   $("#retry").onclick=()=>{
     const qs=shuffle(R.filter(r=>r.st!=="ok").map(r=>r.q));
     T={qs,ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:T.limit>0?Math.round(qs.length*(T.perQ||72)):0,done:false,neg:T.neg,mht:T.mht,last:Date.now(),perQ:T.perQ,warned:qs.map(()=>false)};
