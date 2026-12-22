@@ -44,6 +44,8 @@ input[type=number],select{font:inherit;padding:7px 9px;border:1px solid var(--li
 .pal button.ans{background:var(--okbg);border-color:var(--ok)}
 .pal button.mk{background:var(--warnbg);border-color:var(--warn)}
 .pal button.cur{outline:2px solid var(--pri)}
+#hqt.over{background:#fde2e1;color:#b3261e}
+.ver{position:fixed;right:8px;bottom:6px;font-size:11px;color:var(--mut);opacity:.8;z-index:5;pointer-events:none}
 .timer{font-variant-numeric:tabular-nums;font-weight:650;font-size:17px}
 .timer.low{color:var(--bad)}
 .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--pri2);color:var(--pri);margin-right:6px}
@@ -63,13 +65,15 @@ td.num,th.num{text-align:right}
 .bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:90px}.bar i{display:block;height:100%;background:var(--pri)}
 .hide{display:none!important}
 .qt{font-variant-numeric:tabular-nums;font-size:13px}.qt.over{color:var(--bad);font-weight:650}
+#hqt,#hdrtimer{white-space:nowrap}
+@media(max-width:700px){header{gap:8px;padding:8px 12px;flex-wrap:wrap} header h1{font-size:16px} #hdrinfo{display:none} body.testing #acct{display:none} body.testing header h1{display:none} #hqt{font-size:14px!important} #hdrtimer{font-size:15px}}
 .warn{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;max-width:440px;width:calc(100% - 32px);background:var(--warnbg);border:1px solid #e3c685;border-left:5px solid var(--warn);color:#5c3d08;border-radius:10px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
 </style>
 </head>
 <body>
 <header>
   <h1>MHT CET Mock Test</h1><span class="muted" id="hdrinfo"></span><span class="sp"></span>
-  <span id="acct" class="muted" style="font-size:13px"></span><span id="hdrtimer" class="timer hide"></span>
+  <span id="acct" class="muted" style="font-size:13px"></span><span id="hqt" class="timer hide" title="Time on this question" style="font-size:15px;padding:2px 8px;border-radius:8px;background:var(--pri2)"></span><span id="hdrtimer" class="timer hide"></span>
   <button id="hdrhome" class="sm hide">Home</button>
 </header>
 <main id="app"></main>
@@ -182,20 +186,22 @@ async function syncAll(){
   syncing=false; paintAcct(); if(view==="setup") renderSetup();
 }
 function paintAcct(){ const el=document.getElementById("acct"); if(!el) return;
-  el.textContent = !sb ? "offline mode" : user ? "☁ "+user.email+" · "+(syncState||"") : "not signed in";
+  const pendingN=getTests().filter(t=>!synced.has(t.id)).length;
+  el.textContent = !sb ? "offline mode" : user ? "☁ "+user.email+" · "+(syncState||"")+(pendingN?` · ${pendingN} test${pendingN>1?"s":""} saved here, waiting to sync`:"") : "not signed in";
   const box=document.getElementById("acctmsg"); if(box&&user) box.textContent=syncState }
 if(sb){
   sb.auth.getSession().then(({data})=>{ user=data&&data.session?data.session.user:null; paintAcct(); if(user) syncAll(); else if(view==="setup") renderSetup() });
   sb.auth.onAuthStateChange((ev,session)=>{ const was=user; user=session?session.user:null; paintAcct(); if(user&&!was) syncAll(); else if(!user&&was&&view==="setup") renderSetup() });
 }
 window.addEventListener("online",()=>syncAll());
+setInterval(()=>{ if(sb&&user&&!syncing&&getTests().some(t=>!synced.has(t.id))) syncAll() },60000);  // keep retrying unsynced tests
 try{ const h=new URLSearchParams(location.hash.replace(/^#/,"")); if(h.get("error_description")){ authMsg="Sign-in link problem: "+h.get("error_description").replace(/\+/g," ")+". Links work once and some email apps open them early, so request a new one."; history.replaceState(null,"",location.pathname+location.search) } }catch(e){}
 
 
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+":":"")+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")}
-function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");hideWarn()}
+function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");$("#hqt").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
 const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",mockSplit:true,mockOld:false,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
@@ -213,7 +219,7 @@ function counts(){
 }
 
 function renderSetup(){
-  view="setup"; stopTimer(); T=null;
+  view="setup"; document.body.classList.remove("testing"); stopTimer(); T=null;
   $("#hdrhome").classList.add("hide"); paintAcct();
   $("#hdrinfo").textContent = Q.length.toLocaleString()+" previous-year questions · "+CH.length+" chapters";
   const cnt = counts();
@@ -224,7 +230,9 @@ function renderSetup(){
     <div class="row"><input type="email" id="aemail" placeholder="email address" style="min-width:240px"><button class="pri sm" id="sendcode">Email me a sign-in link</button></div>
     ${authMsg?`<p class="muted" style="margin:8px 0 0">${esc(authMsg)}</p>`:""}`;
   ac += `</div>`;
-  let h = ac+`<div class="card"><h2>1 · Subjects</h2><div class="row">`+
+  const lv=getLive();
+  const resumeCard = lv ? `<div class="card" style="border:2px solid var(--pri)"><h2>Unfinished test</h2><p style="margin:0 0 10px">${lv.qs.length} questions, ${lv.ans.filter(Boolean).length} answered, saved ${new Date(lv.savedAt).toLocaleString()}. The timer was paused while you were away.</p><div class="row"><button class="pri" id="resumelive">Resume test</button><button id="droplive">Discard it</button></div></div>` : "";
+  let h = resumeCard+ac+`<div class="card"><h2>1 · Subjects</h2><div class="row">`+
     SUBJ.map((s,i)=>`<span class="pill ${cfg.subjects.includes(i)?"on":""}" data-subj="${i}">${s}</span>`).join("")+`</div></div>`;
   h += `<div class="card"><h2>2 · Topics (chapters)</h2>`;
   SUBJ.forEach((s,si)=>{
@@ -312,6 +320,8 @@ function renderSetup(){
     renderSetup(); const e=document.getElementById("aemail"); if(e) e.value=email };
   const so=$("#signout"); if(so) so.onclick=async()=>{ await sb.auth.signOut(); syncState="" };
   const sn=$("#syncnow"); if(sn) sn.onclick=()=>syncAll();
+  const rl=$("#resumelive"); if(rl) rl.onclick=resumeLive;
+  const dl=$("#droplive"); if(dl) dl.onclick=()=>{ if(confirm("Discard the unfinished test?")){ clearLive(); renderSetup() } };
   const sa=$("#showall"); if(sa) sa.onclick=()=>{showAllPast=!showAllPast;renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   const tcd=document.getElementById("typescard"); if(tcd) tcd.addEventListener("toggle",()=>{ if(cfg.typesOpen!==tcd.open){cfg.typesOpen=tcd.open;save();const s=tcd.querySelector("summary .muted");if(s)s.textContent=s.textContent.replace(/click to \w+/,"click to "+(tcd.open?"hide":"show"))} });
   const tcs=$("#tchsel"); if(tcs) tcs.onchange=()=>{typeCh=+tcs.value;renderSetup();document.getElementById("typescard").scrollIntoView()};
@@ -405,8 +415,20 @@ function nextSection(timeUp){
     renderTest(); const b=document.createElement("div"); b.className="warn"; b.id="warn"; b.innerHTML=`<b>${timeUp?"Time is up for "+esc(cur.name):esc(cur.name)+" submitted"}</b><div>Section ${T.sec+1}: ${esc(n.name)} has started, with ${fmt(n.limit)} on its own timer.</div><div class="row" style="margin-top:8px"><button class="sm pri" id="wdis">Start</button></div>`; document.body.appendChild(b); $("#wdis").onclick=hideWarn; }
   else finish(timeUp);
 }
+/* ---- keep an unfinished test safe: saved every few seconds and when the page is hidden ---- */
+function saveLive(){ if(!T||T.done||T.past) return; try{ account(); const now=Date.now(); T._saved=now;
+  const o={...T, qs:T.qs.map(key), elapsedNow:(now-T.started)/1000, savedAt:now, secElapsed:T.sections?(now-T.sections[T.sec].start)/1000:0}; delete o.res;
+  localStorage.setItem("live",JSON.stringify(o)) }catch(e){} }
+function clearLive(){ try{localStorage.removeItem("live")}catch(e){} }
+function getLive(){ try{ const o=JSON.parse(localStorage.getItem("live")||"null"); return o&&o.qs&&o.qs.every(k=>byKey.has(k))?o:null }catch(e){ return null } }
+function resumeLive(){ const o=getLive(); if(!o) return; const now=Date.now();
+  T={...o, qs:o.qs.map(k=>byKey.get(k)), started:now-o.elapsedNow*1000, last:now, done:false, _saved:0};
+  if(T.sections) T.sections[T.sec].start=now-o.secElapsed*1000;   // time away is not counted
+  renderTest(); runTimers(); window.onbeforeunload=e=>{if(T&&!T.done){e.preventDefault();e.returnValue=""}} }
+document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden") saveLive() });
+window.addEventListener("pagehide",saveLive);
 function runTimers(){
-  if(T.limit>0||T.perQ>0||T.sections){ timerH=setInterval(tick,500) }
+  timerH=setInterval(tick,500);
   if(T.limit>0||T.sections) $("#hdrtimer").classList.remove("hide");
   tick();
 }
@@ -421,6 +443,9 @@ function tick(){
     const t=$("#hdrtimer"); t.textContent=fmt(left); t.classList.toggle("low",left<300);
     if(left<=0){ finish(true); return }
   }
+  { const el=T.time[T.i]+(Date.now()-T.last)/1000, h=$("#hqt"); h.classList.remove("hide");
+    h.textContent="Q"+(T.i+1)+" · "+fmt(el)+(T.perQ>0?" / "+fmt(T.perQ):""); h.classList.toggle("over",T.perQ>0&&el>T.perQ);
+    if(Date.now()-(T._saved||0)>4000) saveLive(); }
   if(T.perQ>0){
     const el = T.time[T.i]+(Date.now()-T.last)/1000;
     const qt=$("#qtimer");
@@ -443,7 +468,7 @@ function account(){ // add elapsed time to the question being viewed
 
 /* ---------------- Test UI ---------------- */
 function renderTest(){
-  view="test";
+  view="test"; document.body.classList.add("testing");
   $("#hdrhome").classList.remove("hide");
   const SC=T.sections?T.sections[T.sec]:null, lo=SC?SC.a:0, hi=SC?SC.b:T.qs.length;
   $("#hdrinfo").textContent = SC ? "Mock paper · Section "+(T.sec+1)+" of "+T.sections.length+": "+SC.name : T.qs.length+" questions";
@@ -486,12 +511,12 @@ document.addEventListener("keydown",e=>{
   else if(k==="M"){T.mark[T.i]=!T.mark[T.i];renderTest()}
   else if(k==="G"){if(T.instant&&T.ans[T.i])return;T.guess[T.i]=!T.guess[T.i];renderTest()}
 });
-$("#hdrhome").onclick=()=>{ if(T&&!T.done&&!confirm("Leave this test? Your answers will be lost.")) return; window.onbeforeunload=null; renderSetup() };
+$("#hdrhome").onclick=()=>{ if(T&&!T.done){ saveLive(); if(!confirm("Leave this test? It stays saved on this device and you can resume it from the home screen.")) return } window.onbeforeunload=null; renderSetup() };
 
 /* ---------------- Grading + result ---------------- */
 function marksFor(q){ return (T.mht && q.subj===2) ? 2 : 1 }
 function finish(timeUp){
-  if(T.done) return; account(); if(T.sections){ const c=T.sections[T.sec]; if(!c.used) c.used=Math.min(c.limit,(Date.now()-c.start)/1000); if(timeUp) c.timeUp=true } T.done=true; stopTimer(); window.onbeforeunload=null;
+  if(T.done) return; account(); clearLive(); if(T.sections){ const c=T.sections[T.sec]; if(!c.used) c.used=Math.min(c.limit,(Date.now()-c.start)/1000); if(timeUp) c.timeUp=true } T.done=true; stopTimer(); window.onbeforeunload=null;
   T.elapsed=(Date.now()-T.started)/1000; T.timeUp=timeUp;
   let score=0,max=0;
   T.res = T.qs.map((q,i)=>{
@@ -529,7 +554,7 @@ function openPast(id){
   renderResult("all");
 }
 function renderResult(filter){
-  view="result";
+  view="result"; document.body.classList.remove("testing");
   const R=T.res, tot=R.length;
   const ok=R.filter(r=>r.st==="ok").length, bad=R.filter(r=>r.st==="bad").length, sk=R.filter(r=>r.st==="skip").length, att=ok+bad;
   $("#hdrinfo").textContent=T.past?"Past test":"Result";
@@ -582,6 +607,7 @@ function renderResult(filter){
 }
 
 renderSetup();
+const APP_VERSION="2026.12.22-1515"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
