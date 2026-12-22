@@ -1,0 +1,928 @@
+{
+"chapter": "physics__simple-harmonic-motion",
+"range": [
+1,
+305
+],
+"types": {
+"K": {
+"name": "SHM kinematics: velocity, acceleration, amplitude relations",
+"method": "v = ω√(A²−x²), vmax = Aω, a = −ω²x, amax = Aω², Fmax = mAω², avg speed = 4A/T = 2vmax/π"
+},
+"PH": {
+"name": "Phase and time: x = A sin(ωt+φ), time between positions, distance in nth second",
+"method": "Write x = A sin(ωt+φ) (cos if starting at extreme); phase = 2πt/T; mean→A/2 takes T/12, A/2→A takes T/6"
+},
+"E": {
+"name": "Energy in SHM: KE, PE, total energy and their ratios",
+"method": "PE = ½kx², KE = ½k(A²−x²), E = ½kA² = ½mω²A²; pendulum E = mgA²/2L"
+},
+"SP": {
+"name": "Spring–mass systems: period, combinations, cutting, added mass",
+"method": "T = 2π√(m/k); series 1/k = Σ1/kᵢ (T² adds), parallel k = Σkᵢ (1/T² adds); k ∝ 1/length; static extension x = mg/k → T = 2π√(x/g)"
+},
+"PE": {
+"name": "Simple pendulum: period with length, g, lift/accelerating frame, liquid, tension",
+"method": "T = 2π√(L/g_eff); g_eff = g±a in a lift, √(g²+a²) in a trolley, g(1−σ/ρ) in liquid; T² ∝ L; Tmax = mg(1+A²/L²)"
+},
+"DE": {
+"name": "Equation of motion: read ω from a = −bx, d²x/dt² + ω²x = 0 or F–x graph",
+"method": "Compare with a = −ω²x: ω = √(coefficient), T = 2π/ω; from F = −kx, ω = √(k/m)"
+},
+"SU": {
+"name": "Superposition of SHMs: resultant amplitude, phase difference, separation",
+"method": "a sinωt + b cosωt = √(a²+b²) sin(ωt+φ); max separation of two equal SHMs = 2A sin(Δφ/2)"
+},
+"OT": {
+"name": "Other oscillators: floating block, U-tube liquid, ball in bowl, bouncing ball",
+"method": "Find restoring force per unit displacement: floating T = 2π√(m/Aρg) = 2π√(hd/g); U-tube T = 2π√(L/2g); ball in bowl T = 2π√((R−r)/g)"
+},
+"DM": {
+"name": "Damped oscillations",
+"method": "A = A₀e^(−bt/2m) (equal time ⇒ same ratio); ω' = √(k/m − (b/2m)²); damping constant b in kg/s"
+},
+"T": {
+"name": "Theory: conceptual statements, graphs, leaking-bob pendulum",
+"method": "Recall: a ∝ −x (phase π), v max at mean, energy constant; leaking bob: centre of mass drops then rises ⇒ T first increases then decreases"
+},
+"X": {
+"name": "Not this chapter (misfiled by the source)",
+"method": "—"
+}
+},
+"q": {
+"1": "K",
+"2": "T",
+"3": "K",
+"4": "T",
+"5": "E",
+"6": "E",
+"7": "SU",
+"8": "DE",
+"9": "SP",
+"10": "PE",
+"11": "SP",
+"12": "E",
+"13": "PH",
+"14": "E",
+"15": "K",
+"16": "PH",
+"17": "SP",
+"18": "E",
+"19": "K",
+"20": "SP",
+"21": "OT",
+"22": "PE",
+"23": "PH",
+"24": "SP",
+"25": "SP",
+"26": "OT",
+"27": "SP",
+"28": "E",
+"29": "PE",
+"30": "PH",
+"31": "SP",
+"32": "K",
+"33": "SU",
+"34": "E",
+"35": "K",
+"36": "PE",
+"37": "SP",
+"38": "PH",
+"39": "K",
+"40": "K",
+"41": "PH",
+"42": "SP",
+"43": "SP",
+"44": "E",
+"45": "SP",
+"46": "K",
+"47": "K",
+"48": "SP",
+"49": "E",
+"50": "PE",
+"51": "E",
+"52": "K",
+"53": "SP",
+"54": "E",
+"55": "OT",
+"56": "E",
+"57": "K",
+"58": "SU",
+"59": "PE",
+"60": "K",
+"61": "PH",
+"62": "OT",
+"63": "E",
+"64": "E",
+"65": "K",
+"66": "K",
+"67": "PE",
+"68": "E",
+"69": "PH",
+"70": "SP",
+"71": "PH",
+"72": "E",
+"73": "SP",
+"74": "K",
+"75": "K",
+"76": "SP",
+"77": "K",
+"78": "PE",
+"79": "T",
+"80": "SP",
+"81": "E",
+"82": "K",
+"83": "PE",
+"84": "E",
+"85": "SP",
+"86": "E",
+"87": "PH",
+"88": "OT",
+"89": "PH",
+"90": "E",
+"91": "SU",
+"92": "E",
+"93": "E",
+"94": "DM",
+"95": "OT",
+"96": "K",
+"97": "PH",
+"98": "E",
+"99": "PE",
+"100": "K",
+"101": "SP",
+"102": "PE",
+"103": "PH",
+"104": "K",
+"105": "SP",
+"106": "PH",
+"107": "SP",
+"108": "PH",
+"109": "SP",
+"110": "T",
+"111": "E",
+"112": "PE",
+"113": "SP",
+"114": "PE",
+"115": "PE",
+"116": "E",
+"117": "K",
+"118": "K",
+"119": "E",
+"120": "K",
+"121": "DE",
+"122": "K",
+"123": "PH",
+"124": "K",
+"125": "K",
+"126": "OT",
+"127": "SP",
+"128": "E",
+"129": "PH",
+"130": "K",
+"131": "E",
+"132": "K",
+"133": "PE",
+"134": "K",
+"135": "PE",
+"136": "K",
+"137": "E",
+"138": "K",
+"139": "K",
+"140": "SP",
+"141": "K",
+"142": "PE",
+"143": "SP",
+"144": "PE",
+"145": "SP",
+"146": "PH",
+"147": "OT",
+"148": "OT",
+"149": "SP",
+"150": "E",
+"151": "K",
+"152": "DM",
+"153": "PE",
+"154": "SP",
+"155": "SP",
+"156": "SP",
+"157": "K",
+"158": "PE",
+"159": "PH",
+"160": "PE",
+"161": "SP",
+"162": "SP",
+"163": "DE",
+"164": "PE",
+"165": "PE",
+"166": "PH",
+"167": "K",
+"168": "SP",
+"169": "OT",
+"170": "SP",
+"171": "E",
+"172": "PE",
+"173": "E",
+"174": "E",
+"175": "PH",
+"176": "SP",
+"177": "E",
+"178": "T",
+"179": "K",
+"180": "PH",
+"181": "X",
+"182": "E",
+"183": "PE",
+"184": "K",
+"185": "PE",
+"186": "PH",
+"187": "E",
+"188": "DE",
+"189": "PH",
+"190": "PH",
+"191": "K",
+"192": "PE",
+"193": "E",
+"194": "SU",
+"195": "OT",
+"196": "OT",
+"197": "T",
+"198": "PH",
+"199": "E",
+"200": "OT",
+"201": "K",
+"202": "SP",
+"203": "PE",
+"204": "K",
+"205": "E",
+"206": "DE",
+"207": "PE",
+"208": "T",
+"209": "K",
+"210": "DE",
+"211": "K",
+"212": "SP",
+"213": "K",
+"214": "E",
+"215": "E",
+"216": "E",
+"217": "SP",
+"218": "E",
+"219": "T",
+"220": "K",
+"221": "SP",
+"222": "E",
+"223": "E",
+"224": "T",
+"225": "PE",
+"226": "PE",
+"227": "K",
+"228": "K",
+"229": "SP",
+"230": "SP",
+"231": "SP",
+"232": "SU",
+"233": "K",
+"234": "K",
+"235": "PH",
+"236": "E",
+"237": "PE",
+"238": "K",
+"239": "SP",
+"240": "PE",
+"241": "SP",
+"242": "SP",
+"243": "K",
+"244": "E",
+"245": "DM",
+"246": "PH",
+"247": "PE",
+"248": "SP",
+"249": "E",
+"250": "E",
+"251": "E",
+"252": "PE",
+"253": "PE",
+"254": "SP",
+"255": "E",
+"256": "E",
+"257": "PE",
+"258": "K",
+"259": "SP",
+"260": "PE",
+"261": "K",
+"262": "E",
+"263": "PE",
+"264": "T",
+"265": "SP",
+"266": "K",
+"267": "PE",
+"268": "PH",
+"269": "PE",
+"270": "T",
+"271": "SP",
+"272": "PE",
+"273": "DM",
+"274": "E",
+"275": "K",
+"276": "PE",
+"277": "K",
+"278": "T",
+"279": "K",
+"280": "K",
+"281": "SP",
+"282": "K",
+"283": "K",
+"284": "K",
+"285": "E",
+"286": "T",
+"287": "PH",
+"288": "K",
+"289": "DM",
+"290": "PE",
+"291": "SP",
+"292": "PH",
+"293": "E",
+"294": "K",
+"295": "K",
+"296": "PH",
+"297": "K",
+"298": "E",
+"299": "K",
+"300": "T",
+"301": "PE",
+"302": "K",
+"303": "E",
+"304": "E",
+"305": "SU"
+},
+"fam": [
+[
+"Pendulum bob leaking sand/mercury/water: how T changes",
+[
+2,
+4,
+178,
+300
+]
+],
+[
+"Spring k = 180 N/m, m = 0.2 kg, A = 4 cm: speed at mean position",
+[
+1,
+39
+]
+],
+[
+"Speed at x = A/n (A/8, A/3, A/2) given A and T",
+[
+3,
+35,
+46,
+75,
+125,
+167,
+234
+]
+],
+[
+"x = a sinωt + b cosωt: amplitude √(a²+b²) / ratio of amplitudes",
+[
+7,
+33,
+91,
+194,
+305
+]
+],
+[
+"d²x/dt² + ω²x = 0 or a = −bx: find the period",
+[
+8,
+121,
+188,
+206,
+210
+]
+],
+[
+"Second mass placed on block at mean position: ratio of amplitudes",
+[
+9,
+53,
+80,
+254,
+265,
+291
+]
+],
+[
+"Bodies of 64 g on springs of 4 and 16 N/m: (T1+T2)/(T1−T2)",
+[
+11,
+241
+]
+],
+[
+"Two pendulums, equal mass, L1 = 2L2, equal energy: compare amplitudes",
+[
+12,
+84
+]
+],
+[
+"Phase difference between positions at two instants (period given)",
+[
+13,
+106
+]
+],
+[
+"Starting from mean: KE:PE (or PE:KE) at t = T/12 or T/6",
+[
+14,
+86,
+131,
+182,
+187,
+205
+]
+],
+[
+"Max velocity α, max acceleration β: path length",
+[
+15,
+139
+]
+],
+[
+"Starting from mean, velocity at a given time: find amplitude",
+[
+16,
+129,
+287
+]
+],
+[
+"Vertical spring unstretched at the highest point: maximum speed (g/ω)",
+[
+17,
+113,
+145,
+202,
+229,
+281
+]
+],
+[
+"Pendulum path length 8/16 cm, L = 1 m, g = π²: maximum velocity",
+[
+19,
+184,
+283
+]
+],
+[
+"Spring cut into parts: new force constant / period",
+[
+20,
+149,
+176
+]
+],
+[
+"Floating block/cube pushed down: period or frequency",
+[
+21,
+55,
+126,
+169,
+200
+]
+],
+[
+"Pendulum in an accelerating lift (up/down): new period",
+[
+22,
+67,
+78,
+102,
+112,
+153,
+165,
+172,
+237,
+272
+]
+],
+[
+"Ratio of distances in 1st and 2nd second, starting from mean",
+[
+23,
+30,
+41,
+97,
+108
+]
+],
+[
+"Mass between two springs; one spring removed: new frequency",
+[
+24,
+85
+]
+],
+[
+"Periods T1 and T2 under two forces: period when both act",
+[
+25,
+161,
+217,
+230
+]
+],
+[
+"Pendulum length made 1/3 or 1/4 at same amplitude: change in energy",
+[
+28,
+81,
+111,
+236
+]
+],
+[
+"Maximum tension in the string of a pendulum: mg(1 + A²/L²)",
+[
+29,
+158,
+240,
+247
+]
+],
+[
+"Same amplitude, different max acceleration / ω: ratio",
+[
+32,
+100,
+302
+]
+],
+[
+"PE = 8 × KE: displacement 2√2A/3",
+[
+34,
+51,
+171
+]
+],
+[
+"Pendulum of length (l1 − l2): T = √(T1² − T2²)",
+[
+36,
+50,
+142
+]
+],
+[
+"Velocities at two displacements: ω, frequency, period or amplitude",
+[
+40,
+118,
+132,
+136
+]
+],
+[
+"Three masses 100/300/500 g on a spring; remove masses: new period",
+[
+42,
+154
+]
+],
+[
+"Equal masses on springs K1, K2 with equal max velocity: ratio of amplitudes",
+[
+43,
+143,
+239
+]
+],
+[
+"Identical springs single/series/parallel: compare periods or frequencies",
+[
+45,
+73,
+76,
+127,
+212
+]
+],
+[
+"y = A cos[π(t+φ)], y = 2 cm and v = 2π cm/s at t = 0: amplitude",
+[
+47,
+151
+]
+],
+[
+"Mass on spring increased: new period or mass ratio",
+[
+48,
+101,
+105,
+107,
+140,
+156,
+170,
+231,
+271
+]
+],
+[
+"Speed is a fraction (1/2, 1/3, 1/4) of vmax: displacement",
+[
+52,
+96,
+120,
+220
+]
+],
+[
+"KE or PE at half the amplitude",
+[
+54,
+93,
+193,
+256,
+298
+]
+],
+[
+"Relation between x, PE (E) and restoring force F: 2E/F + x = 0",
+[
+56,
+218,
+250,
+293
+]
+],
+[
+"|velocity| = |acceleration|: find period or displacement",
+[
+60,
+77,
+228,
+275,
+299
+]
+],
+[
+"Starting from mean: time when KE is 50% or 75% of total",
+[
+61,
+123,
+166,
+235
+]
+],
+[
+"Small sphere in a watch glass / concave mirror: period",
+[
+62,
+88,
+95,
+147,
+196
+]
+],
+[
+"KE = 25% more than PE, A = 3 cm: displacement",
+[
+64,
+174
+]
+],
+[
+"4v² = 50 − x², period x/7 s: find x",
+[
+65,
+141
+]
+],
+[
+"Spring mass, velocity at an instant given: displacement",
+[
+66,
+82,
+138,
+258
+]
+],
+[
+"Given frequency, KE and PE at a point: amplitude",
+[
+68,
+90,
+223
+]
+],
+[
+"Time to reach maximum speed for the first time from x(t)",
+[
+69,
+89,
+103,
+189
+]
+],
+[
+"Time from mean to A/2 (and A/2 to A)",
+[
+71,
+180,
+186,
+246,
+292,
+296
+]
+],
+[
+"Total energy depends on k and amplitude",
+[
+72,
+274,
+303
+]
+],
+[
+"Phase difference between displacement and acceleration",
+[
+79,
+286
+]
+],
+[
+"Ratio of frequencies (or oscillation counts) of two pendulums: ratio of lengths",
+[
+83,
+207,
+260,
+276
+]
+],
+[
+"Periods T and 3T/2 starting from mean: phase difference after A completes n oscillations",
+[
+87,
+198
+]
+],
+[
+"Displacement where KE = PE (PE = half its maximum): A/√2",
+[
+92,
+177
+]
+],
+[
+"Pendulum length changed by a factor: new period or frequency",
+[
+99,
+135,
+144,
+203,
+252
+]
+],
+[
+"Velocities and accelerations at two positions: distance between them",
+[
+104,
+117,
+130,
+284
+]
+],
+[
+"x–t graph given: choose the force–time graph",
+[
+110,
+264
+]
+],
+[
+"PE of pendulum at extreme position: mgA²/2L",
+[
+119,
+128,
+249,
+285
+]
+],
+[
+"Object on vertically oscillating platform/piston/plank: just loses contact",
+[
+122,
+157,
+191,
+243
+]
+],
+[
+"vmax when amplitude and period are changed",
+[
+134,
+179,
+227
+]
+],
+[
+"Liquid column oscillating in a U-tube: period",
+[
+148,
+195
+]
+],
+[
+"PE at x and y given: PE at (x + y)",
+[
+150,
+173,
+199,
+244,
+255
+]
+],
+[
+"Static extension of a vertical spring: period of oscillation",
+[
+109,
+162,
+242,
+248
+]
+],
+[
+"Phase difference between velocities of two SHMs",
+[
+175,
+268
+]
+],
+[
+"Seconds pendulum on a planet with mass and radius k times Earth's",
+[
+185,
+269
+]
+],
+[
+"Pendulum clock running slow/fast: correction",
+[
+59,
+192,
+226
+]
+],
+[
+"Average speed over one oscillation",
+[
+204,
+209,
+282
+]
+],
+[
+"Maximum force on a particle: mAω²",
+[
+233,
+280,
+288
+]
+],
+[
+"Pendulum bob immersed in a liquid: new period",
+[
+164,
+290
+]
+],
+[
+"Unit of damping constant",
+[
+245,
+273
+]
+],
+[
+"PE when halfway to the end point (E/4)",
+[
+262,
+304
+]
+]
+],
+"doubtful_keys": [],
+"notes": "181 -> physics__waves (phase difference between two points of a travelling wave). Many verbatim duplicates across papers (e.g. 62/88/147, 42/154, 39/1). Checked keys numerically for nearly all numericals; none found wrong."
+}
