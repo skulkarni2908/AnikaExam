@@ -193,7 +193,7 @@ function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m
 function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
-const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
+const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
 if(!cfg.chapters) cfg.chapters = CH.map(c=>c.id);
 
 function pool(){
@@ -249,6 +249,12 @@ function renderSetup(){
     <span class="muted">${p.toLocaleString()} questions match your selection${p&&p<cfg.n?` — the test will use all ${p}`:""}.</span>
     <span class="sp"></span><button id="resetseen" class="sm">Forget attempted questions</button></div>
     <p class="muted" style="margin:10px 0 0">Questions are drawn at random, split evenly across the chosen subjects, and each shows its original exam and year after you submit. Answer keys come from the source PDFs and have not been checked against the official CET Cell key.</p></div>`;
+  { const mp=mockPool(); const av=[0,1,2].map(i=>mp.filter(q=>q.subj===i).length); const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full;
+    h += `<div class="card" id="mockcard"><h2>MHT CET mock paper <span class="muted" style="font-weight:400">· set up like the real PCM exam</span></h2>
+      <p class="muted" style="margin:0 0 10px">Section 1: Physics + Chemistry, then Section 2: Mathematics, each with its own timer. Section 1 closes when its time is up (or when you submit it) and you cannot go back to it. Maths 2 marks, Physics and Chemistry 1 mark, no negative marking, answers shown only at the end. Uses the chapters and years selected above${cfg.weighted?", most-repeated questions first":""}.</p>
+      <div class="row"><label class="f">Paper size<select id="mocksize">${Object.entries(MOCK_SIZES).map(([k,v])=>`<option value="${k}" ${k===cfg.mockSize?"selected":""}>${v.label}</option>`).join("")}</select></label>
+      <span class="muted" style="font-size:13px">Available with your selection: Physics ${av[0]}, Chemistry ${av[1]}, Maths ${av[2]}${av.some((a,i)=>a<MS.n)?` <b style="color:var(--warn)">· fewer than ${MS.n} in a subject, so it will use what is there</b>`:""}</span>
+      <span class="sp"></span><button class="pri" id="startmock" ${av[0]+av[1]&&av[2]?"":"disabled"}>Start mock paper</button></div></div>`; }
   const tchs = Object.keys(QTCH).map(Number);
   if(tchs.length){
     if(!tchs.includes(typeCh)) typeCh = tchs[0];
@@ -310,6 +316,8 @@ function renderSetup(){
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
   $("#mht").onchange=()=>{cfg.mhtMarks=$("#mht").checked;save()};
+  $("#mocksize").onchange=()=>{cfg.mockSize=$("#mocksize").value;save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
+  $("#startmock").onclick=()=>startMock();
   $("#weighted").onchange=()=>{cfg.weighted=$("#weighted").checked;save()};
   $("#skipseen").onchange=()=>{cfg.skipSeen=$("#skipseen").checked;save();renderSetup()};
   $("#resetseen").onclick=()=>{if(confirm("Forget which questions you have attempted?")){attempted=new Set();LS.set("attempted",[]);LS.set("attResetAt",Date.now());renderSetup()}};
@@ -355,14 +363,40 @@ function startTest(preset){
   runTimers();
   window.onbeforeunload=e=>{if(T&&!T.done){e.preventDefault();e.returnValue=""}};
 }
+const MOCK_SIZES={full:{label:"Full paper: 50 + 50 + 50 questions, 90 + 90 min",n:50,min:90},half:{label:"Half paper: 25 + 25 + 25, 45 + 45 min",n:25,min:45},short:{label:"Short paper: 10 + 10 + 10, 18 + 18 min",n:10,min:18}};
+function mockPool(){ const chs=new Set(cfg.chapters); return Q.filter(q=>chs.has(q.ch)&&q.year>=cfg.from&&q.year<=cfg.to&&(!cfg.skipSeen||!attempted.has(key(q)))) }
+function startMock(){
+  const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full, P=mockPool();
+  const take=i=>{ const a=P.filter(q=>q.subj===i); return (cfg.weighted?weightedOrder(a):shuffle(a)).slice(0,MS.n) };
+  const ph=take(0), ch=take(1), ma=take(2);
+  const s1=cfg.weighted?byWeight(ph.concat(ch)):ph.concat(ch), s2=cfg.weighted?byWeight(ma):ma;
+  if(!s1.length||!s2.length) return;
+  const qs=s1.concat(s2), lim=MS.min*60;
+  T={mock:true,instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
+     sections:[{name:"Physics + Chemistry",a:0,b:s1.length,limit:lim,perQ:cfg.perQ>0?lim/s1.length:0,start:Date.now(),used:0},{name:"Mathematics",a:s1.length,b:qs.length,limit:lim,perQ:cfg.perQ>0?lim/s2.length:0,start:0,used:0}],sec:0};
+  T.perQ=T.sections[0].perQ;
+  renderTest(); runTimers();
+  window.onbeforeunload=e=>{if(T&&!T.done){e.preventDefault();e.returnValue=""}};
+}
+function nextSection(timeUp){
+  if(!T||T.done||!T.sections) return; account(); hideWarn();
+  const cur=T.sections[T.sec]; cur.used=Math.min(cur.limit,(Date.now()-cur.start)/1000); cur.timeUp=!!timeUp;
+  if(T.sec<T.sections.length-1){ T.sec++; const n=T.sections[T.sec]; n.start=Date.now(); T.i=n.a; T.last=Date.now(); T.perQ=n.perQ;
+    renderTest(); const b=document.createElement("div"); b.className="warn"; b.id="warn"; b.innerHTML=`<b>${timeUp?"Time is up for "+esc(cur.name):esc(cur.name)+" submitted"}</b><div>Section ${T.sec+1}: ${esc(n.name)} has started, with ${fmt(n.limit)} on its own timer.</div><div class="row" style="margin-top:8px"><button class="sm pri" id="wdis">Start</button></div>`; document.body.appendChild(b); $("#wdis").onclick=hideWarn; }
+  else finish(timeUp);
+}
 function runTimers(){
-  if(T.limit>0||T.perQ>0){ timerH=setInterval(tick,500) }
-  if(T.limit>0) $("#hdrtimer").classList.remove("hide");
+  if(T.limit>0||T.perQ>0||T.sections){ timerH=setInterval(tick,500) }
+  if(T.limit>0||T.sections) $("#hdrtimer").classList.remove("hide");
   tick();
 }
 function tick(){
   if(!T||T.done) return;
-  if(T.limit>0){
+  if(T.sections){
+    const c=T.sections[T.sec], left=c.limit-(Date.now()-c.start)/1000;
+    const t=$("#hdrtimer"); t.textContent="Section "+(T.sec+1)+" · "+fmt(left); t.classList.toggle("low",left<300);
+    if(left<=0){ nextSection(true); return }
+  } else if(T.limit>0){
     const left = T.limit-(Date.now()-T.started)/1000;
     const t=$("#hdrtimer"); t.textContent=fmt(left); t.classList.toggle("low",left<300);
     if(left<=0){ finish(true); return }
@@ -391,22 +425,23 @@ function account(){ // add elapsed time to the question being viewed
 function renderTest(){
   view="test";
   $("#hdrhome").classList.remove("hide");
-  $("#hdrinfo").textContent = T.qs.length+" questions";
+  const SC=T.sections?T.sections[T.sec]:null, lo=SC?SC.a:0, hi=SC?SC.b:T.qs.length;
+  $("#hdrinfo").textContent = SC ? "Mock paper · Section "+(T.sec+1)+" of "+T.sections.length+": "+SC.name : T.qs.length+" questions";
   const q=T.qs[T.i];
-  const pal = T.qs.map((x,i)=>`<button data-go="${i}" class="${T.ans[i]?"ans":""} ${T.mark[i]?"mk":""} ${i===T.i?"cur":""}">${i+1}</button>`).join("");
-  const answered=T.ans.filter(Boolean).length;
+  const pal = T.qs.map((x,i)=>i<lo||i>=hi?"":`<button data-go="${i}" class="${T.ans[i]?"ans":""} ${T.mark[i]?"mk":""} ${i===T.i?"cur":""}">${i+1}</button>`).join("");
+  const answered=T.ans.filter((a,i)=>a&&i>=lo&&i<hi).length;
   app.innerHTML = `<div class="testwrap"><div class="card">
     <div class="row" style="justify-content:space-between"><div><span class="tag">${SUBJ[q.subj]}</span><span class="muted">${esc(CH[q.ch].name)}</span></div><div><span id="qtimer" class="qt muted"></span> &nbsp; <b>Question ${T.i+1}</b> <span class="muted">of ${T.qs.length}</span></div></div>
     <div style="margin-top:12px"><img class="qimg" src="${esc(q.img)}" alt="Question ${T.i+1}"></div>
     <div class="opts">${["A","B","C","D"].map(o=>{const a=T.ans[T.i],lock=T.instant&&a;const c=lock?(o===q.ans?"right":o===a?"wrong":""):(a===o?"sel":"");return `<button class="opt ${c}" data-o="${o}" ${lock?"disabled":""}>${o}</button>`}).join("")}</div>
     ${T.instant&&T.ans[T.i]?`<div class="fb" style="margin:0 0 12px;padding:10px 12px;border-radius:8px;background:${T.ans[T.i]===q.ans?"var(--okbg)":"var(--badbg)"}"><b style="color:${T.ans[T.i]===q.ans?"var(--ok)":"var(--bad)"}">${T.ans[T.i]===q.ans?"✓ Correct":"✗ Wrong — correct answer is "+q.ans}</b> <span class="muted">· ${esc(q.tag)}</span> &nbsp; <button class="sm" id="fl">${flags.has(key(q))?"✓ Flagged as doubtful":"Key looks wrong? Flag it"}</button></div>`:""}
-    <div class="row"><button id="prev" ${T.i===0?"disabled":""}>← Previous</button><button id="next" ${T.i===T.qs.length-1?"disabled":""}>Next →</button>
+    <div class="row"><button id="prev" ${T.i===lo?"disabled":""}>← Previous</button><button id="next" ${T.i===hi-1?"disabled":""}>Next →</button>
       <label><input type="checkbox" id="mk" ${T.mark[T.i]?"checked":""}> Mark for review</label><label title="Tick before answering if you are guessing (key G)"><input type="checkbox" id="gs" ${T.guess[T.i]?"checked":""} ${T.instant&&T.ans[T.i]?"disabled":""}> I'm guessing</label><button id="clr" class="sm" ${T.instant&&T.ans[T.i]?"disabled":""}>Clear answer</button></div>
     <p class="muted" style="margin:10px 0 0;font-size:13px">Keys: A–D to answer, G to tick guessing, ← → to move, M to mark${T.instant?", F to flag the key as doubtful":""}.</p>
   </div>
-  <div><div class="card"><h2>Questions</h2><div class="pal">${pal}</div>
-    <p class="muted" style="margin:10px 0 0;font-size:13px"><span style="color:var(--ok)">■</span> answered (${answered}) &nbsp; <span style="color:var(--warn)">■</span> marked (${T.mark.filter(Boolean).length})</p>
-    <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">Submit test</button></p></div></div></div>`;
+  <div><div class="card"><h2>${SC?esc(SC.name):"Questions"}</h2><div class="pal">${pal}</div>
+    <p class="muted" style="margin:10px 0 0;font-size:13px"><span style="color:var(--ok)">■</span> answered (${answered}) &nbsp; <span style="color:var(--warn)">■</span> marked (${T.mark.filter((m,i)=>m&&i>=lo&&i<hi).length})</p>
+    <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">${SC?(T.sec<T.sections.length-1?"Submit section "+(T.sec+1)+" and go on":"Submit paper"):"Submit test"}</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
   const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()};
   app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
@@ -415,12 +450,13 @@ function renderTest(){
   $("#gs").onchange=()=>{T.guess[T.i]=$("#gs").checked;renderTest()};
   $("#clr").onclick=()=>{T.ans[T.i]=null;renderTest()};
   $("#submit").onclick=()=>{
-    const un=T.ans.filter(a=>!a).length;
+    const un=T.ans.filter((a,i)=>!a&&i>=lo&&i<hi).length;
+    if(SC){ if(confirm((un?`${un} question(s) in this section are unanswered. `:"")+(T.sec<T.sections.length-1?"Submit this section? You cannot come back to it.":"Submit the paper?"))) nextSection(false); return }
     if(confirm(un?`${un} question(s) are unanswered. Submit anyway?`:"Submit the test?")) finish(false);
   };
   if(T.perQ>0||T.limit>0) tick();
 }
-function go(i){ if(i<0||i>=T.qs.length) return; hideWarn(); account(); T.i=i; renderTest(); window.scrollTo(0,0) }
+function go(i){ const lo=T.sections?T.sections[T.sec].a:0, hi=T.sections?T.sections[T.sec].b:T.qs.length; if(i<lo||i>=hi) return; hideWarn(); account(); T.i=i; renderTest(); window.scrollTo(0,0) }
 document.addEventListener("keydown",e=>{
   if(!T||T.done||e.target.tagName==="INPUT"||e.target.tagName==="SELECT") return;
   const k=e.key.toUpperCase();
@@ -435,7 +471,7 @@ $("#hdrhome").onclick=()=>{ if(T&&!T.done&&!confirm("Leave this test? Your answe
 /* ---------------- Grading + result ---------------- */
 function marksFor(q){ return (T.mht && q.subj===2) ? 2 : 1 }
 function finish(timeUp){
-  if(T.done) return; account(); T.done=true; stopTimer(); window.onbeforeunload=null;
+  if(T.done) return; account(); if(T.sections){ const c=T.sections[T.sec]; if(!c.used) c.used=Math.min(c.limit,(Date.now()-c.start)/1000); if(timeUp) c.timeUp=true } T.done=true; stopTimer(); window.onbeforeunload=null;
   T.elapsed=(Date.now()-T.started)/1000; T.timeUp=timeUp;
   let score=0,max=0;
   T.res = T.qs.map((q,i)=>{
@@ -449,8 +485,8 @@ function finish(timeUp){
   LS.set("attempted",[...attempted]);
   const att=T.res.filter(r=>r.st!=="skip").length, ok=T.res.filter(r=>r.st==="ok").length;
   const tests=getTests();
-  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
-    elapsed:Math.round(T.elapsed),limit:T.limit,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
+  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:(T.sections?"Mock paper: ":"")+[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
+    elapsed:Math.round(T.elapsed),limit:T.limit,mock:T.sections?T.sections.map(c=>({name:c.name,a:c.a,b:c.b,limit:c.limit,used:Math.round(c.used),timeUp:!!c.timeUp})):undefined,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
     items:T.qs.map((q,i)=>({k:key(q),a:T.ans[i],t:Math.round(T.time[i]),m:T.mark[i]?1:0,g:T.guess[i]?1:0}))});
   saveTests(tests); syncAll();
   renderResult("all");
@@ -467,7 +503,7 @@ function openPast(id){
   const items=rec.items.map(it=>({it,q:byKey.get(it.k)})).filter(x=>x.q);
   stopTimer(); window.onbeforeunload=null;
   T={guess:items.map(x=>!!x.it.g),qs:items.map(x=>x.q),ans:items.map(x=>x.it.a),mark:items.map(x=>!!x.it.m),time:items.map(x=>x.it.t),i:0,started:0,limit:rec.limit,done:true,
-     neg:rec.neg,mht:rec.mht,perQ:rec.perQ,warned:[],last:0,elapsed:rec.elapsed,timeUp:rec.timeUp,past:true,when:rec.when};
+     neg:rec.neg,mht:rec.mht,perQ:rec.perQ,warned:[],last:0,elapsed:rec.elapsed,timeUp:rec.timeUp,past:true,when:rec.when,sections:rec.mock&&items.length===rec.items.length?rec.mock:undefined};
   gradeInto(T);
   $("#hdrhome").classList.remove("hide");
   renderResult("all");
@@ -498,6 +534,7 @@ function renderResult(filter){
     <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button>${T.past?'<button id="backpast">← Past tests</button>':""}<button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
     <div class="card"><h2>By subject</h2><table><tr><th>Subject</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Accuracy</th></tr>${subjRows}</table></div>
     <div class="card"><h2>By chapter <span class="muted" style="font-weight:400">(weakest first)</span></h2><table><tr><th>Chapter</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th>Right %</th></tr>${chRows}</table></div>
+    ${T.sections?`<div class="card"><h2>By section</h2><table><tr><th>Section</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Time used</th></tr>${T.sections.map(c=>{const r=R.slice(c.a,c.b);const sc=r.reduce((t,x)=>t+(x.st==="ok"?x.m:0),0),mx=r.reduce((t,x)=>t+x.m,0);return `<tr><td>${esc(c.name)}${c.timeUp?' <span class="chip bad">time up</span>':""}</td><td class="num">${r.length}</td><td class="num">${r.filter(x=>x.st==="ok").length}</td><td class="num">${r.filter(x=>x.st==="bad").length}</td><td class="num">${r.filter(x=>x.st==="skip").length}</td><td class="num">${sc} / ${mx}</td><td class="num">${fmt(c.used||0)} / ${fmt(c.limit)}</td></tr>`}).join("")}</table></div>`:""}
     ${tyRows?`<div class="card"><h2>By question type <span class="muted" style="font-weight:400">(weakest first; trial chapters only)</span></h2><table><tr><th>Type</th><th class="num">Qs</th><th class="num">Solved</th><th class="num">Lucky</th><th class="num">Wrong</th><th>Solved %</th></tr>${tyRows}</table></div>`:""}
     <div class="card"><h2>Review</h2><div class="row" style="margin-bottom:12px">
       ${[["all","All"],["wrong","Wrong"],["skip","Skipped"],["ok","Correct"],["flag","Flagged"],["guess","Guessed"],["lucky","Lucky guesses"]].map(([k,l])=>`<span class="pill ${filter===k?"on":""}" data-f="${k}">${l}</span>`).join("")}
@@ -525,7 +562,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick};
+window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
 </body>
