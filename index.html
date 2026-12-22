@@ -68,11 +68,12 @@ td.num,th.num{text-align:right}
 <body>
 <header>
   <h1>MHT CET Mock Test</h1><span class="muted" id="hdrinfo"></span><span class="sp"></span>
-  <span id="hdrtimer" class="timer hide"></span>
+  <span id="acct" class="muted" style="font-size:13px"></span><span id="hdrtimer" class="timer hide"></span>
   <button id="hdrhome" class="sm hide">Home</button>
 </header>
 <main id="app"></main>
 <script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 (function(){
 "use strict";
@@ -93,13 +94,84 @@ let attempted = new Set(LS.get("attempted",[]));
 let flags = new Set(LS.get("flags",[]));
 let timerH = null, T = null;        // T = current test
 
+/* ---------------- Account + cloud sync (Supabase) ---------------- */
+const SB_URL="https://tajpyyfldnabhjxbpugh.supabase.co", SB_KEY="sb_publishable_JLDFJMtCDJs78-vRVJN7xA_J8BObxSb";
+let sb=null, user=null, view="setup", syncState="", authMsg="", codeSent=false, showAllPast=false, syncing=false;
+try{ if(window.supabase) sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}}) }catch(e){ sb=null }
+const synced = new Set(LS.get("synced",[]));
+const pend = LS.get("pend",{delTests:[],unflags:[],delAll:false});
+const savePend = ()=>LS.set("pend",pend);
+const getTests = ()=>LS.get("tests",[]);
+const saveTests = a=>LS.set("tests",a);
+function recountAttempted(){
+  const since = LS.get("attResetAt",0);
+  getTests().forEach(t=>{ if(t.id>since) (t.items||[]).forEach(it=>attempted.add(it.k)) });
+  LS.set("attempted",[...attempted]);
+}
+function toggleFlag(k){
+  if(flags.has(k)){ flags.delete(k); if(sb&&user) cloudUnflag(k); else {pend.unflags.push(k);savePend()} }
+  else { flags.add(k); pend.unflags=pend.unflags.filter(x=>x!==k); savePend(); if(sb&&user) sb.from("flags").upsert({qkey:k},{onConflict:"user_id,qkey"}).then(()=>{}) }
+  LS.set("flags",[...flags]);
+}
+function cloudUnflag(k){ sb.from("flags").delete().eq("qkey",k).then(r=>{ if(r.error){pend.unflags.push(k);savePend()} }) }
+function cloudDelTest(id){ synced.delete(id); LS.set("synced",[...synced]);
+  if(sb&&user) sb.from("attempts").delete().eq("client_id",id).then(r=>{ if(r.error){pend.delTests.push(id);savePend()} });
+  else { pend.delTests.push(id); savePend() } }
+function cloudDelAll(){ getTests().forEach(t=>synced.delete(t.id)); LS.set("synced",[...synced]);
+  if(sb&&user) sb.from("attempts").delete().gt("client_id",0).then(r=>{ if(r.error){pend.delAll=true;savePend()} });
+  else { pend.delAll=true; savePend() } }
+let cfgTimer=null;
+function cloudSaveCfg(){ if(!(sb&&user)) return; clearTimeout(cfgTimer); cfgTimer=setTimeout(()=>{
+  sb.from("settings").upsert({cfg,updated_at:new Date().toISOString()},{onConflict:"user_id"}).then(()=>{}) },1500) }
+async function syncAll(){
+  if(!sb||!user||syncing) return; syncing=true; syncState="Syncing…"; paintAcct();
+  try{
+    // 1. deletions made while offline
+    if(pend.delAll){ const r=await sb.from("attempts").delete().gt("client_id",0); if(r.error) throw r.error; pend.delAll=false; savePend() }
+    for(const id of pend.delTests.slice()){ const r=await sb.from("attempts").delete().eq("client_id",id); if(r.error) throw r.error; pend.delTests=pend.delTests.filter(x=>x!==id); savePend() }
+    for(const k of pend.unflags.slice()){ const r=await sb.from("flags").delete().eq("qkey",k); if(r.error) throw r.error; pend.unflags=pend.unflags.filter(x=>x!==k); savePend() }
+    // 2. push tests not yet in the cloud
+    const local=getTests(), todo=local.filter(t=>!synced.has(t.id));
+    if(todo.length){ const r=await sb.from("attempts").upsert(todo.map(t=>({client_id:t.id,taken_at:new Date(t.id).toISOString(),data:t})),{onConflict:"user_id,client_id"}); if(r.error) throw r.error; todo.forEach(t=>synced.add(t.id)); LS.set("synced",[...synced]) }
+    // 3. pull every test from the cloud (all attempts, not just recent)
+    const have=new Map(getTests().map(t=>[t.id,t])); const cloudIds=new Set(); let from=0, added=0;
+    for(;;){ const r=await sb.from("attempts").select("client_id,data").order("taken_at",{ascending:true}).range(from,from+199); if(r.error) throw r.error;
+      r.data.forEach(row=>{ cloudIds.add(row.client_id); synced.add(row.client_id); if(!have.has(row.client_id)){ have.set(row.client_id,row.data); added++ } });
+      if(r.data.length<200) break; from+=200 }
+    [...have.keys()].forEach(id=>{ if(synced.has(id)&&!cloudIds.has(id)){ have.delete(id); synced.delete(id) } });  // deleted on another device
+    saveTests([...have.values()].sort((a,b)=>a.id-b.id)); LS.set("synced",[...synced]);
+    // 4. flags: union, then push the local-only ones
+    const fr=await sb.from("flags").select("qkey"); if(fr.error) throw fr.error;
+    const remote=new Set(fr.data.map(x=>x.qkey)); const up=[...flags].filter(k=>!remote.has(k));
+    if(up.length){ const r=await sb.from("flags").upsert(up.map(k=>({qkey:k})),{onConflict:"user_id,qkey"}); if(r.error) throw r.error }
+    remote.forEach(k=>flags.add(k)); LS.set("flags",[...flags]);
+    // 5. settings: newest wins
+    const sr=await sb.from("settings").select("cfg,updated_at").maybeSingle(); if(sr.error) throw sr.error;
+    const localAt=LS.get("cfgAt",0);
+    if(sr.data && new Date(sr.data.updated_at).getTime()>localAt){ Object.assign(cfg,sr.data.cfg); LS.set("cfg",cfg); LS.set("cfgAt",Date.now()) }
+    else if(localAt) { await sb.from("settings").upsert({cfg,updated_at:new Date().toISOString()},{onConflict:"user_id"}) }
+    recountAttempted();
+    syncState="Synced "+new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+  }catch(e){ syncState="Sync failed — will retry ("+(e&&e.message?e.message:"offline")+")" }
+  syncing=false; paintAcct(); if(view==="setup") renderSetup();
+}
+function paintAcct(){ const el=document.getElementById("acct"); if(!el) return;
+  el.textContent = !sb ? "offline mode" : user ? "☁ "+user.email+" · "+(syncState||"") : "not signed in";
+  const box=document.getElementById("acctmsg"); if(box&&user) box.textContent=syncState }
+if(sb){
+  sb.auth.getSession().then(({data})=>{ user=data&&data.session?data.session.user:null; paintAcct(); if(user) syncAll(); else if(view==="setup") renderSetup() });
+  sb.auth.onAuthStateChange((ev,session)=>{ const was=user; user=session?session.user:null; paintAcct(); if(user&&!was) syncAll(); else if(!user&&was&&view==="setup") renderSetup() });
+}
+window.addEventListener("online",()=>syncAll());
+
+
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+":":"")+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")}
 function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
-const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,keepN:10,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
+const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
 if(!cfg.chapters) cfg.chapters = CH.map(c=>c.id);
 
 function pool(){
@@ -113,11 +185,18 @@ function counts(){
 }
 
 function renderSetup(){
-  stopTimer(); T=null;
-  $("#hdrhome").classList.add("hide");
+  view="setup"; stopTimer(); T=null;
+  $("#hdrhome").classList.add("hide"); paintAcct();
   $("#hdrinfo").textContent = Q.length.toLocaleString()+" previous-year questions · "+CH.length+" chapters";
   const cnt = counts();
-  let h = `<div class="card"><h2>1 · Subjects</h2><div class="row">`+
+  let ac = `<div class="card" id="acctcard"><h2>Account</h2>`;
+  if(!sb) ac += `<p class="muted" style="margin:0">Sync is unavailable (the sign-in library could not load), so tests are saved on this device only.</p>`;
+  else if(user) ac += `<div class="row"><span>Signed in as <b>${esc(user.email)}</b></span> <span class="muted" id="acctmsg">${esc(syncState)}</span><span class="sp"></span><button class="sm" id="syncnow">Sync now</button><button class="sm" id="signout">Sign out</button></div>`;
+  else ac += `<p class="muted" style="margin:0 0 10px">Sign in to keep every test and your progress in sync across devices. Works without signing in too.</p>
+    <div class="row"><input type="email" id="aemail" placeholder="email address" style="min-width:240px"><button class="pri sm" id="sendcode">Email me a code</button>${codeSent?`<input type="text" id="acode" inputmode="numeric" placeholder="code from email" style="width:150px"><button class="sm" id="verify">Verify</button>`:""}</div>
+    ${authMsg?`<p class="muted" style="margin:8px 0 0">${esc(authMsg)}</p>`:""}`;
+  ac += `</div>`;
+  let h = ac+`<div class="card"><h2>1 · Subjects</h2><div class="row">`+
     SUBJ.map((s,i)=>`<span class="pill ${cfg.subjects.includes(i)?"on":""}" data-subj="${i}">${s}</span>`).join("")+`</div></div>`;
   h += `<div class="card"><h2>2 · Topics (chapters)</h2>`;
   SUBJ.forEach((s,si)=>{
@@ -134,7 +213,6 @@ function renderSetup(){
     <label class="f">Total time (minutes, 0 = untimed)<input type="number" id="minutes" min="0" max="300" value="${cfg.minutes}"></label>
     <label class="f">Time per question (seconds, 0 = off)<input type="number" id="perq" min="0" max="600" value="${cfg.perQ}"></label>
     <label class="f">Negative marks per wrong<input type="number" id="neg" min="0" max="2" step="0.25" value="${cfg.neg}"></label>
-    <label class="f">Past tests to keep<input type="number" id="keepn" min="1" max="100" value="${cfg.keepN}"></label>
   </div>
   <div style="margin-top:12px;display:flex;flex-direction:column;gap:6px">
     <label><input type="checkbox" id="auto" ${cfg.auto?"checked":""}> Set total time automatically (questions × time per question; 72 s matches the real exam's 1.2 min)</label>
@@ -149,15 +227,16 @@ function renderSetup(){
     <span class="sp"></span><button id="resetseen" class="sm">Forget attempted questions</button></div>
     <p class="muted" style="margin:10px 0 0">Questions are drawn at random, split evenly across the chosen subjects, and each shows its original exam and year after you submit. Answer keys come from the source PDFs and have not been checked against the official CET Cell key.</p></div>`;
   const tests = getTests();
-  h += `<div class="card" id="pasttests"><h2>Past tests <span class="muted" style="font-weight:400">· the last ${cfg.keepN} are kept in this browser</span></h2>`;
+  const shown = showAllPast ? tests : tests.slice(-15);
+  h += `<div class="card" id="pasttests"><h2>Past tests <span class="muted" style="font-weight:400">· every test is kept${user?" and synced to your account":" on this device (sign in above to sync across devices)"}</span></h2>`;
   if(!tests.length){
     h += `<p class="muted" style="margin:0">No saved tests yet. Each test you submit is saved here with every answer, so you can reopen its full analysis and review any time.</p>`;
   } else {
-    h += `<div style="display:flex;align-items:flex-end;gap:6px;height:84px;margin-bottom:12px" title="Score of each saved test, oldest to newest">`+
-      tests.map(t=>{const p=t.max?Math.max(0,t.score/t.max):0;return `<div title="${esc(t.when)}: ${t.score} / ${t.max}" style="flex:1;max-width:40px;background:var(--pri2);border:1px solid var(--pri);border-radius:4px 4px 0 0;height:${Math.round(p*76)+4}px"></div>`}).join("")+`</div>`+
+    h += `<div style="display:flex;align-items:flex-end;gap:4px;height:84px;margin-bottom:12px" title="Score of the latest tests, oldest to newest">`+
+      tests.slice(-40).map(t=>{const p=t.max?Math.max(0,t.score/t.max):0;return `<div title="${esc(t.when)}: ${t.score} / ${t.max}" style="flex:1;max-width:30px;background:var(--pri2);border:1px solid var(--pri);border-radius:4px 4px 0 0;height:${Math.round(p*76)+4}px"></div>`}).join("")+`</div>`+
       `<table><tr><th>When</th><th>Subjects</th><th class="num">Qs</th><th class="num">Score</th><th class="num">Accuracy</th><th class="num">Time</th><th></th></tr>`+
-      tests.slice().reverse().map(t=>`<tr><td>${esc(t.when)}</td><td>${esc(t.subjects)}</td><td class="num">${t.n}</td><td class="num">${t.score} / ${t.max}</td><td class="num">${t.acc}%</td><td class="num">${fmt(t.elapsed||0)}</td><td class="num" style="white-space:nowrap"><button class="sm pri" data-open="${t.id}">Review</button> <button class="sm" data-del="${t.id}">Delete</button></td></tr>`).join("")+`</table>`+
-      `<p style="margin:10px 0 0"><button class="sm" id="clearpast">Delete all saved tests</button> <span class="muted" style="font-size:13px">When a new test is saved and there are more than ${cfg.keepN}, the oldest ones are dropped.</span></p>`;
+      shown.slice().reverse().map(t=>`<tr><td>${esc(t.when)}</td><td>${esc(t.subjects)}</td><td class="num">${t.n}</td><td class="num">${t.score} / ${t.max}</td><td class="num">${t.acc}%</td><td class="num">${fmt(t.elapsed||0)}</td><td class="num" style="white-space:nowrap"><button class="sm pri" data-open="${t.id}">Review</button> <button class="sm" data-del="${t.id}">Delete</button></td></tr>`).join("")+`</table>`+
+      `<p style="margin:10px 0 0">${tests.length>15?`<button class="sm" id="showall">${showAllPast?"Show latest 15 only":"Show all "+tests.length+" tests"}</button> `:""}<button class="sm" id="clearpast">Delete all saved tests</button></p>`;
   }
   h += `</div>`;
   app.innerHTML = h;
@@ -173,16 +252,24 @@ function renderSetup(){
   bind("#perq",()=>{cfg.perQ=Math.max(0,Math.min(600,+$("#perq").value||0));autoMin();save()});
   bind("#instant",()=>{cfg.instant=$("#instant").checked;save()});
   bind("#neg",()=>{cfg.neg=Math.max(0,+$("#neg").value||0);save()});
-  $("#keepn").onchange=()=>{cfg.keepN=Math.max(1,Math.min(100,Math.round(+$("#keepn").value)||10));$("#keepn").value=cfg.keepN;save();renderSetup();const e=document.getElementById("keepn");if(e)e.focus()};
+  const se=$("#sendcode"); if(se) se.onclick=async()=>{ const email=$("#aemail").value.trim(); if(!email) return; authMsg="Sending…"; codeSent=false; renderSetup();
+    const r=await sb.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo:location.href.split("#")[0]}});
+    if(r.error){authMsg="Could not send: "+r.error.message}else{authMsg="Check your email: type the code below, or click the link in the email.";codeSent=true;LS.set("pendingEmail",email)}
+    renderSetup(); const e=document.getElementById("aemail"); if(e) e.value=email };
+  const vf=$("#verify"); if(vf) vf.onclick=async()=>{ const email=($("#aemail").value||LS.get("pendingEmail","")).trim(), token=$("#acode").value.trim(); if(!email||!token) return;
+    const r=await sb.auth.verifyOtp({email,token,type:"email"}); if(r.error){authMsg="That code did not work: "+r.error.message;renderSetup()}else{authMsg="";codeSent=false} };
+  const so=$("#signout"); if(so) so.onclick=async()=>{ await sb.auth.signOut(); syncState="" };
+  const sn=$("#syncnow"); if(sn) sn.onclick=()=>syncAll();
+  const sa=$("#showall"); if(sa) sa.onclick=()=>{showAllPast=!showAllPast;renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   app.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>openPast(+e.dataset.open));
-  app.querySelectorAll("[data-del]").forEach(e=>e.onclick=()=>{if(confirm("Delete this saved test?")){saveTests(getTests().filter(t=>t.id!==+e.dataset.del));renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()}});
-  const cp=$("#clearpast"); if(cp) cp.onclick=()=>{if(confirm("Delete all saved tests?")){saveTests([]);renderSetup()}};
+  app.querySelectorAll("[data-del]").forEach(e=>e.onclick=()=>{if(confirm("Delete this saved test?")){cloudDelTest(+e.dataset.del);saveTests(getTests().filter(t=>t.id!==+e.dataset.del));renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()}});
+  const cp=$("#clearpast"); if(cp) cp.onclick=()=>{if(confirm("Delete ALL saved tests, here and in your account?")){cloudDelAll();saveTests([]);renderSetup()}};
   $("#from").onchange=()=>{cfg.from=+$("#from").value;if(cfg.to<cfg.from){cfg.to=cfg.from}save();renderSetup()};
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
   $("#mht").onchange=()=>{cfg.mhtMarks=$("#mht").checked;save()};
   $("#skipseen").onchange=()=>{cfg.skipSeen=$("#skipseen").checked;save();renderSetup()};
-  $("#resetseen").onclick=()=>{if(confirm("Forget which questions you have attempted?")){attempted=new Set();LS.set("attempted",[]);renderSetup()}};
+  $("#resetseen").onclick=()=>{if(confirm("Forget which questions you have attempted?")){attempted=new Set();LS.set("attempted",[]);LS.set("attResetAt",Date.now());renderSetup()}};
   $("#start").onclick=()=>startTest();
 }
 function updateCount(){
@@ -190,7 +277,7 @@ function updateCount(){
   s.disabled=!p;s.nextElementSibling.textContent=p.toLocaleString()+" questions match your selection"+(p&&p<cfg.n?` — the test will use all ${p}`:"")+".";
   const cnt=counts();app.querySelectorAll("[data-ch]").forEach(e=>{e.parentElement.querySelector(".n").textContent=cnt.get(+e.dataset.ch)||0});
 }
-function save(){LS.set("cfg",cfg)}
+function save(){LS.set("cfg",cfg);LS.set("cfgAt",Date.now());cloudSaveCfg()}
 
 /* ---------------- Build test ---------------- */
 function pick(P,n){
@@ -258,6 +345,7 @@ function account(){ // add elapsed time to the question being viewed
 
 /* ---------------- Test UI ---------------- */
 function renderTest(){
+  view="test";
   $("#hdrhome").classList.remove("hide");
   $("#hdrinfo").textContent = T.qs.length+" questions";
   const q=T.qs[T.i];
@@ -276,7 +364,7 @@ function renderTest(){
     <p class="muted" style="margin:10px 0 0;font-size:13px"><span style="color:var(--ok)">■</span> answered (${answered}) &nbsp; <span style="color:var(--warn)">■</span> marked (${T.mark.filter(Boolean).length})</p>
     <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">Submit test</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
-  const fl=$("#fl"); if(fl) fl.onclick=()=>{const k=key(q);flags.has(k)?flags.delete(k):flags.add(k);LS.set("flags",[...flags]);renderTest()};
+  const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()};
   app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
   $("#prev").onclick=()=>go(T.i-1); $("#next").onclick=()=>go(T.i+1);
   $("#mk").onchange=()=>{T.mark[T.i]=$("#mk").checked;renderTest()};
@@ -293,7 +381,7 @@ document.addEventListener("keydown",e=>{
   if(!T||T.done||e.target.tagName==="INPUT"||e.target.tagName==="SELECT") return;
   const k=e.key.toUpperCase();
   if("ABCD".includes(k)&&k.length===1){if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===k)?null:k;renderTest()}
-  else if(k==="F"&&T.instant&&T.ans[T.i]){const kk=key(T.qs[T.i]);flags.has(kk)?flags.delete(kk):flags.add(kk);LS.set("flags",[...flags]);renderTest()}
+  else if(k==="F"&&T.instant&&T.ans[T.i]){toggleFlag(key(T.qs[T.i]));renderTest()}
   else if(e.key==="ArrowRight") go(T.i+1); else if(e.key==="ArrowLeft") go(T.i-1);
   else if(k==="M"){T.mark[T.i]=!T.mark[T.i];renderTest()}
   else if(k==="G"){if(T.instant&&T.ans[T.i])return;T.guess[T.i]=!T.guess[T.i];renderTest()}
@@ -320,12 +408,10 @@ function finish(timeUp){
   tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
     elapsed:Math.round(T.elapsed),limit:T.limit,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
     items:T.qs.map((q,i)=>({k:key(q),a:T.ans[i],t:Math.round(T.time[i]),m:T.mark[i]?1:0,g:T.guess[i]?1:0}))});
-  saveTests(tests.slice(-Math.max(1,cfg.keepN)));
+  saveTests(tests); syncAll();
   renderResult("all");
 }
 /* ---------------- Saved (past) tests ---------------- */
-function getTests(){ return LS.get("tests",[]) }
-function saveTests(a){ LS.set("tests",a) }
 function gradeInto(t){
   let score=0,max=0;
   t.res=t.qs.map((q,i)=>{const m=(t.mht&&q.subj===2)?2:1;max+=m;const a=t.ans[i];const st=!a?"skip":(a===q.ans?"ok":"bad");
@@ -343,6 +429,7 @@ function openPast(id){
   renderResult("all");
 }
 function renderResult(filter){
+  view="result";
   const R=T.res, tot=R.length;
   const ok=R.filter(r=>r.st==="ok").length, bad=R.filter(r=>r.st==="bad").length, sk=R.filter(r=>r.st==="skip").length, att=ok+bad;
   $("#hdrinfo").textContent=T.past?"Past test":"Result";
@@ -374,7 +461,7 @@ function renderResult(filter){
       <img class="qimg" loading="lazy" src="${esc(r.q.img)}" alt="">
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
-  app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{const k=e.dataset.flag;flags.has(k)?flags.delete(k):flags.add(k);LS.set("flags",[...flags]);renderResult(filter)});
+  app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{toggleFlag(e.dataset.flag);renderResult(filter)});
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
   const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   $("#retry").onclick=()=>{
