@@ -1,0 +1,161 @@
+{
+ "doubtful_keys": [
+  [
+   "chemistry__thermodynamics",
+   225,
+   "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
+  ],
+  [
+   "mathematics__differential-equations",
+   186,
+   "[(1+(y′)²)/y″]^{3/2} = kx squares to (1+y′²)³ = k²x²(y″)²: order 2, degree 2, i.e. option C, not A (degree 3)"
+  ],
+  [
+   "mathematics__differential-equations",
+   404,
+   "ae^x + be^{2x} + ce^{3x} + d = 0 has only 3 independent constants (divide by d), so order 3 (option C), not 4 (D)"
+  ],
+  [
+   "mathematics__indefinite-integration",
+   404,
+   "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
+  ],
+  [
+   "physics__heat-and-thermodynamics",
+   210,
+   "P ∝ T at constant volume: ΔP/P = ΔT/T ⇒ T = 4/0.023 ≈ 174 K; no option matches (key C 160 K would need 2.5%)"
+  ],
+  [
+   "physics__heat-and-thermodynamics",
+   346,
+   "Mean free path λ = 1/(√2πd²n); at constant volume n is unchanged, so λ stays 1500 d (A), not (373/273)×1500 d (B, which would be the constant-pressure answer)"
+  ],
+  [
+   "physics__wave-optics",
+   158,
+   "Denser to rarer: r > i so refracted wavefront width (∝ cos r) decreases; correct is C, not A (cf. #289 width ratio cos i/cos r)"
+  ],
+  [
+   "physics__wave-optics",
+   169,
+   "Central-max intensity ∝ (slit width)²: doubling the width gives 4I₀ (C), as #198 itself keys; key B (I₀) is wrong"
+  ],
+  [
+   "physics__wave-optics",
+   237,
+   "I/I₀ at path difference λ/6 is cos²30° = 3/4, which is not among the options; key B (4/3) is I₀/I"
+  ],
+  [
+   "physics__wave-optics",
+   247,
+   "Central-max width 2λD/a depends on frequency (via λ) but not on the slit–source distance; correct is C, not A"
+  ],
+  [
+   "physics__waves",
+   266,
+   "y = A sin 2(ωt − kx): v_max = 2Aω, wave speed = ω/k, so A = 1/(2k); the actual wavelength is π/k, giving A = λ/2π (option C). Key D (λ/4π) only holds if λ is taken as 2π/k"
+  ]
+ ],
+ "notes": [
+  [
+   "chemistry__chemical-kinetics",
+   "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
+  ],
+  [
+   "chemistry__electrochemistry",
+   "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
+  ],
+  [
+   "chemistry__liquid-solution",
+   "#304 not present in sheets. Approximate-key cases (closest option, not wrong): #200 (exact 21.33 vs D 21.44), #177/#226/#231/#247/#279 use n2/n1 approximation. #271 gives Kf of water 7.74 (unphysical, but consistent with the data given). #278 option D omits the factor 1000 but is the intended answer. #3 key B (NaNO3 > NaCl > Na2SO4 trend with T) left as is."
+  ],
+  [
+   "chemistry__solid-state",
+   "225 -> nanochemistry (MH Std 12 Green Chemistry and Nanochemistry; no such chapter in data, nearest is chemistry__environmental-chemistry): 2-D nanostructure question. Exact duplicates: 211=216, 212=217. Keys spot-checked by calculation for most numericals; none found wrong. #325 (NaCl/KCl 'not isomorphous') follows the Maharashtra textbook convention, consistent with #249."
+  ],
+  [
+   "chemistry__thermodynamics",
+   "#127 and #320 are not in this chapter's data (no sheet entry). Misfiled: 185, 211, 267, 318 -> some-basic-concepts-of-chemistry (temperature scale conversions). #341 (L·atm to cal) labelled WP as a work-unit conversion. #178 key C assumes NH₂CN(g) as printed (Δn_g = −0.5); with NCERT's NH₂CN(s) the answer would be −739.3 kJ."
+  ],
+  [
+   "mathematics__application-of-derivatives",
+   "Question #101 does not exist in the sheets (numbering jumps 100 -> 102), so 209 questions. 205 -> differential equations (half-life / exponential decay). #110 (max of x^{2/3}+(x-2)^{2/3}) gives no interval; key B (=2, at x=1) is right only on [0,2]. All keys worked out; none found wrong."
+  ],
+  [
+   "mathematics__application-of-derivatives",
+   "#271 does not exist in the sheets (numbering jumps 270 -> 272). Misfiled: 247, 273 -> differential equations / integrals (integrate dP/dx); 275 -> differentiation (chain rule); 328 -> differential equations (Newton's law of cooling); 352 -> differentiation (implicit); 416 -> numerical methods (Newton-Raphson, old syllabus). Family 'Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2' also includes part-1 #207 (not in a part-1 family). 'Max/min of 2x³-15x²+36x-48' family reused for the 3x³-18x²+27x-40 on {x²+30 ≤ 11x} variant (same set-up, new numbers). Key caveats, not listed as wrong: #308/#386 key 56 is the position s(3); the distance actually moved from t=0 is 54 (not an option). #337 key D needs S(4) = 16 (literal 'distance 16 from start' gives -2). #328 key B has the right form but the constant 0.0301 is log₁₀2/10, should be ln2/10 = 0.0693; no option is exactly right. #353 key B assumes a > 1. #351 point (2,5) is not on y = sin(πx/4) (typo in source)."
+  ],
+  [
+   "mathematics__differential-equations",
+   "Questions 207 (= #164 e^{y−x} dy/dx = y(sin x+cos x)/(1+y log y)), 209 (= #190 (2+sin x)…) and 210 (radioactive decay 27 → 8 g) on s035 are outside my range but repeat part-1 set-ups; part 2 should join them to those families. No misfiled questions. #84 options print e^{1/2} for e^{t/2} (typo; key B fine). #17 and #37 (quadratic in the derivative) are put under FN."
+  ],
+  [
+   "mathematics__differential-equations",
+   "Numbers 287 and 288 do not appear on the sheets (s048 jumps 286 -> 289). #207 repeats part-1 #164 (no part-1 family existed; family 'e^{y−x} dy/dx = y(sin x + cos x)/(1 + y log y)' created with only #207: add #164). #210 and #342 (27 g -> 8 g) form a new family, not one of the part-1 radioactive families. #209 and #265 joined the part-1 (2 + sin x) family. #300/#411 labelled EX (IF x makes it exact). #344 (2f = f′) labelled FN. #364 (DE from tan⁻¹x + tan⁻¹y = c) is FO but in the tan⁻¹ family with solve questions #215, #385. #414 key D 'None of these' is right since y‴ = 0 is not offered. No misfiled questions."
+  ],
+  [
+   "mathematics__indefinite-integration",
+   "#131 and #160 do not exist on the sheets (209 questions). #212 on s035 is outside range and not labelled. All keys checked by working; none found wrong. Types assigned by the dominant step when a question chains methods (e.g. substitution then parts -> SUB). #129 and #199 are the same question; #157 and #204 same integrand; #178/#192/#209 same integrand; #181/#206 same integrand."
+  ],
+  [
+   "mathematics__indefinite-integration",
+   "#253 does not exist on the sheets (210 questions). Definite integrals misfiled here: 306, 376, 379, 381, 398, 416 -> mathematics__definite-integration. #305 question text is garbled on the sheet (only options visible); labelled from options as ∫tan⁻¹(sec x − tan x)dx = πx/4 − x²/4 (key D consistent), key not verifiable. All other keys checked by working. Same rule as part 1: substitution then parts -> SUB. Repeats: 222=260, 223=329, 224=268, 233=280, 237=274=278, 248=327, 262=292, 263=293, 264=294, 265=291, 266=349=361, 296=315=377, 307=406, 311=421, 322=417, 324=394, 330=413, 336=422, 370=403, 312=385, 326=418, 215=271, 247=254 (and part-1 #209)."
+  ],
+  [
+   "mathematics__probability",
+   "No misfiled questions. 32: question text truncated in the source (condition on a, b missing), key not checked. 36: wording of the winning rule is unclear; key not checked. 188: as worded (solve prob 3/7, unable at most two) no option matches; options assume the 4/7 event happens at least 18 times, so key B fits the intended reading. 213: the given f(x) is negative for x>1/√2 (not a valid p.d.f.), but key C matches the integral. All other keys checked by working where feasible."
+  ],
+  [
+   "mathematics__probability",
+   "#372 does not appear on the sheets (s062 jumps from 371 to 373). Repeats of part-1 families with only one member in this part (not listed in fam because of the 2+ rule; please merge): 238 -> 'Three coins tossed: paid for all heads or all tails, pays otherwise: expected gain'; 264 -> 'Binomial with mean 2 and variance 1: P(X≤1), P(X>1) or P(X≥1)'; 277 -> 'Larger of two numbers drawn without replacement from 1..n: E(X)' (asks Var); 304 -> 'Two dice thrown 4 times, a doublet is a success'; 327 -> 'Table 0, k, 2k, 2k, 3k, k², 2k², 7k²+k (or similar p, p² table): find k or P(X≥6)'; 333 -> 'Table X=1,2,3 with probabilities 1/5, 2/5, 2/5: mean and variance' (values 0,1,2, same variance); 343 -> 'Given c.d.f. table 0.1, 0.3, 0.5, 0.65, ...: ratio of probabilities'; 362 -> 'Table k, 2k, 4k, 2k, k on X=0..4'; 387 repeats part-1 #213 exactly (f(x)=3(1−2x²), P(1/4<X<1/3)); no part-1 family exists, suggest pairing 213+387. Truncated in source, keys not checked: 401 (asked probability cut off after 'P(3'), 406 (cut off after 'P(2'). 275 asks 'P(X³2)', read as P(X≥2) (key A fits). 378 shows 5/2⁵, read as ⁵Cₓ/2⁵. No misfiled questions; no new types needed. All other keys checked by working; none found wrong."
+  ],
+  [
+   "mathematics__three-dimensional-geometry",
+   "No misfiled questions. All keys spot-checked where worked; none found wrong. #245 and #250 look alike but differ ((z+m)/2 vs (z−m)/2), so keys B (−7) and A (7) are both right. #149, #169, #191, #269 have no sheet entries."
+  ],
+  [
+   "mathematics__three-dimensional-geometry",
+   "No misfiled questions; reused all 11 part-1 types, no new types. #463 has no sheet entry. Many exact repeats with keys on different letters but the same value (e.g. 306/316/382, 335/368, 340/356, 387/506, 405/519); all checked and consistent. Single-member families reuse part-1 names. #346 (r×a=b×a type intersection), #471 (plane containing two lines), #520 (three planes through a line, det=0, labelled PF) have no family."
+  ],
+  [
+   "mathematics__vector-algebra",
+   "Numbers 143, 185, 223 do not exist in this range. All keys in range were checked by working and look right. #99 key B (cos = −π/4) only works numerically with π = 22/7 (−11/14), as the question intends. #30 is loosely posed (several options fit) but key A is acceptable. Outside range, seen on last sheet: #261 states a = (4i−3j+k)/√10 which is not a unit vector (typo for the unit-vector version); its key C (−5) matches the intended problem."
+  ],
+  [
+   "mathematics__vector-algebra",
+   "Numbers 297, 312, 417, 422 do not exist in this range. All keys in range were checked by working; none look wrong. #395 as printed, a·[(b×c)×(a+b+c)], is not 0 in general (e.g. a=b=i, c=j gives −1); it is a misprint of #276/#476 a·[(b+c)×(a+b+c)] = 0, and key D (0) matches the intended problem. #261 and #294/#473 are the same (2a−b)·[(a×b)×(a+2b)] problem; #261's a is not a unit vector as printed (typo), key C (−5) matches the intended version. #508 is #487 with options in a, b, c: the meeting point −4c is not offered, so key D (None of these) is right. The part-1 family 'Vectors with a, b, c ... coplanar' now also holds the c = GM of a and b questions (#376, #446, #457). Some families were broadened: median family (#263, #404, #466), plane-projection family (#333, #349, #381, #384, #514)."
+  ],
+  [
+   "physics__fluid-mechanics",
+   "No misfiled questions. Many verbatim repeats (whole chapter is heavily repeated). #45 key D (Re > 2000 = unsteady) conflicts with #37 key C (Re 1450 = changing from streamline to turbulent); depends on textbook convention (Maharashtra textbook: 1000-2000 unsteady), so not listed as doubtful. #292 and #325 have garbled area fractions in source (read as 1/9 and A/9; keys 9 cm and 3h consistent with that). #158 and #311 print T with wrong exponents (72 N/m, 75x10^3 N/m); keys match T = 0.072/0.075 N/m."
+  ],
+  [
+   "physics__heat-and-thermodynamics",
+   "No misfiled questions. Chapter mixes thermal properties (radiation, conduction, cooling, expansion, calorimetry), kinetic theory and thermodynamics. #115 key C assumes efficiency rises by 20 percentage points (50%→70%). #224 exact answer ≈37R₀ (key 36R₀ 'nearly'). #163 asks 'energy of one mole' but key uses the whole 500 g sample (2.5×10⁴ J)."
+  ],
+  [
+   "physics__heat-and-thermodynamics",
+   "No misfiled questions. Added one type HM (modes of heat transfer: #365, #607). #326: with v = 61 m/s, M = 3RT/v² ≈ 2 kg/mol, so key '2' only works with M read in kg/mol (probably v was 1.93 km/s in the original). #313 prints no emissivity ratio (key implies 81:1); grouped with the emissivity-ratio family. #560 key D says 'molecules in one mole'; PV/kT is really the number of molecules in the sample. #393/#510: exact rise is 406%, key '400%' approx. #351: exact 4.76%, key 4.70%."
+  ],
+  [
+   "physics__semiconductor-devices-and-logic-gates",
+   "All keys worked out where numeric/logic were checked; none found wrong. 320 (binding in a solid that reflects light, metallic) and 326 (vacuum-diode plate resistance at saturation) are borderline/older-syllabus items, kept in BT and DJ. 158 and 110 circuit images too small to verify fully; key accepted."
+  ],
+  [
+   "physics__simple-harmonic-motion",
+   "181 -> physics__waves (phase difference between two points of a travelling wave). Many verbatim duplicates across papers (e.g. 62/88/147, 42/154, 39/1). Checked keys numerically for nearly all numericals; none found wrong."
+  ],
+  [
+   "physics__wave-optics",
+   "199 -> ray optics (chromatic aberration). #123 is not in the data (no gap in labels). #235: 2λD/a computes to 2.25 mm, keyed C (2.4 mm) is only the nearest option. #51 key A assumes amplitude ratio 1:2 (wording ambiguous). Question numbers #219 shows '560 Å' (typo for 5600)."
+  ],
+  [
+   "physics__waves",
+   "#104 and #160: stem says the pipes vibrate in the first overtone, but key C (17) / B (17) only works if the second comparison is in the fundamental mode (first overtone would give 33, not an option); keys consistent with the source's intent. #132: a closed pipe has no 2nd harmonic; key 1800 Hz is the 3rd harmonic (same as #33). #232: key 150 m/s reads '30% drop' as receding frequency = 0.7 × source frequency. #64/#126/#167 put under SS (harmonic multiples of a fork). #222 repeats #80 with options reordered (both keys correct). No misfiled questions."
+  ],
+  [
+   "physics__waves",
+   "No #481 in the sheets (s080 ends at #480, s081 starts at #482). New family 'Sonometer wire in unison with fork; length reduced by 1 cm gives x beats: fork frequency' has only #348 here; part-1 #244 is the same set-up, please add 244 when merging. #338: key 87.5 m/s reads the '20% drop' as receding frequency = 0.8 × source frequency (same reading as part-1 #232). #385, #388: a closed pipe has no 2nd harmonic; keys correspond to the 3rd harmonic (first overtone). #394 repeats part-1 #132 (key 1800 Hz is the 3rd harmonic). #287/#462: key 2/3 cm treats 0.8 cm as the total end correction for both ends (1.2r); per-end 0.6r would give 4/3 cm. #447: key A accepted, though D (amplitude 0.02 m vs 0.04 m max) is arguably also wrong. #295/#304/#330/#368/#408/#439 are the same question with options reordered (all keys = 10 g, correct). No misfiled questions."
+  ]
+ ]
+}

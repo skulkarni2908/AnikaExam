@@ -1,0 +1,982 @@
+{
+ "chapter": "physics__wave-optics",
+ "range": [
+  1,
+  323
+ ],
+ "types": {
+  "FW": {
+   "name": "YDSE/biprism: fringe width and fringe positions",
+   "method": "β = λD/d (β/μ in a medium); nth bright at nβ, nth dark at (n−½)β; coinciding fringes n₁λ₁ = n₂λ₂; number of fringes ∝ 1/λ"
+  },
+  "PD": {
+   "name": "Path/phase difference and fringe order at a point",
+   "method": "Δ = xd/D; bright Δ = nλ, dark Δ = (2n−1)λ/2; φ = 2πΔ/λ; dark opposite a slit: d²/2D = (2n−1)λ/2"
+  },
+  "SH": {
+   "name": "Thin plate/sheet: optical path and fringe shift",
+   "method": "Extra optical path (μ−1)t; shift = (μ−1)tD/d = nβ where (μ−1)t = nλ"
+  },
+  "IN": {
+   "name": "Interference intensity and amplitude",
+   "method": "I = I₁+I₂+2√(I₁I₂)cosφ = I_max cos²(φ/2); I_max/I_min = ((a₁+a₂)/(a₁−a₂))², I ∝ a² ∝ slit width; coherence theory"
+  },
+  "SS": {
+   "name": "Single-slit diffraction",
+   "method": "Minima a sinθ = nλ, secondary maxima a sinθ = (2n+1)λ/2; central width 2λD/a, angular width 2λ/a"
+  },
+  "RP": {
+   "name": "Resolving power / limit of resolution",
+   "method": "Telescope dθ = 1.22λ/D (RP ∝ D/λ); microscope RP = 2μ sinθ/1.22λ (∝ NA/λ)"
+  },
+  "PO": {
+   "name": "Polarisation: Malus law, polaroids, Brewster's law",
+   "method": "I = I₀/2 after first polaroid, then ×cos²θ each; tan i_p = μ = c/v, i_p + r = 90°"
+  },
+  "HW": {
+   "name": "Huygens wave theory and wavefronts",
+   "method": "Secondary wavelets; wavefront ⟂ ray; refraction: width ratio cos i/cos r, λ and v change, frequency/energy unchanged"
+  },
+  "DO": {
+   "name": "Doppler effect for light",
+   "method": "Δλ/λ = v/c; receding → red shift, approaching → blue shift"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "SH",
+  "2": "IN",
+  "3": "FW",
+  "4": "FW",
+  "5": "SS",
+  "6": "IN",
+  "7": "PO",
+  "8": "SH",
+  "9": "FW",
+  "10": "HW",
+  "11": "FW",
+  "12": "PD",
+  "13": "IN",
+  "14": "IN",
+  "15": "SH",
+  "16": "FW",
+  "17": "SH",
+  "18": "PD",
+  "19": "SS",
+  "20": "SH",
+  "21": "IN",
+  "22": "IN",
+  "23": "IN",
+  "24": "HW",
+  "25": "FW",
+  "26": "RP",
+  "27": "PO",
+  "28": "FW",
+  "29": "SS",
+  "30": "RP",
+  "31": "SS",
+  "32": "SS",
+  "33": "FW",
+  "34": "FW",
+  "35": "FW",
+  "36": "PO",
+  "37": "IN",
+  "38": "IN",
+  "39": "SS",
+  "40": "PD",
+  "41": "SH",
+  "42": "HW",
+  "43": "RP",
+  "44": "SH",
+  "45": "FW",
+  "46": "SS",
+  "47": "PO",
+  "48": "IN",
+  "49": "IN",
+  "50": "RP",
+  "51": "IN",
+  "52": "SS",
+  "53": "PO",
+  "54": "PD",
+  "55": "FW",
+  "56": "IN",
+  "57": "FW",
+  "58": "FW",
+  "59": "SS",
+  "60": "SS",
+  "61": "SS",
+  "62": "PD",
+  "63": "PO",
+  "64": "SH",
+  "65": "PO",
+  "66": "FW",
+  "67": "HW",
+  "68": "PD",
+  "69": "PD",
+  "70": "RP",
+  "71": "PO",
+  "72": "PO",
+  "73": "IN",
+  "74": "IN",
+  "75": "PO",
+  "76": "RP",
+  "77": "IN",
+  "78": "FW",
+  "79": "FW",
+  "80": "PO",
+  "81": "FW",
+  "82": "PD",
+  "83": "PO",
+  "84": "FW",
+  "85": "SS",
+  "86": "FW",
+  "87": "IN",
+  "88": "FW",
+  "89": "SS",
+  "90": "IN",
+  "91": "SS",
+  "92": "SS",
+  "93": "PO",
+  "94": "IN",
+  "95": "IN",
+  "96": "FW",
+  "97": "PO",
+  "98": "PO",
+  "99": "SS",
+  "100": "SH",
+  "101": "PO",
+  "102": "FW",
+  "103": "RP",
+  "104": "SS",
+  "105": "IN",
+  "106": "HW",
+  "107": "IN",
+  "108": "PD",
+  "109": "PO",
+  "110": "PO",
+  "111": "DO",
+  "112": "FW",
+  "113": "IN",
+  "114": "SH",
+  "115": "FW",
+  "116": "PD",
+  "117": "IN",
+  "118": "SS",
+  "119": "PD",
+  "120": "IN",
+  "121": "SS",
+  "122": "PO",
+  "124": "FW",
+  "125": "SS",
+  "126": "IN",
+  "127": "FW",
+  "128": "SH",
+  "129": "IN",
+  "130": "IN",
+  "131": "FW",
+  "132": "IN",
+  "133": "IN",
+  "134": "PD",
+  "135": "FW",
+  "136": "SS",
+  "137": "IN",
+  "138": "PD",
+  "139": "PD",
+  "140": "FW",
+  "141": "SS",
+  "142": "FW",
+  "143": "FW",
+  "144": "IN",
+  "145": "FW",
+  "146": "IN",
+  "147": "HW",
+  "148": "SS",
+  "149": "IN",
+  "150": "SS",
+  "151": "FW",
+  "152": "PO",
+  "153": "PD",
+  "154": "SS",
+  "155": "IN",
+  "156": "FW",
+  "157": "SS",
+  "158": "HW",
+  "159": "SS",
+  "160": "IN",
+  "161": "RP",
+  "162": "IN",
+  "163": "IN",
+  "164": "SH",
+  "165": "IN",
+  "166": "SS",
+  "167": "SS",
+  "168": "FW",
+  "169": "SS",
+  "170": "SS",
+  "171": "PD",
+  "172": "IN",
+  "173": "FW",
+  "174": "PD",
+  "175": "IN",
+  "176": "SH",
+  "177": "SH",
+  "178": "IN",
+  "179": "FW",
+  "180": "PO",
+  "181": "SS",
+  "182": "FW",
+  "183": "FW",
+  "184": "FW",
+  "185": "SS",
+  "186": "FW",
+  "187": "PD",
+  "188": "SS",
+  "189": "IN",
+  "190": "RP",
+  "191": "FW",
+  "192": "PD",
+  "193": "SS",
+  "194": "IN",
+  "195": "FW",
+  "196": "PO",
+  "197": "SS",
+  "198": "SS",
+  "199": "X",
+  "200": "SS",
+  "201": "SS",
+  "202": "PO",
+  "203": "IN",
+  "204": "FW",
+  "205": "SH",
+  "206": "SS",
+  "207": "SS",
+  "208": "FW",
+  "209": "FW",
+  "210": "PD",
+  "211": "SS",
+  "212": "SH",
+  "213": "IN",
+  "214": "FW",
+  "215": "PD",
+  "216": "FW",
+  "217": "SH",
+  "218": "SS",
+  "219": "FW",
+  "220": "IN",
+  "221": "PD",
+  "222": "PD",
+  "223": "PD",
+  "224": "SS",
+  "225": "IN",
+  "226": "PD",
+  "227": "IN",
+  "228": "PD",
+  "229": "SS",
+  "230": "IN",
+  "231": "SS",
+  "232": "IN",
+  "233": "PD",
+  "234": "PD",
+  "235": "SS",
+  "236": "IN",
+  "237": "IN",
+  "238": "FW",
+  "239": "FW",
+  "240": "IN",
+  "241": "FW",
+  "242": "PD",
+  "243": "IN",
+  "244": "IN",
+  "245": "FW",
+  "246": "SS",
+  "247": "SS",
+  "248": "PD",
+  "249": "FW",
+  "250": "PD",
+  "251": "SS",
+  "252": "FW",
+  "253": "FW",
+  "254": "SS",
+  "255": "PD",
+  "256": "IN",
+  "257": "FW",
+  "258": "SS",
+  "259": "SS",
+  "260": "IN",
+  "261": "PD",
+  "262": "PO",
+  "263": "FW",
+  "264": "IN",
+  "265": "FW",
+  "266": "PO",
+  "267": "SS",
+  "268": "FW",
+  "269": "SS",
+  "270": "RP",
+  "271": "SS",
+  "272": "FW",
+  "273": "HW",
+  "274": "IN",
+  "275": "FW",
+  "276": "PO",
+  "277": "FW",
+  "278": "PO",
+  "279": "IN",
+  "280": "IN",
+  "281": "IN",
+  "282": "FW",
+  "283": "SS",
+  "284": "FW",
+  "285": "FW",
+  "286": "SH",
+  "287": "SS",
+  "288": "FW",
+  "289": "HW",
+  "290": "IN",
+  "291": "SS",
+  "292": "PO",
+  "293": "PD",
+  "294": "IN",
+  "295": "SS",
+  "296": "SS",
+  "297": "FW",
+  "298": "DO",
+  "299": "IN",
+  "300": "RP",
+  "301": "IN",
+  "302": "PD",
+  "303": "PO",
+  "304": "FW",
+  "305": "IN",
+  "306": "PO",
+  "307": "PD",
+  "308": "PO",
+  "309": "SS",
+  "310": "SS",
+  "311": "IN",
+  "312": "PD",
+  "313": "FW",
+  "314": "PO",
+  "315": "FW",
+  "316": "FW",
+  "317": "PO",
+  "318": "SS",
+  "319": "FW",
+  "320": "PO",
+  "321": "FW",
+  "322": "FW",
+  "323": "IN"
+ },
+ "fam": [
+  [
+   "Thickness of plate that changes optical path by λ/2",
+   [
+    15,
+    205,
+    212
+   ]
+  ],
+  [
+   "Sheet shifts central fringe to nth bright fringe (or by one fringe width): find μ",
+   [
+    8,
+    177,
+    164,
+    217
+   ]
+  ],
+  [
+   "Glass plate over one slit: lateral displacement of fringes",
+   [
+    20,
+    114
+   ]
+  ],
+  [
+   "Plate of μ = 1.44 replaced by μ = 1.66: new fringe shift",
+   [
+    44,
+    176
+   ]
+  ],
+  [
+   "Intensities I and 9I (or 4I): difference of intensities at phase π/2 and π",
+   [
+    13,
+    107,
+    305,
+    236
+   ]
+  ],
+  [
+   "Ratio of intensities at two points with path differences 0 and λ/4 (or λ/2, λ/4 and λ/6)",
+   [
+    6,
+    56,
+    87,
+    260,
+    189,
+    279,
+    175
+   ]
+  ],
+  [
+   "Intensity at path difference λ/4, given maximum intensity or intensity at path difference λ",
+   [
+    77,
+    95,
+    117,
+    129,
+    194,
+    213,
+    227,
+    256,
+    274,
+    290
+   ]
+  ],
+  [
+   "Intensity at path difference λ/6 or λ/3, given maximum intensity or intensity at path difference λ",
+   [
+    22,
+    37,
+    38,
+    94,
+    144,
+    146,
+    155,
+    243
+   ]
+  ],
+  [
+   "Path differences λ/4 and λ/3: find (I₁+I₂)/I₀",
+   [
+    73,
+    178
+   ]
+  ],
+  [
+   "(I_max+I_min)/(I_max−I_min) for intensity ratio β",
+   [
+    2,
+    105
+   ]
+  ],
+  [
+   "I_max/I_min from amplitude or intensity ratio of the sources (or the reverse)",
+   [
+    48,
+    74,
+    120,
+    160,
+    162,
+    220,
+    225,
+    264,
+    311,
+    232
+   ]
+  ],
+  [
+   "Glass plate: 25% reflected at upper surface, 50% at lower surface",
+   [
+    14,
+    113,
+    149
+   ]
+  ],
+  [
+   "Sources of unequal amplitude/intensity: effect on the fringes",
+   [
+    90,
+    244,
+    280,
+    130,
+    172
+   ]
+  ],
+  [
+   "Two identical waves with phase difference φ: resultant intensity ∝ cos²(φ/2)",
+   [
+    137,
+    301
+   ]
+  ],
+  [
+   "Resultant amplitude of two waves with a phase difference",
+   [
+    23,
+    165
+   ]
+  ],
+  [
+   "I_max, I_min in terms of I₁ and I₂",
+   [
+    281,
+    299
+   ]
+  ],
+  [
+   "Path difference given: which bright/dark band is at the point",
+   [
+    12,
+    171,
+    221,
+    228,
+    233
+   ]
+  ],
+  [
+   "Dark band between 4th and 5th bright bands: path difference",
+   [
+    18,
+    250,
+    307
+   ]
+  ],
+  [
+   "Phase difference for nth dark fringe / destructive interference",
+   [
+    40,
+    116,
+    134,
+    215,
+    261,
+    312
+   ]
+  ],
+  [
+   "Dark fringe directly opposite one slit: find λ (or which dark fringe)",
+   [
+    54,
+    68,
+    82,
+    119,
+    138,
+    153,
+    187,
+    210,
+    222,
+    226,
+    242,
+    293,
+    302
+   ]
+  ],
+  [
+   "Minimum directly opposite one slit: possible wavelengths ∝ 1/D, 1/3D, 1/5D",
+   [
+    69,
+    108,
+    234
+   ]
+  ],
+  [
+   "Phase difference after paths L₁, L₂ in media μ₁, μ₂",
+   [
+    139,
+    223
+   ]
+  ],
+  [
+   "Slit separation and screen distance changed: new fringe width",
+   [
+    3,
+    79,
+    124,
+    204,
+    208,
+    241,
+    322
+   ]
+  ],
+  [
+   "Slit separation changed: where to move the screen for the same fringe width",
+   [
+    179,
+    191,
+    249
+   ]
+  ],
+  [
+   "YDSE immersed in water (μ = 1.33): fringe width or its change",
+   [
+    25,
+    58,
+    184,
+    253,
+    282,
+    313
+   ]
+  ],
+  [
+   "YDSE performed in water: effect on fringe width",
+   [
+    11,
+    268,
+    321
+   ]
+  ],
+  [
+   "Angular width of fringes when apparatus is dipped in water",
+   [
+    66,
+    209
+   ]
+  ],
+  [
+   "New wavelength (and screen moved): change in fringe width",
+   [
+    4,
+    28,
+    35,
+    88
+   ]
+  ],
+  [
+   "Screen moved: change in fringe width, find λ or distance moved",
+   [
+    112,
+    214,
+    277
+   ]
+  ],
+  [
+   "Number of fringes in a region when the wavelength changes",
+   [
+    45,
+    115,
+    219,
+    252
+   ]
+  ],
+  [
+   "Distance between mth dark and nth bright fringe",
+   [
+    16,
+    55,
+    131,
+    140,
+    145,
+    195,
+    315
+   ]
+  ],
+  [
+   "Position of nth bright/dark band in terms of fringe width",
+   [
+    84,
+    238
+   ]
+  ],
+  [
+   "Separation of nth-order bright fringes for two wavelengths",
+   [
+    57,
+    86,
+    263
+   ]
+  ],
+  [
+   "Fringe of λ₁ coincides with a fringe of λ₂: wavelength ratio",
+   [
+    33,
+    142,
+    156,
+    186,
+    239,
+    275,
+    316
+   ]
+  ],
+  [
+   "nth maximum of λ₁ and mth maximum of λ₂: ratio of distances",
+   [
+    143,
+    168,
+    182,
+    245,
+    257,
+    285
+   ]
+  ],
+  [
+   "Fringe width proportional to D (biprism): relation or graph",
+   [
+    81,
+    151,
+    173,
+    265,
+    288
+   ]
+  ],
+  [
+   "Which change makes fringes closer (blue/violet light)",
+   [
+    135,
+    183,
+    272
+   ]
+  ],
+  [
+   "Single slit: second maximum position, find λ or slit width",
+   [
+    32,
+    39,
+    99
+   ]
+  ],
+  [
+   "Angular width of central maximum does NOT depend on",
+   [
+    29,
+    247,
+    251,
+    271
+   ]
+  ],
+  [
+   "Angular width of central maximum vs slit width",
+   [
+    185,
+    188,
+    200,
+    206,
+    291
+   ]
+  ],
+  [
+   "Single slit: screen distance doubled, angular separation unchanged",
+   [
+    60,
+    218,
+    267
+   ]
+  ],
+  [
+   "Central maximum width equal to (twice) the slit width: find D",
+   [
+    59,
+    61,
+    121,
+    193,
+    229,
+    258,
+    269,
+    295
+   ]
+  ],
+  [
+   "Distance of first minimum / between first minima on either side",
+   [
+    91,
+    118,
+    136,
+    170,
+    181,
+    235,
+    254,
+    259,
+    287
+   ]
+  ],
+  [
+   "Secondary maximum of one wavelength coincides with that of another",
+   [
+    85,
+    92,
+    157,
+    246
+   ]
+  ],
+  [
+   "First minimum at 30°: angle of first secondary maximum",
+   [
+    141,
+    197,
+    201,
+    207
+   ]
+  ],
+  [
+   "Angular width of central maximum decreases by x% with new wavelength",
+   [
+    46,
+    125
+   ]
+  ],
+  [
+   "Half the slit covered and new wavelength: width of central maximum",
+   [
+    89,
+    150
+   ]
+  ],
+  [
+   "Sodium lines 590 nm and 596 nm: separation of first secondary maxima",
+   [
+    148,
+    166
+   ]
+  ],
+  [
+   "Red and blue light swapped: diffraction bands broader or narrower",
+   [
+    159,
+    231
+   ]
+  ],
+  [
+   "Single slit fringes have unequal width and intensity",
+   [
+    104,
+    167,
+    310,
+    318
+   ]
+  ],
+  [
+   "Phase difference between rays from the edges of the slit at a max/min",
+   [
+    211,
+    224
+   ]
+  ],
+  [
+   "Slit width doubled: intensity and width of central maximum",
+   [
+    169,
+    198
+   ]
+  ],
+  [
+   "How to increase resolving power of a telescope",
+   [
+    26,
+    50,
+    76
+   ]
+  ],
+  [
+   "How to improve resolving power of a microscope",
+   [
+    30,
+    190
+   ]
+  ],
+  [
+   "Resolving power or limit of resolution for two wavelengths",
+   [
+    43,
+    161,
+    270
+   ]
+  ],
+  [
+   "Three polaroids with 2nd and 3rd at given angles to the first: emergent intensity",
+   [
+    7,
+    53,
+    109,
+    122,
+    152
+   ]
+  ],
+  [
+   "Polaroid placed between crossed polaroids: intensity or angle",
+   [
+    27,
+    47,
+    72,
+    101
+   ]
+  ],
+  [
+   "Polaroids each rotated by a fixed angle from the previous: emergent intensity",
+   [
+    63,
+    75,
+    110
+   ]
+  ],
+  [
+   "At polarising angle: λ_g = λ_a cot θ",
+   [
+    36,
+    80
+   ]
+  ],
+  [
+   "Polarising angle and speed of light in the medium",
+   [
+    83,
+    97,
+    276,
+    303
+   ]
+  ],
+  [
+   "Brewster angle depends on colour (wavelength)",
+   [
+    65,
+    262,
+    306
+   ]
+  ],
+  [
+   "At Brewster angle reflected ⟂ refracted: find angle of incidence/refraction",
+   [
+    71,
+    202,
+    292,
+    314,
+    317
+   ]
+  ],
+  [
+   "Brewster angle gives μ: refraction angle at another incidence",
+   [
+    180,
+    266
+   ]
+  ],
+  [
+   "Huygens principle / wave theory statements",
+   [
+    10,
+    106
+   ]
+  ],
+  [
+   "Width of wavefront on reflection/refraction",
+   [
+    24,
+    42,
+    158,
+    289
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   158,
+   "Denser to rarer: r > i so refracted wavefront width (∝ cos r) decreases; correct is C, not A (cf. #289 width ratio cos i/cos r)"
+  ],
+  [
+   169,
+   "Central-max intensity ∝ (slit width)²: doubling the width gives 4I₀ (C), as #198 itself keys; key B (I₀) is wrong"
+  ],
+  [
+   237,
+   "I/I₀ at path difference λ/6 is cos²30° = 3/4, which is not among the options; key B (4/3) is I₀/I"
+  ],
+  [
+   247,
+   "Central-max width 2λD/a depends on frequency (via λ) but not on the slit–source distance; correct is C, not A"
+  ]
+ ],
+ "notes": "199 -> ray optics (chromatic aberration). #123 is not in the data (no gap in labels). #235: 2λD/a computes to 2.25 mm, keyed C (2.4 mm) is only the nearest option. #51 key A assumes amplitude ratio 1:2 (wording ambiguous). Question numbers #219 shows '560 Å' (typo for 5600)."
+}
