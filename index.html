@@ -73,6 +73,7 @@ td.num,th.num{text-align:right}
 </header>
 <main id="app"></main>
 <script src="data.js"></script>
+<script src="types.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 (function(){
@@ -82,6 +83,12 @@ const SUBJ = D.subjects;
 const CH = D.chapters.map((c,i)=>({id:i,subj:c[0],name:c[1]}));
 const Q = D.q.map((r,i)=>({id:i,ch:r[0],n:r[1],tag:r[2],ans:r[3],img:"img/"+r[4],subj:CH[r[0]].subj,year:+r[2].slice(0,4)}));
 const YEARS = [...new Set(Q.map(q=>q.year))].sort((a,b)=>a-b);
+/* Question types (trial chapters): q.ty = type code, q.fam = repeat-family index */
+const QT = window.QTYPES||{}; const QTCH = {};   // chapter id -> {base, types, fam}
+Q.forEach(q=>{ const m=q.img.match(/^img\/(.+)_(\d+)\.jpg$/); if(!m||!QT[m[1]]) return; const T_=QT[m[1]];
+  q.ty=T_.q[m[2]]; QTCH[q.ch]=QTCH[q.ch]||{base:m[1],types:T_.types,fam:T_.fam};
+  T_.fam.forEach((f,fi)=>{ if(f[1].includes(+m[2])) q.fam=fi }) });
+const tyName = q=> q.ty&&QTCH[q.ch] ? QTCH[q.ch].types[q.ty].name : "";
 const $ = s=>document.querySelector(s);
 const app = $("#app");
 const LS = {
@@ -96,7 +103,7 @@ let timerH = null, T = null;        // T = current test
 
 /* ---------------- Account + cloud sync (Supabase) ---------------- */
 const SB_URL="https://tajpyyfldnabhjxbpugh.supabase.co", SB_KEY="sb_publishable_JLDFJMtCDJs78-vRVJN7xA_J8BObxSb";
-let sb=null, user=null, view="setup", syncState="", authMsg="", codeSent=false, showAllPast=false, syncing=false;
+let typeCh=null; let sb=null, user=null, view="setup", syncState="", authMsg="", codeSent=false, showAllPast=false, syncing=false;
 try{ if(window.supabase) sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}}) }catch(e){ sb=null }
 const synced = new Set(LS.get("synced",[]));
 const pend = LS.get("pend",{delTests:[],unflags:[],delAll:false});
@@ -227,6 +234,23 @@ function renderSetup(){
     <span class="muted">${p.toLocaleString()} questions match your selection${p&&p<cfg.n?` — the test will use all ${p}`:""}.</span>
     <span class="sp"></span><button id="resetseen" class="sm">Forget attempted questions</button></div>
     <p class="muted" style="margin:10px 0 0">Questions are drawn at random, split evenly across the chosen subjects, and each shows its original exam and year after you submit. Answer keys come from the source PDFs and have not been checked against the official CET Cell key.</p></div>`;
+  const tchs = Object.keys(QTCH).map(Number);
+  if(tchs.length){
+    if(!tchs.includes(typeCh)) typeCh = tchs[0];
+    const tc = QTCH[typeCh], qs = Q.filter(q=>q.ch===typeCh), mine = new Map();
+    getTests().forEach(t=>(t.items||[]).forEach(it=>{ const q=byKey.get(it.k); if(!q||q.ch!==typeCh||!q.ty) return; const o=mine.get(q.ty)||{n:0,ok:0}; o.n++; if(it.a===q.ans) o.ok++; mine.set(q.ty,o) }));
+    const rows = Object.entries(tc.types).map(([code,t])=>{ const m=qs.filter(q=>q.ty===code); const yrs=[...new Set(m.map(q=>q.year))].sort(); const me=mine.get(code);
+        return {code,t,m,yrs,me} }).filter(r=>r.m.length).sort((a,b)=>(a.code==="X")-(b.code==="X")||b.m.length-a.m.length);
+    h += `<div class="card" id="typescard"><h2>Question types <span class="muted" style="font-weight:400">· trial: ${tchs.length} chapters so far</span></h2>
+      <div class="row" style="margin-bottom:10px">${tchs.map(c=>`<span class="pill ${c===typeCh?"on":""}" data-tch="${c}">${esc(CH[c].name)} <span class="muted">· ${SUBJ[CH[c].subj]}</span></span>`).join("")}</div>
+      <table><tr><th>Type of question (method)</th><th class="num">PYQs</th><th class="num">Years</th><th class="num">You</th><th></th></tr>`+
+      rows.map(r=>`<tr><td><b>${esc(r.t.name)}</b><div class="muted" style="font-size:13px">${esc(r.t.method)}</div></td><td class="num">${r.m.length}</td><td class="num" style="white-space:nowrap">${r.yrs[0]}${r.yrs.length>1?"–"+r.yrs[r.yrs.length-1]:""}<div class="muted" style="font-size:12px">${r.yrs.length} yr${r.yrs.length>1?"s":""}</div></td><td class="num">${r.me?`${r.me.ok}/${r.me.n}`:"—"}</td><td>${r.code==="X"?"":`<button class="sm" data-prty="${r.code}">Practise</button>`}</td></tr>`).join("")+`</table>
+      <h3 style="margin:16px 0 6px;font-size:15px">Most repeated questions <span class="muted" style="font-weight:400">(same setup, asked again with the same or new numbers)</span></h3>
+      <table><tr><th>Repeated question</th><th class="num">Times</th><th class="num">Years</th><th></th></tr>`+
+      tc.fam.map((f,fi)=>({f,fi,m:qs.filter(q=>q.fam===fi)})).filter(x=>x.m.length).sort((a,b)=>b.m.length-a.m.length).map(x=>{const y=[...new Set(x.m.map(q=>q.year))].sort();
+        return `<tr><td>${esc(x.f[0])}</td><td class="num">${x.m.length}</td><td class="num">${y.join(", ")}</td><td><button class="sm" data-prfam="${x.fi}">Practise</button></td></tr>`}).join("")+`</table>
+      <p class="muted" style="margin:10px 0 0;font-size:13px">Types and repeats were labelled by reading each question. Practise uses the question count from section 3, up to the number available.</p></div>`;
+  }
   const tests = getTests();
   const shown = showAllPast ? tests : tests.slice(-15);
   h += `<div class="card" id="pasttests"><h2>Past tests <span class="muted" style="font-weight:400">· every test is kept${user?" and synced to your account":" on this device (sign in above to sync across devices)"}</span></h2>`;
@@ -260,6 +284,9 @@ function renderSetup(){
   const so=$("#signout"); if(so) so.onclick=async()=>{ await sb.auth.signOut(); syncState="" };
   const sn=$("#syncnow"); if(sn) sn.onclick=()=>syncAll();
   const sa=$("#showall"); if(sa) sa.onclick=()=>{showAllPast=!showAllPast;renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
+  app.querySelectorAll("[data-tch]").forEach(e=>e.onclick=()=>{typeCh=+e.dataset.tch;renderSetup();document.getElementById("typescard").scrollIntoView()});
+  app.querySelectorAll("[data-prty]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.ty===e.dataset.prty)));
+  app.querySelectorAll("[data-prfam]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.fam===+e.dataset.prfam)));
   app.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>openPast(+e.dataset.open));
   app.querySelectorAll("[data-del]").forEach(e=>e.onclick=()=>{if(confirm("Delete this saved test?")){cloudDelTest(+e.dataset.del);saveTests(getTests().filter(t=>t.id!==+e.dataset.del));renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()}});
   const cp=$("#clearpast"); if(cp) cp.onclick=()=>{if(confirm("Delete ALL saved tests, here and in your account?")){cloudDelAll();saveTests([]);renderSetup()}};
@@ -301,9 +328,9 @@ function pick(P,n){
   // keep subjects grouped in syllabus order (like the real paper), shuffled within each
   return out;
 }
-function startTest(){
-  const P = pool(); if(!P.length) return;
-  const qs = pick(P,cfg.n);
+function startTest(preset){
+  const P = preset||pool(); if(!P.length) return;
+  const qs = preset ? shuffle(preset).slice(0,Math.max(1,cfg.n)) : pick(P,cfg.n);
   T = {instant:!!cfg.instant, qs, guess:qs.map(()=>false), ans:qs.map(()=>null), mark:qs.map(()=>false), time:qs.map(()=>0), i:0, started:Date.now(), limit:cfg.minutes*60, done:false,
        neg:cfg.neg, mht:cfg.mhtMarks, last:Date.now(), perQ:cfg.perQ, warned:qs.map(()=>false)};
   renderTest();
@@ -437,6 +464,8 @@ function renderResult(filter){
   const cm=new Map(); R.forEach(r=>{const k=r.q.ch;const o=cm.get(k)||{n:0,ok:0,bad:0};o.n++;if(r.st==="ok")o.ok++;if(r.st==="bad")o.bad++;cm.set(k,o)});
   const chRows=[...cm.entries()].sort((a,b)=>(a[1].ok/a[1].n)-(b[1].ok/b[1].n)).map(([k,o])=>`<tr><td>${esc(CH[k].name)} <span class="muted">· ${SUBJ[CH[k].subj]}</span></td><td class="num">${o.n}</td><td class="num">${o.ok}</td><td class="num">${o.bad}</td><td><div class="bar"><i style="width:${Math.round(o.ok/o.n*100)}%"></i></div></td></tr>`).join("");
   const tavg = T.time.reduce((a,b)=>a+b,0)/tot;
+  const tm=new Map(); R.forEach((r,i)=>{ if(!r.q.ty||r.q.ty==="X") return; const k=r.q.ch+"|"+r.q.ty; const o=tm.get(k)||{q:r.q,n:0,ok:0,bad:0,g:0}; o.n++; if(r.st==="ok"&&!T.guess[i]) o.ok++; if(r.st==="bad") o.bad++; if(T.guess[i]&&r.st==="ok") o.g++; tm.set(k,o) });
+  const tyRows=[...tm.values()].sort((a,b)=>(a.ok/a.n)-(b.ok/b.n)).map(o=>`<tr><td>${esc(tyName(o.q))} <span class="muted">· ${esc(CH[o.q.ch].name)}</span></td><td class="num">${o.n}</td><td class="num">${o.ok}</td><td class="num">${o.g}</td><td class="num">${o.bad}</td><td><div class="bar"><i style="width:${Math.round(o.ok/o.n*100)}%"></i></div></td></tr>`).join("");
   const list = R.map((r,i)=>({r,i})).filter(({r,i})=>filter==="all"||(filter==="wrong"&&r.st==="bad")||(filter==="skip"&&r.st==="skip")||(filter==="ok"&&r.st==="ok")||(filter==="flag"&&flags.has(key(r.q)))||(filter==="guess"&&T.guess[i])||(filter==="lucky"&&T.guess[i]&&r.st==="ok"));
   app.innerHTML = `<div class="card"><h2>${T.past?"Past test":"Result"}${T.past?` <span class="muted" style="font-weight:400">· ${esc(T.when)}</span>`:""} ${T.timeUp?'<span class="chip bad">time up</span>':""}</h2>
     <div class="stats"><div class="stat"><span class="muted">Score</span><b>${T.score} / ${T.max}</b></div>
@@ -451,11 +480,12 @@ function renderResult(filter){
     <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button>${T.past?'<button id="backpast">← Past tests</button>':""}<button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
     <div class="card"><h2>By subject</h2><table><tr><th>Subject</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Accuracy</th></tr>${subjRows}</table></div>
     <div class="card"><h2>By chapter <span class="muted" style="font-weight:400">(weakest first)</span></h2><table><tr><th>Chapter</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th>Right %</th></tr>${chRows}</table></div>
+    ${tyRows?`<div class="card"><h2>By question type <span class="muted" style="font-weight:400">(weakest first; trial chapters only)</span></h2><table><tr><th>Type</th><th class="num">Qs</th><th class="num">Solved</th><th class="num">Lucky</th><th class="num">Wrong</th><th>Solved %</th></tr>${tyRows}</table></div>`:""}
     <div class="card"><h2>Review</h2><div class="row" style="margin-bottom:12px">
       ${[["all","All"],["wrong","Wrong"],["skip","Skipped"],["ok","Correct"],["flag","Flagged"],["guess","Guessed"],["lucky","Lucky guesses"]].map(([k,l])=>`<span class="pill ${filter===k?"on":""}" data-f="${k}">${l}</span>`).join("")}
       <span class="sp"></span><button class="sm" id="exp" ${flags.size?"":"disabled"}>Export flagged (${flags.size})</button></div>
     ${list.map(({r,i})=>`<div class="rev ${r.st}"><div class="row" style="justify-content:space-between;margin-bottom:8px"><div>
-      <b>Q${i+1}</b> <span class="tag">${SUBJ[r.q.subj]}</span><span class="muted">${esc(CH[r.q.ch].name)} · MHT CET ${esc(r.q.tag)}</span></div>
+      <b>Q${i+1}</b> <span class="tag">${SUBJ[r.q.subj]}</span><span class="muted">${esc(CH[r.q.ch].name)} · MHT CET ${esc(r.q.tag)}</span>${r.q.ty?` <span class="tag">${esc(tyName(r.q))}</span>`:""}</div>
       <div><span class="chip ${r.st}">${r.st==="ok"?"Correct":r.st==="bad"?"Wrong":"Skipped"}</span>${T.perQ>0&&T.time[i]>T.perQ?'<span class="chip skip">over time</span>':""}${T.guess[i]?'<span class="chip skip">guessed'+(r.st==="ok"?" · lucky":"")+'</span>':""}Your answer: <b>${r.a||"—"}</b> &nbsp; Correct: <b>${r.q.ans}</b> &nbsp; <span class="muted">${fmt(T.time[i])}</span></div></div>
       <img class="qimg" loading="lazy" src="${esc(r.q.img)}" alt="">
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
