@@ -163,6 +163,7 @@ if(sb){
   sb.auth.onAuthStateChange((ev,session)=>{ const was=user; user=session?session.user:null; paintAcct(); if(user&&!was) syncAll(); else if(!user&&was&&view==="setup") renderSetup() });
 }
 window.addEventListener("online",()=>syncAll());
+try{ const h=new URLSearchParams(location.hash.replace(/^#/,"")); if(h.get("error_description")){ authMsg="Sign-in link problem: "+h.get("error_description").replace(/\+/g," ")+". Links work once and some email apps open them early, so request a new one."; history.replaceState(null,"",location.pathname+location.search) } }catch(e){}
 
 
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
@@ -193,7 +194,7 @@ function renderSetup(){
   if(!sb) ac += `<p class="muted" style="margin:0">Sync is unavailable (the sign-in library could not load), so tests are saved on this device only.</p>`;
   else if(user) ac += `<div class="row"><span>Signed in as <b>${esc(user.email)}</b></span> <span class="muted" id="acctmsg">${esc(syncState)}</span><span class="sp"></span><button class="sm" id="syncnow">Sync now</button><button class="sm" id="signout">Sign out</button></div>`;
   else ac += `<p class="muted" style="margin:0 0 10px">Sign in to keep every test and your progress in sync across devices. Works without signing in too.</p>
-    <div class="row"><input type="email" id="aemail" placeholder="email address" style="min-width:240px"><button class="pri sm" id="sendcode">Email me a code</button>${codeSent?`<input type="text" id="acode" inputmode="numeric" placeholder="code from email" style="width:150px"><button class="sm" id="verify">Verify</button>`:""}</div>
+    <div class="row"><input type="email" id="aemail" placeholder="email address" style="min-width:240px"><button class="pri sm" id="sendcode">Email me a sign-in link</button></div>
     ${authMsg?`<p class="muted" style="margin:8px 0 0">${esc(authMsg)}</p>`:""}`;
   ac += `</div>`;
   let h = ac+`<div class="card"><h2>1 · Subjects</h2><div class="row">`+
@@ -254,10 +255,8 @@ function renderSetup(){
   bind("#neg",()=>{cfg.neg=Math.max(0,+$("#neg").value||0);save()});
   const se=$("#sendcode"); if(se) se.onclick=async()=>{ const email=$("#aemail").value.trim(); if(!email) return; authMsg="Sending…"; codeSent=false; renderSetup();
     const r=await sb.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo:location.href.split("#")[0]}});
-    if(r.error){authMsg="Could not send: "+r.error.message}else{authMsg="Check your email: type the code below, or click the link in the email.";codeSent=true;LS.set("pendingEmail",email)}
+    if(r.error){authMsg="Could not send: "+r.error.message}else{authMsg="Check your email (and spam) and click the link: it brings you back here signed in. Use the same browser or device you want to be signed in on.";LS.set("pendingEmail",email)}
     renderSetup(); const e=document.getElementById("aemail"); if(e) e.value=email };
-  const vf=$("#verify"); if(vf) vf.onclick=async()=>{ const email=($("#aemail").value||LS.get("pendingEmail","")).trim(), token=$("#acode").value.trim(); if(!email||!token) return;
-    const r=await sb.auth.verifyOtp({email,token,type:"email"}); if(r.error){authMsg="That code did not work: "+r.error.message;renderSetup()}else{authMsg="";codeSent=false} };
   const so=$("#signout"); if(so) so.onclick=async()=>{ await sb.auth.signOut(); syncState="" };
   const sn=$("#syncnow"); if(sn) sn.onclick=()=>syncAll();
   const sa=$("#showall"); if(sa) sa.onclick=()=>{showAllPast=!showAllPast;renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
