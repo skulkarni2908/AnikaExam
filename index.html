@@ -101,6 +101,7 @@ function weightedOrder(a){
   k.forEach(q=>{ const f=q.fam!=null?q.ch+"#"+q.fam:null; if(f&&seen.has(f)) later.push(q); else { if(f) seen.add(f); first.push(q) } });
   return first.concat(later);
 }
+function byWeight(a){ return a.map((q,i)=>({q,i})).sort((x,y)=>(y.q.w||1)-(x.q.w||1)||x.i-y.i).map(x=>x.q) }
 const tyName = q=> q.ty&&QTCH[q.ch] ? QTCH[q.ch].types[q.ty].name : "";
 const $ = s=>document.querySelector(s);
 const app = $("#app");
@@ -240,7 +241,7 @@ function renderSetup(){
     <p class="muted" style="margin:0;font-size:13px">The per-question time is a soft limit: nothing is cut off, but a reminder pops up once you pass it on a question. The total time is a hard limit and submits the test when it runs out.</p>
     <label><input type="checkbox" id="instant" ${cfg.instant?"checked":""}> Instant feedback: show right/wrong as soon as I answer (the answer is then locked; you can flag a doubtful key on the spot)</label>
     <label><input type="checkbox" id="mht" ${cfg.mhtMarks?"checked":""}> MHT CET marking: Mathematics 2 marks, Physics and Chemistry 1 mark each (otherwise 1 each)</label>
-    <label style="background:var(--pri2);border:1px solid var(--pri);border-radius:8px;padding:8px 10px;display:block"><input type="checkbox" id="weighted" ${cfg.weighted?"checked":""}> <b>Prioritise the most-repeated questions</b> <span class="muted">— favours the question types and setups asked most often in past papers, one of each before repeats. Weights exist for ${Object.keys(QTCH).length} trial chapters so far; other chapters stay random.</span></label>
+    <label style="background:var(--pri2);border:1px solid var(--pri);border-radius:8px;padding:8px 10px;display:block"><input type="checkbox" id="weighted" ${cfg.weighted?"checked":""}> <b>Prioritise the most-repeated questions</b> <span class="muted">— favours the question types and setups asked most often in past papers, one of each before repeats, with the most-repeated shown first in case time runs out. Weights exist for ${Object.keys(QTCH).length} trial chapters so far; other chapters stay random.</span></label>
     <label><input type="checkbox" id="skipseen" ${cfg.skipSeen?"checked":""}> Leave out questions I have already attempted in earlier tests (${attempted.size} so far)</label>
   </div></div>`;
   const p = pool().length;
@@ -341,12 +342,13 @@ function pick(P,n){
     if(!progressed) break;
   }
   const out=[];by.forEach((a,i)=>out.push(...a.slice(0,take[i])));
-  // keep subjects grouped in syllabus order (like the real paper), shuffled within each
-  return out;
+  // keep subjects grouped in syllabus order (like the real paper), shuffled within each;
+  // with "prioritise most-repeated" on, never show a lower-weight question before a higher-weight one
+  return cfg.weighted ? byWeight(out) : out;
 }
 function startTest(preset){
   const P = preset||pool(); if(!P.length) return;
-  const qs = preset ? shuffle(preset).slice(0,Math.max(1,cfg.n)) : pick(P,cfg.n);
+  const qs = preset ? (cfg.weighted ? byWeight(weightedOrder(preset).slice(0,Math.max(1,cfg.n))) : shuffle(preset).slice(0,Math.max(1,cfg.n))) : pick(P,cfg.n);
   T = {instant:!!cfg.instant, qs, guess:qs.map(()=>false), ans:qs.map(()=>null), mark:qs.map(()=>false), time:qs.map(()=>0), i:0, started:Date.now(), limit:cfg.minutes*60, done:false,
        neg:cfg.neg, mht:cfg.mhtMarks, last:Date.now(), perQ:cfg.perQ, warned:qs.map(()=>false)};
   renderTest();
@@ -510,7 +512,7 @@ function renderResult(filter){
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
   const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   $("#retry").onclick=()=>{
-    const qs=shuffle(R.filter(r=>r.st!=="ok").map(r=>r.q));
+    const qs=(cfg.weighted?byWeight:x=>x)(shuffle(R.filter(r=>r.st!=="ok").map(r=>r.q)));
     T={instant:T.instant,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:T.limit>0?Math.round(qs.length*(T.perQ||72)):0,done:false,neg:T.neg,mht:T.mht,last:Date.now(),perQ:T.perQ,warned:qs.map(()=>false)};
     renderTest(); runTimers();
     window.onbeforeunload=e=>{if(T&&!T.done){e.preventDefault();e.returnValue=""}};
