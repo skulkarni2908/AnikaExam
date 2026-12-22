@@ -138,6 +138,10 @@
    "No misfiled questions. Added one type HM (modes of heat transfer: #365, #607). #326: with v = 61 m/s, M = 3RT/v² ≈ 2 kg/mol, so key '2' only works with M read in kg/mol (probably v was 1.93 km/s in the original). #313 prints no emissivity ratio (key implies 81:1); grouped with the emissivity-ratio family. #560 key D says 'molecules in one mole'; PV/kT is really the number of molecules in the sample. #393/#510: exact rise is 406%, key '400%' approx. #351: exact 4.76%, key 4.70%."
   ],
   [
+   "physics__moving-charges-and-magnetism",
+   "86 -> electromagnetic induction (magnetic flux through a square); 152 -> electromagnetic induction (terminal speed of a sliding rod). Ambiguous but not marked wrong: #61 key C (700 Ω) assumes the 2000 Ω replaces the 200 Ω (if added, G = 800 Ω, which is not an option); #220 key B (0.6 mT) assumes B = μ0nI with n per unit length fixed (if N fixed, B = 1.8 mT, not listed); #240 options are garbled in the scan and A2 printed as 1.8×10⁻² (NCERT value 1.8×10⁻³ gives 1.4:1 and 1:1, matching key D)."
+  ],
+  [
    "physics__semiconductor-devices-and-logic-gates",
    "All keys worked out where numeric/logic were checked; none found wrong. 320 (binding in a solid that reflects light, metallic) and 326 (vacuum-diode plate resistance at saturation) are borderline/older-syllabus items, kept in BT and DJ. 158 and 110 circuit images too small to verify fully; key accepted."
   ],
