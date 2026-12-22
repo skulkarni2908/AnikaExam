@@ -1,0 +1,989 @@
+{
+ "chapter": "chemistry__liquid-solution",
+ "range": [
+  1,
+  329
+ ],
+ "types": {
+  "VP": {
+   "name": "Raoult's law with a non-volatile solute: vapour pressure, relative lowering, mole fraction, molar mass",
+   "method": "(P°−P)/P° = x₂ = n₂/(n₁+n₂) ≈ n₂/n₁ = (W₂M₁)/(M₂W₁); P = P°·x₁"
+  },
+  "RV": {
+   "name": "Two volatile liquids: total vapour pressure (Raoult + Dalton)",
+   "method": "P_total = x_A·P°_A + x_B·P°_B; mole fraction in vapour = p_A/P_total"
+  },
+  "ID": {
+   "name": "Ideal and non-ideal solutions, deviations from Raoult's law",
+   "method": "Recall: ideal (benzene+toluene, ΔH_mix=ΔV_mix=0); positive deviation (ethanol+acetone, CS₂+acetone); negative (chloroform+acetone, phenol+aniline)"
+  },
+  "BP": {
+   "name": "Boiling point elevation: ΔTb, molality, Kb or molar mass",
+   "method": "ΔTb = Kb·m = Kb·(1000·W₂)/(M₂·W₁); M₂ = 1000·Kb·W₂/(ΔTb·W₁)"
+  },
+  "FP": {
+   "name": "Freezing point depression: ΔTf, molality, Kf or molar mass",
+   "method": "ΔTf = Tf° − Tf = Kf·m = Kf·(1000·W₂)/(M₂·W₁); M₂ = 1000·Kf·W₂/(ΔTf·W₁)"
+  },
+  "OP": {
+   "name": "Osmotic pressure: π = CRT (π, C, T, V, mass or molar mass)",
+   "method": "π = (n/V)RT = (W₂/M₂V)RT; isotonic ⇒ equal C; π ∝ C, ∝ T, ∝ 1/V"
+  },
+  "VH": {
+   "name": "van't Hoff factor i and degree of dissociation α",
+   "method": "i = observed/normal colligative property = normal/observed molar mass; α = (i−1)/(n−1); use ΔTf = iKf·m, π = iCRT"
+  },
+  "CP": {
+   "name": "Comparing colligative effects of solutions (largest/smallest, order, isotonic pairs)",
+   "method": "Compare i × concentration (urea/glucose/sucrose i = 1, NaCl 2, CaCl₂ 3, AlCl₃ 4, Al₂(SO₄)₃ 5); equal i·C ⇒ isotonic / same effect"
+  },
+  "H": {
+   "name": "Henry's law: solubility of a gas",
+   "method": "S = K_H·p (K_H in mol L⁻¹ bar⁻¹ or atm⁻¹; convert mmHg: 760 mmHg = 1 atm); gas solubility falls with T; NH₃, CO₂ (react with water) deviate"
+  },
+  "SOL": {
+   "name": "Types of solutions and solubility of solids",
+   "method": "Recall: classify by phase of solute/solvent (brass solid-in-solid, H₂ in Pd gas-in-solid, air gas-in-gas); like dissolves like; Na₂SO₄ solubility falls with T"
+  },
+  "T": {
+   "name": "Theory: colligative properties and named laws",
+   "method": "Recall: colligative = RLVP, ΔTb, ΔTf, π (not VP/BP/FP themselves); osmotic pressure best for macromolecules; name Raoult's/Henry's law from its statement"
+  }
+ },
+ "q": {
+  "1": "VH",
+  "2": "OP",
+  "3": "SOL",
+  "4": "OP",
+  "5": "FP",
+  "6": "H",
+  "7": "FP",
+  "8": "OP",
+  "9": "CP",
+  "10": "H",
+  "11": "BP",
+  "12": "VH",
+  "13": "VH",
+  "14": "VP",
+  "15": "T",
+  "16": "OP",
+  "17": "BP",
+  "18": "SOL",
+  "19": "H",
+  "20": "OP",
+  "21": "T",
+  "22": "BP",
+  "23": "VP",
+  "24": "ID",
+  "25": "VH",
+  "26": "OP",
+  "27": "CP",
+  "28": "OP",
+  "29": "BP",
+  "30": "FP",
+  "31": "VH",
+  "32": "OP",
+  "33": "ID",
+  "34": "H",
+  "35": "OP",
+  "36": "T",
+  "37": "BP",
+  "38": "OP",
+  "39": "CP",
+  "40": "H",
+  "41": "VH",
+  "42": "H",
+  "43": "CP",
+  "44": "BP",
+  "45": "VH",
+  "46": "H",
+  "47": "VP",
+  "48": "OP",
+  "49": "OP",
+  "50": "BP",
+  "51": "CP",
+  "52": "VP",
+  "53": "FP",
+  "54": "T",
+  "55": "CP",
+  "56": "VH",
+  "57": "BP",
+  "58": "BP",
+  "59": "OP",
+  "60": "SOL",
+  "61": "VP",
+  "62": "BP",
+  "63": "T",
+  "64": "FP",
+  "65": "T",
+  "66": "VH",
+  "67": "BP",
+  "68": "VH",
+  "69": "OP",
+  "70": "VP",
+  "71": "H",
+  "72": "BP",
+  "73": "CP",
+  "74": "H",
+  "75": "SOL",
+  "76": "BP",
+  "77": "H",
+  "78": "VP",
+  "79": "H",
+  "80": "CP",
+  "81": "H",
+  "82": "VH",
+  "83": "SOL",
+  "84": "FP",
+  "85": "ID",
+  "86": "FP",
+  "87": "CP",
+  "88": "RV",
+  "89": "OP",
+  "90": "RV",
+  "91": "FP",
+  "92": "VP",
+  "93": "BP",
+  "94": "CP",
+  "95": "CP",
+  "96": "FP",
+  "97": "BP",
+  "98": "FP",
+  "99": "ID",
+  "100": "VH",
+  "101": "CP",
+  "102": "VH",
+  "103": "BP",
+  "104": "VP",
+  "105": "CP",
+  "106": "BP",
+  "107": "ID",
+  "108": "OP",
+  "109": "BP",
+  "110": "BP",
+  "111": "CP",
+  "112": "VP",
+  "113": "CP",
+  "114": "OP",
+  "115": "BP",
+  "116": "CP",
+  "117": "RV",
+  "118": "FP",
+  "119": "CP",
+  "120": "H",
+  "121": "OP",
+  "122": "SOL",
+  "123": "BP",
+  "124": "OP",
+  "125": "SOL",
+  "126": "VH",
+  "127": "ID",
+  "128": "VP",
+  "129": "SOL",
+  "130": "VP",
+  "131": "FP",
+  "132": "T",
+  "133": "VH",
+  "134": "VP",
+  "135": "OP",
+  "136": "VP",
+  "137": "SOL",
+  "138": "CP",
+  "139": "H",
+  "140": "OP",
+  "141": "VP",
+  "142": "CP",
+  "143": "BP",
+  "144": "RV",
+  "145": "VH",
+  "146": "VP",
+  "147": "ID",
+  "148": "H",
+  "149": "SOL",
+  "150": "BP",
+  "151": "SOL",
+  "152": "VH",
+  "153": "BP",
+  "154": "BP",
+  "155": "OP",
+  "156": "CP",
+  "157": "FP",
+  "158": "SOL",
+  "159": "OP",
+  "160": "OP",
+  "161": "VH",
+  "162": "VP",
+  "163": "RV",
+  "164": "FP",
+  "165": "CP",
+  "166": "BP",
+  "167": "OP",
+  "168": "BP",
+  "169": "BP",
+  "170": "CP",
+  "171": "FP",
+  "172": "T",
+  "173": "VH",
+  "174": "BP",
+  "175": "SOL",
+  "176": "FP",
+  "177": "VP",
+  "178": "H",
+  "179": "FP",
+  "180": "SOL",
+  "181": "VP",
+  "182": "FP",
+  "183": "T",
+  "184": "BP",
+  "185": "SOL",
+  "186": "VH",
+  "187": "VH",
+  "188": "BP",
+  "189": "BP",
+  "190": "VH",
+  "191": "H",
+  "192": "T",
+  "193": "CP",
+  "194": "OP",
+  "195": "BP",
+  "196": "BP",
+  "197": "ID",
+  "198": "VH",
+  "199": "BP",
+  "200": "VP",
+  "201": "SOL",
+  "202": "T",
+  "203": "H",
+  "204": "VH",
+  "205": "SOL",
+  "206": "FP",
+  "207": "CP",
+  "208": "OP",
+  "209": "T",
+  "210": "FP",
+  "211": "H",
+  "212": "OP",
+  "213": "BP",
+  "214": "H",
+  "215": "FP",
+  "216": "BP",
+  "217": "H",
+  "218": "FP",
+  "219": "FP",
+  "220": "BP",
+  "221": "H",
+  "222": "OP",
+  "223": "FP",
+  "224": "SOL",
+  "225": "FP",
+  "226": "VP",
+  "227": "OP",
+  "228": "FP",
+  "229": "VP",
+  "230": "FP",
+  "231": "VP",
+  "232": "T",
+  "233": "OP",
+  "234": "CP",
+  "235": "FP",
+  "236": "FP",
+  "237": "T",
+  "238": "FP",
+  "239": "FP",
+  "240": "T",
+  "241": "H",
+  "242": "H",
+  "243": "FP",
+  "244": "FP",
+  "245": "H",
+  "246": "BP",
+  "247": "VP",
+  "248": "BP",
+  "249": "VP",
+  "250": "VP",
+  "251": "OP",
+  "252": "VP",
+  "253": "VP",
+  "254": "ID",
+  "255": "FP",
+  "256": "VP",
+  "257": "FP",
+  "258": "SOL",
+  "259": "FP",
+  "260": "H",
+  "261": "FP",
+  "262": "VP",
+  "263": "FP",
+  "264": "FP",
+  "265": "VP",
+  "266": "SOL",
+  "267": "BP",
+  "268": "ID",
+  "269": "VP",
+  "270": "BP",
+  "271": "FP",
+  "272": "T",
+  "273": "H",
+  "274": "CP",
+  "275": "BP",
+  "276": "VP",
+  "277": "BP",
+  "278": "BP",
+  "279": "VP",
+  "280": "VH",
+  "281": "VP",
+  "282": "CP",
+  "283": "BP",
+  "284": "T",
+  "285": "VP",
+  "286": "OP",
+  "287": "CP",
+  "288": "OP",
+  "289": "VH",
+  "290": "FP",
+  "291": "T",
+  "292": "CP",
+  "293": "SOL",
+  "294": "SOL",
+  "295": "FP",
+  "296": "VP",
+  "297": "H",
+  "298": "OP",
+  "299": "CP",
+  "300": "VH",
+  "301": "VP",
+  "302": "H",
+  "303": "VP",
+  "305": "SOL",
+  "306": "CP",
+  "307": "BP",
+  "308": "SOL",
+  "309": "OP",
+  "310": "VH",
+  "311": "VP",
+  "312": "CP",
+  "313": "SOL",
+  "314": "VH",
+  "315": "H",
+  "316": "VH",
+  "317": "BP",
+  "318": "CP",
+  "319": "OP",
+  "320": "T",
+  "321": "CP",
+  "322": "OP",
+  "323": "VP",
+  "324": "FP",
+  "325": "VP",
+  "326": "T",
+  "327": "CP",
+  "328": "CP",
+  "329": "CP"
+ },
+ "fam": [
+  [
+   "Which of these is a colligative property? (VP / BP / osmotic pressure / FP)",
+   [
+    15,
+    36,
+    63
+   ]
+  ],
+  [
+   "Which of these is NOT a colligative property?",
+   [
+    183,
+    232,
+    326
+   ]
+  ],
+  [
+   "Name the law from its statement (Henry's / Raoult's law)",
+   [
+    192,
+    202,
+    240,
+    284,
+    320
+   ]
+  ],
+  [
+   "Osmotic pressure best for molar mass of proteins / polymers / expensive solutes",
+   [
+    65,
+    237
+   ]
+  ],
+  [
+   "Least soluble gas in water (O₂ / N₂ vs HCl, NH₃, CO₂)",
+   [
+    40,
+    46,
+    211
+   ]
+  ],
+  [
+   "Type of solution: phase of solute and solvent for an example (gasoline, brass, H₂ in Pd, air, amalgam…)",
+   [
+    18,
+    60,
+    83,
+    129,
+    137,
+    151,
+    180,
+    205,
+    224,
+    258,
+    293,
+    294
+   ]
+  ],
+  [
+   "Pick the example with a solid solute in a liquid solvent (sea water)",
+   [
+    75,
+    175
+   ]
+  ],
+  [
+   "Salt whose solubility falls (or rises) with temperature (Na₂SO₄)",
+   [
+    122,
+    149,
+    185,
+    201,
+    266,
+    308
+   ]
+  ],
+  [
+   "Solubility of a gas from Henry's constant and partial pressure (S = K_H·p)",
+   [
+    6,
+    10,
+    19,
+    42,
+    77,
+    79,
+    81,
+    120,
+    148,
+    191,
+    203,
+    214,
+    217,
+    221,
+    242,
+    302
+   ]
+  ],
+  [
+   "Henry's constant from solubility and pressure",
+   [
+    139,
+    178,
+    260
+   ]
+  ],
+  [
+   "Pressure needed for a given gas solubility (Henry's law)",
+   [
+    245,
+    273
+   ]
+  ],
+  [
+   "Unit of Henry's law constant",
+   [
+    241,
+    315
+   ]
+  ],
+  [
+   "Which mixture is ideal / obeys Raoult's law (benzene + toluene)",
+   [
+    85,
+    99,
+    127,
+    254
+   ]
+  ],
+  [
+   "Which mixture shows positive deviation from Raoult's law (ethanol + acetone)",
+   [
+    33,
+    107,
+    268
+   ]
+  ],
+  [
+   "False statement about ideal / non-ideal solutions",
+   [
+    147,
+    197
+   ]
+  ],
+  [
+   "Two volatile liquids: P_total = x_A·P°_A + x_B·P°_B (find P_total, P° or x)",
+   [
+    88,
+    90,
+    117,
+    163
+   ]
+  ],
+  [
+   "Mole fraction of solute or solvent from P° and P of the solution",
+   [
+    47,
+    61,
+    146,
+    249,
+    262,
+    276,
+    296
+   ]
+  ],
+  [
+   "Relative lowering of vapour pressure from P° and P",
+   [
+    130,
+    181
+   ]
+  ],
+  [
+   "Relative lowering of vapour pressure from masses of solute and water",
+   [
+    104,
+    112,
+    134,
+    323
+   ]
+  ],
+  [
+   "Molar mass of solute from relative lowering of vapour pressure",
+   [
+    23,
+    52,
+    128,
+    226,
+    231,
+    247,
+    279
+   ]
+  ],
+  [
+   "Raoult's law formula: relative lowering = mole fraction of solute",
+   [
+    250,
+    285,
+    303
+   ]
+  ],
+  [
+   "Sucrose in 1 kg water: vapour pressure of the solution",
+   [
+    14,
+    70
+   ]
+  ],
+  [
+   "Vapour pressure of solution: 0.1 mol solute in 16.2–18 g water",
+   [
+    136,
+    252,
+    269
+   ]
+  ],
+  [
+   "Vapour pressure of solution: 1 mol solute in 36 g water",
+   [
+    200,
+    253
+   ]
+  ],
+  [
+   "Vapour pressure of solution: 1.8 g glucose in 16.2 g water",
+   [
+    229,
+    256
+   ]
+  ],
+  [
+   "Boiling point / ΔTb of a solution from Kb and molality (or masses)",
+   [
+    11,
+    29,
+    37,
+    62,
+    110,
+    166,
+    270,
+    307
+   ]
+  ],
+  [
+   "Molality of a solution from its ΔTb (or boiling point) and Kb",
+   [
+    44,
+    50,
+    58,
+    97,
+    103,
+    115,
+    154,
+    169,
+    184,
+    195,
+    283
+   ]
+  ],
+  [
+   "Molar mass of solute from boiling point elevation",
+   [
+    17,
+    57,
+    72,
+    76,
+    150,
+    174,
+    188,
+    213,
+    275
+   ]
+  ],
+  [
+   "Kb of the solvent from ΔTb and molality / masses",
+   [
+    123,
+    196
+   ]
+  ],
+  [
+   "Mass of solute needed for a given ΔTb",
+   [
+    22,
+    216,
+    220
+   ]
+  ],
+  [
+   "Moles of solute (or mass of solvent) from ΔTb",
+   [
+    93,
+    106,
+    109
+   ]
+  ],
+  [
+   "0.1 m glucose boils at 100.16 °C: boiling point of 0.5 m solution",
+   [
+    153,
+    267
+   ]
+  ],
+  [
+   "Kb (or Kf) = ΔT produced by a 1 molal solution",
+   [
+    189,
+    215,
+    219,
+    277
+   ]
+  ],
+  [
+   "Formula: molar mass of solute from ΔTb or ΔTf (M₂ = 1000·K·W₂/ΔT·W₁)",
+   [
+    168,
+    235,
+    246,
+    278,
+    317
+   ]
+  ],
+  [
+   "Formula: ΔTf = Tf° − Tf",
+   [
+    261,
+    290
+   ]
+  ],
+  [
+   "Two solutions boil / freeze at the same temperature: molar mass of the unknown",
+   [
+    67,
+    143,
+    248,
+    255
+   ]
+  ],
+  [
+   "Molar mass of solute from freezing point depression",
+   [
+    5,
+    7,
+    96,
+    164,
+    171,
+    179,
+    238,
+    239,
+    264
+   ]
+  ],
+  [
+   "Kf of the solvent from ΔTf and molality",
+   [
+    53,
+    64,
+    86,
+    98
+   ]
+  ],
+  [
+   "Kf of the solvent from masses of solute and solvent and ΔTf",
+   [
+    157,
+    210,
+    223,
+    259,
+    271,
+    295,
+    324
+   ]
+  ],
+  [
+   "Molality of a solution from its ΔTf and Kf",
+   [
+    91,
+    118,
+    131,
+    176,
+    218,
+    236
+   ]
+  ],
+  [
+   "ΔTf / freezing point of a solution from Kf and molality",
+   [
+    30,
+    84,
+    182,
+    206,
+    228,
+    230,
+    257
+   ]
+  ],
+  [
+   "Unit of Kf (molal depression constant)",
+   [
+    243,
+    263
+   ]
+  ],
+  [
+   "Osmotic pressure of a solution: π = CRT",
+   [
+    8,
+    35,
+    59,
+    108,
+    121,
+    159,
+    194,
+    251,
+    286,
+    298,
+    309,
+    319
+   ]
+  ],
+  [
+   "π = 0.1–0.2 atm, 0.3 dm³ at 300 K: molar mass (or mass) of solute",
+   [
+    26,
+    38,
+    135,
+    140,
+    155
+   ]
+  ],
+  [
+   "Molar mass of solute from osmotic pressure",
+   [
+    48,
+    160,
+    208,
+    227
+   ]
+  ],
+  [
+   "Mass of solute needed for a given osmotic pressure",
+   [
+    167,
+    222,
+    233
+   ]
+  ],
+  [
+   "Concentration of a solution from its osmotic pressure",
+   [
+    69,
+    124
+   ]
+  ],
+  [
+   "Temperature of a solution from its osmotic pressure",
+   [
+    32,
+    114
+   ]
+  ],
+  [
+   "π ∝ C, T or 1/V: scale the osmotic pressure",
+   [
+    16,
+    89,
+    212,
+    288
+   ]
+  ],
+  [
+   "Isotonic with a urea / known solution: molar mass of the unknown",
+   [
+    20,
+    28
+   ]
+  ],
+  [
+   "van't Hoff factor from freezing point of an electrolyte solution",
+   [
+    25,
+    56,
+    102,
+    133,
+    145,
+    152,
+    173,
+    186,
+    187,
+    190,
+    314
+   ]
+  ],
+  [
+   "Degree of dissociation from i (α = (i−1)/(n−1))",
+   [
+    45,
+    280,
+    316
+   ]
+  ],
+  [
+   "van't Hoff factor from degree of dissociation",
+   [
+    66,
+    289
+   ]
+  ],
+  [
+   "Degree / % of dissociation from observed ΔTf or ΔTb",
+   [
+    1,
+    13,
+    126
+   ]
+  ],
+  [
+   "Osmotic pressure of an electrolyte solution with given i (π = iCRT)",
+   [
+    82,
+    100,
+    198,
+    204
+   ]
+  ],
+  [
+   "ΔTf (or molality / mass) of an electrolyte with given i or α",
+   [
+    31,
+    41,
+    161,
+    300
+   ]
+  ],
+  [
+   "Equimolar solutions: which has the largest (or smallest) colligative effect / order",
+   [
+    9,
+    73,
+    87,
+    94,
+    234,
+    282,
+    292,
+    318,
+    321,
+    327,
+    328
+   ]
+  ],
+  [
+   "Different concentrations: largest / smallest ΔTb, ΔTf or π (compare i × m)",
+   [
+    39,
+    55,
+    105,
+    111,
+    113,
+    119,
+    156,
+    165,
+    193,
+    207
+   ]
+  ],
+  [
+   "Isotonic pair of urea / glucose / sucrose solutions given in g L⁻¹",
+   [
+    80,
+    95,
+    142,
+    170,
+    274,
+    306,
+    312
+   ]
+  ],
+  [
+   "Isotonic pair from molarities (urea, sucrose, NaCl, BaCl₂, AlCl₃)",
+   [
+    43,
+    51,
+    287,
+    329
+   ]
+  ],
+  [
+   "ΔT of an electrolyte if a non-electrolyte of same molality gives x",
+   [
+    27,
+    101,
+    116,
+    138
+   ]
+  ],
+  [
+   "True / false statements on colligative properties",
+   [
+    54,
+    132,
+    172
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#304 not present in sheets. Approximate-key cases (closest option, not wrong): #200 (exact 21.33 vs D 21.44), #177/#226/#231/#247/#279 use n2/n1 approximation. #271 gives Kf of water 7.74 (unphysical, but consistent with the data given). #278 option D omits the factor 1000 but is the intended answer. #3 key B (NaNO3 > NaCl > Na2SO4 trend with T) left as is."
+}
