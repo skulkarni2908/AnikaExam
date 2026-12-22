@@ -220,6 +220,7 @@
   "371": "VS",
   "372": "LIN",
   "373": "GD",
+  "374": "FO",
   "375": "FO",
   "376": "NC",
   "377": "FO",
@@ -625,5 +626,5 @@
    "ae^x + be^{2x} + ce^{3x} + d = 0 has only 3 independent constants (divide by d), so order 3 (option C), not 4 (D)"
   ]
  ],
- "notes": "Numbers 287 and 288 do not appear on the sheets (s048 jumps 286 -> 289). #207 repeats part-1 #164 (no part-1 family existed; family '#e^{y−x} dy/dx = y(sin x + cos x)/(1 + y log y)' created with only #207: add #164). #210 and #342 (27 g -> 8 g) form a new family, not one of the part-1 radioactive families. #209 and #265 joined the part-1 (2 + sin x) family. #300/#411 labelled EX (IF x makes it exact). #344 (2f = f′) labelled FN. #364 (DE from tan⁻¹x + tan⁻¹y = c) is FO but in the tan⁻¹ family with solve questions #215, #385. #414 key D 'None of these' is right since y‴ = 0 is not offered. No misfiled questions."
+ "notes": "Numbers 287 and 288 do not appear on the sheets (s048 jumps 286 -> 289). #207 repeats part-1 #164 (no part-1 family existed; family 'e^{y−x} dy/dx = y(sin x + cos x)/(1 + y log y)' created with only #207: add #164). #210 and #342 (27 g -> 8 g) form a new family, not one of the part-1 radioactive families. #209 and #265 joined the part-1 (2 + sin x) family. #300/#411 labelled EX (IF x makes it exact). #344 (2f = f′) labelled FN. #364 (DE from tan⁻¹x + tan⁻¹y = c) is FO but in the tan⁻¹ family with solve questions #215, #385. #414 key D 'None of these' is right since y‴ = 0 is not offered. No misfiled questions."
 }
