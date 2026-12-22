@@ -12,3 +12,9 @@ To continue in a new session:
 3. When an agent finishes: `python3 check_labels.py labels/<file>.json`, apply any cross-half family fixes it reports,
    then `python3 -I merge_all.py` (only complete files are merged) and copy /home/claude/mocktest/types.js to the repo and push.
 4. Review list of possibly wrong keys and odd questions: review.json (doubtful_keys + notes), built by merge_all.py.
+
+## After labelling: automatic clean-up (no manual review — the user is not a subject expert)
+- Keys: where an agent shows the key is wrong and the right answer is an option, change the key in data.js;
+  where no option is correct, add the image name to QDATA.exclude (the app leaves those out). Done so far: 7 fixed, 3 excluded.
+- Misfiled questions (type "X", agent notes say "n -> chapter"): move them to the right chapter in data.js
+  (change their chapter index) and re-run that chapter's labels.
