@@ -57,6 +57,7 @@ th{color:var(--mut);font-weight:600}
 td.num,th.num{text-align:right}
 .rev{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px;background:#fff}
 .rev.ok{border-left:5px solid var(--ok)}.rev.bad{border-left:5px solid var(--bad)}.rev.skip{border-left:5px solid var(--warn)}
+.chap.oldch{background:#fdecec;border-color:#f3b8b4;color:#8c1d18}
 .chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:600;margin-right:6px}
 .chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}.chip.skip{background:var(--warnbg);color:var(--warn)}
 .bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:90px}.bar i{display:block;height:100%;background:var(--pri)}
@@ -85,7 +86,7 @@ const CH = D.chapters.map((c,i)=>({id:i,subj:c[0],name:c[1]}));
 const Q = D.q.map((r,i)=>({id:i,ch:r[0],n:r[1],tag:r[2],ans:r[3],img:"img/"+r[4],subj:CH[r[0]].subj,year:+r[2].slice(0,4)}));
 const YEARS = [...new Set(Q.map(q=>q.year))].sort((a,b)=>a-b);
 /* Std XI / XII per chapter (MHT CET syllabus): 11, 12, or 0 = spans both */
-Q.forEach(q=>{ const c=CH[q.ch]; if(c.cls===undefined){ const m=q.img.match(/^img\/(.+)_\d+\.jpg$/); c.cls=(window.QCLASS||{})[m&&m[1]]; if(c.cls===undefined) c.cls=0 } });
+Q.forEach(q=>{ const c=CH[q.ch]; if(c.cls===undefined){ const m=q.img.match(/^img\/(.+)_\d+\.jpg$/); const QC=window.QCLASS||{}; c.cls= QC["name:"+c.name]!==undefined ? QC["name:"+c.name] : QC[m&&m[1]]; if(c.cls===undefined) c.cls=0 } });
 const clsTag = c=> c.cls===11?"XI":c.cls===12?"XII":c.cls===-1?"not in current syllabus":"XI+XII";
 /* Question types (trial chapters): q.ty = type code, q.fam = repeat-family index */
 const QT = window.QTYPES||{}; const QTCH = {};   // chapter id -> {base, types, fam}
@@ -173,7 +174,7 @@ async function syncAll(){
     // 5. settings: newest wins
     const sr=await sb.from("settings").select("cfg,updated_at").maybeSingle(); if(sr.error) throw sr.error;
     const localAt=LS.get("cfgAt",0);
-    if(sr.data && new Date(sr.data.updated_at).getTime()>localAt){ Object.assign(cfg,sr.data.cfg); LS.set("cfg",cfg); LS.set("cfgAt",Date.now()) }
+    if(sr.data && new Date(sr.data.updated_at).getTime()>localAt){ Object.assign(cfg,sr.data.cfg); if(!sr.data.cfg.oldOff){ cfg.chapters=cfg.chapters.filter(id=>CH[id]&&CH[id].cls!==-1); cfg.oldOff=true } LS.set("cfg",cfg); LS.set("cfgAt",Date.now()) }
     else if(localAt) { await sb.from("settings").upsert({cfg,updated_at:new Date().toISOString()},{onConflict:"user_id"}) }
     recountAttempted();
     syncState="Synced "+new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
@@ -198,7 +199,8 @@ function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer")
 
 /* ---------------- Setup ---------------- */
 const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",mockSplit:true,mockOld:false,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
-if(!cfg.chapters) cfg.chapters = CH.map(c=>c.id);
+if(!cfg.chapters) cfg.chapters = CH.filter(c=>c.cls!==-1).map(c=>c.id);
+if(!cfg.oldOff){ cfg.chapters = cfg.chapters.filter(id=>CH[id]&&CH[id].cls!==-1); cfg.oldOff=true; try{localStorage.setItem("cfg",JSON.stringify(cfg))}catch(e){} }
 
 function pool(){
   const chs = new Set(cfg.chapters);
@@ -227,9 +229,9 @@ function renderSetup(){
   h += `<div class="card"><h2>2 · Topics (chapters)</h2>`;
   SUBJ.forEach((s,si)=>{
     if(!cfg.subjects.includes(si)) return;
-    const chs = CH.filter(c=>c.subj===si);
-    h += `<div class="sub"><h3>${s} <button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button><button class="sm" data-c11="${si}">Std XI</button><button class="sm" data-c12="${si}">Std XII</button><button class="sm" data-cur="${si}">Current syllabus</button></h3><div class="grid">`+
-      chs.map(c=>`<label class="chap"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${c.cls===-1?`<span style="opacity:.55">${esc(c.name)}</span> <span class="muted" style="font-size:11px;font-style:italic">${clsTag(c)}</span>`:`${esc(c.name)} <span class="muted" style="font-size:11px">${clsTag(c)}</span>`}<span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div></div>`;
+    const chs = CH.filter(c=>c.subj===si).sort((a,b)=>(a.cls===-1)-(b.cls===-1));
+    h += `<div class="sub"><h3>${s} <button class="sm" data-cur="${si}">Current syllabus</button><button class="sm" data-c11="${si}">Std XI</button><button class="sm" data-c12="${si}">Std XII</button><button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button></h3><div class="grid">`+
+      chs.map((c,ci)=>`${c.cls===-1&&(ci===0||chs[ci-1].cls!==-1)?`<div style="grid-column:1/-1;margin-top:6px;font-size:12px;font-weight:600;color:#b3261e">Not in the current syllabus (left out by default)</div>`:""}<label class="chap${c.cls===-1?" oldch":""}"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${c.cls===-1?`${esc(c.name)}`:`${esc(c.name)} <span class="muted" style="font-size:11px">${clsTag(c)}</span>`}<span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div></div>`;
   });
   h += `</div>`;
   h += `<div class="card"><h2>3 · Test options</h2><div class="row" style="align-items:flex-end">
