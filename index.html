@@ -74,6 +74,7 @@ td.num,th.num{text-align:right}
 <main id="app"></main>
 <script src="data.js"></script>
 <script src="types.js"></script>
+<script src="classes.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 (function(){
@@ -83,6 +84,9 @@ const SUBJ = D.subjects;
 const CH = D.chapters.map((c,i)=>({id:i,subj:c[0],name:c[1]}));
 const Q = D.q.map((r,i)=>({id:i,ch:r[0],n:r[1],tag:r[2],ans:r[3],img:"img/"+r[4],subj:CH[r[0]].subj,year:+r[2].slice(0,4)}));
 const YEARS = [...new Set(Q.map(q=>q.year))].sort((a,b)=>a-b);
+/* Std XI / XII per chapter (MHT CET syllabus): 11, 12, or 0 = spans both */
+Q.forEach(q=>{ const c=CH[q.ch]; if(c.cls===undefined){ const m=q.img.match(/^img\/(.+)_\d+\.jpg$/); c.cls=(window.QCLASS||{})[m&&m[1]]; if(c.cls===undefined) c.cls=0 } });
+const clsTag = c=> c.cls===11?"XI":c.cls===12?"XII":"XI+XII";
 /* Question types (trial chapters): q.ty = type code, q.fam = repeat-family index */
 const QT = window.QTYPES||{}; const QTCH = {};   // chapter id -> {base, types, fam}
 Q.forEach(q=>{ const m=q.img.match(/^img\/(.+)_(\d+)\.jpg$/); if(!m||!QT[m[1]]) return; const T_=QT[m[1]];
@@ -193,7 +197,7 @@ function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m
 function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
-const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
+const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",mockSplit:true,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
 if(!cfg.chapters) cfg.chapters = CH.map(c=>c.id);
 
 function pool(){
@@ -224,8 +228,8 @@ function renderSetup(){
   SUBJ.forEach((s,si)=>{
     if(!cfg.subjects.includes(si)) return;
     const chs = CH.filter(c=>c.subj===si);
-    h += `<div class="sub"><h3>${s} <button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button></h3><div class="grid">`+
-      chs.map(c=>`<label class="chap"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${esc(c.name)}<span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div></div>`;
+    h += `<div class="sub"><h3>${s} <button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button><button class="sm" data-c11="${si}">Std XI</button><button class="sm" data-c12="${si}">Std XII</button></h3><div class="grid">`+
+      chs.map(c=>`<label class="chap"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${esc(c.name)} <span class="muted" style="font-size:11px">${clsTag(c)}</span><span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div></div>`;
   });
   h += `</div>`;
   h += `<div class="card"><h2>3 · Test options</h2><div class="row" style="align-items:flex-end">
@@ -252,6 +256,7 @@ function renderSetup(){
   { const mp=mockPool(); const av=[0,1,2].map(i=>mp.filter(q=>q.subj===i).length); const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full;
     h += `<div class="card" id="mockcard"><h2>MHT CET mock paper <span class="muted" style="font-weight:400">· set up like the real PCM exam</span></h2>
       <p class="muted" style="margin:0 0 10px">Section 1: Physics + Chemistry, then Section 2: Mathematics, each with its own timer. Section 1 closes when its time is up (or when you submit it) and you cannot go back to it. Maths 2 marks, Physics and Chemistry 1 mark, no negative marking, answers shown only at the end. Uses the chapters and years selected above${cfg.weighted?", most-repeated questions first":""}.</p>
+      <label style="display:block;margin:0 0 10px"><input type="checkbox" id="mocksplit" ${cfg.mockSplit?"checked":""}> Match the real paper's split: 20% Std XI and 80% Std XII questions in each subject (10 + 40 in a full paper). Chapters that span both years count for either.</label>
       <div class="row"><label class="f">Paper size<select id="mocksize">${Object.entries(MOCK_SIZES).map(([k,v])=>`<option value="${k}" ${k===cfg.mockSize?"selected":""}>${v.label}</option>`).join("")}</select></label>
       <span class="muted" style="font-size:13px">Available with your selection: Physics ${av[0]}, Chemistry ${av[1]}, Maths ${av[2]}${av.some((a,i)=>a<MS.n)?` <b style="color:var(--warn)">· fewer than ${MS.n} in a subject, so it will use what is there</b>`:""}</span>
       <span class="sp"></span><button class="pri" id="startmock" ${av[0]+av[1]&&av[2]?"":"disabled"}>Start mock paper</button></div></div>`; }
@@ -316,6 +321,10 @@ function renderSetup(){
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
   $("#mht").onchange=()=>{cfg.mhtMarks=$("#mht").checked;save()};
+  const selCls=(si,k)=>{ const ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&(c.cls===k||c.cls===0)).map(c=>c.id)); save(); renderSetup() };
+  app.querySelectorAll("[data-c11]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c11,11));
+  app.querySelectorAll("[data-c12]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c12,12));
+  $("#mocksplit").onchange=()=>{cfg.mockSplit=$("#mocksplit").checked;save()};
   $("#mocksize").onchange=()=>{cfg.mockSize=$("#mocksize").value;save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
   $("#startmock").onclick=()=>startMock();
   $("#weighted").onchange=()=>{cfg.weighted=$("#weighted").checked;save()};
@@ -367,7 +376,13 @@ const MOCK_SIZES={full:{label:"Full paper: 50 + 50 + 50 questions, 90 + 90 min",
 function mockPool(){ const chs=new Set(cfg.chapters); return Q.filter(q=>chs.has(q.ch)&&q.year>=cfg.from&&q.year<=cfg.to&&(!cfg.skipSeen||!attempted.has(key(q)))) }
 function startMock(){
   const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full, P=mockPool();
-  const take=i=>{ const a=P.filter(q=>q.subj===i); return (cfg.weighted?weightedOrder(a):shuffle(a)).slice(0,MS.n) };
+  const ord=a=>cfg.weighted?weightedOrder(a):shuffle(a);
+  const take=i=>{ const a=P.filter(q=>q.subj===i); if(!cfg.mockSplit) return ord(a).slice(0,MS.n);
+    const n11=Math.round(MS.n*0.2), x11=ord(a.filter(q=>CH[q.ch].cls===11)), x12=ord(a.filter(q=>CH[q.ch].cls===12)), xb=ord(a.filter(q=>CH[q.ch].cls===0));
+    let s11=x11.slice(0,n11); const bothUsed=xb.slice(0,n11-s11.length); s11=s11.concat(bothUsed);
+    const restB=xb.slice(bothUsed.length); let s12=ord(x12.concat(restB)).slice(0,MS.n-s11.length);
+    let out=s11.concat(s12); if(out.length<MS.n){ const have=new Set(out); out=out.concat(ord(a.filter(q=>!have.has(q))).slice(0,MS.n-out.length)) }  // top up if a year is short
+    return out };
   const ph=take(0), ch=take(1), ma=take(2);
   const s1=cfg.weighted?byWeight(ph.concat(ch)):ph.concat(ch), s2=cfg.weighted?byWeight(ma):ma;
   if(!s1.length||!s2.length) return;
