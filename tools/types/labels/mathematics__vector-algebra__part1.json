@@ -1,0 +1,685 @@
+{
+ "chapter": "mathematics__vector-algebra",
+ "range": [
+  1,
+  256
+ ],
+ "types": {
+  "COL": {
+   "name": "Components: unit vector, parallel / collinear / perpendicular conditions",
+   "method": "Parallel ⇒ components proportional (a×b=0); perpendicular ⇒ a·b=0; unit vector = v/|v|; vector of length k along v = k·v/|v|"
+  },
+  "DOT": {
+   "name": "Dot product: magnitudes and angles by squaring |a±b±c|",
+   "method": "Expand |a+b|² = |a|²+|b|²+2a·b (and the 3-vector version); a·b = |a||b|cosθ; perpendicular ⇒ dot = 0"
+  },
+  "PRJ": {
+   "name": "Projection of a vector on a vector or a line",
+   "method": "Scalar projection of a on b = a·b/|b|; projection vector = (a·b/|b|²)b; on a line use its unit direction"
+  },
+  "DC": {
+   "name": "Direction cosines and angles with the axes",
+   "method": "l=cosα, m=cosβ, n=cosγ with l²+m²+n²=1; r = |r|(l i + m j + n k); projection on axes = |components|"
+  },
+  "CRS": {
+   "name": "Cross product: area, sine of angle, normal vector",
+   "method": "|a×b| = |a||b|sinθ; triangle area = ½|AB×AC|, parallelogram = |a×b| (from diagonals ½|d₁×d₂|); unit normal = (a×b)/|a×b|"
+  },
+  "STD": {
+   "name": "Scalar triple product as a determinant: volume, coplanarity, parameter",
+   "method": "[a b c] = 3×3 determinant of components; parallelepiped = |[abc]|, tetrahedron = |[abc]|/6, coplanar ⇔ [abc]=0, altitude = volume/base area"
+  },
+  "STI": {
+   "name": "Scalar triple product properties (symbolic)",
+   "method": "Linearity and cyclic swaps: [pa+qb, rb+sc, tc+ua] = (prt+qsu)[abc]; repeated vector ⇒ 0; [a×b b×c c×a] = [abc]²; reciprocal vectors a·(b×c)/[abc]=1"
+  },
+  "VTP": {
+   "name": "Vector triple product expansion",
+   "method": "a×(b×c) = (a·c)b − (a·b)c, (a×b)×c = (a·c)b − (b·c)a; compare coefficients of non-collinear vectors to get angles/values"
+  },
+  "VEQ": {
+   "name": "Solve a vector equation for an unknown vector",
+   "method": "r×b = c×b ⇒ r = c+λb; a×b=c, a·b=β ⇒ a = (b×c+βb)/|b|²; vector in plane of a,b ⊥ c is along (a×b)×c, or write xa+yb and impose dot conditions"
+  },
+  "LC": {
+   "name": "Express a vector as a linear combination / solve for components",
+   "method": "Write d = xa+yb+zc (or take dot products) and solve the resulting linear equations"
+  },
+  "SEC": {
+   "name": "Section formula and position vectors in a triangle",
+   "method": "Internal r = (mb+na)/(m+n), external (mb−na)/(m−n); angle bisector divides opposite side in ratio of adjacent sides; cevian intersection by equating two parametric forms; incentre = (aA+bB+cC)/(a+b+c)"
+  },
+  "GEO": {
+   "name": "Vector addition in geometric figures",
+   "method": "Use triangle/polygon law and centroid/circumcentre/orthocentre relations (e.g. PA+PB+PC = 3PG, PA+PB+PC = PH for circumcentre P); check sides/diagonals for square, rhombus, rectangle"
+  },
+  "TH": {
+   "name": "Theory: meaningful vector expressions",
+   "method": "Dot gives a scalar, cross needs two vectors: check what each operation can act on"
+  }
+ },
+ "q": {
+  "1": "DOT",
+  "2": "SEC",
+  "3": "SEC",
+  "4": "DOT",
+  "5": "SEC",
+  "6": "SEC",
+  "7": "STD",
+  "8": "STI",
+  "9": "SEC",
+  "10": "GEO",
+  "11": "STI",
+  "12": "VEQ",
+  "13": "SEC",
+  "14": "LC",
+  "15": "VEQ",
+  "16": "DC",
+  "17": "SEC",
+  "18": "DC",
+  "19": "VEQ",
+  "20": "LC",
+  "21": "DOT",
+  "22": "STI",
+  "23": "STI",
+  "24": "VTP",
+  "25": "DOT",
+  "26": "CRS",
+  "27": "STI",
+  "28": "COL",
+  "29": "COL",
+  "30": "COL",
+  "31": "STI",
+  "32": "DOT",
+  "33": "CRS",
+  "34": "STI",
+  "35": "DC",
+  "36": "VTP",
+  "37": "DOT",
+  "38": "DOT",
+  "39": "CRS",
+  "40": "SEC",
+  "41": "VEQ",
+  "42": "DOT",
+  "43": "VTP",
+  "44": "GEO",
+  "45": "STI",
+  "46": "COL",
+  "47": "VEQ",
+  "48": "STD",
+  "49": "STI",
+  "50": "STD",
+  "51": "TH",
+  "52": "VEQ",
+  "53": "STD",
+  "54": "STD",
+  "55": "STI",
+  "56": "DOT",
+  "57": "DOT",
+  "58": "PRJ",
+  "59": "STD",
+  "60": "SEC",
+  "61": "SEC",
+  "62": "DOT",
+  "63": "STD",
+  "64": "DOT",
+  "65": "STD",
+  "66": "COL",
+  "67": "VTP",
+  "68": "CRS",
+  "69": "VEQ",
+  "70": "STD",
+  "71": "DOT",
+  "72": "DOT",
+  "73": "VEQ",
+  "74": "VEQ",
+  "75": "DOT",
+  "76": "CRS",
+  "77": "COL",
+  "78": "PRJ",
+  "79": "STD",
+  "80": "STI",
+  "81": "PRJ",
+  "82": "DOT",
+  "83": "STD",
+  "84": "VTP",
+  "85": "STI",
+  "86": "DOT",
+  "87": "GEO",
+  "88": "VEQ",
+  "89": "CRS",
+  "90": "DOT",
+  "91": "VEQ",
+  "92": "DOT",
+  "93": "STD",
+  "94": "CRS",
+  "95": "VTP",
+  "96": "DOT",
+  "97": "GEO",
+  "98": "DC",
+  "99": "DOT",
+  "100": "VEQ",
+  "101": "DOT",
+  "102": "STD",
+  "103": "LC",
+  "104": "VTP",
+  "105": "VTP",
+  "106": "STD",
+  "107": "DOT",
+  "108": "DOT",
+  "109": "DC",
+  "110": "STD",
+  "111": "STI",
+  "112": "DOT",
+  "113": "STD",
+  "114": "STD",
+  "115": "DOT",
+  "116": "SEC",
+  "117": "STD",
+  "118": "CRS",
+  "119": "GEO",
+  "120": "CRS",
+  "121": "COL",
+  "122": "VTP",
+  "123": "PRJ",
+  "124": "STD",
+  "125": "CRS",
+  "126": "DOT",
+  "127": "SEC",
+  "128": "VTP",
+  "129": "DOT",
+  "130": "DOT",
+  "131": "VTP",
+  "132": "SEC",
+  "133": "CRS",
+  "134": "PRJ",
+  "135": "VTP",
+  "136": "DOT",
+  "137": "STD",
+  "138": "STI",
+  "139": "CRS",
+  "140": "DOT",
+  "141": "CRS",
+  "142": "VTP",
+  "144": "VEQ",
+  "145": "CRS",
+  "146": "CRS",
+  "147": "VTP",
+  "148": "VEQ",
+  "149": "CRS",
+  "150": "DOT",
+  "151": "VTP",
+  "152": "VTP",
+  "153": "VEQ",
+  "154": "CRS",
+  "155": "VEQ",
+  "156": "VEQ",
+  "157": "STD",
+  "158": "VEQ",
+  "159": "CRS",
+  "160": "DOT",
+  "161": "PRJ",
+  "162": "DOT",
+  "163": "VEQ",
+  "164": "STD",
+  "165": "CRS",
+  "166": "LC",
+  "167": "DOT",
+  "168": "STD",
+  "169": "STD",
+  "170": "VTP",
+  "171": "CRS",
+  "172": "DOT",
+  "173": "STD",
+  "174": "VEQ",
+  "175": "PRJ",
+  "176": "VEQ",
+  "177": "PRJ",
+  "178": "STD",
+  "179": "DOT",
+  "180": "VTP",
+  "181": "DOT",
+  "182": "VTP",
+  "183": "VTP",
+  "184": "DOT",
+  "186": "SEC",
+  "187": "SEC",
+  "188": "DOT",
+  "189": "PRJ",
+  "190": "DOT",
+  "191": "STI",
+  "192": "STI",
+  "193": "DOT",
+  "194": "STI",
+  "195": "COL",
+  "196": "STI",
+  "197": "COL",
+  "198": "VEQ",
+  "199": "STI",
+  "200": "DOT",
+  "201": "VTP",
+  "202": "STI",
+  "203": "SEC",
+  "204": "DOT",
+  "205": "GEO",
+  "206": "SEC",
+  "207": "CRS",
+  "208": "STD",
+  "209": "VEQ",
+  "210": "DOT",
+  "211": "VTP",
+  "212": "COL",
+  "213": "STI",
+  "214": "CRS",
+  "215": "VTP",
+  "216": "VTP",
+  "217": "COL",
+  "218": "VTP",
+  "219": "CRS",
+  "220": "COL",
+  "221": "VTP",
+  "222": "STI",
+  "224": "DOT",
+  "225": "DOT",
+  "226": "STI",
+  "227": "CRS",
+  "228": "VEQ",
+  "229": "COL",
+  "230": "PRJ",
+  "231": "COL",
+  "232": "STD",
+  "233": "VTP",
+  "234": "VTP",
+  "235": "CRS",
+  "236": "DOT",
+  "237": "VTP",
+  "238": "PRJ",
+  "239": "DOT",
+  "240": "SEC",
+  "241": "VEQ",
+  "242": "CRS",
+  "243": "DOT",
+  "244": "STD",
+  "245": "STI",
+  "246": "LC",
+  "247": "VTP",
+  "248": "VEQ",
+  "249": "CRS",
+  "250": "DOT",
+  "251": "STI",
+  "252": "SEC",
+  "253": "VTP",
+  "254": "PRJ",
+  "255": "SEC",
+  "256": "STD"
+ },
+ "fam": [
+  [
+   "8AB − 3AC − 5AD = 0: ratio in which a point divides a segment",
+   [
+    3,
+    9
+   ]
+  ],
+  [
+   "Bisector of an angle of a triangle meets the opposite side at D: find D or |AD|",
+   [
+    6,
+    13,
+    17,
+    60,
+    116,
+    127
+   ]
+  ],
+  [
+   "Two cevians of a triangle intersect: ratio in which the meeting point divides a cevian",
+   [
+    5,
+    132,
+    187
+   ]
+  ],
+  [
+   "Altitude of a parallelepiped on a given base = volume / base area",
+   [
+    7,
+    93,
+    114,
+    124
+   ]
+  ],
+  [
+   "Triple product of combinations like [a+b b+c c+a] in terms of [abc]",
+   [
+    8,
+    11,
+    138,
+    191,
+    196,
+    199,
+    213,
+    226,
+    245
+   ]
+  ],
+  [
+   "[a×b b×c c×a] = [abc]²: volume with cross-product edges",
+   [
+    23,
+    27,
+    85,
+    202
+   ]
+  ],
+  [
+   "Two unit vectors with |a+b| given (e.g. their sum is a unit vector): angle or |a−b|",
+   [
+    25,
+    38,
+    172,
+    184
+   ]
+  ],
+  [
+   "|a+b| / |a−b| for unit vectors in terms of θ/2",
+   [
+    96,
+    179
+   ]
+  ],
+  [
+   "Each vector perpendicular to the sum of the other two: |a+b+c|",
+   [
+    37,
+    57,
+    62,
+    126,
+    136,
+    160,
+    236,
+    239
+   ]
+  ],
+  [
+   "a + b + c = 0 with given magnitudes: angle, |c| or a·b+b·c+c·a",
+   [
+    21,
+    92,
+    99,
+    150
+   ]
+  ],
+  [
+   "Lagrange identity (a·b)² + |a×b|² = |a|²|b|²",
+   [
+    39,
+    68,
+    139
+   ]
+  ],
+  [
+   "Vector coplanar with a and b and perpendicular to a given vector: find it",
+   [
+    15,
+    41,
+    73,
+    91,
+    156,
+    163,
+    209,
+    241
+   ]
+  ],
+  [
+   "r×b = c×b and r·a = 0: find r",
+   [
+    19,
+    47,
+    52,
+    148,
+    158
+   ]
+  ],
+  [
+   "a·b = β and a×b = c: find the unknown vector",
+   [
+    69,
+    88,
+    144,
+    153,
+    228,
+    248
+   ]
+  ],
+  [
+   "Point of intersection of r×a = b×a and r×b = a×b",
+   [
+    100,
+    176
+   ]
+  ],
+  [
+   "a×(a×c) + b = 0 with |a|=|b|=1, |c|=2: angle between a and c",
+   [
+    67,
+    105,
+    233
+   ]
+  ],
+  [
+   "a×(b×c) = k(b+c) or b/2: angle between a and b",
+   [
+    104,
+    147,
+    215,
+    218
+   ]
+  ],
+  [
+   "(a×b)×c = (1/3)|b||c|a: sin or cosec of angle between b and c",
+   [
+    201,
+    221,
+    237
+   ]
+  ],
+  [
+   "a·c = |c|, |c−a| given, angle between a×b and c given: |(a×b)×c| or a·c",
+   [
+    95,
+    128,
+    211,
+    247,
+    253
+   ]
+  ],
+  [
+   "(2a−b)·[(a×b)×(a+2b)] with a, b perpendicular unit vectors",
+   [
+    36,
+    122,
+    151,
+    180,
+    216
+   ]
+  ],
+  [
+   "Parallelogram on 3p−q and p+3q: ratio of side lengths",
+   [
+    4,
+    108
+   ]
+  ],
+  [
+   "Side AD of parallelogram ABCD rotated to AD' ⊥ AB: cos α",
+   [
+    58,
+    81,
+    123
+   ]
+  ],
+  [
+   "Quadrilateral with AB = a, AD = b, AC = ma+nb: area as a multiple of parallelogram",
+   [
+    94,
+    120,
+    125
+   ]
+  ],
+  [
+   "Area of a parallelogram from its diagonals: ½|d₁×d₂|",
+   [
+    146,
+    159,
+    165
+   ]
+  ],
+  [
+   "Projection of b on a equals projection of c on a, b ⊥ c: |a ± b ± c|",
+   [
+    71,
+    129,
+    188,
+    200
+   ]
+  ],
+  [
+   "Projection of a segment PQ on a line with given direction ratios",
+   [
+    161,
+    189,
+    230
+   ]
+  ],
+  [
+   "Maximum of [u v w] with w a unit vector = |u×v|",
+   [
+    48,
+    83
+   ]
+  ],
+  [
+   "Max/min volume of a parallelepiped whose edges contain a parameter",
+   [
+    59,
+    169,
+    256
+   ]
+  ],
+  [
+   "Volume of a tetrahedron with given vertices: find p",
+   [
+    53,
+    106
+   ]
+  ],
+  [
+   "Tetrahedron volume with a given angle or projection: find |b×c|",
+   [
+    34,
+    192
+   ]
+  ],
+  [
+   "a = i−k, b = xi+j+(1−x)k, c = yi+xj+(1+x−y)k: [abc] depends on",
+   [
+    70,
+    173,
+    232
+   ]
+  ],
+  [
+   "Vectors with a, b, c (or m, n, p) coplanar: relation among them (GP, sum of 1/(1−a))",
+   [
+    117,
+    164,
+    244
+   ]
+  ],
+  [
+   "c = xi+(x−2)j−k lies in the plane of i+j+k and i−j+2k: find x",
+   [
+    110,
+    208
+   ]
+  ],
+  [
+   "a + kb ⊥ ma + nb for unit vectors: angle between a and b",
+   [
+    115,
+    204,
+    210,
+    224,
+    243
+   ]
+  ],
+  [
+   "Angle obtuse for every value of the variable: range of the parameter",
+   [
+    140,
+    167
+   ]
+  ],
+  [
+   "Reciprocal vectors p = b×c/[abc] etc.: sum of dot products",
+   [
+    49,
+    222,
+    251
+   ]
+  ],
+  [
+   "Vector of magnitude 3√2 at π/4 with y-axis and π/2 with z-axis",
+   [
+    98,
+    109
+   ]
+  ],
+  [
+   "Quadrilateral with vertices −2i−j, 4i, 3i+3j, −3i+2j: which figure",
+   [
+    87,
+    205
+   ]
+  ],
+  [
+   "Projection of a = αi+3j−k on c is 10/3 and b×c given: find α, β",
+   [
+    134,
+    238,
+    254
+   ]
+  ],
+  [
+   "a + λb (or b + λa) ⊥ c: find λ",
+   [
+    197,
+    231
+   ]
+  ],
+  [
+   "a, b, c = pi+j+qk mutually orthogonal: find (p, q)",
+   [
+    212,
+    220
+   ]
+  ],
+  [
+   "(a×(b×c))·(a×c) = 5 with a, c unit at π/3: [abc]",
+   [
+    170,
+    234
+   ]
+  ],
+  [
+   "a, b, c coplanar, b·c = 8 at 45°: |a×(b×c)|",
+   [
+    131,
+    135
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Numbers 143, 185, 223 do not exist in this range. All keys in range were checked by working and look right. #99 key B (cos = −π/4) only works numerically with π = 22/7 (−11/14), as the question intends. #30 is loosely posed (several options fit) but key A is acceptable. Outside range, seen on last sheet: #261 states a = (4i−3j+k)/√10 which is not a unit vector (typo for the unit-vector version); its key C (−5) matches the intended problem."
+}

@@ -1,0 +1,138 @@
+{
+"types": {
+"A": {
+"name": "% error of a quantity from its formula",
+"method": "Add the % errors, each multiplied by its power: density, KE, pressure, x = a\u1d56b\u146b/c\u02b3\u2026"
+},
+"B": {
+"name": "Error in a sum or difference",
+"method": "Absolute errors add: \u0394(A\u00b1B) = \u0394A + \u0394B"
+},
+"C": {
+"name": "Simple pendulum: % error in g",
+"method": "g = 4\u03c0\u00b2l/T\u00b2, so %g = %l + 2\u00b7%T (T from total time / no. of oscillations)"
+},
+"D": {
+"name": "Least count \u2192 % error (scale / vernier)",
+"method": "Use least count as the absolute error, then propagate to volume etc."
+},
+"E": {
+"name": "Reverse error problem",
+"method": "Given the error in the result, solve for the error in one measured quantity"
+},
+"F": {
+"name": "Units / dimensions of a quantity or combination",
+"method": "Write the dimensional formula (MLTIK) of each term and combine"
+},
+"G": {
+"name": "Theory: kinds of errors, fundamental forces",
+"method": "Recall-based"
+},
+"H": {
+"name": "Mean value and mean absolute error",
+"method": "Average the readings; error = mean |deviation| (or least count if larger)"
+},
+"I": {
+"name": "Dimensional homogeneity: find dimensions of constants",
+"method": "Every added term has the same dimensions; arguments of sin/exp are dimensionless"
+},
+"X": {
+"name": "Not this chapter (misfiled by the source)",
+"method": "\u2014"
+}
+},
+"q": {
+"1": "A",
+"2": "A",
+"3": "B",
+"4": "A",
+"5": "C",
+"6": "A",
+"7": "A",
+"8": "A",
+"9": "A",
+"10": "A",
+"11": "A",
+"12": "A",
+"13": "E",
+"14": "A",
+"15": "E",
+"16": "B",
+"17": "A",
+"18": "A",
+"19": "A",
+"20": "A",
+"21": "A",
+"22": "D",
+"23": "D",
+"24": "C",
+"25": "F",
+"26": "A",
+"27": "C",
+"28": "A",
+"29": "A",
+"30": "A",
+"31": "A",
+"32": "A",
+"33": "A",
+"34": "A",
+"35": "G",
+"36": "A",
+"37": "C",
+"38": "A",
+"39": "A",
+"40": "A",
+"41": "H",
+"42": "B",
+"43": "F",
+"44": "A",
+"45": "F",
+"46": "X",
+"47": "X",
+"48": "X",
+"49": "X",
+"50": "X",
+"51": "X",
+"52": "X",
+"53": "X",
+"54": "X",
+"55": "X",
+"56": "X",
+"57": "F",
+"58": "I",
+"59": "X",
+"60": "X",
+"61": "X",
+"62": "X",
+"63": "I",
+"64": "X",
+"65": "F",
+"66": "F",
+"67": "A",
+"68": "X",
+"69": "I",
+"70": "F",
+"71": "C",
+"72": "X",
+"73": "I",
+"74": "A",
+"75": "G",
+"76": "I",
+"77": "F",
+"78": "A",
+"79": "F",
+"80": "F",
+"81": "X",
+"82": "F",
+"83": "F",
+"84": "F",
+"85": "F",
+"86": "I",
+"87": "F",
+"88": "F",
+"89": "F",
+"90": "A",
+"91": "F",
+"92": "I"
+}
+}

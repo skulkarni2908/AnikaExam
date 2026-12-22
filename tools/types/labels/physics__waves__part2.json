@@ -1,0 +1,809 @@
+{
+ "chapter": "physics__waves",
+ "range": [
+  246,
+  491
+ ],
+ "types": {
+  "WE": {
+   "name": "Progressive wave equation: λ, f, v, particle velocity, phase/path difference",
+   "method": "y = A sin(ωt − kx): λ = 2π/k, f = ω/2π, v = ω/k; v_max(particle) = Aω, so v_p/v = Ak; Δφ = 2πΔx/λ = 2πΔt/T; cos = sin shifted by π/2"
+  },
+  "SW": {
+   "name": "Stationary waves: node/antinode spacing and amplitude",
+   "method": "y = 2A cos(kx) sin(ωt): λ = 2π/k; node–node = antinode–antinode = λ/2, node–antinode = λ/4; amplitude at x = 2A|cos kx|"
+  },
+  "WS": {
+   "name": "Wave speed: v = fλ, string and sound speed formulas",
+   "method": "v = fλ; string v = √(T/μ) (T ∝ v²); sound v = √(γP/ρ) = √(γRT/M); time = distance / v"
+  },
+  "SS": {
+   "name": "Vibrating strings and sonometer: harmonics and laws of vibration",
+   "method": "f_p = (p/2L)√(T/μ) = (p/LD)√(T/πρ); p loops → p antinodes, p+1 nodes; successive resonances differ by f₁; f ∝ √T (bob in water: T(1 − 1/ρ))"
+  },
+  "OP": {
+   "name": "Organ pipes and resonance tube",
+   "method": "Open: fₙ = nv/2L (all harmonics); closed: f = (2n−1)v/4L (odd only); end correction 0.3D (0.6r) per open end; resonance tube l₂ − l₁ = λ/2, l₁ + e = λ/4"
+  },
+  "B": {
+   "name": "Beats",
+   "method": "Beat frequency = |f₁ − f₂| (ω/2π from equations); time between maxima = 1/(f₁−f₂); loading/tension or length change decides sign; I_max/I_min = ((a₁+a₂)/(a₁−a₂))²"
+  },
+  "D": {
+   "name": "Doppler effect",
+   "method": "f' = f (v ± v_o)/(v ∓ v_s): + v_o when observer approaches, − v_s when source approaches; reflection from wall = moving source and observer"
+  },
+  "I": {
+   "name": "Interference, intensity and energy of sound",
+   "method": "Resultant amplitude = √(a₁² + a₂² + 2a₁a₂cos φ), φ = 2πΔx/λ; I ∝ A²f², I_max/I_min = ((a₁+a₂)/(a₁−a₂))²; dB = 10 log(I/I₀); amplitude ∝ 1/r"
+  },
+  "E": {
+   "name": "Echo between two cliffs",
+   "method": "Each echo: 2d = v t, so total separation = v(t₁ + t₂)/2"
+  },
+  "T": {
+   "name": "Theory: properties of sound, stationary waves and instruments",
+   "method": "Recall: pitch ↔ frequency, loudness ↔ intensity, harmonics in pipes/strings, percussion instruments, humidity effects, nodes at fixed ends"
+  }
+ },
+ "q": {
+  "246": "SS",
+  "247": "WE",
+  "248": "WE",
+  "249": "OP",
+  "250": "B",
+  "251": "WE",
+  "252": "T",
+  "253": "OP",
+  "254": "OP",
+  "255": "WS",
+  "256": "D",
+  "257": "SS",
+  "258": "WE",
+  "259": "OP",
+  "260": "B",
+  "261": "WS",
+  "262": "SS",
+  "263": "WE",
+  "264": "B",
+  "265": "B",
+  "266": "WE",
+  "267": "WS",
+  "268": "SS",
+  "269": "WE",
+  "270": "SW",
+  "271": "SW",
+  "272": "OP",
+  "273": "D",
+  "274": "WE",
+  "275": "OP",
+  "276": "WE",
+  "277": "SS",
+  "278": "WE",
+  "279": "WS",
+  "280": "OP",
+  "281": "T",
+  "282": "SS",
+  "283": "D",
+  "284": "WE",
+  "285": "T",
+  "286": "OP",
+  "287": "OP",
+  "288": "D",
+  "289": "I",
+  "290": "SS",
+  "291": "OP",
+  "292": "SW",
+  "293": "I",
+  "294": "T",
+  "295": "SS",
+  "296": "WS",
+  "297": "OP",
+  "298": "T",
+  "299": "SW",
+  "300": "WS",
+  "301": "SW",
+  "302": "I",
+  "303": "WE",
+  "304": "SS",
+  "305": "T",
+  "306": "SS",
+  "307": "SW",
+  "308": "OP",
+  "309": "WS",
+  "310": "OP",
+  "311": "OP",
+  "312": "T",
+  "313": "D",
+  "314": "OP",
+  "315": "D",
+  "316": "OP",
+  "317": "OP",
+  "318": "B",
+  "319": "OP",
+  "320": "WS",
+  "321": "SS",
+  "322": "WE",
+  "323": "SS",
+  "324": "T",
+  "325": "SS",
+  "326": "WE",
+  "327": "SW",
+  "328": "D",
+  "329": "SW",
+  "330": "SS",
+  "331": "OP",
+  "332": "WS",
+  "333": "OP",
+  "334": "WE",
+  "335": "SS",
+  "336": "WE",
+  "337": "OP",
+  "338": "D",
+  "339": "WE",
+  "340": "WS",
+  "341": "WE",
+  "342": "OP",
+  "343": "SW",
+  "344": "OP",
+  "345": "WE",
+  "346": "SS",
+  "347": "OP",
+  "348": "B",
+  "349": "WS",
+  "350": "OP",
+  "351": "T",
+  "352": "WS",
+  "353": "T",
+  "354": "B",
+  "355": "WS",
+  "356": "B",
+  "357": "WE",
+  "358": "OP",
+  "359": "OP",
+  "360": "WE",
+  "361": "OP",
+  "362": "SS",
+  "363": "WE",
+  "364": "WE",
+  "365": "OP",
+  "366": "SS",
+  "367": "WE",
+  "368": "SS",
+  "369": "WE",
+  "370": "OP",
+  "371": "WE",
+  "372": "WE",
+  "373": "OP",
+  "374": "T",
+  "375": "OP",
+  "376": "OP",
+  "377": "B",
+  "378": "B",
+  "379": "WE",
+  "380": "SS",
+  "381": "SS",
+  "382": "WS",
+  "383": "T",
+  "384": "D",
+  "385": "OP",
+  "386": "OP",
+  "387": "D",
+  "388": "SS",
+  "389": "SS",
+  "390": "OP",
+  "391": "B",
+  "392": "SS",
+  "393": "WS",
+  "394": "OP",
+  "395": "WE",
+  "396": "SW",
+  "397": "OP",
+  "398": "SS",
+  "399": "SS",
+  "400": "D",
+  "401": "OP",
+  "402": "SS",
+  "403": "WS",
+  "404": "B",
+  "405": "SS",
+  "406": "OP",
+  "407": "WE",
+  "408": "SS",
+  "409": "WS",
+  "410": "OP",
+  "411": "WS",
+  "412": "WS",
+  "413": "SW",
+  "414": "OP",
+  "415": "WS",
+  "416": "OP",
+  "417": "OP",
+  "418": "D",
+  "419": "WE",
+  "420": "SS",
+  "421": "SS",
+  "422": "OP",
+  "423": "D",
+  "424": "SW",
+  "425": "WS",
+  "426": "SW",
+  "427": "OP",
+  "428": "SW",
+  "429": "SS",
+  "430": "D",
+  "431": "SW",
+  "432": "SS",
+  "433": "I",
+  "434": "OP",
+  "435": "D",
+  "436": "OP",
+  "437": "B",
+  "438": "B",
+  "439": "SS",
+  "440": "OP",
+  "441": "SS",
+  "442": "SS",
+  "443": "T",
+  "444": "SW",
+  "445": "SS",
+  "446": "WE",
+  "447": "SW",
+  "448": "OP",
+  "449": "WE",
+  "450": "OP",
+  "451": "WE",
+  "452": "OP",
+  "453": "D",
+  "454": "SW",
+  "455": "I",
+  "456": "D",
+  "457": "OP",
+  "458": "SS",
+  "459": "SS",
+  "460": "I",
+  "461": "WE",
+  "462": "OP",
+  "463": "OP",
+  "464": "WS",
+  "465": "B",
+  "466": "D",
+  "467": "OP",
+  "468": "T",
+  "469": "SW",
+  "470": "WE",
+  "471": "B",
+  "472": "OP",
+  "473": "OP",
+  "474": "WS",
+  "475": "WE",
+  "476": "WE",
+  "477": "OP",
+  "478": "SW",
+  "479": "OP",
+  "480": "B",
+  "482": "T",
+  "483": "T",
+  "484": "WE",
+  "485": "I",
+  "486": "D",
+  "487": "WS",
+  "488": "T",
+  "489": "SW",
+  "490": "D",
+  "491": "T"
+ },
+ "fam": [
+  [
+   "String resonates at successive frequencies (e.g. 320 and 400 Hz): harmonic number, speed or mass",
+   [
+    246
+   ]
+  ],
+  [
+   "Two points 60° (or 45°) out of phase: distance ↔ wave velocity",
+   [
+    247,
+    278,
+    303,
+    339,
+    360,
+    363,
+    446,
+    461,
+    476
+   ]
+  ],
+  [
+   "Two forks in unison with two lengths of the same sonometer wire, x beats: frequencies",
+   [
+    250
+   ]
+  ],
+  [
+   "Ratio of maximum particle velocity to wave velocity (= Ak = 2πA/λ)",
+   [
+    251,
+    266,
+    284,
+    322,
+    372,
+    407,
+    449
+   ]
+  ],
+  [
+   "Closed pipe overtone in unison with open pipe overtone: ratio of lengths",
+   [
+    253,
+    272,
+    275,
+    314,
+    317,
+    337,
+    358,
+    401,
+    410,
+    427
+   ]
+  ],
+  [
+   "Resonance tube with end correction: next resonating length",
+   [
+    254
+   ]
+  ],
+  [
+   "Sonometer bob immersed in water: relative density from frequencies (or beats)",
+   [
+    257,
+    399
+   ]
+  ],
+  [
+   "Wave velocity from y = A sin(ωt − kx): v = ω/k",
+   [
+    258,
+    276,
+    334,
+    336
+   ]
+  ],
+  [
+   "Sonometer wire gives same beats with a fork before and after changing length (or tension): fork frequency",
+   [
+    260,
+    465
+   ]
+  ],
+  [
+   "Two wires: frequency ratio when length, diameter/radius, tension, density change (f ∝ √T / (L·D·√ρ))",
+   [
+    262,
+    268,
+    282,
+    346,
+    362,
+    432
+   ]
+  ],
+  [
+   "Series of tuning forks, each giving x beats with the next, last fork an octave of the first",
+   [
+    265
+   ]
+  ],
+  [
+   "y₁ = a sin(ωt − 2πx/λ), y₂ = a cos(... + φ): phase or path difference",
+   [
+    269,
+    357
+   ]
+  ],
+  [
+   "Two waves of same frequency approaching each other: distance between consecutive antinodes/nodes",
+   [
+    270,
+    299,
+    396
+   ]
+  ],
+  [
+   "Source approaching then receding (or two trains, one arriving one leaving): frequencies or difference",
+   [
+    273,
+    328,
+    338,
+    387
+   ]
+  ],
+  [
+   "Two strings of same material: 1st overtone of A = 2nd overtone of B, radius of A twice: ratio of lengths",
+   [
+    277,
+    421,
+    459
+   ]
+  ],
+  [
+   "Open pipe dipped in water (fraction of length immersed): new fundamental",
+   [
+    280,
+    308,
+    310,
+    331,
+    344,
+    365
+   ]
+  ],
+  [
+   "Stationary wave y = A cos(kx) sin(ωt): node–antinode, node–node or antinode–antinode distance",
+   [
+    292,
+    301,
+    329,
+    431,
+    469
+   ]
+  ],
+  [
+   "Time for sound to reach closed end of pipe in fundamental mode is t: frequency",
+   [
+    311,
+    373,
+    417,
+    450,
+    473
+   ]
+  ],
+  [
+   "Source approaching a stationary observer at a given speed: apparent frequency",
+   [
+    315
+   ]
+  ],
+  [
+   "Open pipe closed at one end: nth overtone of closed pipe higher by x Hz than mth overtone of open: fundamental",
+   [
+    316,
+    385,
+    406,
+    436,
+    463
+   ]
+  ],
+  [
+   "Two waves y = A sin(kx − ωt) (or sin ωt) with close ω: beats per second",
+   [
+    318,
+    356,
+    377,
+    404,
+    480
+   ]
+  ],
+  [
+   "Same length open and closed pipes: ratio of frequencies of nth overtone",
+   [
+    319,
+    440
+   ]
+  ],
+  [
+   "Closed pipe vibrating in its nth overtone: number of nodes and antinodes",
+   [
+    333,
+    416
+   ]
+  ],
+  [
+   "Path difference 40 cm ↔ phase difference 1.6π: frequency",
+   [
+    341,
+    345
+   ]
+  ],
+  [
+   "Pipe open at both ends vs closed at one end, same length: n₁ = 2n₂",
+   [
+    342
+   ]
+  ],
+  [
+   "Open and closed pipes of same length give x beats; lengths changed: new number of beats",
+   [
+    347
+   ]
+  ],
+  [
+   "Sonometer: n antinodes with mass M₁, m antinodes with mass M₂ (same fork, same length)",
+   [
+    366,
+    380,
+    420
+   ]
+  ],
+  [
+   "Tension in string from wave equation and linear density (T = μ(ω/k)²)",
+   [
+    369,
+    451
+   ]
+  ],
+  [
+   "Water poured into a tube above which a fork vibrates: water height for resonance",
+   [
+    390
+   ]
+  ],
+  [
+   "Sonometer at poles vs equator: change in vibrating length",
+   [
+    392
+   ]
+  ],
+  [
+   "Closed pipe partly filled with water: new frequency or harmonic",
+   [
+    394
+   ]
+  ],
+  [
+   "Fundamental sonometer frequency 50 Hz, length increased by 25%: change in second harmonic",
+   [
+    398
+   ]
+  ],
+  [
+   "Observer moves towards then away from a stationary source, F₁/F₂ = 2: find V/V₁",
+   [
+    418,
+    466
+   ]
+  ],
+  [
+   "Two pipes joined end to end: fundamental of combined pipe",
+   [
+    422,
+    448,
+    472
+   ]
+  ],
+  [
+   "String fixed at both ends with n nodes: length in terms of λ",
+   [
+    424,
+    444,
+    489
+   ]
+  ],
+  [
+   "Car driving towards a wall sounds siren: frequency of reflected sound heard by driver",
+   [
+    435
+   ]
+  ],
+  [
+   "Percentage change in tension to change wave speed or frequency by x%",
+   [
+    441
+   ]
+  ],
+  [
+   "Sonometer wire: lengths of three segments with frequencies 1 : 2 : 3",
+   [
+    445
+   ]
+  ],
+  [
+   "Pipe changed between closed and open: list of frequencies produced",
+   [
+    457
+   ]
+  ],
+  [
+   "Two equal-amplitude waves with path difference λ/4 or λ/3 (or phase π/2): resultant amplitude",
+   [
+    460
+   ]
+  ],
+  [
+   "Minimum distance between two particles always having the same speed (λ/2)",
+   [
+    475
+   ]
+  ],
+  [
+   "Observer moves towards stationary source at V/5: % increase in frequency",
+   [
+    486
+   ]
+  ],
+  [
+   "Source approaching at V/3 while observer recedes: apparent frequency",
+   [
+    490
+   ]
+  ],
+  [
+   "Two waves with intensity ratio 9 : 1: ratio of maximum to minimum intensity",
+   [
+    293,
+    302
+   ]
+  ],
+  [
+   "Statements on stationary waves: adjacent nodes λ/2 apart; node/antinode at open end of open pipe",
+   [
+    294,
+    305
+   ]
+  ],
+  [
+   "String (2nd harmonic) at mouth of 0.8 m closed pipe resonates with its fundamental: mass of string",
+   [
+    295,
+    304,
+    330,
+    368,
+    408,
+    439
+   ]
+  ],
+  [
+   "Uniform rope with a block hanging from it: wavelength at top vs bottom",
+   [
+    279,
+    352
+   ]
+  ],
+  [
+   "Two sound waves of wavelengths λ₁, λ₂: beats ↔ speed of sound",
+   [
+    264,
+    354
+   ]
+  ],
+  [
+   "Sonometer wire in unison with fork; length reduced by 1 cm gives x beats: fork frequency",
+   [
+    348
+   ]
+  ],
+  [
+   "Distance travelled by sound while fork completes N vibrations (= Nλ)",
+   [
+    267,
+    355,
+    382
+   ]
+  ],
+  [
+   "y = 2 sin(0.01x + 30t) travels the string in 0.5 s: length of string",
+   [
+    274,
+    364
+   ]
+  ],
+  [
+   "Closed and open pipes with gases of densities ρ₁, ρ₂, first overtones equal: length of open pipe",
+   [
+    291,
+    370
+   ]
+  ],
+  [
+   "Phase change in 0.01 s for a 50 Hz wave",
+   [
+    326,
+    371,
+    419
+   ]
+  ],
+  [
+   "y = 10 sin(2πt/30 + α), y = 5 cm at t = 0: total phase at t = 7.5 s",
+   [
+    248,
+    379
+   ]
+  ],
+  [
+   "Resonance tube: first and second resonance lengths given: end correction, diameter, frequency or speed",
+   [
+    297,
+    359,
+    386,
+    467,
+    479
+   ]
+  ],
+  [
+   "Tension (load) increased by ΔT makes frequency k times: initial tension",
+   [
+    335,
+    389,
+    402
+   ]
+  ],
+  [
+   "Wire of length L, mass M, density ρ, tension T, speed v: area, density or stress",
+   [
+    320,
+    393,
+    409,
+    411
+   ]
+  ],
+  [
+   "Stationary wave equation of a string vibrating in nth harmonic: length of string",
+   [
+    307,
+    413
+   ]
+  ],
+  [
+   "Tube full of water drained from the bottom, fork at the top: number of resonances",
+   [
+    361,
+    414
+   ]
+  ],
+  [
+   "Wire extension increased (Hooke's law): new wave speed (v ∝ √x)",
+   [
+    403,
+    415
+   ]
+  ],
+  [
+   "String of mass M, tension T, length L: time for a wave to travel its length",
+   [
+    309,
+    425
+   ]
+  ],
+  [
+   "Sonometer in unison with a fork: load changed, ratio of resonating lengths",
+   [
+    321,
+    442
+   ]
+  ],
+  [
+   "String vibrating in fifth overtone between supports 2.4 m apart: node–antinode distance",
+   [
+    343,
+    454
+   ]
+  ],
+  [
+   "Resultant amplitude of A sin ωt + B cos ωt",
+   [
+    289,
+    455
+   ]
+  ],
+  [
+   "End correction of open pipe 0.8 cm: inner radius",
+   [
+    287,
+    462
+   ]
+  ],
+  [
+   "Same-material wires of different radii, same tension: which carries waves faster",
+   [
+    332,
+    464,
+    474
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   266,
+   "y = A sin 2(ωt − kx): v_max = 2Aω, wave speed = ω/k, so A = 1/(2k); the actual wavelength is π/k, giving A = λ/2π (option C). Key D (λ/4π) only holds if λ is taken as 2π/k"
+  ]
+ ],
+ "notes": "No #481 in the sheets (s080 ends at #480, s081 starts at #482). New family 'Sonometer wire in unison with fork; length reduced by 1 cm gives x beats: fork frequency' has only #348 here; part-1 #244 is the same set-up, please add 244 when merging. #338: key 87.5 m/s reads the '20% drop' as receding frequency = 0.8 × source frequency (same reading as part-1 #232). #385, #388: a closed pipe has no 2nd harmonic; keys correspond to the 3rd harmonic (first overtone). #394 repeats part-1 #132 (key 1800 Hz is the 3rd harmonic). #287/#462: key 2/3 cm treats 0.8 cm as the total end correction for both ends (1.2r); per-end 0.6r would give 4/3 cm. #447: key A accepted, though D (amplitude 0.02 m vs 0.04 m max) is arguably also wrong. #295/#304/#330/#368/#408/#439 are the same question with options reordered (all keys = 10 g, correct). No misfiled questions."
+}

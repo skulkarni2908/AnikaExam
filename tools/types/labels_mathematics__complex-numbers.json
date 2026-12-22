@@ -1,0 +1,140 @@
+{
+"types": {
+"W": {
+"name": "Cube roots of unity (\u03c9)",
+"method": "Use \u03c9\u00b3 = 1 and 1 + \u03c9 + \u03c9\u00b2 = 0 to reduce powers and sums"
+},
+"IP": {
+"name": "Powers of i",
+"method": "i\u207f repeats every 4: reduce the exponent mod 4; four consecutive powers sum to 0"
+},
+"DM": {
+"name": "Polar / exponential form, argument, De Moivre",
+"method": "Write r(cos\u03b8 + i sin\u03b8) = re^{i\u03b8}; multiply \u2192 add angles, power n \u2192 n\u03b8; find arg from the quadrant"
+},
+"EQ": {
+"name": "Solve an equation by putting z = x + iy",
+"method": "Substitute z = x + iy (or expand), then equate real and imaginary parts"
+},
+"LO": {
+"name": "Locus and geometry in the Argand plane",
+"method": "|z\u2212a| = |z\u2212b| \u2192 perpendicular bisector; |z\u2212a| = r \u2192 circle; |(z\u2212a)/(z\u2212b)| = k \u2192 circle; rotation = multiply by e^{i\u03b8}"
+},
+"MOD": {
+"name": "Modulus properties",
+"method": "|z\u2081z\u2082| = |z\u2081||z\u2082|, |z|\u00b2 = z\u00b7z\u0304, |\u221az| = \u221a|z|; use a given modulus to find a parameter"
+},
+"PR": {
+"name": "Condition for purely real / purely imaginary",
+"method": "Rationalise, then set the imaginary (or real) part to zero"
+},
+"SUB": {
+"name": "Value of a polynomial at a complex x",
+"method": "Find the quadratic x satisfies, then divide the polynomial by it and use the remainder"
+},
+"BA": {
+"name": "Basic algebra: division and conjugates",
+"method": "Multiply top and bottom by the conjugate of the denominator"
+},
+"SR": {
+"name": "Square root of a complex number",
+"method": "Let \u221a(a+ib) = x + iy, square, equate parts and use x\u00b2 + y\u00b2 = |a+ib|"
+}
+},
+"q": {
+"1": "W",
+"2": "LO",
+"3": "W",
+"4": "DM",
+"5": "IP",
+"6": "SUB",
+"7": "DM",
+"8": "DM",
+"9": "DM",
+"10": "DM",
+"11": "IP",
+"12": "W",
+"13": "IP",
+"14": "LO",
+"15": "DM",
+"16": "W",
+"17": "DM",
+"18": "W",
+"19": "DM",
+"20": "MOD",
+"21": "W",
+"22": "W",
+"23": "W",
+"24": "DM",
+"25": "W",
+"26": "DM",
+"27": "W",
+"28": "PR",
+"29": "EQ",
+"30": "MOD",
+"31": "LO",
+"32": "EQ",
+"33": "DM",
+"34": "SUB",
+"35": "PR",
+"36": "LO",
+"37": "LO",
+"38": "EQ",
+"39": "DM",
+"40": "LO",
+"41": "LO",
+"42": "DM",
+"43": "MOD",
+"44": "DM",
+"45": "EQ",
+"46": "LO",
+"47": "EQ",
+"48": "W",
+"49": "EQ",
+"50": "W",
+"51": "DM",
+"52": "LO",
+"53": "EQ",
+"54": "W",
+"55": "MOD",
+"56": "LO",
+"57": "MOD",
+"58": "EQ",
+"59": "MOD",
+"60": "EQ",
+"61": "IP",
+"62": "LO",
+"63": "MOD",
+"64": "SUB",
+"65": "EQ",
+"66": "DM",
+"67": "LO",
+"68": "BA",
+"69": "IP",
+"70": "EQ",
+"71": "PR",
+"72": "W",
+"73": "DM",
+"74": "SUB",
+"75": "DM",
+"76": "W",
+"77": "DM",
+"78": "EQ",
+"79": "EQ",
+"80": "IP",
+"81": "EQ",
+"82": "DM",
+"83": "BA",
+"84": "SR",
+"85": "LO",
+"86": "LO",
+"87": "W",
+"88": "SUB",
+"89": "DM",
+"90": "DM",
+"91": "W",
+"92": "DM",
+"93": "W",
+"94": "DM"
+}
+}

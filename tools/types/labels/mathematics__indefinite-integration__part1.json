@@ -1,0 +1,529 @@
+{
+ "chapter": "mathematics__indefinite-integration",
+ "range": [
+  1,
+  211
+ ],
+ "types": {
+  "SUB": {
+   "name": "Substitution (incl. f'(x)/f(x), [f(x)]^n·f'(x))",
+   "method": "Spot a function whose derivative is also present (or nearly so); put t = that function and integrate in t"
+  },
+  "PF": {
+   "name": "Rational functions: division and partial fractions",
+   "method": "Divide if degree(num) ≥ degree(den), split into A/(x−a) + B/(x−a)² + (Bx+C)/(x²+k); put t = x² when only even powers appear"
+  },
+  "BP": {
+   "name": "Integration by parts (incl. repeated and cyclic)",
+   "method": "∫u v dx = u∫v − ∫(u′∫v) with ILATE order; repeat for xⁿ·eˣ / xⁿ·cos x; cyclic for eˣcos x, sin(log x)"
+  },
+  "EX": {
+   "name": "eˣ[f(x) + f′(x)] form (and ∫[f + x f′] = x f)",
+   "method": "Split the integrand into f + f′, then ∫eˣ(f + f′)dx = eˣf(x); likewise ∫e^{g}(g′f + f′) = e^{g}f and ∫(f + x f′)dx = x f"
+  },
+  "TR": {
+   "name": "Trig identities: powers and products of sin/cos/tan",
+   "method": "Use product-to-sum, double-angle, power reduction, sin² + cos² = 1, tan² = sec² − 1, a sin x + b cos x = R sin(x + α), then integrate term by term"
+  },
+  "QD": {
+   "name": "Standard forms with a quadratic: 1/(ax²+bx+c), 1/√(…), √(…)",
+   "method": "Complete the square, use ∫dx/(x²+a²), ∫dx/(a²−x²), ∫dx/√(a²−x²), ∫√(x²±a²) formulas; linear numerator = A·(derivative) + B"
+  },
+  "LIN": {
+   "name": "Numerator = A·(denominator) + B·(derivative of denominator)",
+   "method": "Write (p sin x + q cos x) or (p eˣ + q) as A·Den + B·Den′; result Ax + B log|Den|"
+  },
+  "WS": {
+   "name": "1/(a + b cos x) or 1/(a + b sin x): tan(x/2) substitution",
+   "method": "Put t = tan(x/2), cos x = (1−t²)/(1+t²), sin x = 2t/(1+t²), dx = 2dt/(1+t²), then a standard quadratic form"
+  },
+  "TQ": {
+   "name": "Convert to tan x: divide by cos²x / cosⁿx, t = tan x",
+   "method": "Divide numerator and denominator by cos²x (or write sinᵐcosⁿ as tanᵏ·secʲ), put t = tan x, dt = sec²x dx"
+  },
+  "XK": {
+   "name": "Divide by x²: put t = x ± k/x",
+   "method": "Divide by x²; numerator becomes d(x ± k/x), denominator a quadratic in t = x ± k/x (also √tan x + √cot x via t = tan x)"
+  },
+  "IT": {
+   "name": "Inverse-trig integrands and trig substitution",
+   "method": "Simplify inverse-trig expressions (e.g. tan⁻¹(2x/(1−x²)) = 2tan⁻¹x) or put x = sin θ / a tan²θ, then integrate (often by parts)"
+  },
+  "IC": {
+   "name": "Find f(x) from f′(x) (or f″) with given conditions",
+   "method": "Integrate, then fix the constant(s) using the given values"
+  },
+  "DIF": {
+   "name": "Differentiate the given answer / antiderivative properties",
+   "method": "Differentiate both sides of ∫… = F(x) + c and compare; d/dx[F·G] = fG + Fg"
+  },
+  "SIM": {
+   "name": "Simplify the integrand first (functional equations, compositions, e^{log})",
+   "method": "Find f(x) from f(g(x)) or compute fof, use e^{n log x} = xⁿ, then integrate the simple result"
+  }
+ },
+ "q": {
+  "1": "SUB",
+  "2": "SUB",
+  "3": "SUB",
+  "7": "SUB",
+  "15": "SUB",
+  "17": "SUB",
+  "19": "SUB",
+  "22": "SUB",
+  "23": "SUB",
+  "25": "SUB",
+  "27": "SUB",
+  "28": "SUB",
+  "31": "SUB",
+  "32": "SUB",
+  "33": "SUB",
+  "37": "SUB",
+  "43": "SUB",
+  "48": "SUB",
+  "55": "SUB",
+  "57": "SUB",
+  "59": "SUB",
+  "61": "SUB",
+  "62": "SUB",
+  "65": "SUB",
+  "66": "SUB",
+  "70": "SUB",
+  "72": "SUB",
+  "79": "SUB",
+  "81": "SUB",
+  "87": "SUB",
+  "91": "SUB",
+  "94": "SUB",
+  "95": "SUB",
+  "105": "SUB",
+  "111": "SUB",
+  "116": "SUB",
+  "118": "SUB",
+  "119": "SUB",
+  "123": "SUB",
+  "125": "SUB",
+  "126": "SUB",
+  "137": "SUB",
+  "141": "SUB",
+  "151": "SUB",
+  "158": "SUB",
+  "159": "SUB",
+  "162": "SUB",
+  "168": "SUB",
+  "173": "SUB",
+  "174": "SUB",
+  "176": "SUB",
+  "178": "SUB",
+  "181": "SUB",
+  "182": "SUB",
+  "184": "SUB",
+  "185": "SUB",
+  "186": "SUB",
+  "187": "SUB",
+  "192": "SUB",
+  "200": "SUB",
+  "201": "SUB",
+  "206": "SUB",
+  "208": "SUB",
+  "209": "SUB",
+  "211": "SUB",
+  "5": "PF",
+  "16": "PF",
+  "20": "PF",
+  "30": "PF",
+  "35": "PF",
+  "49": "PF",
+  "67": "PF",
+  "97": "PF",
+  "69": "PF",
+  "77": "PF",
+  "82": "PF",
+  "100": "PF",
+  "101": "PF",
+  "103": "PF",
+  "113": "PF",
+  "114": "PF",
+  "117": "PF",
+  "122": "PF",
+  "127": "PF",
+  "128": "PF",
+  "133": "PF",
+  "136": "PF",
+  "138": "PF",
+  "144": "PF",
+  "148": "PF",
+  "149": "PF",
+  "155": "PF",
+  "172": "PF",
+  "190": "PF",
+  "195": "PF",
+  "197": "PF",
+  "205": "PF",
+  "10": "BP",
+  "26": "BP",
+  "36": "BP",
+  "45": "BP",
+  "51": "BP",
+  "54": "BP",
+  "64": "BP",
+  "68": "BP",
+  "73": "BP",
+  "90": "BP",
+  "107": "BP",
+  "112": "BP",
+  "140": "BP",
+  "169": "BP",
+  "170": "BP",
+  "188": "BP",
+  "11": "EX",
+  "18": "EX",
+  "21": "EX",
+  "46": "EX",
+  "58": "EX",
+  "76": "EX",
+  "89": "EX",
+  "96": "EX",
+  "120": "EX",
+  "130": "EX",
+  "142": "EX",
+  "146": "EX",
+  "154": "EX",
+  "161": "EX",
+  "175": "EX",
+  "183": "EX",
+  "191": "EX",
+  "196": "EX",
+  "198": "EX",
+  "203": "EX",
+  "207": "EX",
+  "6": "TR",
+  "12": "TR",
+  "38": "TR",
+  "39": "TR",
+  "52": "TR",
+  "80": "TR",
+  "83": "TR",
+  "86": "TR",
+  "93": "TR",
+  "104": "TR",
+  "106": "TR",
+  "110": "TR",
+  "132": "TR",
+  "135": "TR",
+  "143": "TR",
+  "147": "TR",
+  "156": "TR",
+  "9": "QD",
+  "41": "QD",
+  "47": "QD",
+  "78": "QD",
+  "92": "QD",
+  "98": "QD",
+  "99": "QD",
+  "102": "QD",
+  "109": "QD",
+  "124": "QD",
+  "134": "QD",
+  "139": "QD",
+  "164": "QD",
+  "166": "QD",
+  "171": "QD",
+  "4": "LIN",
+  "193": "LIN",
+  "24": "WS",
+  "145": "WS",
+  "167": "WS",
+  "34": "TQ",
+  "56": "TQ",
+  "85": "TQ",
+  "115": "TQ",
+  "121": "TQ",
+  "129": "TQ",
+  "153": "TQ",
+  "157": "TQ",
+  "165": "TQ",
+  "180": "TQ",
+  "189": "TQ",
+  "199": "TQ",
+  "204": "TQ",
+  "13": "XK",
+  "40": "XK",
+  "50": "XK",
+  "71": "XK",
+  "152": "XK",
+  "14": "IT",
+  "42": "IT",
+  "63": "IT",
+  "84": "IT",
+  "108": "IT",
+  "179": "IT",
+  "194": "IT",
+  "29": "IC",
+  "44": "IC",
+  "74": "IC",
+  "177": "IC",
+  "8": "DIF",
+  "60": "DIF",
+  "88": "DIF",
+  "210": "DIF",
+  "53": "SIM",
+  "75": "SIM",
+  "150": "SIM",
+  "163": "SIM",
+  "202": "SIM"
+ },
+ "fam": [
+  [
+   "(x+1)/(x(1+xeˣ)ⁿ): put t = xeˣ",
+   [
+    2,
+    66,
+    91,
+    168,
+    184
+   ]
+  ],
+  [
+   "(cos x − sin x)/√(8 − sin x or 8 − sin 2x): put t = sin x + cos x",
+   [
+    1,
+    187
+   ]
+  ],
+  [
+   "∫xⁿeˣ dx = eˣ·(polynomial): repeated parts",
+   [
+    26,
+    36,
+    90
+   ]
+  ],
+  [
+   "∫xⁿ cos x dx by repeated parts",
+   [
+    54,
+    112
+   ]
+  ],
+  [
+   "∫sin³x·cos³x dx",
+   [
+    6,
+    39
+   ]
+  ],
+  [
+   "Divide by x²: (x² − k)/(x⁴ + mx² + k²)-type, put t = x + k/x (also sec x + cos x)",
+   [
+    40,
+    50,
+    71,
+    152
+   ]
+  ],
+  [
+   "∫sin x / sin 4x dx",
+   [
+    67,
+    97
+   ]
+  ],
+  [
+   "Given ∫f(x)dx = g(x), find ∫xⁿ f(xᵏ) dx",
+   [
+    27,
+    68,
+    188
+   ]
+  ],
+  [
+   "Partial fractions with (x²+a)(x²+b) in the denominator",
+   [
+    49,
+    82,
+    114,
+    128,
+    205
+   ]
+  ],
+  [
+   "1/(log x) − 1/(log x)² type → x/(log-expression)",
+   [
+    46,
+    58
+   ]
+  ],
+  [
+   "Integrals of sin(log x) / cos(log x)",
+   [
+    11,
+    64,
+    170
+   ]
+  ],
+  [
+   "e^{2x}(sin 2x cos 2x − 1)/sin²2x",
+   [
+    96,
+    130
+   ]
+  ],
+  [
+   "eˣ·(x + a)/(x + b)ⁿ → eˣ/(x + b)ⁿ⁻¹",
+   [
+    120,
+    142,
+    191,
+    207
+   ]
+  ],
+  [
+   "(1 + x − 1/x)·e^{x + 1/x}",
+   [
+    161,
+    196
+   ]
+  ],
+  [
+   "(x + sin x)/(1 + cos x)-type → x·tan(x/2)",
+   [
+    146,
+    183
+   ]
+  ],
+  [
+   "∫√(1 + sin x) dx: write as sin(x/2) + cos(x/2)",
+   [
+    86,
+    93
+   ]
+  ],
+  [
+   "∫2x/(4 − 3x − x²) dx",
+   [
+    16,
+    100
+   ]
+  ],
+  [
+   "Linear over linear: divide first",
+   [
+    30,
+    103
+   ]
+  ],
+  [
+   "Polynomial over (x + a)² or (a + bx)²: put t = linear factor",
+   [
+    35,
+    136,
+    195,
+    197
+   ]
+  ],
+  [
+   "∫tan⁻¹(2x/(1−x²))-type: reduce to 2tan⁻¹x, then by parts",
+   [
+    14,
+    108,
+    179
+   ]
+  ],
+  [
+   "x^{n−1}·trig(tan⁻¹xⁿ)/(1 + x^{2n}): put t = tan⁻¹(xⁿ)",
+   [
+    23,
+    118
+   ]
+  ],
+  [
+   "∫dx/(eˣ ± 1)",
+   [
+    119,
+    126
+   ]
+  ],
+  [
+   "√(eˣ − 1): put t = √(eˣ − 1)",
+   [
+    25,
+    176,
+    185
+   ]
+  ],
+  [
+   "dx/(xᵐ(xⁿ + 1)ᵏ): take xⁿ out, put t = 1 + x⁻ⁿ",
+   [
+    59,
+    178,
+    192,
+    209
+   ]
+  ],
+  [
+   "dx/((x+a)^p (x−b)^q) with p + q = 2: put t = (x−b)/(x+a)",
+   [
+    116,
+    186
+   ]
+  ],
+  [
+   "(linear)·√(linear) or linear/√(linear): put t = inside of the root",
+   [
+    173,
+    181,
+    206,
+    208
+   ]
+  ],
+  [
+   "∫cos³x/(sin²x + sin x) dx",
+   [
+    81,
+    174
+   ]
+  ],
+  [
+   "csc x/(cos²(1 + log tan(x/2)))",
+   [
+    17,
+    200
+   ]
+  ],
+  [
+   "∫sinᵐx·cosⁿx with m + n = −2: write as tanᵏx·sec²x",
+   [
+    115,
+    129,
+    153,
+    199
+   ]
+  ],
+  [
+   "∫dx/(cos³x·√(sin 2x)) (sec⁴x = (1 + tan²x)sec²x)",
+   [
+    85,
+    157,
+    189,
+    204
+   ]
+  ],
+  [
+   "Given f((x−a)/(x−b)) = linear in x, find ∫f(x)dx",
+   [
+    75,
+    202
+   ]
+  ],
+  [
+   "∫dx/(a + b cos x or sin x) by tan(x/2)",
+   [
+    145,
+    167
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#131 and #160 do not exist on the sheets (209 questions). #212 on s035 is outside range and not labelled. All keys checked by working; none found wrong. Types assigned by the dominant step when a question chains methods (e.g. substitution then parts -> SUB). #129 and #199 are the same question; #157 and #204 same integrand; #178/#192/#209 same integrand; #181/#206 same integrand."
+}

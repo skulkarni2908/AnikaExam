@@ -1,0 +1,980 @@
+{
+ "A": [
+  {
+   "items": [
+    {
+     "chapter": "physics__heat-and-thermodynamics",
+     "range": [
+      1,
+      302
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 302
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__three-dimensional-geometry",
+     "range": [
+      1,
+      273
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 269
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__vector-algebra",
+     "range": [
+      1,
+      256
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 253
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__waves",
+     "range": [
+      1,
+      245
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 245
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__probability",
+     "range": [
+      1,
+      215
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 215
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__indefinite-integration",
+     "range": [
+      1,
+      211
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 209
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__application-of-derivatives",
+     "range": [
+      1,
+      210
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 209
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__differential-equations",
+     "range": [
+      1,
+      206
+     ],
+     "part": 1,
+     "of": 2
+    }
+   ],
+   "n": 206
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__thermodynamics",
+     "range": [
+      1,
+      356
+     ]
+    }
+   ],
+   "n": 354
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__fluid-mechanics",
+     "range": [
+      1,
+      341
+     ]
+    }
+   ],
+   "n": 341
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__electrochemistry",
+     "range": [
+      1,
+      337
+     ]
+    }
+   ],
+   "n": 334
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__solid-state",
+     "range": [
+      1,
+      332
+     ]
+    }
+   ],
+   "n": 332
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__semiconductor-devices-and-logic-gates",
+     "range": [
+      1,
+      328
+     ]
+    }
+   ],
+   "n": 328
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__liquid-solution",
+     "range": [
+      1,
+      329
+     ]
+    }
+   ],
+   "n": 328
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__chemical-kinetics",
+     "range": [
+      1,
+      326
+     ]
+    }
+   ],
+   "n": 325
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__wave-optics",
+     "range": [
+      1,
+      323
+     ]
+    }
+   ],
+   "n": 322
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__simple-harmonic-motion",
+     "range": [
+      1,
+      305
+     ]
+    }
+   ],
+   "n": 305
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__moving-charges-and-magnetism",
+     "range": [
+      1,
+      299
+     ]
+    }
+   ],
+   "n": 299
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__ionic-equilibrum",
+     "range": [
+      1,
+      299
+     ]
+    }
+   ],
+   "n": 298
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__straight-lines-and-pair-of-straight-lines",
+     "range": [
+      1,
+      298
+     ]
+    }
+   ],
+   "n": 295
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__alcohol-phenols-and-ethers",
+     "range": [
+      1,
+      290
+     ]
+    }
+   ],
+   "n": 289
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__rotational-motion",
+     "range": [
+      1,
+      273
+     ]
+    }
+   ],
+   "n": 273
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__mathematical-reasoning",
+     "range": [
+      1,
+      273
+     ]
+    }
+   ],
+   "n": 273
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__biomolecules",
+     "range": [
+      1,
+      262
+     ]
+    }
+   ],
+   "n": 261
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__electromagnetic-induction",
+     "range": [
+      1,
+      261
+     ]
+    }
+   ],
+   "n": 258
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__definite-integration",
+     "range": [
+      1,
+      263
+     ]
+    }
+   ],
+   "n": 258
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__haloalkanes-and-haloarenes",
+     "range": [
+      1,
+      255
+     ]
+    }
+   ],
+   "n": 255
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__current-electricity",
+     "range": [
+      1,
+      253
+     ]
+    }
+   ],
+   "n": 251
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__atoms-and-nuclei",
+     "range": [
+      1,
+      250
+     ]
+    }
+   ],
+   "n": 250
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__polymers",
+     "range": [
+      1,
+      248
+     ]
+    }
+   ],
+   "n": 246
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__limits-continuity-and-differentiability",
+     "range": [
+      1,
+      244
+     ]
+    }
+   ],
+   "n": 242
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__electrostatics",
+     "range": [
+      1,
+      237
+     ]
+    }
+   ],
+   "n": 234
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__aldehyde-and-ketone",
+     "range": [
+      1,
+      234
+     ]
+    }
+   ],
+   "n": 234
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__coordination-compounds",
+     "range": [
+      1,
+      234
+     ]
+    }
+   ],
+   "n": 233
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__dual-nature-of-radiation",
+     "range": [
+      1,
+      231
+     ]
+    }
+   ],
+   "n": 230
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__compounds-containing-nitrogen",
+     "range": [
+      1,
+      221
+     ]
+    }
+   ],
+   "n": 221
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__inverse-trigonometric-functions",
+     "range": [
+      1,
+      218
+     ]
+    }
+   ],
+   "n": 218
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__ray-optics",
+     "range": [
+      1,
+      214
+     ]
+    }
+   ],
+   "n": 213
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__matrices-and-determinants",
+     "range": [
+      1,
+      213
+     ]
+    }
+   ],
+   "n": 213
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__d-and-f-block-elements",
+     "range": [
+      1,
+      211
+     ]
+    }
+   ],
+   "n": 210
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__chemical-bonding-and-molecular-structure",
+     "range": [
+      1,
+      206
+     ]
+    }
+   ],
+   "n": 206
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__gravitation",
+     "range": [
+      1,
+      201
+     ]
+    }
+   ],
+   "n": 201
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__capacitor",
+     "range": [
+      1,
+      196
+     ]
+    },
+    {
+     "chapter": "chemistry__states-of-matter",
+     "range": [
+      1,
+      101
+     ]
+    }
+   ],
+   "n": 296
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__differentiation",
+     "range": [
+      1,
+      187
+     ],
+     "part": 1,
+     "of": 2
+    },
+    {
+     "chapter": "physics__magnetism-and-matter",
+     "range": [
+      1,
+      113
+     ]
+    }
+   ],
+   "n": 299
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__alternating-current",
+     "range": [
+      1,
+      183
+     ],
+     "part": 1,
+     "of": 2
+    },
+    {
+     "chapter": "mathematics__trigonometric-equations",
+     "range": [
+      1,
+      110
+     ]
+    },
+    {
+     "chapter": "chemistry__practical-organic-chemistry",
+     "range": [
+      1,
+      6
+     ]
+    }
+   ],
+   "n": 298
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__hydrocarbons",
+     "range": [
+      1,
+      179
+     ]
+    },
+    {
+     "chapter": "mathematics__circle",
+     "range": [
+      1,
+      122
+     ]
+    }
+   ],
+   "n": 300
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__p-block-elements",
+     "range": [
+      1,
+      172
+     ]
+    },
+    {
+     "chapter": "mathematics__linear-programming",
+     "range": [
+      1,
+      128
+     ]
+    }
+   ],
+   "n": 300
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__circular-motion",
+     "range": [
+      1,
+      168
+     ]
+    },
+    {
+     "chapter": "chemistry__iupac-nomenclature",
+     "range": [
+      1,
+      132
+     ]
+    }
+   ],
+   "n": 300
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__properties-of-triangles",
+     "range": [
+      1,
+      165
+     ]
+    },
+    {
+     "chapter": "mathematics__area-under-the-curves",
+     "range": [
+      1,
+      126
+     ]
+    }
+   ],
+   "n": 289
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__some-basic-concepts-of-chemistry",
+     "range": [
+      1,
+      159
+     ]
+    },
+    {
+     "chapter": "mathematics__trigonometric-ratios-and-identities",
+     "range": [
+      1,
+      125
+     ]
+    }
+   ],
+   "n": 283
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__surface-chemistry",
+     "range": [
+      1,
+      124
+     ]
+    },
+    {
+     "chapter": "chemistry__carboxylic-acids-and-its-derivatives",
+     "range": [
+      1,
+      124
+     ]
+    },
+    {
+     "chapter": "physics__work-energy-and-power",
+     "range": [
+      1,
+      49
+     ]
+    }
+   ],
+   "n": 296
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__redox-reactions",
+     "range": [
+      1,
+      121
+     ]
+    },
+    {
+     "chapter": "mathematics__functions",
+     "range": [
+      1,
+      111
+     ]
+    },
+    {
+     "chapter": "physics__vector-algebra",
+     "range": [
+      1,
+      67
+     ]
+    }
+   ],
+   "n": 295
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__isomerism",
+     "range": [
+      1,
+      93
+     ]
+    },
+    {
+     "chapter": "chemistry__chemistry-in-everyday-life",
+     "range": [
+      1,
+      89
+     ]
+    },
+    {
+     "chapter": "mathematics__permutations-and-combinations",
+     "range": [
+      1,
+      85
+     ]
+    },
+    {
+     "chapter": "mathematics__hyperbola",
+     "range": [
+      1,
+      26
+     ]
+    }
+   ],
+   "n": 292
+  },
+  {
+   "items": [
+    {
+     "chapter": "chemistry__s-block-elements",
+     "range": [
+      1,
+      78
+     ]
+    },
+    {
+     "chapter": "physics__motion",
+     "range": [
+      1,
+      77
+     ]
+    },
+    {
+     "chapter": "physics__center-of-mass",
+     "range": [
+      1,
+      64
+     ]
+    },
+    {
+     "chapter": "chemistry__general-organic-chemistry",
+     "range": [
+      1,
+      65
+     ]
+    }
+   ],
+   "n": 281
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__laws-of-motion",
+     "range": [
+      1,
+      57
+     ]
+    },
+    {
+     "chapter": "chemistry__environmental-chemistry",
+     "range": [
+      1,
+      53
+     ]
+    },
+    {
+     "chapter": "mathematics__parabola",
+     "range": [
+      1,
+      43
+     ]
+    },
+    {
+     "chapter": "mathematics__ellipse",
+     "range": [
+      1,
+      35
+     ]
+    }
+   ],
+   "n": 186
+  }
+ ],
+ "B": [
+  {
+   "items": [
+    {
+     "chapter": "physics__heat-and-thermodynamics",
+     "range": [
+      303,
+      608
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 303
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__three-dimensional-geometry",
+     "range": [
+      274,
+      544
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 270
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__vector-algebra",
+     "range": [
+      257,
+      514
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 254
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__waves",
+     "range": [
+      246,
+      491
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 245
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__probability",
+     "range": [
+      216,
+      431
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 215
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__indefinite-integration",
+     "range": [
+      212,
+      422
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 210
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__application-of-derivatives",
+     "range": [
+      211,
+      420
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 209
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__differential-equations",
+     "range": [
+      207,
+      415
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 207
+  },
+  {
+   "items": [
+    {
+     "chapter": "mathematics__differentiation",
+     "range": [
+      188,
+      374
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 187
+  },
+  {
+   "items": [
+    {
+     "chapter": "physics__alternating-current",
+     "range": [
+      184,
+      367
+     ],
+     "part": 2,
+     "of": 2
+    }
+   ],
+   "n": 184
+  }
+ ]
+}

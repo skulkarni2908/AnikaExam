@@ -1,0 +1,587 @@
+{
+"chapter": "mathematics__application-of-derivatives",
+"range": [
+1,
+210
+],
+"types": {
+"MON": {
+"name": "Increasing / decreasing: intervals or parameter condition",
+"method": "Find f'(x), factorise and check its sign; 'monotonic for all x' means f' >= 0 (or <= 0) everywhere (discriminant < 0, or bound sin/cos terms)"
+},
+"EXT": {
+"name": "Maxima / minima of a given function",
+"method": "Solve f'(x)=0, test with f'' or sign change; compare end values on a closed interval; given extreme points -> f'(point)=0 gives the parameters"
+},
+"OPT": {
+"name": "Optimisation word problems (with a constraint)",
+"method": "Write the quantity in one variable using the constraint, set derivative = 0 (or use AM-GM), check it is a max/min"
+},
+"TN": {
+"name": "Tangent / normal: slope, equation, point of contact, unknown constants",
+"method": "Slope m = dy/dx at the point (implicit or parametric dy/dx = (dy/dt)/(dx/dt)); normal slope -1/m; parallel/perpendicular/vertical conditions; y - y1 = m(x - x1)"
+},
+"TI": {
+"name": "Tangent / normal intercepts, triangle area, distance from origin",
+"method": "Write the tangent/normal equation, find x- and y-intercepts, then area = 1/2|x-int||y-int| or perpendicular distance from the origin"
+},
+"AC": {
+"name": "Angle between curves / orthogonal curves",
+"method": "Find the intersection, slopes m1, m2 there; tan θ = |(m1 - m2)/(1 + m1 m2)|; orthogonal: m1 m2 = -1"
+},
+"RT": {
+"name": "Rate of change / related rates",
+"method": "Write the relation (V, S, A, similar triangles, Pythagoras), differentiate w.r.t. t by the chain rule and substitute; dA/dB = (dA/dt)/(dB/dt)"
+},
+"AP": {
+"name": "Approximation using differentials",
+"method": "f(a + h) ≈ f(a) + h f'(a), angles converted to radians"
+},
+"RM": {
+"name": "Rolle's theorem / Lagrange's mean value theorem",
+"method": "Rolle: f(a) = f(b), solve f'(c) = 0 in (a,b); LMVT: f'(c) = (f(b) - f(a))/(b - a); bound f(b) using a bound on f'"
+},
+"KIN": {
+"name": "Motion in a straight line",
+"method": "v = ds/dt, a = dv/dt; body stops / max height when v = 0"
+},
+"DM": {
+"name": "Derivative of a function defined by a functional or differential relation",
+"method": "Solve the functional equation for f (or differentiate the given combination) and then evaluate the derivative"
+},
+"X": {
+"name": "Not this chapter (misfiled by the source)",
+"method": "—"
+}
+},
+"q": {
+"1": "MON",
+"2": "EXT",
+"3": "TI",
+"4": "OPT",
+"5": "TN",
+"6": "RM",
+"7": "DM",
+"8": "TI",
+"9": "RT",
+"10": "TN",
+"11": "RT",
+"12": "RT",
+"13": "AP",
+"14": "OPT",
+"15": "RT",
+"16": "RM",
+"17": "RM",
+"18": "TN",
+"19": "RM",
+"20": "RT",
+"21": "AP",
+"22": "RT",
+"23": "EXT",
+"24": "MON",
+"25": "RT",
+"26": "RM",
+"27": "TN",
+"28": "TN",
+"29": "RT",
+"30": "TN",
+"31": "RM",
+"32": "RT",
+"33": "TN",
+"34": "RM",
+"35": "RT",
+"36": "TN",
+"37": "EXT",
+"38": "OPT",
+"39": "RM",
+"40": "RT",
+"41": "OPT",
+"42": "KIN",
+"43": "RM",
+"44": "EXT",
+"45": "MON",
+"46": "RM",
+"47": "KIN",
+"48": "TN",
+"49": "TN",
+"50": "RT",
+"51": "OPT",
+"52": "TN",
+"53": "TN",
+"54": "MON",
+"55": "MON",
+"56": "MON",
+"57": "OPT",
+"58": "OPT",
+"59": "RT",
+"60": "TN",
+"61": "KIN",
+"62": "MON",
+"63": "EXT",
+"64": "AP",
+"65": "RT",
+"66": "EXT",
+"67": "TN",
+"68": "RM",
+"69": "TN",
+"70": "RM",
+"71": "TI",
+"72": "RM",
+"73": "RT",
+"74": "TN",
+"75": "OPT",
+"76": "RT",
+"77": "RM",
+"78": "TN",
+"79": "MON",
+"80": "EXT",
+"81": "OPT",
+"82": "AP",
+"83": "TN",
+"84": "TI",
+"85": "EXT",
+"86": "AP",
+"87": "RT",
+"88": "RT",
+"89": "EXT",
+"90": "TN",
+"91": "OPT",
+"92": "RT",
+"93": "MON",
+"94": "OPT",
+"95": "TN",
+"96": "OPT",
+"97": "TN",
+"98": "EXT",
+"99": "TI",
+"100": "MON",
+"102": "RM",
+"103": "RM",
+"104": "MON",
+"105": "RT",
+"106": "TN",
+"107": "OPT",
+"108": "TN",
+"109": "RT",
+"110": "EXT",
+"111": "TN",
+"112": "RT",
+"113": "KIN",
+"114": "RM",
+"115": "MON",
+"116": "TN",
+"117": "OPT",
+"118": "EXT",
+"119": "MON",
+"120": "AP",
+"121": "MON",
+"122": "RM",
+"123": "RT",
+"124": "OPT",
+"125": "RT",
+"126": "EXT",
+"127": "MON",
+"128": "RM",
+"129": "OPT",
+"130": "MON",
+"131": "AP",
+"132": "TN",
+"133": "OPT",
+"134": "OPT",
+"135": "AC",
+"136": "KIN",
+"137": "TN",
+"138": "AC",
+"139": "EXT",
+"140": "RT",
+"141": "AC",
+"142": "RM",
+"143": "RT",
+"144": "RT",
+"145": "MON",
+"146": "TN",
+"147": "EXT",
+"148": "AC",
+"149": "EXT",
+"150": "MON",
+"151": "TN",
+"152": "RM",
+"153": "OPT",
+"154": "MON",
+"155": "KIN",
+"156": "KIN",
+"157": "MON",
+"158": "OPT",
+"159": "RT",
+"160": "AP",
+"161": "EXT",
+"162": "TN",
+"163": "EXT",
+"164": "TN",
+"165": "MON",
+"166": "MON",
+"167": "TN",
+"168": "AP",
+"169": "RT",
+"170": "KIN",
+"171": "RT",
+"172": "RM",
+"173": "TN",
+"174": "AC",
+"175": "RT",
+"176": "RT",
+"177": "TN",
+"178": "AP",
+"179": "MON",
+"180": "RT",
+"181": "OPT",
+"182": "AP",
+"183": "TN",
+"184": "TN",
+"185": "MON",
+"186": "EXT",
+"187": "AC",
+"188": "RM",
+"189": "AP",
+"190": "RT",
+"191": "TN",
+"192": "DM",
+"193": "MON",
+"194": "AP",
+"195": "TI",
+"196": "OPT",
+"197": "OPT",
+"198": "TN",
+"199": "EXT",
+"200": "MON",
+"201": "EXT",
+"202": "RM",
+"203": "OPT",
+"204": "RT",
+"205": "X",
+"206": "KIN",
+"207": "TN",
+"208": "AP",
+"209": "TN",
+"210": "RM"
+},
+"fam": [
+[
+"Tangent to y = e^{2x} (+x²) where it meets the y-axis: triangle with the axes",
+[
+3,
+8
+]
+],
+[
+"Rolle's theorem for a cubic with unknown coefficients (e.g. x³+px²+qx+5 on [1,3], c = 2+1/√3): find the coefficients",
+[
+26,
+68,
+77,
+102,
+103
+]
+],
+[
+"Rolle's theorem for x(x+3)e^{-x/2} on [-3,0]: find c",
+[
+34,
+128
+]
+],
+[
+"Rolle's theorem for log((x²+a)/x)-type function: find c (or f''(c))",
+[
+17,
+70
+]
+],
+[
+"LMVT for (x-1)(x-2)(x-3) on [0,4]: find c",
+[
+172,
+188
+]
+],
+[
+"f(1) given and f'(x) ≤ 5: maximum value of f(5)",
+[
+72,
+114
+]
+],
+[
+"Man walking away from a lamp post: rate at which the shadow lengthens",
+[
+12,
+29
+]
+],
+[
+"Stone dropped in a lake: rate of increase of the area of the circular wave",
+[
+15,
+140,
+204
+]
+],
+[
+"Radius of a balloon/bubble grows at a given rate: rate of surface area or volume",
+[
+22,
+25
+]
+],
+[
+"Surface area of a sphere increases at 4π cm²/s: rate of radius when S = 16π",
+[
+65,
+88
+]
+],
+[
+"Sphere volume changing at a given rate: rate of change of radius",
+[
+59,
+87,
+171
+]
+],
+[
+"Rate of change of volume of a sphere w.r.t. its surface area (dV/dS = r/2)",
+[
+40,
+105,
+143,
+169
+]
+],
+[
+"Cone with r = h/2 (melting cone / emptying conical tank): rate of radius or water level",
+[
+11,
+20
+]
+],
+[
+"Ladder sliding against a wall: rate of top or foot",
+[
+159,
+190
+]
+],
+[
+"Approximate value of (3.978)^{3/2}",
+[
+168,
+182
+]
+],
+[
+"Approximate a cube root (∛63, ∛64.04, (0.007)^{1/3})",
+[
+64,
+82,
+120
+]
+],
+[
+"Approximate value of an inverse trig function (sin⁻¹0.51, tan⁻¹0.999)",
+[
+21,
+189
+]
+],
+[
+"Approximate cos of an angle near 30° or 60° (cos 59°30′, cos 30°30′)",
+[
+131,
+208
+]
+],
+[
+"Wire cut into a square and a circle: minimum total area",
+[
+75,
+124,
+196
+]
+],
+[
+"Sheet of paper with margins: dimensions for maximum printed area",
+[
+14,
+181
+]
+],
+[
+"Open tank with square base holding 4000 cm³: minimum surface area",
+[
+117,
+153
+]
+],
+[
+"Maximum value of (1/x)^x",
+[
+66,
+89
+]
+],
+[
+"f(x) = log x / x: maximum value, minimum or increasing interval",
+[
+63,
+185,
+186
+]
+],
+[
+"Split a number into two parts: extremise a combination of powers (x³+y², x²y, x³y², xy²)",
+[
+57,
+91,
+133,
+197
+]
+],
+[
+"Manufacturer's profit from price and cost functions: maximum profit",
+[
+96,
+129
+]
+],
+[
+"Line ax+by+c=0 is normal to xy = 1 (or xy + 7 = 0): signs of a and b",
+[
+36,
+74,
+106
+]
+],
+[
+"Normal to y = x log x parallel to 2x - 2y + 3 = 0: point or equation",
+[
+69,
+146,
+177,
+209
+]
+],
+[
+"Normal to 9y² = x³ making equal intercepts on the axes",
+[
+67,
+90
+]
+],
+[
+"Line is tangent to y² = ax³ + b (or 2y² = ax² + b) at a given point: find a, b",
+[
+5,
+33,
+53,
+173
+]
+],
+[
+"Cubic ax³+bx²+cx+5 touches x-axis at (-2,0) and has gradient 3 at the y-axis",
+[
+162,
+198
+]
+],
+[
+"Sum of abscissae of points on a cubic where tangent/normal is parallel to a line",
+[
+28,
+30
+]
+],
+[
+"Point where the tangent to an implicit curve is vertical (parallel to y-axis)",
+[
+78,
+111
+]
+],
+[
+"Tangent at the point where the curve crosses a coordinate axis",
+[
+95,
+97,
+191
+]
+],
+[
+"f(x) = sin⁴x + cos⁴x: interval where it increases",
+[
+54,
+115
+]
+],
+[
+"(a sin x + b cos x)/(c sin x + d cos x) monotonic for all x: condition",
+[
+121,
+145
+]
+],
+[
+"a f(x) + b f(1/x) = g(x), y = x² f(x): increasing interval or dy/dx",
+[
+130,
+192
+]
+],
+[
+"s = at² + bt + c with given displacement, velocity and acceleration: relation among a, b, c",
+[
+113,
+155
+]
+],
+[
+"y = a log x + b xⁿ + x has extrema at given points: find a, b",
+[
+98,
+147,
+149,
+161,
+199
+]
+],
+[
+"Max/min of 2x³ - 15x² + 36x - 48 on {x : x² + 20 ≤ 9x}",
+[
+163,
+201
+]
+],
+[
+"Curves cutting orthogonally (e.g. y² = 6x and 9x² + by² = 16): find the parameter",
+[
+135,
+138,
+187
+]
+],
+[
+"Body/bullet with s = at - bt²: when it stops or distance till rest",
+[
+170,
+206
+]
+],
+[
+"Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2",
+[
+207
+]
+]
+],
+"doubtful_keys": [],
+"notes": "Question #101 does not exist in the sheets (numbering jumps 100 -> 102), so 209 questions. 205 -> differential equations (half-life / exponential decay). #110 (max of x^{2/3}+(x-2)^{2/3}) gives no interval; key B (=2, at x=1) is right only on [0,2]. All keys worked out; none found wrong."
+}

@@ -1,0 +1,379 @@
+{
+"physics__units-and-measurement-and-dimensions": [
+[
+"Density of a cube from % errors in mass and side",
+[
+19,
+31,
+40,
+74,
+78
+]
+],
+[
+"Simple pendulum: % error in g (length + timing many oscillations)",
+[
+5,
+24,
+27,
+37,
+71
+]
+],
+[
+"Density of a wire from mass, radius and length (\u00b1 values)",
+[
+2,
+20,
+21,
+33
+]
+],
+[
+"% error in kinetic energy from mass and speed",
+[
+8,
+36,
+67,
+12
+]
+],
+[
+"Pressure on a square plate from errors in F and L",
+[
+17,
+32,
+34
+]
+],
+[
+"Density from (6.00 \u00b1 0.03) kg and (2.00 \u00b1 0.02) m\u00b3",
+[
+1,
+18
+]
+],
+[
+"Max fractional error of X\u207b\u00b2Y^\u00b13/2 Z^\u00b12/5 (0.1, 0.2, 0.5)",
+[
+9,
+26
+]
+],
+[
+"Least count: % error in volume of a rod / cylinder",
+[
+22,
+23
+]
+],
+[
+"Boyle's law: unit / dimension of PV",
+[
+25,
+45
+]
+],
+[
+"Unit / dimensions of L/R",
+[
+43,
+77
+]
+],
+[
+"Planck's constant has dimensions of \u2026",
+[
+79,
+91
+]
+],
+[
+"F = A sin(Ct) + B cos(Dx): dimensions of the ratio of constants",
+[
+69,
+73
+]
+]
+],
+"chemistry__atomic-structure": [
+[
+"Radius of the nth orbit of H or a hydrogen-like ion",
+[
+48,
+51,
+59,
+64,
+77,
+80,
+82,
+89,
+99
+]
+],
+[
+"Frequency of light from its wavelength (\u03bd = c/\u03bb)",
+[
+4,
+29,
+58,
+75,
+83,
+108,
+111,
+113
+]
+],
+[
+"Energy of the nth orbit of hydrogen",
+[
+19,
+22,
+25,
+73,
+110
+]
+],
+[
+"Wavenumber for an n\u2082 \u2192 n\u2081 transition in hydrogen",
+[
+42,
+79,
+94,
+96,
+105
+]
+],
+[
+"Name the principle from its statement (Pauli, Hund, Heisenberg)",
+[
+31,
+32,
+40,
+61,
+95
+]
+],
+[
+"Isoelectronic species",
+[
+11,
+74,
+84,
+86,
+91
+]
+],
+[
+"Energy of the first orbit of He\u207a / Li\u00b2\u207a",
+[
+41,
+67,
+69,
+104
+]
+],
+[
+"Which colour / radiation has the highest or lowest energy",
+[
+17,
+18,
+78,
+81
+]
+],
+[
+"Orbital name from n and l",
+[
+10,
+49,
+57,
+115
+]
+],
+[
+"(n + l) rule / lowest or highest energy orbital",
+[
+14,
+54,
+63,
+71
+]
+],
+[
+"Unpaired electrons in an atom or ion",
+[
+9,
+21,
+33,
+101
+]
+],
+[
+"Isotopes, isobars, isotones",
+[
+26,
+38,
+62,
+66
+]
+],
+[
+"Angular momentum of the nth orbit (value or formula)",
+[
+8,
+36,
+90,
+55,
+87
+]
+],
+[
+"Longest / shortest wavelength of a series",
+[
+6,
+15,
+43
+]
+],
+[
+"Wavenumber of the lowest transition of a series (in R_H)",
+[
+16,
+56,
+68
+]
+],
+[
+"de Broglie wavelength from mass and velocity",
+[
+23,
+24,
+44
+]
+],
+[
+"Hydrogen-like species",
+[
+37,
+98
+]
+],
+[
+"Bohr model: which statement is NOT true",
+[
+53,
+85
+]
+]
+],
+"mathematics__complex-numbers": [
+[
+"Simplify an expression in \u03c9 (cube root of unity)",
+[
+1,
+3,
+12,
+16,
+21,
+50,
+54,
+72,
+76,
+87,
+91
+]
+],
+[
+"|z| + z = a + i: find |z|",
+[
+29,
+47,
+49,
+70,
+78
+]
+],
+[
+"Argument of a quotient of complex numbers",
+[
+33,
+44,
+51,
+66,
+77
+]
+],
+[
+"Value of a polynomial at a complex x",
+[
+6,
+34,
+64,
+74,
+88
+]
+],
+[
+"Expressions in (1 \u00b1 i)\u207f",
+[
+4,
+10,
+15,
+19,
+92
+]
+],
+[
+"z = (1+i)\u00b2/(a \u00b1 i) with given |z|: find z\u0304",
+[
+57,
+59,
+63
+]
+],
+[
+"Condition with sin \u03b8 for purely real / imaginary",
+[
+28,
+35,
+71
+]
+],
+[
+"Im(z) = 10 and (2z \u2212 n)/(2z + n) = 2i \u2212 1",
+[
+32,
+58
+]
+],
+[
+"|z + 1| = 1: the locus",
+[
+46,
+86
+]
+],
+[
+"(x + iy)^(1/3) = a + ib: find x/a \u00b1 y/b",
+[
+65,
+79
+]
+],
+[
+"\u03b1\u207f + \u03b2\u207f for roots of x\u00b2 \u00b1 x + 1 = 0",
+[
+18,
+25
+]
+],
+[
+"Ratio of sums of powers of i",
+[
+61,
+80
+]
+]
+]
+}

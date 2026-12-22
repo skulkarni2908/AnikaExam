@@ -1,0 +1,913 @@
+{
+ "chapter": "mathematics__three-dimensional-geometry",
+ "range": [
+  274,
+  544
+ ],
+ "types": {
+  "DC": {
+   "name": "Direction cosines / ratios and angle between two lines",
+   "method": "l²+m²+n²=1; cosθ = |a₁a₂+b₁b₂+c₁c₂|/(|d₁||d₂|); perpendicular ⇔ dot = 0, parallel ⇔ ratios equal; d₁×d₂ for a direction ⟂ both"
+  },
+  "LE": {
+   "name": "Equation of a line (forms, through points, perpendicular to two lines)",
+   "method": "r = a + λd; (x−x₁)/a = (y−y₁)/b = (z−z₁)/c; direction = B−A or d₁×d₂; convert non-standard forms to unit coefficients of x, y, z"
+  },
+  "FP": {
+   "name": "Point and a line: foot of perpendicular, distance, image",
+   "method": "Take general point a+λd, set (P−Q)·d = 0 for the foot; distance = |(P−A)×d|/|d|; image = 2·foot − P"
+  },
+  "SL": {
+   "name": "Two lines: intersection, coplanarity, shortest distance",
+   "method": "Equate general points (intersection); coplanar ⇔ (a₂−a₁)·(d₁×d₂) = 0; SD = |(a₂−a₁)·(d₁×d₂)|/|d₁×d₂|; parallel lines: |(a₂−a₁)×d|/|d|"
+  },
+  "PE": {
+   "name": "Equation of a plane (normal by cross product)",
+   "method": "Normal n = cross product of two in-plane directions (or given); plane n·(r − a) = 0; vector/parametric ↔ Cartesian"
+  },
+  "PF": {
+   "name": "Plane through the line of intersection of two planes",
+   "method": "P₁ + λP₂ = 0; fix λ from the extra condition (through a point, parallel to an axis/line, perpendicular to a plane)"
+  },
+  "PI": {
+   "name": "Intercept form: area, volume, centroid",
+   "method": "x/a + y/b + z/c = 1; volume = |abc|/6; area ABC = ½√(a²b²+b²c²+c²a²); centroid of ABC = (a/3, b/3, c/3)"
+  },
+  "PD": {
+   "name": "Point and plane: distance, foot, image",
+   "method": "d = |ax₁+by₁+cz₁+d|/√(a²+b²+c²); foot/image: (x−x₁)/a = … = −k(ax₁+by₁+cz₁+d)/(a²+b²+c²), k = 1 for foot, 2 for image"
+  },
+  "LP": {
+   "name": "Line and plane: angle, intersection, line lies in / parallel to plane",
+   "method": "sinθ = |d·n|/(|d||n|); substitute the line's general point into the plane; lies in plane ⇔ d·n = 0 and a point satisfies the plane"
+  },
+  "AP": {
+   "name": "Angle between two planes; parallel / perpendicular planes",
+   "method": "cosθ = |n₁·n₂|/(|n₁||n₂|); parallel ⇔ normals proportional"
+  },
+  "CO": {
+   "name": "Coordinates: distance, section formula, centroid, area, coordinate planes",
+   "method": "Section formula (ratio −x₁:x₂ for the YZ-plane etc.), centroid = average of vertices, area = ½|AB×AC|, distance from axis = √(y²+z²)"
+  }
+ },
+ "q": {
+  "274": "PE",
+  "275": "CO",
+  "276": "LE",
+  "277": "PE",
+  "278": "LE",
+  "279": "LP",
+  "280": "PD",
+  "281": "SL",
+  "282": "DC",
+  "283": "FP",
+  "284": "DC",
+  "285": "PE",
+  "286": "LP",
+  "287": "SL",
+  "288": "DC",
+  "289": "AP",
+  "290": "PI",
+  "291": "CO",
+  "292": "DC",
+  "293": "FP",
+  "294": "LP",
+  "295": "LP",
+  "296": "SL",
+  "297": "LE",
+  "298": "CO",
+  "299": "LP",
+  "300": "LE",
+  "301": "SL",
+  "302": "LP",
+  "303": "CO",
+  "304": "PE",
+  "305": "CO",
+  "306": "PI",
+  "307": "PE",
+  "308": "FP",
+  "309": "DC",
+  "310": "SL",
+  "311": "LP",
+  "312": "LE",
+  "313": "LP",
+  "314": "DC",
+  "315": "PD",
+  "316": "PI",
+  "317": "SL",
+  "318": "LE",
+  "319": "PF",
+  "320": "PD",
+  "321": "SL",
+  "322": "LP",
+  "323": "PD",
+  "324": "CO",
+  "325": "DC",
+  "326": "DC",
+  "327": "SL",
+  "328": "LP",
+  "329": "PF",
+  "330": "PE",
+  "331": "FP",
+  "332": "PE",
+  "333": "LE",
+  "334": "SL",
+  "335": "DC",
+  "336": "AP",
+  "337": "LE",
+  "338": "PE",
+  "339": "SL",
+  "340": "LP",
+  "341": "DC",
+  "342": "PE",
+  "343": "LE",
+  "344": "DC",
+  "345": "CO",
+  "346": "SL",
+  "347": "LP",
+  "348": "PE",
+  "349": "PE",
+  "350": "FP",
+  "351": "PF",
+  "352": "LE",
+  "353": "PE",
+  "354": "PE",
+  "355": "FP",
+  "356": "LP",
+  "357": "SL",
+  "358": "LE",
+  "359": "PE",
+  "360": "AP",
+  "361": "DC",
+  "362": "PE",
+  "363": "PD",
+  "364": "PE",
+  "365": "DC",
+  "366": "LP",
+  "367": "CO",
+  "368": "DC",
+  "369": "SL",
+  "370": "AP",
+  "371": "PE",
+  "372": "LE",
+  "373": "CO",
+  "374": "PF",
+  "375": "LE",
+  "376": "DC",
+  "377": "PD",
+  "378": "DC",
+  "379": "LE",
+  "380": "PF",
+  "381": "PD",
+  "382": "PI",
+  "383": "PF",
+  "384": "DC",
+  "385": "PE",
+  "386": "CO",
+  "387": "DC",
+  "388": "LE",
+  "389": "PE",
+  "390": "SL",
+  "391": "FP",
+  "392": "PE",
+  "393": "PE",
+  "394": "PI",
+  "395": "FP",
+  "396": "CO",
+  "397": "SL",
+  "398": "PD",
+  "399": "LE",
+  "400": "PD",
+  "401": "CO",
+  "402": "CO",
+  "403": "PF",
+  "404": "LP",
+  "405": "CO",
+  "406": "LP",
+  "407": "LE",
+  "408": "LE",
+  "409": "PI",
+  "410": "PI",
+  "411": "SL",
+  "412": "DC",
+  "413": "PE",
+  "414": "DC",
+  "415": "PE",
+  "416": "LE",
+  "417": "CO",
+  "418": "SL",
+  "419": "DC",
+  "420": "PE",
+  "421": "PE",
+  "422": "LE",
+  "423": "PE",
+  "424": "PF",
+  "425": "LE",
+  "426": "PE",
+  "427": "SL",
+  "428": "LE",
+  "429": "DC",
+  "430": "LP",
+  "431": "PE",
+  "432": "DC",
+  "433": "DC",
+  "434": "LP",
+  "435": "PE",
+  "436": "PE",
+  "437": "LP",
+  "438": "PE",
+  "439": "SL",
+  "440": "LE",
+  "441": "DC",
+  "442": "LE",
+  "443": "DC",
+  "444": "PD",
+  "445": "PE",
+  "446": "LE",
+  "447": "DC",
+  "448": "LP",
+  "449": "PD",
+  "450": "LE",
+  "451": "DC",
+  "452": "PI",
+  "453": "DC",
+  "454": "DC",
+  "455": "LP",
+  "456": "CO",
+  "457": "DC",
+  "458": "PE",
+  "459": "DC",
+  "460": "LP",
+  "461": "DC",
+  "462": "DC",
+  "464": "LP",
+  "465": "DC",
+  "466": "PD",
+  "467": "DC",
+  "468": "SL",
+  "469": "DC",
+  "470": "DC",
+  "471": "PE",
+  "472": "PD",
+  "473": "DC",
+  "474": "LE",
+  "475": "FP",
+  "476": "PE",
+  "477": "PF",
+  "478": "AP",
+  "479": "SL",
+  "480": "LP",
+  "481": "DC",
+  "482": "DC",
+  "483": "LE",
+  "484": "PE",
+  "485": "DC",
+  "486": "DC",
+  "487": "PD",
+  "488": "LP",
+  "489": "DC",
+  "490": "PE",
+  "491": "LE",
+  "492": "SL",
+  "493": "CO",
+  "494": "CO",
+  "495": "LE",
+  "496": "PD",
+  "497": "DC",
+  "498": "LP",
+  "499": "LE",
+  "500": "LE",
+  "501": "LP",
+  "502": "PE",
+  "503": "DC",
+  "504": "PE",
+  "505": "PF",
+  "506": "DC",
+  "507": "DC",
+  "508": "SL",
+  "509": "PD",
+  "510": "CO",
+  "511": "PE",
+  "512": "CO",
+  "513": "DC",
+  "514": "CO",
+  "515": "PD",
+  "516": "PE",
+  "517": "DC",
+  "518": "LE",
+  "519": "CO",
+  "520": "PF",
+  "521": "SL",
+  "522": "AP",
+  "523": "DC",
+  "524": "SL",
+  "525": "DC",
+  "526": "PD",
+  "527": "PE",
+  "528": "LE",
+  "529": "AP",
+  "530": "DC",
+  "531": "PE",
+  "532": "LP",
+  "533": "DC",
+  "534": "DC",
+  "535": "DC",
+  "536": "DC",
+  "537": "PI",
+  "538": "LP",
+  "539": "PE",
+  "540": "PE",
+  "541": "DC",
+  "542": "CO",
+  "543": "PE",
+  "544": "LE"
+ },
+ "fam": [
+  [
+   "Plane containing a given line and a given point",
+   [
+    274,
+    415,
+    426,
+    543
+   ]
+  ],
+  [
+   "Incentre of a triangle with given vertices",
+   [
+    275,
+    291
+   ]
+  ],
+  [
+   "Line through a point perpendicular to two given lines / vectors",
+   [
+    278,
+    297,
+    312,
+    343,
+    375,
+    379,
+    416,
+    446,
+    450,
+    518
+   ]
+  ],
+  [
+   "Line lies in a plane: find the unknown coefficients (α, β, m, l, …)",
+   [
+    279,
+    322,
+    340,
+    356,
+    404,
+    430
+   ]
+  ],
+  [
+   "Mirror image of a point in a plane",
+   [
+    280,
+    315,
+    323
+   ]
+  ],
+  [
+   "Lines (x−1)/2=(y±a)/3=(z−1)/4 and (x−3)/±1=(y−k)/2=z/1 intersect: find k",
+   [
+    281,
+    310,
+    390,
+    427,
+    439,
+    479,
+    508,
+    521
+   ]
+  ],
+  [
+   "Direction of the line of intersection of two planes",
+   [
+    282,
+    326,
+    544
+   ]
+  ],
+  [
+   "Perpendicular from (1,2,3) to the line through (6,7,7) with direction (3,2,−2): length / foot",
+   [
+    283,
+    293
+   ]
+  ],
+  [
+   "Two relations between l, m, n (e.g. l+m+n=0 and a quadratic one): angle between the two lines",
+   [
+    284,
+    314
+   ]
+  ],
+  [
+   "Plane through a point perpendicular to two given planes",
+   [
+    285,
+    362,
+    445
+   ]
+  ],
+  [
+   "Line through P with equal angles to the axes meets 2x+y+z=9 at Q: find PQ",
+   [
+    286
+   ]
+  ],
+  [
+   "Shortest distance between two lines given: find the parameter",
+   [
+    287
+   ]
+  ],
+  [
+   "Unit vector perpendicular to both lines L₁ and L₂",
+   [
+    288,
+    341,
+    361,
+    447,
+    461,
+    530
+   ]
+  ],
+  [
+   "Tetrahedron OPQR: angle between the faces OPQ and PQR",
+   [
+    289,
+    336,
+    370
+   ]
+  ],
+  [
+   "Plane parallel to two lines (given direction ratios) through a point: volume of tetrahedron OABC",
+   [
+    290,
+    306,
+    316,
+    382
+   ]
+  ],
+  [
+   "Point where a line meets a plane (and its distance from a given point)",
+   [
+    294,
+    295,
+    299,
+    311,
+    406,
+    434,
+    488
+   ]
+  ],
+  [
+   "Line through (1,2,3) parallel to the planes x−y+2z=5 and 3x+y+z=6",
+   [
+    300,
+    337,
+    372
+   ]
+  ],
+  [
+   "Shortest distance between two skew lines (direct computation)",
+   [
+    301,
+    327,
+    339,
+    411,
+    468,
+    492
+   ]
+  ],
+  [
+   "Plane containing a line through the origin and perpendicular to the plane of two other lines",
+   [
+    304
+   ]
+  ],
+  [
+   "Lines in non-standard form ((1−x)/…, (7y+4)/…) are perpendicular: find the unknown",
+   [
+    309,
+    387,
+    419,
+    486,
+    497,
+    506
+   ]
+  ],
+  [
+   "Two lines: intersecting, parallel or skew?",
+   [
+    317,
+    357
+   ]
+  ],
+  [
+   "Line given as ax+b = cy+d = ez+f: rewrite in standard / vector form",
+   [
+    318,
+    333,
+    408,
+    483,
+    500
+   ]
+  ],
+  [
+   "Plane through the intersection of two planes, parallel to an axis / perpendicular to a coordinate plane",
+   [
+    319,
+    351,
+    380
+   ]
+  ],
+  [
+   "Point where the line joining two points crosses a coordinate plane (and the ratio)",
+   [
+    324,
+    373,
+    542
+   ]
+  ],
+  [
+   "Plane given the foot of the perpendicular from the origin",
+   [
+    330,
+    353,
+    354,
+    458,
+    511
+   ]
+  ],
+  [
+   "Distance (length of perpendicular) of a point from a line",
+   [
+    308,
+    331
+   ]
+  ],
+  [
+   "Line making 45° with the x-axis and 60° with the y-axis: angle with z-axis / position vector",
+   [
+    332
+   ]
+  ],
+  [
+   "Q on r=(i−j+2k)+μ(−3i+j+5k) with PQ parallel to a plane: find μ",
+   [
+    347
+   ]
+  ],
+  [
+   "Foot of perpendicular from (0,2,3) to (x+3)/5=(y∓1)/2=(z+4)/3",
+   [
+    350,
+    355,
+    475
+   ]
+  ],
+  [
+   "Plane through (3,1,1), (1,2,3), (−1,4,2)",
+   [
+    277,
+    359
+   ]
+  ],
+  [
+   "Plane through a point, normal along the line joining two given points",
+   [
+    342,
+    364,
+    385,
+    516,
+    539
+   ]
+  ],
+  [
+   "Line making equal angles α with the x- and y-axes, sin²θ = 2 sin²α: find α",
+   [
+    335,
+    368
+   ]
+  ],
+  [
+   "Plane through (2,3,1) and (4,−5,3) parallel to an axis",
+   [
+    338,
+    371,
+    484
+   ]
+  ],
+  [
+   "Distance between the parallel lines (x−1)/2=(y−2)/−2=(z−3)/1 and x/2=y/−2=z/1",
+   [
+    334,
+    369
+   ]
+  ],
+  [
+   "Line through (a,…) and (…,b) crosses the yz-plane at (0, 17/2, −13/2): find a, b",
+   [
+    367
+   ]
+  ],
+  [
+   "Point where the line joining two points meets a plane",
+   [
+    366
+   ]
+  ],
+  [
+   "Plane through the intersection of 2x−y−4=0 and y+2z−4=0 and a given point",
+   [
+    329,
+    383
+   ]
+  ],
+  [
+   "Foot of the perpendicular from a point to a plane",
+   [
+    377,
+    381,
+    398,
+    487,
+    515
+   ]
+  ],
+  [
+   "Centroid of a triangle with unknown vertex coordinates",
+   [
+    298,
+    386,
+    402,
+    512
+   ]
+  ],
+  [
+   "Vector equation of the line y=2, 4x−3z+5=0",
+   [
+    276,
+    407,
+    425
+   ]
+  ],
+  [
+   "Plane r = a + λb + μc: Cartesian form / distance from origin",
+   [
+    389,
+    423,
+    504
+   ]
+  ],
+  [
+   "Perpendicular from 2i−j+5k to r=(11i−2j−8k)+λ(10i−4j−11k): length / foot",
+   [
+    391,
+    395
+   ]
+  ],
+  [
+   "Plane through the origin and the feet of perpendiculars from P on two coordinate planes",
+   [
+    393,
+    531
+   ]
+  ],
+  [
+   "Area of a triangle with given vertices (½|AB×AC|)",
+   [
+    396,
+    401,
+    417
+   ]
+  ],
+  [
+   "Area of triangle ABC cut off on the axes by x/a + y/b + z/c = 1",
+   [
+    409
+   ]
+  ],
+  [
+   "Plane whose intercepts form a triangle with a given centroid",
+   [
+    410,
+    452,
+    537
+   ]
+  ],
+  [
+   "Plane through a point parallel to two vectors",
+   [
+    413
+   ]
+  ],
+  [
+   "Distance between two parallel lines (general)",
+   [
+    397,
+    418
+   ]
+  ],
+  [
+   "Plane through the intersection of two planes and perpendicular to a third plane",
+   [
+    424
+   ]
+  ],
+  [
+   "Equation of the line through two given points",
+   [
+    352,
+    399,
+    422,
+    428,
+    440,
+    474,
+    499
+   ]
+  ],
+  [
+   "Angle between a given line and a given plane",
+   [
+    437,
+    460,
+    498,
+    501,
+    532
+   ]
+  ],
+  [
+   "Plane through a point parallel to a given plane",
+   [
+    392,
+    438,
+    490,
+    502
+   ]
+  ],
+  [
+   "Planes parallel to a given plane at a given distance from a point",
+   [
+    400,
+    444,
+    509
+   ]
+  ],
+  [
+   "Angle between two given lines (direction ratios)",
+   [
+    292,
+    365,
+    384,
+    429,
+    451,
+    454,
+    457,
+    459,
+    465,
+    470,
+    513,
+    535
+   ]
+  ],
+  [
+   "Line r=(i−2j+3k)+λ(2i+j+2k) parallel to the plane r·(3i−2j±mk)=…: find m",
+   [
+    455,
+    480
+   ]
+  ],
+  [
+   "Distance of a point from a plane measured parallel to a given line",
+   [
+    464
+   ]
+  ],
+  [
+   "Two points equidistant from the plane 3x+4y−12z+13=0: find the unknown",
+   [
+    472
+   ]
+  ],
+  [
+   "Plane that perpendicularly bisects the segment AB",
+   [
+    476
+   ]
+  ],
+  [
+   "Parallel planes: find the unknown (normals proportional)",
+   [
+    360,
+    478
+   ]
+  ],
+  [
+   "Line equally inclined to the coordinate axes: direction cosines",
+   [
+    469,
+    485,
+    489,
+    523,
+    528,
+    534
+   ]
+  ],
+  [
+   "Line (x+a)/2=(2y−b)/c, z=−1: direction cosines / vector form",
+   [
+    412,
+    495,
+    533
+   ]
+  ],
+  [
+   "Plane through the origin and the line of intersection of x+2y+3z=4 and 4x+3y+2z=1",
+   [
+    403,
+    505
+   ]
+  ],
+  [
+   "Angle at a vertex of a triangle by dot product (right angle / angle in semicircle)",
+   [
+    493,
+    494,
+    510
+   ]
+  ],
+  [
+   "Three points collinear: find the unknown",
+   [
+    405,
+    514,
+    519
+   ]
+  ],
+  [
+   "Line makes given angles with two axes: angle with the third",
+   [
+    344,
+    441,
+    517
+   ]
+  ],
+  [
+   "Planes r·(pi−j+2k)+3=0 and r·(2i−pj−k)−5=0 at angle π/3: find p",
+   [
+    522,
+    529
+   ]
+  ],
+  [
+   "Median through A of a triangle with A(2,3,5), B(−1,3,2), C(λ,5,μ) equally inclined to the axes",
+   [
+    325,
+    525
+   ]
+  ],
+  [
+   "Plane through a point whose normal makes equal acute angles with the axes",
+   [
+    307,
+    349,
+    527
+   ]
+  ],
+  [
+   "Plane through (−2,2,2) and (2,−2,−2) perpendicular to 9x−13y−3z=0",
+   [
+    421,
+    540
+   ]
+  ],
+  [
+   "Identities in direction cosines (Σcos², Σsin², Σcos 2α, angles with planes)",
+   [
+    376,
+    443,
+    467,
+    536,
+    541
+   ]
+  ],
+  [
+   "Point where (x−1)/2=(y−2)/−3=(z+a)/4 meets the plane 2x+4y−z=…",
+   [
+    328,
+    448,
+    538
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No misfiled questions; reused all 11 part-1 types, no new types. #463 has no sheet entry. Many exact repeats with keys on different letters but the same value (e.g. 306/316/382, 335/368, 340/356, 387/506, 405/519); all checked and consistent. Single-member families reuse part-1 names. #346 (r×a=b×a type intersection), #471 (plane containing two lines), #520 (three planes through a line, det=0, labelled PF) have no family."
+}

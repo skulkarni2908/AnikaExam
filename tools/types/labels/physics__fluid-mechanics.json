@@ -1,0 +1,1014 @@
+{
+ "chapter": "physics__fluid-mechanics",
+ "range": [
+  1,
+  341
+ ],
+ "types": {
+  "SE": {
+   "name": "Surface energy and work: drops/bubbles split or merge, films stretched",
+   "method": "W = T·ΔA (×2 surfaces for film/bubble); volume conserved: R³ = n r³, so total area ratio = n^(1/3); energy released = 4πT(n r² − R²) = 3VT(1/r − 1/R)"
+  },
+  "EP": {
+   "name": "Excess pressure inside a drop or soap bubble",
+   "method": "ΔP = 2T/r (drop), 4T/r (bubble); ΔP ∝ 1/r so r, area, volume ratios follow; isothermal merge: (P+4T/R)R³ = Σ(P+4T/rᵢ)rᵢ³"
+  },
+  "CR": {
+   "name": "Capillary rise",
+   "method": "h = 2T cosθ/(rρg); h·r = const, h ∝ 1/g_eff, mass raised ∝ r; insufficient length: cosθ' = h'/h"
+  },
+  "SF": {
+   "name": "Surface tension force on wire, ring, plate, frame, coin; floating by surface tension",
+   "method": "F = T × contact length (×2 for a film or two-sided contact); balance with weight (2TL = mg); plates with film: F = 2TA²/V"
+  },
+  "TV": {
+   "name": "Stokes' law and terminal velocity",
+   "method": "v = 2r²(ρ−σ)g/9η ∝ r²(ρ−σ); n drops merge: v' = n^(2/3) v; viscous force at terminal velocity = weight − buoyancy = mg(1 − σ/ρ)"
+  },
+  "VR": {
+   "name": "Viscosity, critical velocity and Reynolds number",
+   "method": "Re = ρvD/η; Re < ~1000/2000 streamline, > 2000 turbulent; v_c = Re·η/(ρD); F = ηA dv/dx (tangential)"
+  },
+  "HP": {
+   "name": "Hydrostatic pressure, Pascal's law and hydraulic press",
+   "method": "P = P₀ + ρgh; F₂/F₁ = A₂/A₁ = (d₂/d₁)²; bubble rising: Boyle (P₀+ρgh)V = P₀V'; rotating liquid Δh = ω²R²/2g; U-tube balance"
+  },
+  "BU": {
+   "name": "Buoyancy and floating (Archimedes)",
+   "method": "weight = ρ_liquid·V_immersed·g (sum over layers); body dropped into denser liquid: depth = hρ/(σ−ρ)"
+  },
+  "BC": {
+   "name": "Continuity, Bernoulli and Torricelli efflux",
+   "method": "A₁v₁ = A₂v₂; P + ½ρv² + ρgh = const; efflux v = √(2gh); narrow section → high speed, low pressure"
+  },
+  "T": {
+   "name": "Theory: molecular forces, surface tension, angle of contact, streamline flow",
+   "method": "Recall: surface molecules have higher PE, net inward cohesive force; T decreases with temperature (zero at critical temp), soap lowers T; streamline velocity at a point constant"
+  }
+ },
+ "q": {
+  "1": "SE",
+  "2": "CR",
+  "3": "TV",
+  "4": "T",
+  "5": "HP",
+  "6": "SF",
+  "7": "TV",
+  "8": "SE",
+  "9": "CR",
+  "10": "TV",
+  "11": "SE",
+  "12": "CR",
+  "13": "TV",
+  "14": "EP",
+  "15": "SE",
+  "16": "EP",
+  "17": "SF",
+  "18": "TV",
+  "19": "CR",
+  "20": "HP",
+  "21": "SF",
+  "22": "EP",
+  "23": "SE",
+  "24": "SF",
+  "25": "TV",
+  "26": "CR",
+  "27": "BC",
+  "28": "TV",
+  "29": "BU",
+  "30": "HP",
+  "31": "SE",
+  "32": "CR",
+  "33": "TV",
+  "34": "BC",
+  "35": "SE",
+  "36": "EP",
+  "37": "VR",
+  "38": "SF",
+  "39": "SE",
+  "40": "T",
+  "41": "SE",
+  "42": "EP",
+  "43": "BC",
+  "44": "BC",
+  "45": "VR",
+  "46": "T",
+  "47": "HP",
+  "48": "TV",
+  "49": "HP",
+  "50": "CR",
+  "51": "EP",
+  "52": "EP",
+  "53": "EP",
+  "54": "CR",
+  "55": "SE",
+  "56": "SE",
+  "57": "EP",
+  "58": "BC",
+  "59": "BC",
+  "60": "BC",
+  "61": "T",
+  "62": "SF",
+  "63": "CR",
+  "64": "EP",
+  "65": "CR",
+  "66": "SE",
+  "67": "EP",
+  "68": "SE",
+  "69": "SE",
+  "70": "BC",
+  "71": "SE",
+  "72": "CR",
+  "73": "SE",
+  "74": "SE",
+  "75": "CR",
+  "76": "EP",
+  "77": "TV",
+  "78": "TV",
+  "79": "BU",
+  "80": "T",
+  "81": "BC",
+  "82": "SE",
+  "83": "BC",
+  "84": "TV",
+  "85": "SF",
+  "86": "SE",
+  "87": "EP",
+  "88": "SF",
+  "89": "CR",
+  "90": "TV",
+  "91": "SE",
+  "92": "BC",
+  "93": "SE",
+  "94": "SF",
+  "95": "CR",
+  "96": "TV",
+  "97": "BU",
+  "98": "SE",
+  "99": "SE",
+  "100": "EP",
+  "101": "SF",
+  "102": "BC",
+  "103": "SE",
+  "104": "EP",
+  "105": "CR",
+  "106": "SE",
+  "107": "CR",
+  "108": "BC",
+  "109": "EP",
+  "110": "CR",
+  "111": "BC",
+  "112": "SF",
+  "113": "BC",
+  "114": "TV",
+  "115": "HP",
+  "116": "SE",
+  "117": "CR",
+  "118": "SE",
+  "119": "SE",
+  "120": "SF",
+  "121": "TV",
+  "122": "BU",
+  "123": "VR",
+  "124": "CR",
+  "125": "SF",
+  "126": "SE",
+  "127": "T",
+  "128": "EP",
+  "129": "SE",
+  "130": "T",
+  "131": "BC",
+  "132": "CR",
+  "133": "SE",
+  "134": "VR",
+  "135": "TV",
+  "136": "SE",
+  "137": "CR",
+  "138": "CR",
+  "139": "TV",
+  "140": "CR",
+  "141": "TV",
+  "142": "SE",
+  "143": "CR",
+  "144": "SE",
+  "145": "EP",
+  "146": "TV",
+  "147": "CR",
+  "148": "BC",
+  "149": "BC",
+  "150": "TV",
+  "151": "CR",
+  "152": "SE",
+  "153": "SE",
+  "154": "TV",
+  "155": "HP",
+  "156": "BC",
+  "157": "BU",
+  "158": "SE",
+  "159": "CR",
+  "160": "CR",
+  "161": "BC",
+  "162": "EP",
+  "163": "TV",
+  "164": "EP",
+  "165": "SF",
+  "166": "BC",
+  "167": "EP",
+  "168": "TV",
+  "169": "SF",
+  "170": "TV",
+  "171": "HP",
+  "172": "BC",
+  "173": "EP",
+  "174": "BC",
+  "175": "EP",
+  "176": "SE",
+  "177": "T",
+  "178": "T",
+  "179": "T",
+  "180": "CR",
+  "181": "BC",
+  "182": "SE",
+  "183": "SE",
+  "184": "SE",
+  "185": "BC",
+  "186": "SE",
+  "187": "TV",
+  "188": "T",
+  "189": "SE",
+  "190": "SE",
+  "191": "EP",
+  "192": "SE",
+  "193": "VR",
+  "194": "EP",
+  "195": "CR",
+  "196": "SE",
+  "197": "BU",
+  "198": "SE",
+  "199": "T",
+  "200": "TV",
+  "201": "BC",
+  "202": "CR",
+  "203": "CR",
+  "204": "SE",
+  "205": "SE",
+  "206": "VR",
+  "207": "BC",
+  "208": "EP",
+  "209": "EP",
+  "210": "SE",
+  "211": "SF",
+  "212": "EP",
+  "213": "SE",
+  "214": "SE",
+  "215": "CR",
+  "216": "SE",
+  "217": "EP",
+  "218": "SF",
+  "219": "TV",
+  "220": "SF",
+  "221": "CR",
+  "222": "EP",
+  "223": "VR",
+  "224": "TV",
+  "225": "SE",
+  "226": "T",
+  "227": "SE",
+  "228": "TV",
+  "229": "CR",
+  "230": "CR",
+  "231": "SF",
+  "232": "SF",
+  "233": "CR",
+  "234": "VR",
+  "235": "TV",
+  "236": "EP",
+  "237": "TV",
+  "238": "EP",
+  "239": "CR",
+  "240": "SE",
+  "241": "SF",
+  "242": "SE",
+  "243": "T",
+  "244": "SF",
+  "245": "TV",
+  "246": "EP",
+  "247": "SE",
+  "248": "VR",
+  "249": "SF",
+  "250": "SE",
+  "251": "CR",
+  "252": "SE",
+  "253": "EP",
+  "254": "TV",
+  "255": "CR",
+  "256": "SE",
+  "257": "TV",
+  "258": "TV",
+  "259": "SF",
+  "260": "CR",
+  "261": "SE",
+  "262": "SF",
+  "263": "EP",
+  "264": "CR",
+  "265": "CR",
+  "266": "EP",
+  "267": "T",
+  "268": "TV",
+  "269": "SE",
+  "270": "EP",
+  "271": "BU",
+  "272": "SE",
+  "273": "EP",
+  "274": "SE",
+  "275": "SF",
+  "276": "CR",
+  "277": "TV",
+  "278": "SE",
+  "279": "CR",
+  "280": "TV",
+  "281": "CR",
+  "282": "SE",
+  "283": "SE",
+  "284": "T",
+  "285": "BC",
+  "286": "BC",
+  "287": "SE",
+  "288": "SF",
+  "289": "CR",
+  "290": "TV",
+  "291": "SE",
+  "292": "CR",
+  "293": "EP",
+  "294": "T",
+  "295": "TV",
+  "296": "CR",
+  "297": "CR",
+  "298": "SE",
+  "299": "HP",
+  "300": "BC",
+  "301": "EP",
+  "302": "SE",
+  "303": "SE",
+  "304": "BC",
+  "305": "EP",
+  "306": "CR",
+  "307": "CR",
+  "308": "BC",
+  "309": "EP",
+  "310": "SE",
+  "311": "SF",
+  "312": "TV",
+  "313": "SE",
+  "314": "T",
+  "315": "TV",
+  "316": "HP",
+  "317": "T",
+  "318": "BC",
+  "319": "EP",
+  "320": "SE",
+  "321": "EP",
+  "322": "CR",
+  "323": "TV",
+  "324": "SE",
+  "325": "CR",
+  "326": "SF",
+  "327": "BC",
+  "328": "SE",
+  "329": "SF",
+  "330": "SE",
+  "331": "CR",
+  "332": "TV",
+  "333": "BC",
+  "334": "SE",
+  "335": "T",
+  "336": "T",
+  "337": "SE",
+  "338": "T",
+  "339": "SE",
+  "340": "SE",
+  "341": "HP"
+ },
+ "fam": [
+  [
+   "n drops combine into one: ratio of surface energies",
+   [
+    1,
+    56,
+    68,
+    71,
+    142,
+    176,
+    186,
+    269,
+    291,
+    302,
+    303,
+    313,
+    320,
+    328,
+    340
+   ]
+  ],
+  [
+   "Drop with surface energy E split/sprayed into n droplets: final surface energy",
+   [
+    69,
+    74,
+    82,
+    116,
+    118,
+    119,
+    129,
+    190,
+    242,
+    272,
+    330
+   ]
+  ],
+  [
+   "Work to split a drop of radius R into n (e.g. 8, 64, 216, 1000) droplets",
+   [
+    39,
+    41,
+    73,
+    86,
+    99,
+    103,
+    136,
+    153,
+    192,
+    196,
+    337
+   ]
+  ],
+  [
+   "n small drops with terminal velocity v coalesce: new terminal velocity",
+   [
+    3,
+    7,
+    28,
+    77,
+    90,
+    121,
+    139,
+    154,
+    224,
+    235,
+    245,
+    315
+   ]
+  ],
+  [
+   "Capillary rise when effective g changes (moon, lift, free fall, mine)",
+   [
+    9,
+    12,
+    19,
+    89,
+    107,
+    160,
+    221,
+    265,
+    281,
+    297,
+    307
+   ]
+  ],
+  [
+   "Metal wire floating on water: maximum radius",
+   [
+    6,
+    38,
+    244,
+    326
+   ]
+  ],
+  [
+   "Excess pressure in one drop k times another: mass or area ratio",
+   [
+    16,
+    22,
+    53,
+    162,
+    191,
+    305
+   ]
+  ],
+  [
+   "Excess pressure in first soap bubble k times the second: volume ratio",
+   [
+    51,
+    64,
+    67,
+    100,
+    104,
+    208,
+    301
+   ]
+  ],
+  [
+   "Two soap bubbles with given inside pressures (1.01, 1.02 atm): volume or radius ratio",
+   [
+    42,
+    145,
+    164,
+    167,
+    173,
+    246
+   ]
+  ],
+  [
+   "Capillary with changed radius or cross-section area: new height",
+   [
+    2,
+    54,
+    65,
+    95,
+    124,
+    215,
+    230,
+    255,
+    264,
+    279,
+    292,
+    296,
+    306,
+    325
+   ]
+  ],
+  [
+   "Work to blow a soap bubble from radius r (or diameter d) to a larger size",
+   [
+    35,
+    55,
+    93,
+    98,
+    214,
+    227,
+    240,
+    256,
+    278,
+    287,
+    324,
+    334
+   ]
+  ],
+  [
+   "Reynolds number value: streamline or turbulent?",
+   [
+    37,
+    45,
+    234
+   ]
+  ],
+  [
+   "Hydraulic press with piston diameters d1, d2: force F2",
+   [
+    5,
+    30
+   ]
+  ],
+  [
+   "Three liquids with same T, different densities, same capillary rise: order of contact angles",
+   [
+    63,
+    72,
+    151,
+    202,
+    276
+   ]
+  ],
+  [
+   "Viscous force on a ball moving at terminal velocity (densities given)",
+   [
+    10,
+    78,
+    96,
+    200,
+    237,
+    268,
+    290,
+    295
+   ]
+  ],
+  [
+   "Sphere floating half in mercury, half in oil: its density",
+   [
+    29,
+    79
+   ]
+  ],
+  [
+   "Two soap bubbles coalesce isothermally: radius or surface tension",
+   [
+    57,
+    87,
+    175,
+    209,
+    236,
+    263,
+    309
+   ]
+  ],
+  [
+   "Upward surface-tension force on capillary given: inner circumference",
+   [
+    24,
+    88,
+    94,
+    125,
+    329
+   ]
+  ],
+  [
+   "Mercury drops merge isothermally: radius of resultant drop",
+   [
+    8,
+    91,
+    213,
+    274,
+    298
+   ]
+  ],
+  [
+   "Horizontal pipe: pressure at another point where speed changes (Bernoulli + continuity)",
+   [
+    58,
+    83,
+    92,
+    172
+   ]
+  ],
+  [
+   "Disc of paper with a hole floating: surface tension force",
+   [
+    85,
+    101
+   ]
+  ],
+  [
+   "Mass of water raised in capillary of radius r/k or kr",
+   [
+    50,
+    105,
+    143,
+    180,
+    229,
+    239,
+    260,
+    289
+   ]
+  ],
+  [
+   "Rectangular soap film expanded or formed: W = 2TΔA",
+   [
+    31,
+    106,
+    189,
+    282
+   ]
+  ],
+  [
+   "Two identical holes on opposite sides of tank at height difference: net reaction force",
+   [
+    34,
+    108
+   ]
+  ],
+  [
+   "Two liquids with given T and density ratios: ratio of capillary rise",
+   [
+    26,
+    110,
+    137,
+    138,
+    195,
+    203
+   ]
+  ],
+  [
+   "Liquid drop squeezed between two glass plates: force to separate / surface tension",
+   [
+    17,
+    112,
+    120,
+    232
+   ]
+  ],
+  [
+   "Pipe radius changes (3R to 1.5R, R to R/3): velocity by continuity",
+   [
+    43,
+    113
+   ]
+  ],
+  [
+   "Two raindrops: terminal velocity ratio vs radius, area or volume ratio",
+   [
+    18,
+    114,
+    280,
+    312
+   ]
+  ],
+  [
+   "Air bubble rises from lake bottom, radius doubles: depth of lake",
+   [
+    20,
+    115,
+    155,
+    316
+   ]
+  ],
+  [
+   "Drop formed from n drops, energy loss 3E: find n",
+   [
+    23,
+    126
+   ]
+  ],
+  [
+   "Drop divided into 8 droplets: excess pressure of big vs small",
+   [
+    14,
+    128,
+    266
+   ]
+  ],
+  [
+   "Surface tension variation with temperature",
+   [
+    40,
+    130,
+    267,
+    336
+   ]
+  ],
+  [
+   "Sphere of mass m vs 8m (same material): terminal velocity",
+   [
+    25,
+    141,
+    228
+   ]
+  ],
+  [
+   "Soap bubble blown from heated solution with radius 2R: W2 vs W1",
+   [
+    66,
+    144,
+    205,
+    210,
+    216,
+    261
+   ]
+  ],
+  [
+   "Two spheres of different densities fall with same terminal speed: radius ratio",
+   [
+    84,
+    146
+   ]
+  ],
+  [
+   "Closed pipe gauge pressure P1 drops to P2 on opening valve: speed of outflow",
+   [
+    59,
+    148,
+    285
+   ]
+  ],
+  [
+   "Tank with total bottom pressure 4H, atmospheric H: efflux speed",
+   [
+    27,
+    149
+   ]
+  ],
+  [
+   "Same-size spheres of different density: terminal velocity ratio ∝ (ρ−σ)",
+   [
+    13,
+    150,
+    258,
+    277,
+    323
+   ]
+  ],
+  [
+   "n drops coalesce: energy released (formula or numeric)",
+   [
+    11,
+    152,
+    184,
+    225
+   ]
+  ],
+  [
+   "Graph/relation of capillary height vs radius (h·r = constant)",
+   [
+    32,
+    159
+   ]
+  ],
+  [
+   "Water tank 750 cm² with tap 500 mm²: rate of fall dh/dt",
+   [
+    70,
+    161
+   ]
+  ],
+  [
+   "Ball rising at constant velocity in liquid k times denser: viscous force / weight",
+   [
+    135,
+    170,
+    257
+   ]
+  ],
+  [
+   "Conical horizontal pipe 10 cm² to 5 cm²: pressure difference or flow rate",
+   [
+    156,
+    174
+   ]
+  ],
+  [
+   "Potential energy of a surface molecule (maximum / greater)",
+   [
+    127,
+    179,
+    335,
+    338
+   ]
+  ],
+  [
+   "Work to blow soap bubble of volume 2V given W for volume V",
+   [
+    133,
+    182,
+    247,
+    250
+   ]
+  ],
+  [
+   "Ball of radius r/k in same liquid: terminal velocity ∝ r²",
+   [
+    163,
+    187,
+    254
+   ]
+  ],
+  [
+   "Excess pressure in soap bubble/drop given: surface tension or radius",
+   [
+    36,
+    194,
+    212,
+    217,
+    238,
+    270
+   ]
+  ],
+  [
+   "Body dropped from height h into denser liquid: maximum depth",
+   [
+    122,
+    197,
+    271
+   ]
+  ],
+  [
+   "Coalescence energy converted to heat or kinetic energy",
+   [
+    183,
+    198
+   ]
+  ],
+  [
+   "Nozzle diameter from pipe speed V and jet speed V1",
+   [
+    60,
+    201,
+    308
+   ]
+  ],
+  [
+   "Water film between parallel wires 10 cm long: separation increased by 1 mm",
+   [
+    158,
+    204,
+    283
+   ]
+  ],
+  [
+   "Steel/aluminium coin floating on water: maximum radius",
+   [
+    21,
+    211,
+    218
+   ]
+  ],
+  [
+   "Square wire frame dipped in soap solution: force on film",
+   [
+    62,
+    220,
+    231,
+    288
+   ]
+  ],
+  [
+   "27 drops combine: excess pressure in bigger drop",
+   [
+    76,
+    222,
+    293
+   ]
+  ],
+  [
+   "Reynolds number expression",
+   [
+    206,
+    223
+   ]
+  ],
+  [
+   "Streamline flow: velocity at a point constant / wrong statement",
+   [
+    188,
+    226
+   ]
+  ],
+  [
+   "Liquid drop floating half immersed in another liquid: diameter",
+   [
+    165,
+    241,
+    262
+   ]
+  ],
+  [
+   "Thin wire/rod inserted symmetrically in a capillary: rise of water",
+   [
+    75,
+    251,
+    331
+   ]
+  ],
+  [
+   "Soap added to water: lowers surface tension (spraying, cleaning)",
+   [
+    177,
+    284
+   ]
+  ],
+  [
+   "Square and circular holes at different depths with equal outflow: side vs radius",
+   [
+    81,
+    286,
+    300,
+    327
+   ]
+  ],
+  [
+   "Liquid molecule at centre of sphere of influence",
+   [
+    61,
+    294
+   ]
+  ],
+  [
+   "Rotating liquid in a vessel or drum: pressure or height difference",
+   [
+    171,
+    299
+   ]
+  ],
+  [
+   "Narrowest part of a horizontal pipe: velocity maximum, pressure minimum",
+   [
+    207,
+    304
+   ]
+  ],
+  [
+   "Charged soap bubble breaks into n bubbles: ratio of force per unit area",
+   [
+    109,
+    321
+   ]
+  ],
+  [
+   "Soap film frame area reduced by a percentage: change in film energy",
+   [
+    15,
+    339
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No misfiled questions. Many verbatim repeats (whole chapter is heavily repeated). #45 key D (Re > 2000 = unsteady) conflicts with #37 key C (Re 1450 = changing from streamline to turbulent); depends on textbook convention (Maharashtra textbook: 1000-2000 unsteady), so not listed as doubtful. #292 and #325 have garbled area fractions in source (read as 1/9 and A/9; keys 9 cm and 3h consistent with that). #158 and #311 print T with wrong exponents (72 N/m, 75x10^3 N/m); keys match T = 0.072/0.075 N/m."
+}

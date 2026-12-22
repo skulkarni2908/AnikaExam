@@ -1,0 +1,1015 @@
+{
+ "chapter": "chemistry__electrochemistry",
+ "range": [
+  1,
+  337
+ ],
+ "types": {
+  "EC": {
+   "name": "Standard cell EMF from standard electrode potentials (or an unknown E°)",
+   "method": "E°cell = E°cathode − E°anode (reduction potentials); E° is intensive: not multiplied when the equation is doubled, sign flips on reversal"
+  },
+  "N": {
+   "name": "Nernst equation: electrode or cell potential at given concentrations",
+   "method": "E = E° − (0.0592/n)·log Q at 298 K; for Mⁿ⁺/M: E = E° + (0.0592/n)·log[Mⁿ⁺]; H₂ electrode E = −0.0592 pH"
+  },
+  "G": {
+   "name": "E°cell, ΔG° and equilibrium constant",
+   "method": "ΔG° = −nFE°cell; log K = nE°cell/0.0592 at 298 K"
+  },
+  "K": {
+   "name": "Kohlrausch law: Λ° of an electrolyte from ionic or other Λ° values",
+   "method": "Λ°(AxBy) = xλ°(A) + yλ°(B); Λ°(weak) = Λ°(salt) + Λ°(strong acid/base) − Λ°(NaCl/KCl)"
+  },
+  "MC": {
+   "name": "Conductivity, molar conductivity, cell constant, resistance",
+   "method": "Λm = 1000κ/c (S cm² mol⁻¹, c in mol/L); κ = b/R; b = l/a = κR; ρ = 1/κ"
+  },
+  "DA": {
+   "name": "Degree of dissociation of a weak electrolyte from Λ/Λ°",
+   "method": "α = Λm/Λ°m (use Kohlrausch for Λ° if needed); [H⁺] = cα"
+  },
+  "F": {
+   "name": "Faraday's laws: charge, moles of electrons, mass, time, current",
+   "method": "Q = It; mol e⁻ = Q/96500; mass = (Q/96500)·M/n; second law: m₁/E₁ = m₂/E₂; Z = M/(nF)"
+  },
+  "EP": {
+   "name": "Electrolysis products: molten vs aqueous NaCl",
+   "method": "Molten NaCl: Na at cathode, Cl₂ at anode; aqueous NaCl (brine): H₂ at cathode, Cl₂ at anode, NaOH left"
+  },
+  "ES": {
+   "name": "Electrochemical series: spontaneity, oxidising/reducing strength, cell reaction",
+   "method": "Higher E°red = stronger oxidant/cathode; lower E°red = stronger reductant/anode; reaction spontaneous if E°cell > 0"
+  },
+  "B": {
+   "name": "Commercial cells and corrosion: dry cell, lead accumulator, fuel cell, galvanisation",
+   "method": "Recall electrode reactions: dry cell Zn anode, MnO₂ → Mn₂O₃; lead accumulator Pb anode, PbO₂ cathode, H₂SO₄ consumed on discharge; H₂–O₂ fuel cell in hot KOH; Zn sacrificial coating"
+  },
+  "T": {
+   "name": "Theory: cells, salt bridge, conductance definitions, electrodes, thermodynamic statements",
+   "method": "Recall: galvanic anode −ve, electrolytic anode +ve; salt bridge keeps neutrality; κ falls and Λ rises on dilution; weak electrolyte Λ° needs Kohlrausch; ΔG° extensive, E° intensive"
+  },
+  "U": {
+   "name": "Units of conductivity, molar conductivity, resistivity, ECE",
+   "method": "κ: S m⁻¹ (Ω⁻¹ cm⁻¹ common); Λm: S m² mol⁻¹ (Ω⁻¹ cm² mol⁻¹ common), 1 S cm² mol⁻¹ = 10⁻⁴ S m² mol⁻¹; ρ: Ω m; ECE: kg C⁻¹"
+  }
+ },
+ "q": {
+  "1": "EC",
+  "2": "K",
+  "3": "T",
+  "4": "MC",
+  "5": "N",
+  "6": "U",
+  "7": "F",
+  "8": "DA",
+  "9": "U",
+  "10": "T",
+  "11": "MC",
+  "12": "B",
+  "13": "F",
+  "14": "N",
+  "15": "K",
+  "16": "MC",
+  "17": "MC",
+  "18": "K",
+  "19": "EC",
+  "20": "MC",
+  "21": "ES",
+  "22": "F",
+  "23": "N",
+  "24": "EC",
+  "25": "EP",
+  "26": "F",
+  "27": "F",
+  "28": "U",
+  "29": "EC",
+  "30": "EC",
+  "31": "N",
+  "32": "DA",
+  "33": "T",
+  "34": "B",
+  "35": "F",
+  "36": "MC",
+  "37": "T",
+  "38": "K",
+  "39": "MC",
+  "40": "F",
+  "41": "MC",
+  "42": "EP",
+  "43": "ES",
+  "44": "ES",
+  "45": "ES",
+  "46": "B",
+  "47": "G",
+  "48": "ES",
+  "49": "B",
+  "50": "T",
+  "51": "ES",
+  "52": "EC",
+  "53": "B",
+  "54": "MC",
+  "55": "T",
+  "56": "F",
+  "57": "EP",
+  "58": "ES",
+  "59": "F",
+  "60": "B",
+  "61": "MC",
+  "62": "EC",
+  "63": "B",
+  "64": "DA",
+  "65": "B",
+  "66": "MC",
+  "67": "T",
+  "68": "T",
+  "69": "T",
+  "70": "MC",
+  "71": "ES",
+  "72": "T",
+  "73": "N",
+  "74": "T",
+  "75": "F",
+  "76": "MC",
+  "77": "EP",
+  "78": "T",
+  "79": "T",
+  "80": "DA",
+  "81": "DA",
+  "82": "U",
+  "83": "MC",
+  "84": "F",
+  "85": "EP",
+  "86": "N",
+  "87": "N",
+  "88": "ES",
+  "89": "B",
+  "90": "G",
+  "91": "N",
+  "92": "F",
+  "93": "ES",
+  "94": "K",
+  "95": "G",
+  "96": "N",
+  "97": "N",
+  "98": "N",
+  "99": "ES",
+  "100": "ES",
+  "101": "EC",
+  "102": "N",
+  "103": "EC",
+  "104": "N",
+  "105": "ES",
+  "106": "EC",
+  "107": "N",
+  "108": "N",
+  "109": "G",
+  "110": "G",
+  "111": "T",
+  "112": "N",
+  "113": "G",
+  "114": "G",
+  "115": "B",
+  "116": "N",
+  "117": "B",
+  "118": "EC",
+  "119": "G",
+  "120": "ES",
+  "121": "F",
+  "122": "N",
+  "123": "N",
+  "124": "MC",
+  "125": "F",
+  "126": "MC",
+  "127": "F",
+  "128": "G",
+  "129": "MC",
+  "130": "T",
+  "131": "EC",
+  "132": "DA",
+  "133": "MC",
+  "134": "ES",
+  "135": "EC",
+  "136": "F",
+  "137": "MC",
+  "138": "MC",
+  "139": "T",
+  "140": "EP",
+  "141": "MC",
+  "142": "MC",
+  "143": "DA",
+  "144": "EP",
+  "145": "EC",
+  "146": "U",
+  "147": "MC",
+  "148": "MC",
+  "149": "T",
+  "151": "B",
+  "152": "F",
+  "153": "DA",
+  "154": "T",
+  "155": "F",
+  "156": "N",
+  "157": "MC",
+  "158": "MC",
+  "159": "B",
+  "160": "MC",
+  "161": "F",
+  "162": "K",
+  "163": "MC",
+  "164": "MC",
+  "165": "MC",
+  "166": "F",
+  "167": "B",
+  "168": "MC",
+  "169": "B",
+  "170": "F",
+  "171": "N",
+  "172": "EP",
+  "173": "MC",
+  "174": "MC",
+  "175": "ES",
+  "176": "EC",
+  "177": "N",
+  "178": "T",
+  "179": "K",
+  "180": "K",
+  "181": "MC",
+  "182": "EC",
+  "183": "G",
+  "184": "B",
+  "185": "F",
+  "186": "K",
+  "187": "N",
+  "188": "MC",
+  "189": "G",
+  "190": "F",
+  "191": "ES",
+  "192": "T",
+  "193": "DA",
+  "194": "EC",
+  "195": "F",
+  "196": "MC",
+  "197": "MC",
+  "198": "T",
+  "199": "EC",
+  "200": "MC",
+  "201": "MC",
+  "202": "T",
+  "203": "F",
+  "204": "MC",
+  "205": "EC",
+  "206": "G",
+  "207": "F",
+  "208": "B",
+  "209": "F",
+  "211": "K",
+  "212": "T",
+  "213": "F",
+  "214": "EC",
+  "215": "F",
+  "216": "K",
+  "218": "K",
+  "219": "F",
+  "220": "F",
+  "221": "T",
+  "222": "DA",
+  "223": "MC",
+  "224": "U",
+  "225": "F",
+  "226": "T",
+  "227": "MC",
+  "228": "MC",
+  "229": "F",
+  "230": "K",
+  "231": "EP",
+  "232": "T",
+  "233": "F",
+  "234": "MC",
+  "235": "N",
+  "236": "F",
+  "237": "U",
+  "238": "ES",
+  "239": "F",
+  "240": "EC",
+  "241": "ES",
+  "242": "G",
+  "243": "EC",
+  "244": "T",
+  "245": "MC",
+  "246": "F",
+  "247": "MC",
+  "248": "G",
+  "249": "MC",
+  "250": "MC",
+  "251": "EP",
+  "252": "F",
+  "253": "F",
+  "254": "MC",
+  "255": "ES",
+  "256": "F",
+  "257": "MC",
+  "258": "T",
+  "259": "MC",
+  "260": "MC",
+  "261": "T",
+  "262": "T",
+  "263": "MC",
+  "264": "F",
+  "265": "T",
+  "266": "MC",
+  "267": "F",
+  "268": "T",
+  "269": "MC",
+  "270": "F",
+  "271": "MC",
+  "272": "T",
+  "273": "MC",
+  "274": "G",
+  "275": "T",
+  "276": "B",
+  "277": "MC",
+  "278": "F",
+  "279": "U",
+  "280": "F",
+  "281": "T",
+  "282": "MC",
+  "283": "F",
+  "284": "MC",
+  "285": "F",
+  "286": "MC",
+  "287": "G",
+  "288": "EC",
+  "289": "T",
+  "290": "MC",
+  "291": "F",
+  "292": "MC",
+  "293": "K",
+  "294": "MC",
+  "295": "F",
+  "296": "MC",
+  "297": "EC",
+  "298": "EP",
+  "299": "MC",
+  "300": "T",
+  "301": "MC",
+  "302": "U",
+  "303": "EP",
+  "304": "EP",
+  "305": "N",
+  "306": "U",
+  "307": "K",
+  "308": "B",
+  "309": "T",
+  "310": "T",
+  "311": "F",
+  "312": "MC",
+  "313": "B",
+  "314": "F",
+  "315": "B",
+  "316": "ES",
+  "317": "B",
+  "318": "U",
+  "319": "B",
+  "320": "ES",
+  "321": "F",
+  "322": "EC",
+  "323": "F",
+  "324": "T",
+  "325": "EC",
+  "326": "F",
+  "327": "F",
+  "328": "F",
+  "329": "F",
+  "330": "EC",
+  "331": "ES",
+  "332": "T",
+  "333": "EC",
+  "334": "ES",
+  "335": "F",
+  "336": "N",
+  "337": "N"
+ },
+ "fam": [
+  [
+   "Λ° of a weak acid (CH₃COOH, C₂H₅COOH, CH₂ClCOOH) from Λ° of HCl, its Na/K salt and NaCl/KCl",
+   [
+    2,
+    18,
+    38,
+    211,
+    216,
+    218,
+    307
+   ]
+  ],
+  [
+   "Λ° of NH₄OH from Λ° of NH₄Cl, NaOH/Ba(OH)₂ and NaCl/BaCl₂",
+   [
+    80,
+    179
+   ]
+  ],
+  [
+   "Λ° of NaBr from Λ° of NaCl, KBr and KCl",
+   [
+    162,
+    230
+   ]
+  ],
+  [
+   "Λ° of a salt from its ionic conductivities (Na₂SO₄, Al₂(SO₄)₃, CaCl₂, A₂B₃, AB₃)",
+   [
+    15,
+    94,
+    180,
+    186,
+    293
+   ]
+  ],
+  [
+   "Molar conductivity from conductivity and concentration (Λ = 1000κ/c)",
+   [
+    4,
+    17,
+    20,
+    36,
+    70,
+    76,
+    133,
+    142,
+    160,
+    181,
+    201,
+    234,
+    249,
+    250,
+    254,
+    269,
+    292,
+    301
+   ]
+  ],
+  [
+   "Conductivity from molar conductivity and concentration (κ = Λc/1000)",
+   [
+    66,
+    165,
+    196,
+    200,
+    204,
+    223,
+    245,
+    260,
+    271,
+    277
+   ]
+  ],
+  [
+   "Concentration from molar conductivity and conductivity",
+   [
+    39,
+    61,
+    137,
+    263,
+    286
+   ]
+  ],
+  [
+   "Cell constant from conductivity and resistance (b = κR)",
+   [
+    11,
+    54,
+    83,
+    126,
+    141,
+    147,
+    163,
+    168,
+    227,
+    247,
+    273,
+    294,
+    296
+   ]
+  ],
+  [
+   "Conductivity (or resistance) from cell constant and resistance (κ = b/R)",
+   [
+    41,
+    129,
+    138,
+    148,
+    157,
+    173,
+    174,
+    188,
+    257,
+    259,
+    299
+   ]
+  ],
+  [
+   "Cell constant from electrode distance and area (b = l/a)",
+   [
+    164,
+    228,
+    282
+   ]
+  ],
+  [
+   "Resistivity and molar conductivity of KCl solution",
+   [
+    266,
+    284
+   ]
+  ],
+  [
+   "Correct formula relating Λ, κ, c, R and cell constant",
+   [
+    124,
+    158,
+    197,
+    290
+   ]
+  ],
+  [
+   "Degree of dissociation of a weak acid from Λ and Λ°",
+   [
+    8,
+    81,
+    132,
+    143,
+    153,
+    193,
+    222
+   ]
+  ],
+  [
+   "[H⁺] of a weak monobasic acid from Λ and Λ°",
+   [
+    32,
+    64
+   ]
+  ],
+  [
+   "Unit of molar conductivity (SI / common)",
+   [
+    6,
+    9,
+    28,
+    237
+   ]
+  ],
+  [
+   "Unit of conductivity (SI / common)",
+   [
+    224,
+    302,
+    318
+   ]
+  ],
+  [
+   "SI unit of electrochemical equivalent",
+   [
+    279,
+    306
+   ]
+  ],
+  [
+   "Standard EMF of a cell from two standard reduction potentials",
+   [
+    1,
+    19,
+    29,
+    103,
+    106,
+    145,
+    176,
+    182,
+    194,
+    199,
+    205,
+    214,
+    240,
+    297,
+    322,
+    325,
+    330
+   ]
+  ],
+  [
+   "Find the unknown standard electrode potential from E°cell and the other electrode's E°",
+   [
+    24,
+    52,
+    62,
+    131,
+    135,
+    243,
+    288
+   ]
+  ],
+  [
+   "E° of a half-reaction that is reversed and multiplied (E° is intensive)",
+   [
+    30,
+    101,
+    118
+   ]
+  ],
+  [
+   "Nernst: potential of a single electrode M|Mⁿ⁺ (or M → Mⁿ⁺) at a given ion concentration",
+   [
+    14,
+    23,
+    31,
+    73,
+    91,
+    96,
+    104,
+    107,
+    108,
+    112
+   ]
+  ],
+  [
+   "Nernst: cell EMF at given concentrations, or change in EMF when an ion concentration changes",
+   [
+    5,
+    87,
+    97,
+    98,
+    102,
+    116,
+    122,
+    123,
+    156,
+    187,
+    235,
+    305
+   ]
+  ],
+  [
+   "Choose the correct Nernst expression for a given cell or half-cell",
+   [
+    171,
+    177,
+    337
+   ]
+  ],
+  [
+   "Hydrogen electrode potential in terms of pH",
+   [
+    86,
+    336
+   ]
+  ],
+  [
+   "ΔG° from E°cell (ΔG° = −nFE°)",
+   [
+    95,
+    113,
+    189,
+    206,
+    287
+   ]
+  ],
+  [
+   "E°cell from ΔG°",
+   [
+    110,
+    114
+   ]
+  ],
+  [
+   "E°cell and equilibrium constant (log K = nE°/0.0592)",
+   [
+    47,
+    90,
+    183,
+    274
+   ]
+  ],
+  [
+   "Choose the correct relation between E°cell, ΔG° and K",
+   [
+    109,
+    119,
+    128,
+    242,
+    248
+   ]
+  ],
+  [
+   "Moles of electrons passed by a current I for time t",
+   [
+    7,
+    40,
+    264,
+    314
+   ]
+  ],
+  [
+   "Number of electrons passed by a current I for time t",
+   [
+    253,
+    267,
+    291
+   ]
+  ],
+  [
+   "Number of electrons in a given number of faradays",
+   [
+    280,
+    285
+   ]
+  ],
+  [
+   "Mass of metal deposited by current I for time t",
+   [
+    13,
+    136,
+    203,
+    233,
+    252,
+    283
+   ]
+  ],
+  [
+   "Faradays / coulombs needed to deposit a given mass of metal",
+   [
+    35,
+    127,
+    152,
+    195,
+    219,
+    236,
+    239,
+    256,
+    270,
+    278,
+    321
+   ]
+  ],
+  [
+   "Time needed to deposit a mass (or liberate a gas) with a given current",
+   [
+    22,
+    125,
+    185,
+    209,
+    215
+   ]
+  ],
+  [
+   "Current needed to deposit a mass in a given time",
+   [
+    207,
+    213
+   ]
+  ],
+  [
+   "Faradays / coulombs to reduce or convert n mol of an ion (MnO₄⁻, Cr₂O₇²⁻, Cu²⁺, Al³⁺, Zn²⁺, H⁺)",
+   [
+    75,
+    92,
+    121,
+    161,
+    166,
+    229,
+    246,
+    295
+   ]
+  ],
+  [
+   "Charge for, or volume of, a gas (Cl₂, H₂) liberated in electrolysis",
+   [
+    84,
+    155,
+    170,
+    328
+   ]
+  ],
+  [
+   "Faraday's second law: cells in series, mass in one cell from mass in the other",
+   [
+    27,
+    56,
+    59,
+    190,
+    220,
+    311
+   ]
+  ],
+  [
+   "Mass deposited by a given number of faradays",
+   [
+    225,
+    335
+   ]
+  ],
+  [
+   "Electrochemical equivalent and Faraday's first law (w = ZIt)",
+   [
+    323,
+    326,
+    327
+   ]
+  ],
+  [
+   "Electrolysis of aqueous NaCl (brine): products at the electrodes",
+   [
+    25,
+    42,
+    85,
+    144,
+    298,
+    303,
+    304
+   ]
+  ],
+  [
+   "Electrolysis of molten NaCl: products and reactions at the electrodes",
+   [
+    57,
+    77,
+    140,
+    172,
+    231,
+    251
+   ]
+  ],
+  [
+   "Which reaction is spontaneous / non-spontaneous from given E° values",
+   [
+    44,
+    51,
+    71,
+    93
+   ]
+  ],
+  [
+   "Strongest / weakest reducing or oxidising agent, or order of reducing power, from E° values",
+   [
+    21,
+    105,
+    175,
+    191,
+    238,
+    316,
+    331,
+    334
+   ]
+  ],
+  [
+   "Cell with a metal electrode and SHE: net reaction or reaction at the positive electrode",
+   [
+    43,
+    48,
+    88,
+    120
+   ]
+  ],
+  [
+   "Cell reaction from the cell notation A|A⁺||B²⁺|B with positive EMF",
+   [
+    99,
+    100
+   ]
+  ],
+  [
+   "Reducing agent in a given cell M|M²⁺||Ag⁺|Ag",
+   [
+    255,
+    320
+   ]
+  ],
+  [
+   "Lead accumulator: reactions and changes during discharge or recharge",
+   [
+    34,
+    49,
+    60,
+    89,
+    159,
+    169,
+    184,
+    276,
+    317
+   ]
+  ],
+  [
+   "Dry (Leclanché) cell: electrolyte, electrodes, reactions",
+   [
+    46,
+    63,
+    115,
+    151,
+    208,
+    319
+   ]
+  ],
+  [
+   "H₂–O₂ fuel cell: electrolyte, oxidising/reducing agent, electrodes",
+   [
+    53,
+    117,
+    167,
+    308
+   ]
+  ],
+  [
+   "Galvanised iron: zinc coating protects iron",
+   [
+    12,
+    315
+   ]
+  ],
+  [
+   "Function of the salt bridge",
+   [
+    10,
+    79,
+    212
+   ]
+  ],
+  [
+   "Effect of dilution on conductivity and molar conductivity",
+   [
+    74,
+    198,
+    310
+   ]
+  ],
+  [
+   "Strong vs weak electrolyte: Λ vs √c graph, which Λ° needs Kohlrausch's law",
+   [
+    50,
+    154,
+    226,
+    261
+   ]
+  ],
+  [
+   "KCl solutions used (or not) to find the cell constant",
+   [
+    139,
+    232,
+    268
+   ]
+  ],
+  [
+   "True/false statements: ΔG° extensive, E° intensive, electrical work, spontaneity",
+   [
+    3,
+    55,
+    111,
+    192,
+    332
+   ]
+  ],
+  [
+   "True/false statements about a voltaic (galvanic) cell",
+   [
+    78,
+    178,
+    262
+   ]
+  ],
+  [
+   "Definition of conductivity (conductance of 1 cm³; inverse of resistivity)",
+   [
+    244,
+    258,
+    265,
+    275
+   ]
+  ],
+  [
+   "Types of electrodes: metal–metal ion, metal–insoluble salt, SHE as primary reference",
+   [
+    281,
+    289,
+    309
+   ]
+  ],
+  [
+   "Standard hydrogen electrode: representation and difficulties",
+   [
+    202,
+    221
+   ]
+  ],
+  [
+   "Which solution or substance conducts electricity best",
+   [
+    37,
+    69,
+    149
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
+}

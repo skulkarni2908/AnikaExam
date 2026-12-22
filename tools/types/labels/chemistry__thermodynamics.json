@@ -1,0 +1,1056 @@
+{
+ "chapter": "chemistry__thermodynamics",
+ "range": [
+  1,
+  356
+ ],
+ "types": {
+  "FL": {
+   "name": "First law: ΔU from heat and work (sign conventions)",
+   "method": "ΔU = q + w; heat absorbed q>0, work done on system w>0; expansion against Pext: w = −PextΔV first"
+  },
+  "WP": {
+   "name": "Work against a constant external pressure",
+   "method": "w = −Pext(V₂−V₁); 1 L·bar = 100 J, 1 L·atm = 101.3 J; rearrange to find Pext or a volume"
+  },
+  "WR": {
+   "name": "Isothermal reversible work of an ideal gas",
+   "method": "w = −2.303 nRT log(V₂/V₁) = −2.303 nRT log(P₁/P₂); rearrange for n; equal masses → most moles (lowest M) does most work"
+  },
+  "WN": {
+   "name": "Work done in a chemical reaction (Δn of gases)",
+   "method": "w = −Δn_g RT (or −PΔV from gas volumes); Δn_g = 0 → zero work; Δn_g < 0 → work done on system (positive)"
+  },
+  "HU": {
+   "name": "ΔH and ΔU: ΔH = ΔU + Δn_g RT",
+   "method": "Count Δn_g = gaseous product moles − gaseous reactant moles (ignore s, l); ΔH − ΔU = Δn_g RT"
+  },
+  "HL": {
+   "name": "Hess's law and enthalpies of formation/combustion",
+   "method": "ΔrH = ΣΔfH(products) − ΣΔfH(reactants); add/reverse/scale given equations; Δsub = Δfus + Δvap; Δsoln = Δlattice + Δhyd"
+  },
+  "QS": {
+   "name": "Heat for a given mass or amount (stoichiometric scaling)",
+   "method": "moles = mass/M; heat = moles × ΔH per mole (or ΔH per mole = heat/moles)"
+  },
+  "BE": {
+   "name": "Bond enthalpies",
+   "method": "ΔrH = Σ(bonds broken) − Σ(bonds formed); bond enthalpy per bond = atomisation energy / number of bonds"
+  },
+  "G": {
+   "name": "Gibbs energy: ΔG = ΔH − TΔS and the crossover temperature",
+   "method": "ΔG = ΔH − TΔS (convert J↔kJ, °C→K); ΔG = 0 at T = ΔH/ΔS (e.g. boiling point = ΔvapH/ΔvapS)"
+  },
+  "GK": {
+   "name": "ΔG° and the equilibrium constant",
+   "method": "ΔG° = −2.303 RT log K (= −5.706 log K kJ at 298 K)"
+  },
+  "SS": {
+   "name": "Entropy: ΔS = q_rev/T, surroundings, total, sign of ΔS",
+   "method": "ΔS_surr = −ΔH_sys/T; ΔS_total = ΔS_sys + ΔS_surr (0 at equilibrium/reversible); ΔS > 0 when gas moles increase, s→l→g, dissolution"
+  },
+  "SC": {
+   "name": "Spontaneity criteria from signs of ΔH, ΔS, ΔG",
+   "method": "ΔG < 0 spontaneous; ΔH<0, ΔS>0 always; ΔH>0, ΔS<0 never; ΔH>0, ΔS>0 high T; ΔH<0, ΔS<0 low T"
+  },
+  "PR": {
+   "name": "Thermodynamic processes: isothermal, adiabatic, isochoric, isobaric, free/reversible",
+   "method": "Isothermal ideal gas: ΔU = ΔH = 0, q = −w; adiabatic: q = 0, ΔU = w; isochoric: w = 0, ΔU = q_v; isobaric: q_p = ΔU + PΔV; free expansion: w = 0"
+  },
+  "EP": {
+   "name": "Systems and properties: intensive/extensive, state/path functions",
+   "method": "Intensive = independent of amount (T, P, density, surface tension, viscosity, specific heat, molar quantities); state functions U, H, S, G, P, V, T; q and w are path functions"
+  },
+  "T": {
+   "name": "Theory: enthalpy types, endo/exothermic, standard states, named laws",
+   "method": "Recall: atomisation, sublimation, fusion/freezing signs; ΔfH of elements = 0; Hess's law (energy conservation); first law; H = U + PV; Kirchhoff"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "SS",
+  "2": "QS",
+  "3": "EP",
+  "4": "SS",
+  "5": "HL",
+  "6": "HL",
+  "7": "WR",
+  "8": "WP",
+  "9": "EP",
+  "10": "HL",
+  "11": "WR",
+  "12": "FL",
+  "13": "G",
+  "14": "WN",
+  "15": "PR",
+  "16": "WP",
+  "17": "HL",
+  "18": "T",
+  "19": "FL",
+  "20": "G",
+  "21": "QS",
+  "22": "WR",
+  "23": "SS",
+  "24": "WR",
+  "25": "FL",
+  "26": "EP",
+  "27": "WP",
+  "28": "PR",
+  "29": "G",
+  "30": "HL",
+  "31": "T",
+  "32": "HL",
+  "33": "FL",
+  "34": "PR",
+  "35": "WR",
+  "36": "T",
+  "37": "GK",
+  "38": "GK",
+  "39": "WN",
+  "40": "EP",
+  "41": "GK",
+  "42": "FL",
+  "43": "WP",
+  "44": "WR",
+  "45": "PR",
+  "46": "HL",
+  "47": "HU",
+  "48": "G",
+  "49": "PR",
+  "50": "WP",
+  "51": "HL",
+  "52": "T",
+  "53": "HL",
+  "54": "FL",
+  "55": "HL",
+  "56": "QS",
+  "57": "QS",
+  "58": "PR",
+  "59": "SS",
+  "60": "FL",
+  "61": "HU",
+  "62": "G",
+  "63": "SC",
+  "64": "HU",
+  "65": "HU",
+  "66": "SS",
+  "67": "EP",
+  "68": "HL",
+  "69": "FL",
+  "70": "PR",
+  "71": "G",
+  "72": "BE",
+  "73": "GK",
+  "74": "BE",
+  "75": "WN",
+  "76": "BE",
+  "77": "WR",
+  "78": "PR",
+  "79": "WN",
+  "80": "EP",
+  "81": "G",
+  "82": "SS",
+  "83": "WR",
+  "84": "T",
+  "85": "WR",
+  "86": "HL",
+  "87": "SC",
+  "88": "FL",
+  "89": "SC",
+  "90": "SS",
+  "91": "WP",
+  "92": "EP",
+  "93": "G",
+  "94": "G",
+  "95": "WP",
+  "96": "T",
+  "97": "HL",
+  "98": "SC",
+  "99": "WP",
+  "100": "T",
+  "101": "WR",
+  "102": "HL",
+  "103": "WN",
+  "104": "HL",
+  "105": "FL",
+  "106": "WP",
+  "107": "QS",
+  "108": "HL",
+  "109": "HL",
+  "110": "FL",
+  "111": "EP",
+  "112": "WN",
+  "113": "SC",
+  "114": "HL",
+  "115": "WR",
+  "116": "SS",
+  "117": "HL",
+  "118": "PR",
+  "119": "WP",
+  "120": "QS",
+  "121": "QS",
+  "122": "SS",
+  "123": "SS",
+  "124": "SS",
+  "125": "FL",
+  "126": "WN",
+  "128": "FL",
+  "129": "G",
+  "130": "G",
+  "131": "WR",
+  "132": "FL",
+  "133": "WP",
+  "134": "FL",
+  "135": "G",
+  "136": "T",
+  "137": "WN",
+  "138": "PR",
+  "139": "WR",
+  "140": "QS",
+  "141": "EP",
+  "142": "WP",
+  "143": "FL",
+  "144": "HU",
+  "145": "GK",
+  "146": "FL",
+  "147": "SS",
+  "148": "T",
+  "149": "WR",
+  "150": "WR",
+  "151": "T",
+  "152": "HL",
+  "153": "HU",
+  "154": "FL",
+  "155": "WP",
+  "156": "HL",
+  "157": "WP",
+  "158": "T",
+  "159": "T",
+  "160": "SS",
+  "161": "PR",
+  "162": "HL",
+  "163": "T",
+  "164": "BE",
+  "165": "BE",
+  "166": "T",
+  "167": "G",
+  "168": "FL",
+  "169": "HU",
+  "170": "BE",
+  "171": "EP",
+  "172": "FL",
+  "173": "WP",
+  "174": "G",
+  "175": "EP",
+  "176": "WN",
+  "177": "SS",
+  "178": "HU",
+  "179": "PR",
+  "180": "PR",
+  "181": "EP",
+  "182": "FL",
+  "183": "PR",
+  "184": "FL",
+  "185": "X",
+  "186": "WN",
+  "187": "PR",
+  "188": "FL",
+  "189": "WR",
+  "190": "HL",
+  "191": "HU",
+  "192": "QS",
+  "193": "SS",
+  "194": "WN",
+  "195": "EP",
+  "196": "FL",
+  "197": "PR",
+  "198": "WN",
+  "199": "FL",
+  "200": "EP",
+  "201": "QS",
+  "202": "HU",
+  "203": "FL",
+  "204": "WP",
+  "205": "HL",
+  "206": "HU",
+  "207": "WP",
+  "208": "HU",
+  "209": "FL",
+  "210": "G",
+  "211": "X",
+  "212": "WP",
+  "213": "HL",
+  "214": "FL",
+  "215": "WP",
+  "216": "FL",
+  "217": "PR",
+  "218": "WP",
+  "219": "HL",
+  "220": "HL",
+  "221": "FL",
+  "222": "EP",
+  "223": "WP",
+  "224": "BE",
+  "225": "FL",
+  "226": "WN",
+  "227": "BE",
+  "228": "WP",
+  "229": "PR",
+  "230": "FL",
+  "231": "EP",
+  "232": "HU",
+  "233": "FL",
+  "234": "HL",
+  "235": "FL",
+  "236": "HU",
+  "237": "EP",
+  "238": "FL",
+  "239": "WN",
+  "240": "HU",
+  "241": "FL",
+  "242": "FL",
+  "243": "EP",
+  "244": "FL",
+  "245": "WP",
+  "246": "FL",
+  "247": "PR",
+  "248": "WP",
+  "249": "FL",
+  "250": "WP",
+  "251": "FL",
+  "252": "FL",
+  "253": "WP",
+  "254": "FL",
+  "255": "EP",
+  "256": "FL",
+  "257": "FL",
+  "258": "T",
+  "259": "BE",
+  "260": "HU",
+  "261": "QS",
+  "262": "PR",
+  "263": "WR",
+  "264": "PR",
+  "265": "HU",
+  "266": "WP",
+  "267": "X",
+  "268": "EP",
+  "269": "FL",
+  "270": "WP",
+  "271": "HL",
+  "272": "HU",
+  "273": "EP",
+  "274": "WN",
+  "275": "QS",
+  "276": "WR",
+  "277": "SC",
+  "278": "WR",
+  "279": "FL",
+  "280": "WR",
+  "281": "PR",
+  "282": "QS",
+  "283": "BE",
+  "284": "HU",
+  "285": "QS",
+  "286": "QS",
+  "287": "HL",
+  "288": "FL",
+  "289": "WP",
+  "290": "SS",
+  "291": "FL",
+  "292": "QS",
+  "293": "WR",
+  "294": "WP",
+  "295": "FL",
+  "296": "HL",
+  "297": "WP",
+  "298": "SS",
+  "299": "HU",
+  "300": "QS",
+  "301": "SC",
+  "302": "EP",
+  "303": "BE",
+  "304": "HL",
+  "305": "HU",
+  "306": "WR",
+  "307": "HU",
+  "308": "EP",
+  "309": "BE",
+  "310": "G",
+  "311": "T",
+  "312": "T",
+  "313": "HL",
+  "314": "WP",
+  "315": "SS",
+  "316": "HL",
+  "317": "T",
+  "318": "X",
+  "319": "FL",
+  "321": "HU",
+  "322": "PR",
+  "323": "HL",
+  "324": "WP",
+  "325": "HU",
+  "326": "SS",
+  "327": "WN",
+  "328": "WP",
+  "329": "PR",
+  "330": "T",
+  "331": "PR",
+  "332": "WP",
+  "333": "WN",
+  "334": "WN",
+  "335": "EP",
+  "336": "SC",
+  "337": "PR",
+  "338": "QS",
+  "339": "T",
+  "340": "QS",
+  "341": "WP",
+  "342": "WP",
+  "343": "QS",
+  "344": "T",
+  "345": "HU",
+  "346": "QS",
+  "347": "WR",
+  "348": "WR",
+  "349": "PR",
+  "350": "T",
+  "351": "HL",
+  "352": "HU",
+  "353": "EP",
+  "354": "HU",
+  "355": "HL",
+  "356": "T"
+ },
+ "fam": [
+  [
+   "ΔU from heat absorbed/released and work done by/on the system",
+   [
+    19,
+    25,
+    54,
+    88,
+    105,
+    110,
+    125,
+    128,
+    132,
+    154,
+    172,
+    196,
+    203,
+    216,
+    233,
+    235,
+    241,
+    242,
+    244,
+    249,
+    251,
+    254,
+    257,
+    279,
+    291,
+    295,
+    319
+   ]
+  ],
+  [
+   "Gas absorbs heat and expands against constant Pext: find ΔU",
+   [
+    33,
+    42,
+    69,
+    143,
+    146,
+    168,
+    182,
+    188,
+    199
+   ]
+  ],
+  [
+   "Gas expands in an insulated container against constant Pext: ΔU",
+   [
+    238,
+    269
+   ]
+  ],
+  [
+   "First law with symbols: x J heat, y J work",
+   [
+    134,
+    230,
+    246,
+    252,
+    256
+   ]
+  ],
+  [
+   "Q liberated, W done on the system: write the first law",
+   [
+    214,
+    221
+   ]
+  ],
+  [
+   "Heat released and work done on the system: find ΔH (and ΔU)",
+   [
+    60,
+    288
+   ]
+  ],
+  [
+   "ΔH from ΔU and the work done (ΔH = ΔU + PΔV)",
+   [
+    184,
+    209,
+    225
+   ]
+  ],
+  [
+   "Work against constant external pressure (expansion or compression)",
+   [
+    8,
+    27,
+    43,
+    91,
+    95,
+    99,
+    106,
+    142,
+    155,
+    157,
+    173,
+    207,
+    212,
+    215,
+    218,
+    223,
+    228,
+    245,
+    270,
+    289,
+    294,
+    297,
+    314,
+    324,
+    328,
+    332,
+    342
+   ]
+  ],
+  [
+   "Find Pext or a volume from the work at constant external pressure",
+   [
+    16,
+    119,
+    133,
+    204,
+    248,
+    250,
+    253,
+    266
+   ]
+  ],
+  [
+   "Isothermal reversible work when volume doubles/halves (or P doubles/halves)",
+   [
+    11,
+    24,
+    44,
+    85,
+    115,
+    139,
+    149,
+    263,
+    280
+   ]
+  ],
+  [
+   "Isothermal reversible work for another volume/pressure ratio (5×, 10×, 50×, 1000×)",
+   [
+    7,
+    35,
+    77,
+    83,
+    101,
+    131,
+    306,
+    347
+   ]
+  ],
+  [
+   "Find the number of moles from isothermal reversible work",
+   [
+    22,
+    276,
+    278,
+    293
+   ]
+  ],
+  [
+   "Equal masses of different gases: which does maximum work",
+   [
+    150,
+    189,
+    348
+   ]
+  ],
+  [
+   "Work for oxidation of SO₂ to SO₃ (−Δn RT)",
+   [
+    112,
+    194,
+    239
+   ]
+  ],
+  [
+   "Work for 4HCl + O₂ → 2Cl₂ + 2H₂O (−Δn RT)",
+   [
+    79,
+    186
+   ]
+  ],
+  [
+   "Work done in combustion of a given amount of fuel",
+   [
+    226,
+    327,
+    333,
+    334
+   ]
+  ],
+  [
+   "Gas volumes react at 1 bar (e.g. 200 mL C₂H₄ + 150 mL HCl): PV work",
+   [
+    75,
+    137,
+    176,
+    198
+   ]
+  ],
+  [
+   "Pick the reaction with negative / zero / compression work",
+   [
+    103,
+    126,
+    274
+   ]
+  ],
+  [
+   "ΔH vs ΔU for combustion of a fuel (Δn_g RT)",
+   [
+    65,
+    153,
+    232,
+    240,
+    260,
+    272,
+    307,
+    325,
+    352
+   ]
+  ],
+  [
+   "ΔH − ΔU for a non-combustion reaction (NH₃, C₂H₆, SO₃ formation/decomposition)",
+   [
+    206,
+    265,
+    284,
+    299,
+    305
+   ]
+  ],
+  [
+   "Which reaction has ΔH = ΔU (or ΔH < ΔU)",
+   [
+    61,
+    191,
+    208,
+    321
+   ]
+  ],
+  [
+   "Relation between heat at constant P and constant V",
+   [
+    144,
+    345,
+    354
+   ]
+  ],
+  [
+   "ΔH from ΔU for a reaction (numbers given)",
+   [
+    47,
+    178
+   ]
+  ],
+  [
+   "ΔcH of a fuel from ΔfH of CO₂, H₂O and the fuel",
+   [
+    10,
+    46,
+    51,
+    86,
+    102,
+    108,
+    109,
+    117
+   ]
+  ],
+  [
+   "ΔfH of a compound from combustion enthalpies",
+   [
+    5,
+    30,
+    32,
+    304
+   ]
+  ],
+  [
+   "ΔfH of CO from C → CO₂ and CO → CO₂",
+   [
+    162,
+    219,
+    323,
+    351
+   ]
+  ],
+  [
+   "Per-mole ΔH from an equation for 2 mol (HCl, NH₃, H₂O decomposition)",
+   [
+    114,
+    152,
+    213,
+    220,
+    271,
+    287,
+    355
+   ]
+  ],
+  [
+   "Heat of hydrogenation of cyclohexene from combustion data",
+   [
+    55,
+    68
+   ]
+  ],
+  [
+   "Enthalpy of sublimation = fusion + vaporisation",
+   [
+    6,
+    313,
+    316
+   ]
+  ],
+  [
+   "Enthalpy of solution from lattice and hydration enthalpies",
+   [
+    104,
+    190,
+    205
+   ]
+  ],
+  [
+   "Heat released for a given mass of substance",
+   [
+    2,
+    56,
+    57,
+    140,
+    261,
+    275,
+    282,
+    286,
+    300,
+    338,
+    346
+   ]
+  ],
+  [
+   "Enthalpy of vaporisation from heat to vaporise a given mass",
+   [
+    21,
+    107,
+    120,
+    121
+   ]
+  ],
+  [
+   "ΔH per mole from heat for a given mass",
+   [
+    201,
+    285,
+    292
+   ]
+  ],
+  [
+   "Amount formed/decomposed by a given quantity of heat",
+   [
+    192,
+    343
+   ]
+  ],
+  [
+   "H₂ + Cl₂ → 2HCl and bond enthalpies",
+   [
+    72,
+    74,
+    227
+   ]
+  ],
+  [
+   "Hydrogenation of ethylene from bond enthalpies",
+   [
+    170,
+    224
+   ]
+  ],
+  [
+   "N₂ + 3H₂ → 2NH₃ and bond enthalpies",
+   [
+    259,
+    283
+   ]
+  ],
+  [
+   "Bond enthalpy from atomisation/dissociation energy",
+   [
+    164,
+    165,
+    303
+   ]
+  ],
+  [
+   "Temperature at which ΔG = 0 (T = ΔH/ΔS)",
+   [
+    29,
+    48,
+    62,
+    71,
+    81,
+    93,
+    130,
+    174,
+    310
+   ]
+  ],
+  [
+   "ΔG = ΔH − TΔS at a given temperature",
+   [
+    13,
+    20,
+    94,
+    135,
+    167,
+    210
+   ]
+  ],
+  [
+   "ΔG° from Kp ≈ 10¹⁷ (CH₄ + H₂ → C₂H₆)",
+   [
+    37,
+    38,
+    145
+   ]
+  ],
+  [
+   "Entropy change of surroundings from ΔH",
+   [
+    1,
+    59,
+    122,
+    177
+   ]
+  ],
+  [
+   "ΔS_total = ΔS_sys − ΔH/T",
+   [
+    4,
+    90,
+    124,
+    193,
+    298,
+    315
+   ]
+  ],
+  [
+   "ΔS = q_rev/T",
+   [
+    160,
+    326
+   ]
+  ],
+  [
+   "Which process has ΔS positive / negative",
+   [
+    66,
+    116,
+    123,
+    147
+   ]
+  ],
+  [
+   "Signs of ΔH and ΔS for spontaneity at all / high / low temperature",
+   [
+    63,
+    87,
+    89,
+    98,
+    113,
+    277,
+    301
+   ]
+  ],
+  [
+   "First-law expression for an isothermal / adiabatic / isochoric / isobaric process",
+   [
+    45,
+    49,
+    197,
+    247,
+    329,
+    331,
+    337
+   ]
+  ],
+  [
+   "Isochoric heating of a gas: q = ΔU, w = 0",
+   [
+    161,
+    264,
+    281
+   ]
+  ],
+  [
+   "Isothermal process: ΔU = 0, which statement is true/false",
+   [
+    28,
+    70,
+    78,
+    179,
+    229
+   ]
+  ],
+  [
+   "Adiabatic expansion/compression and internal energy",
+   [
+    34,
+    183,
+    349
+   ]
+  ],
+  [
+   "Name the process from its definition (no heat exchange, constant volume, no opposing force)",
+   [
+    58,
+    138,
+    217,
+    262
+   ]
+  ],
+  [
+   "Free / isothermal expansion of an ideal gas: ΔH or w = 0",
+   [
+    118,
+    180,
+    322
+   ]
+  ],
+  [
+   "Pick the intensive / extensive property (or pair)",
+   [
+    3,
+    26,
+    80,
+    92,
+    111,
+    141,
+    171,
+    181,
+    200,
+    231,
+    243,
+    255,
+    268,
+    302,
+    308,
+    335
+   ]
+  ],
+  [
+   "Which is NOT a state function / is a path function",
+   [
+    9,
+    40,
+    67,
+    175,
+    222,
+    237,
+    273,
+    353
+   ]
+  ],
+  [
+   "Hess's law: statement and what heat of reaction depends on",
+   [
+    36,
+    151,
+    339,
+    356
+   ]
+  ],
+  [
+   "Statement of the first law (energy of the universe conserved)",
+   [
+    163,
+    317
+   ]
+  ],
+  [
+   "Which process is endothermic / exothermic",
+   [
+    52,
+    96,
+    100,
+    258
+   ]
+  ],
+  [
+   "Signs/relations of phase-change enthalpies (condensation, freezing)",
+   [
+    31,
+    136
+   ]
+  ],
+  [
+   "Standard enthalpy of formation: element is zero, formation equation",
+   [
+    166,
+    312,
+    344
+   ]
+  ],
+  [
+   "Temperature scale conversion (°C, K, °F)",
+   [
+    185,
+    211,
+    267,
+    318
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   225,
+   "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
+  ]
+ ],
+ "notes": "#127 and #320 are not in this chapter's data (no sheet entry). Misfiled: 185, 211, 267, 318 -> some-basic-concepts-of-chemistry (temperature scale conversions). #341 (L·atm to cal) labelled WP as a work-unit conversion. #178 key C assumes NH₂CN(g) as printed (Δn_g = −0.5); with NCERT's NH₂CN(s) the answer would be −739.3 kJ."
+}

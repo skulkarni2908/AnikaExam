@@ -1,0 +1,999 @@
+{
+ "chapter": "physics__heat-and-thermodynamics",
+ "range": [
+  303,
+  608
+ ],
+ "types": {
+  "R": {
+   "name": "Black-body radiation: Stefan-Boltzmann and Wien's law",
+   "method": "P = eσAT⁴ (∝ r²T⁴ for a sphere), λₘT = b so T ∝ 1/λₘ; net loss ∝ T⁴ − T₀⁴; flux at distance R = σr²T⁴/R²"
+  },
+  "AR": {
+   "name": "Absorption, reflection, transmission of incident heat",
+   "method": "a + r + t = 1; split the incident energy in those fractions"
+  },
+  "NC": {
+   "name": "Newton's law of cooling",
+   "method": "dθ/dt = k(θ_avg − θ₀): write it for each interval and divide to cancel k"
+  },
+  "CON": {
+   "name": "Thermal conduction through rods and slabs",
+   "method": "Q/t = KAΔT/L; thermal resistance L/KA adds in series, 1/R adds in parallel; heat in = heat out at a junction"
+  },
+  "TS": {
+   "name": "Temperature scales and thermometers",
+   "method": "(C − 0)/100 = (F − 32)/180 = (K − 273)/100 = (X − X_ice)/(X_steam − X_ice)"
+  },
+  "EX": {
+   "name": "Thermal expansion (linear, area, volume)",
+   "method": "ΔL = LαΔT, ΔA = 2αAΔT, ΔV = 3αVΔT; constant length difference ⇒ L₁α₁ = L₂α₂"
+  },
+  "CAL": {
+   "name": "Calorimetry, latent heat and mechanical equivalent",
+   "method": "Heat lost = heat gained (mcΔT, mL); work/KE turned to heat: W = JQ"
+  },
+  "G": {
+   "name": "Ideal gas law and gas laws",
+   "method": "PV = nRT = (m/M)RT; P₁V₁/T₁ = P₂V₂/T₂; ρ = PM/RT; Boyle's % change: V₂/V₁ = P₁/P₂"
+  },
+  "KT": {
+   "name": "Kinetic theory: rms speed, molecular KE, pressure",
+   "method": "v_rms = √(3RT/M), KE = (3/2)kT ∝ T, P = (2/3)E/V = (1/3)ρv²"
+  },
+  "CV": {
+   "name": "Specific heats, degrees of freedom, heat split at constant pressure",
+   "method": "Cv = fR/2, Cp = Cv + R, γ = 1 + 2/f; isobaric ΔQ:ΔU:ΔW = Cp:Cv:R; ΔQ = nCΔT"
+  },
+  "FL": {
+   "name": "First law, work and P-V diagrams / cycles",
+   "method": "ΔQ = ΔU + W, W = area under P-V curve (cycle: enclosed area, clockwise +), ΔU = nCvΔT; read process shapes on P-V/P-T/V-T graphs"
+  },
+  "AD": {
+   "name": "Adiabatic (and polytropic) process relations",
+   "method": "PV^γ, TV^(γ−1), P^(1−γ)T^γ constant (P ∝ T^(γ/(γ−1))); W = nR(T₁−T₂)/(γ−1); compare with isothermal PV = const"
+  },
+  "CE": {
+   "name": "Carnot engine and refrigerator efficiency",
+   "method": "η = 1 − T₂/T₁ = W/Q₁; COP β = T₂/(T₁−T₂), η = 1/(1+β)"
+  },
+  "T": {
+   "name": "Theory: thermodynamic processes and statements",
+   "method": "Recall: free expansion, isothermal/adiabatic/isochoric/isobaric facts, cyclic ΔU = 0, work is path dependent"
+  },
+  "HM": {
+   "name": "Modes of heat transfer (conduction, convection, radiation)",
+   "method": "Recall: convection needs a fluid and gravity; conduction through solids; radiation needs no medium"
+  }
+ },
+ "q": {
+  "303": "AD",
+  "304": "R",
+  "305": "NC",
+  "306": "CV",
+  "307": "R",
+  "308": "EX",
+  "309": "T",
+  "311": "CV",
+  "312": "KT",
+  "313": "R",
+  "314": "CAL",
+  "315": "CV",
+  "316": "FL",
+  "317": "KT",
+  "318": "G",
+  "319": "CV",
+  "320": "CE",
+  "321": "CON",
+  "322": "CV",
+  "323": "CV",
+  "324": "R",
+  "325": "AD",
+  "326": "KT",
+  "327": "AD",
+  "328": "CV",
+  "329": "EX",
+  "330": "G",
+  "331": "KT",
+  "332": "AD",
+  "333": "EX",
+  "334": "AR",
+  "335": "CE",
+  "336": "R",
+  "337": "CON",
+  "338": "KT",
+  "339": "T",
+  "340": "KT",
+  "341": "CE",
+  "342": "KT",
+  "343": "G",
+  "344": "FL",
+  "345": "EX",
+  "346": "KT",
+  "347": "AD",
+  "348": "R",
+  "349": "NC",
+  "350": "KT",
+  "351": "G",
+  "352": "KT",
+  "353": "CE",
+  "354": "AD",
+  "355": "R",
+  "356": "AR",
+  "357": "T",
+  "358": "KT",
+  "359": "R",
+  "360": "CE",
+  "361": "G",
+  "362": "KT",
+  "363": "KT",
+  "364": "T",
+  "365": "HM",
+  "366": "CE",
+  "367": "G",
+  "368": "T",
+  "369": "R",
+  "370": "CE",
+  "371": "G",
+  "372": "CON",
+  "373": "R",
+  "374": "CV",
+  "375": "T",
+  "376": "R",
+  "377": "EX",
+  "378": "AD",
+  "379": "CV",
+  "380": "CV",
+  "381": "CON",
+  "382": "R",
+  "383": "AD",
+  "384": "R",
+  "385": "CV",
+  "386": "R",
+  "387": "KT",
+  "388": "G",
+  "389": "EX",
+  "390": "AD",
+  "391": "R",
+  "392": "CON",
+  "393": "R",
+  "394": "AD",
+  "395": "AD",
+  "396": "KT",
+  "397": "R",
+  "398": "FL",
+  "399": "EX",
+  "400": "G",
+  "401": "CV",
+  "402": "KT",
+  "403": "KT",
+  "404": "R",
+  "405": "CE",
+  "406": "CAL",
+  "408": "AD",
+  "409": "KT",
+  "410": "AD",
+  "411": "FL",
+  "412": "KT",
+  "413": "EX",
+  "414": "KT",
+  "415": "G",
+  "416": "CV",
+  "417": "EX",
+  "418": "AD",
+  "419": "T",
+  "420": "KT",
+  "421": "R",
+  "422": "KT",
+  "423": "AD",
+  "424": "KT",
+  "425": "T",
+  "426": "CAL",
+  "427": "AR",
+  "428": "EX",
+  "429": "AD",
+  "430": "KT",
+  "431": "KT",
+  "432": "CV",
+  "433": "R",
+  "434": "T",
+  "435": "AD",
+  "436": "KT",
+  "437": "CON",
+  "438": "R",
+  "439": "CV",
+  "440": "FL",
+  "441": "G",
+  "442": "KT",
+  "443": "R",
+  "444": "CON",
+  "445": "R",
+  "446": "AD",
+  "447": "T",
+  "448": "KT",
+  "449": "R",
+  "450": "R",
+  "451": "CON",
+  "452": "T",
+  "453": "AD",
+  "454": "KT",
+  "455": "CON",
+  "456": "R",
+  "457": "G",
+  "458": "FL",
+  "459": "CV",
+  "460": "KT",
+  "461": "R",
+  "462": "AD",
+  "463": "CV",
+  "464": "KT",
+  "465": "CV",
+  "466": "KT",
+  "467": "R",
+  "468": "NC",
+  "469": "R",
+  "470": "T",
+  "471": "AD",
+  "472": "CON",
+  "473": "G",
+  "474": "T",
+  "475": "KT",
+  "476": "CV",
+  "477": "KT",
+  "478": "EX",
+  "479": "R",
+  "480": "AD",
+  "481": "T",
+  "482": "KT",
+  "483": "KT",
+  "484": "EX",
+  "485": "R",
+  "486": "T",
+  "487": "AD",
+  "488": "CV",
+  "489": "KT",
+  "490": "FL",
+  "491": "R",
+  "492": "NC",
+  "493": "AD",
+  "494": "AD",
+  "495": "CV",
+  "496": "AD",
+  "497": "KT",
+  "498": "CON",
+  "499": "CV",
+  "500": "CV",
+  "501": "KT",
+  "502": "KT",
+  "503": "CON",
+  "504": "AD",
+  "505": "KT",
+  "506": "AD",
+  "507": "T",
+  "508": "R",
+  "509": "EX",
+  "510": "R",
+  "511": "R",
+  "512": "CON",
+  "513": "FL",
+  "514": "G",
+  "515": "KT",
+  "516": "AD",
+  "517": "KT",
+  "518": "AD",
+  "519": "R",
+  "520": "T",
+  "521": "CON",
+  "522": "CV",
+  "523": "KT",
+  "524": "KT",
+  "525": "T",
+  "526": "KT",
+  "527": "CON",
+  "528": "CV",
+  "529": "CON",
+  "530": "R",
+  "531": "AD",
+  "532": "R",
+  "533": "TS",
+  "534": "T",
+  "535": "KT",
+  "536": "AD",
+  "537": "R",
+  "538": "AD",
+  "539": "CON",
+  "540": "R",
+  "541": "R",
+  "542": "AD",
+  "543": "TS",
+  "544": "CV",
+  "545": "CV",
+  "546": "R",
+  "547": "G",
+  "548": "R",
+  "549": "G",
+  "550": "KT",
+  "551": "AR",
+  "552": "CV",
+  "553": "R",
+  "554": "AD",
+  "555": "CV",
+  "556": "AD",
+  "557": "CV",
+  "558": "KT",
+  "559": "CV",
+  "560": "G",
+  "561": "R",
+  "562": "CV",
+  "563": "CV",
+  "564": "KT",
+  "565": "R",
+  "566": "CV",
+  "567": "R",
+  "568": "KT",
+  "569": "R",
+  "570": "R",
+  "571": "R",
+  "572": "R",
+  "573": "R",
+  "574": "KT",
+  "575": "G",
+  "576": "R",
+  "577": "CV",
+  "578": "EX",
+  "579": "CE",
+  "580": "AR",
+  "581": "CV",
+  "582": "EX",
+  "583": "R",
+  "584": "G",
+  "585": "CV",
+  "586": "R",
+  "587": "KT",
+  "588": "CV",
+  "589": "R",
+  "590": "R",
+  "591": "G",
+  "592": "KT",
+  "593": "AR",
+  "594": "R",
+  "595": "KT",
+  "596": "KT",
+  "597": "AR",
+  "598": "R",
+  "599": "KT",
+  "600": "KT",
+  "601": "KT",
+  "603": "T",
+  "604": "AD",
+  "605": "KT",
+  "606": "KT",
+  "607": "HM",
+  "608": "CON"
+ },
+ "fam": [
+  [
+   "Adiabatic expansion to reduce v_rms n times: expansion factor",
+   [
+    303,
+    390
+   ]
+  ],
+  [
+   "Wien + Stefan: λmax changes to a fraction, find new radiated power",
+   [
+    304,
+    373,
+    397,
+    404,
+    546
+   ]
+  ],
+  [
+   "Newton's law of cooling: second interval — find time or final temperature",
+   [
+    305,
+    468
+   ]
+  ],
+  [
+   "Isobaric heating: ΔQ : ΔU : ΔW (or W/Q, ΔU/Q) fractions",
+   [
+    306,
+    311,
+    323,
+    328,
+    559,
+    563
+   ]
+  ],
+  [
+   "Difference in lengths of two rods constant at all temperatures",
+   [
+    308,
+    389,
+    484,
+    509
+   ]
+  ],
+  [
+   "Two bodies, emissivity ratio given, same emissive power: temperature ratio",
+   [
+    313,
+    386,
+    485,
+    572
+   ]
+  ],
+  [
+   "Cp from γ and R (Cp − Cv = R)",
+   [
+    315,
+    380,
+    476,
+    488,
+    528,
+    544,
+    577,
+    581
+   ]
+  ],
+  [
+   "ΔU when volume changes V → 2V at constant pressure",
+   [
+    316,
+    513
+   ]
+  ],
+  [
+   "Isothermal compression: effect on rms speed",
+   [
+    317,
+    396,
+    501,
+    535,
+    558,
+    592
+   ]
+  ],
+  [
+   "Cp, Cv or γ for a given kind of gas (monatomic, rigid/non-rigid diatomic)",
+   [
+    319,
+    379,
+    465,
+    557
+   ]
+  ],
+  [
+   "Carnot efficiency changes when sink lowered (or source raised): find temperatures",
+   [
+    320,
+    405
+   ]
+  ],
+  [
+   "Insulated container of gas moving with velocity V stopped suddenly: rise in temperature",
+   [
+    322,
+    401
+   ]
+  ],
+  [
+   "Cooling rate by radiation (∝ T⁴ − T₀⁴) at a new temperature",
+   [
+    324,
+    376
+   ]
+  ],
+  [
+   "Adiabatic: P ∝ Tˣ, find x or γ",
+   [
+    327,
+    554,
+    604
+   ]
+  ],
+  [
+   "Isothermal vs adiabatic change to same volume: ratio of final pressures",
+   [
+    332,
+    496
+   ]
+  ],
+  [
+   "Incident heat with absorption/reflection coefficients: find transmitted (or reflected/absorbed)",
+   [
+    334,
+    427,
+    580,
+    597
+   ]
+  ],
+  [
+   "Two black spheres radiate the same power: ratio of radii",
+   [
+    336,
+    391,
+    553,
+    583
+   ]
+  ],
+  [
+   "All dimensions of a rod doubled: new rate of heat flow",
+   [
+    337,
+    503,
+    521
+   ]
+  ],
+  [
+   "Mean KE of molecules when temperature changes (KE ∝ T)",
+   [
+    340,
+    442,
+    482,
+    517
+   ]
+  ],
+  [
+   "v_rms of hydrogen (or O₂) equal/n times that of another gas: find temperature",
+   [
+    342,
+    568
+   ]
+  ],
+  [
+   "Identify isothermal/isobaric/isochoric/adiabatic curves on P-V diagrams",
+   [
+    344,
+    398,
+    490
+   ]
+  ],
+  [
+   "Isothermal: % change in pressure (or volume) for a given % change of the other",
+   [
+    351,
+    441,
+    514
+   ]
+  ],
+  [
+   "ΔU = −W in adiabatic process: which statement is true",
+   [
+    357,
+    481,
+    520,
+    603
+   ]
+  ],
+  [
+   "Carnot efficiency and input power: output power",
+   [
+    366
+   ]
+  ],
+  [
+   "Process with no work done / dQ = dU: isochoric",
+   [
+    368,
+    425,
+    434
+   ]
+  ],
+  [
+   "Stefan: radiated power ratio when temperature changes",
+   [
+    369,
+    393,
+    450,
+    510,
+    519,
+    541,
+    589
+   ]
+  ],
+  [
+   "Density of a gas at new temperature and pressure (ρ ∝ P/T)",
+   [
+    371
+   ]
+  ],
+  [
+   "γ in terms of degrees of freedom",
+   [
+    374,
+    416,
+    562
+   ]
+  ],
+  [
+   "Monatomic gas expands adiabatically, column lengths L₁, L₂: T ratio",
+   [
+    378,
+    462,
+    471,
+    494
+   ]
+  ],
+  [
+   "Composite slab K, 2K with thickness x, 4x: find f",
+   [
+    381
+   ]
+  ],
+  [
+   "Black body: size changed and temperature raised, new rate of radiation",
+   [
+    382,
+    461,
+    532,
+    537,
+    561,
+    586
+   ]
+  ],
+  [
+   "Adiabatic compression to a fraction of volume: final temperature",
+   [
+    383,
+    395,
+    423,
+    435,
+    516,
+    536
+   ]
+  ],
+  [
+   "Incorrect statement about black-body radiation",
+   [
+    384,
+    438,
+    569
+   ]
+  ],
+  [
+   "R/Cv = 0.4: identify the kind of gas",
+   [
+    385,
+    500,
+    552,
+    555,
+    588
+   ]
+  ],
+  [
+   "Isothermal then adiabatic change: final pressure",
+   [
+    394,
+    504,
+    531,
+    556
+   ]
+  ],
+  [
+   "Two jars with different P, V, T: ratio of number of molecules",
+   [
+    400,
+    415,
+    457,
+    547
+   ]
+  ],
+  [
+   "Average force on container walls ∝ Tˣ",
+   [
+    403
+   ]
+  ],
+  [
+   "Adiabatic compression to a fraction of volume: final pressure",
+   [
+    410,
+    418,
+    453,
+    480,
+    493,
+    518,
+    538
+   ]
+  ],
+  [
+   "rms speed when temperature is raised from 100 K to 400 K (or ×4)",
+   [
+    414,
+    431
+   ]
+  ],
+  [
+   "Spheres/discs with given radii and λmax: ratio of radiated powers",
+   [
+    421,
+    433,
+    449,
+    548,
+    570
+   ]
+  ],
+  [
+   "v_rms proportional to √(T/m)",
+   [
+    422,
+    436,
+    505,
+    515
+   ]
+  ],
+  [
+   "Two bodies: λmax difference given and T ratio, find λmax",
+   [
+    443,
+    571
+   ]
+  ],
+  [
+   "Equal heat flow rate through two rods: K₁A₁ = K₂A₂",
+   [
+    444
+   ]
+  ],
+  [
+   "Molecular KE equals KE of electron accelerated through V: find T",
+   [
+    454,
+    497
+   ]
+  ],
+  [
+   "Wien's law: λmax for a new temperature (or T ratio from two λmax)",
+   [
+    467,
+    530,
+    567
+   ]
+  ],
+  [
+   "Free expansion: wrong statement / cannot be plotted on P-V",
+   [
+    470
+   ]
+  ],
+  [
+   "Same thermal resistance and area: ratio of lengths from ratio of K",
+   [
+    472
+   ]
+  ],
+  [
+   "Pressure = 2/3 of kinetic energy per unit volume",
+   [
+    587,
+    596
+   ]
+  ],
+  [
+   "Gas leaks from a vessel: moles/mass leaked or new pressure",
+   [
+    591
+   ]
+  ],
+  [
+   "rms and average speed of a given set of molecular speeds",
+   [
+    595
+   ]
+  ],
+  [
+   "Temperature to which a gas must be heated/cooled so v_rms doubles (or halves)",
+   [
+    312,
+    358,
+    475,
+    599,
+    600
+   ]
+  ],
+  [
+   "Two identical rods joined end to end, then side by side: time to pass the same heat",
+   [
+    321,
+    527
+   ]
+  ],
+  [
+   "Two rods joined, each lengthens by the same amount: ratio of lengths (L₁α₁ = L₂α₂)",
+   [
+    329,
+    333
+   ]
+  ],
+  [
+   "Density of an ideal gas in terms of P and T (ρ = PM/RT = Pm/kT)",
+   [
+    330,
+    584
+   ]
+  ],
+  [
+   "Gas heated at constant pressure: new volume / temperature and v_rms",
+   [
+    331,
+    338
+   ]
+  ],
+  [
+   "O₂ and H₂ samples of same mass, volume and pressure: ratio of temperatures",
+   [
+    343,
+    361
+   ]
+  ],
+  [
+   "Gas whose rms/average speed is n times another's: find molecular mass",
+   [
+    350,
+    606
+   ]
+  ],
+  [
+   "Adiabatic: density ratio given, find pressure ratio (P ∝ ρ^γ)",
+   [
+    354,
+    506
+   ]
+  ],
+  [
+   "Opaque / athermanous body: coefficient of transmission is zero",
+   [
+    356,
+    551,
+    593
+   ]
+  ],
+  [
+   "Molecules' masses halved and speeds doubled: new pressure",
+   [
+    363,
+    402
+   ]
+  ],
+  [
+   "Internal energy of an ideal gas is purely kinetic",
+   [
+    362,
+    430
+   ]
+  ],
+  [
+   "Volume of a metal increases by x% for a temperature rise: find α",
+   [
+    377,
+    428
+   ]
+  ],
+  [
+   "rms speed ratio when temperature is raised (e.g. 27°C → 327°C, T × 5)",
+   [
+    387,
+    483,
+    564
+   ]
+  ],
+  [
+   "Thermal resistance from heat-flow rate and temperature difference (R = ΔT/H)",
+   [
+    392,
+    512
+   ]
+  ],
+  [
+   "Process with no exchange of heat: adiabatic",
+   [
+    419,
+    486
+   ]
+  ],
+  [
+   "Kinetic theory: which statement is wrong (pressure due to collisions between molecules)",
+   [
+    420,
+    460
+   ]
+  ],
+  [
+   "Ratio of speed of sound in two gases (v ∝ √(γ/M))",
+   [
+    424,
+    523
+   ]
+  ],
+  [
+   "Monatomic gas: work at constant pressure is W, heat at constant volume for same ΔT",
+   [
+    439,
+    495,
+    545
+   ]
+  ],
+  [
+   "Two stars/spheres with given radius and temperature ratios: ratio of radiated power",
+   [
+    445,
+    565,
+    594
+   ]
+  ],
+  [
+   "Molecular collisions: both KE and momentum conserved",
+   [
+    448,
+    477
+   ]
+  ],
+  [
+   "Which equation specifies an isochoric / isobaric process (ΔV = 0, ΔP = 0)",
+   [
+    452,
+    534
+   ]
+  ],
+  [
+   "R in terms of kinetic energy per mole: R = 2E/3T",
+   [
+    464,
+    526
+   ]
+  ],
+  [
+   "Frequency of maximum intensity vs temperature: ν_m ∝ T (straight line)",
+   [
+    348,
+    469,
+    479
+   ]
+  ],
+  [
+   "Pendulum clock: time lost or gained due to thermal expansion",
+   [
+    478,
+    578
+   ]
+  ],
+  [
+   "Iron/metal plate: thickness, ΔT and heat flux given, find K",
+   [
+    498,
+    529
+   ]
+  ],
+  [
+   "Equal volumes, densities 1:16, equal pressures: ratio of v_rms",
+   [
+    502,
+    524
+   ]
+  ],
+  [
+   "v_rms when both temperature and molecular mass change",
+   [
+    550,
+    574
+   ]
+  ],
+  [
+   "Unit / dimensions of Stefan's constant or Wien's constant",
+   [
+    573,
+    598
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   346,
+   "Mean free path λ = 1/(√2πd²n); at constant volume n is unchanged, so λ stays 1500 d (A), not (373/273)×1500 d (B, which would be the constant-pressure answer)"
+  ]
+ ],
+ "notes": "No misfiled questions. Added one type HM (modes of heat transfer: #365, #607). #326: with v = 61 m/s, M = 3RT/v² ≈ 2 kg/mol, so key '2' only works with M read in kg/mol (probably v was 1.93 km/s in the original). #313 prints no emissivity ratio (key implies 81:1); grouped with the emissivity-ratio family. #560 key D says 'molecules in one mole'; PV/kT is really the number of molecules in the sample. #393/#510: exact rise is 406%, key '400%' approx. #351: exact 4.76%, key 4.70%."
+}

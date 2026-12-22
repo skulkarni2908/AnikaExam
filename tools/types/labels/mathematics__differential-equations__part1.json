@@ -1,0 +1,536 @@
+{
+ "chapter": "mathematics__differential-equations",
+ "range": [
+  1,
+  206
+ ],
+ "types": {
+  "OD": {
+   "name": "Order and degree of a given DE",
+   "method": "Order = highest derivative; clear radicals/fractions to make it polynomial in derivatives, degree = power of highest derivative (not defined if inside sin, log, e^, ...); order also = number of independent arbitrary constants"
+  },
+  "FO": {
+   "name": "Form the DE of a family of curves",
+   "method": "Differentiate as many times as there are arbitrary constants and eliminate them (often isolate a constant, then differentiate the ratio)"
+  },
+  "VS": {
+   "name": "Variables separable (incl. direct integration, IVP)",
+   "method": "Put all y on one side and all x on the other (factorise e.g. cos(A−B)−cos(A+B)), integrate, use the initial condition"
+  },
+  "HM": {
+   "name": "Homogeneous equation",
+   "method": "dy/dx = f(y/x): put y = vx (or x = vy), separate v and x, back-substitute"
+  },
+  "LIN": {
+   "name": "Linear first-order DE (integrating factor), incl. linear in x and Bernoulli",
+   "method": "dy/dx + Py = Q: IF = e^{∫P dx}, y·IF = ∫Q·IF dx + c; if x-terms are linear use dx/dy + Px = Q; Bernoulli: divide by yⁿ and put v = y^{1−n}"
+  },
+  "SUB": {
+   "name": "Substitution v = ax + by + c",
+   "method": "dy/dx = f(ax+by+c): put v = ax+by+c, dv/dx = a + b f(v), separate"
+  },
+  "EX": {
+   "name": "Exact / integrable combinations",
+   "method": "Spot x dy + y dx = d(xy), (y dx − x dy)/y² = d(x/y) etc., then integrate term by term"
+  },
+  "GC": {
+   "name": "Curve from a geometric condition on tangent/normal",
+   "method": "Translate the condition (normal slope −1/y′, tangent intercepts, length of normal y√(1+y′²), etc.) into a DE, then solve and use the given point"
+  },
+  "FN": {
+   "name": "Find a function from a relation in f, f′, f″ (or verify a solution)",
+   "method": "Solve the relation algebraically for f′ or f′/f (quadratic, determinant, degree comparison), or substitute the given y and its derivatives"
+  },
+  "GD": {
+   "name": "Exponential growth/decay (population, bacteria, radioactivity, compound interest)",
+   "method": "dN/dt = kN ⇒ N = N₀e^{kt}; equal time steps multiply by the same factor; half-life T = ln2/k"
+  },
+  "NC": {
+   "name": "Newton's law of cooling",
+   "method": "dT/dt = −k(T − T₀) ⇒ (T − T₀) = (T₁ − T₀)e^{−kt}; the excess over surroundings falls by the same factor in equal times"
+  },
+  "RM": {
+   "name": "Other rate models (rate ∝ √A, ∝ surface area, tank/cone filling, writing a DE from a statement)",
+   "method": "Write dX/dt from the statement (e.g. dA/dt = −k√A ⇒ √A linear in t; dV/dt ∝ 4πr² ⇒ dr/dt constant), separate and use the data"
+  }
+ },
+ "q": {
+  "1": "HM",
+  "2": "HM",
+  "3": "FO",
+  "4": "VS",
+  "5": "FO",
+  "6": "VS",
+  "7": "LIN",
+  "8": "NC",
+  "9": "VS",
+  "10": "VS",
+  "11": "HM",
+  "12": "LIN",
+  "13": "RM",
+  "14": "GD",
+  "15": "SUB",
+  "16": "OD",
+  "17": "FN",
+  "18": "RM",
+  "19": "FO",
+  "20": "SUB",
+  "21": "OD",
+  "22": "FO",
+  "23": "FO",
+  "24": "EX",
+  "25": "FO",
+  "26": "GD",
+  "27": "HM",
+  "28": "OD",
+  "29": "VS",
+  "30": "LIN",
+  "31": "FO",
+  "32": "FO",
+  "33": "VS",
+  "34": "LIN",
+  "35": "LIN",
+  "36": "OD",
+  "37": "FN",
+  "38": "LIN",
+  "39": "OD",
+  "40": "FO",
+  "41": "LIN",
+  "42": "SUB",
+  "43": "HM",
+  "44": "VS",
+  "45": "GD",
+  "46": "FO",
+  "47": "LIN",
+  "48": "RM",
+  "49": "OD",
+  "50": "VS",
+  "51": "NC",
+  "52": "LIN",
+  "53": "LIN",
+  "54": "SUB",
+  "55": "GC",
+  "56": "FN",
+  "57": "HM",
+  "58": "OD",
+  "59": "NC",
+  "60": "HM",
+  "61": "FN",
+  "62": "LIN",
+  "63": "FO",
+  "64": "LIN",
+  "65": "RM",
+  "66": "RM",
+  "67": "SUB",
+  "68": "OD",
+  "69": "VS",
+  "70": "VS",
+  "71": "FN",
+  "72": "LIN",
+  "73": "FO",
+  "74": "LIN",
+  "75": "NC",
+  "76": "VS",
+  "77": "HM",
+  "78": "RM",
+  "79": "VS",
+  "80": "LIN",
+  "81": "VS",
+  "82": "FO",
+  "83": "OD",
+  "84": "VS",
+  "85": "LIN",
+  "86": "VS",
+  "87": "LIN",
+  "88": "OD",
+  "89": "HM",
+  "90": "GC",
+  "91": "GC",
+  "92": "LIN",
+  "93": "FO",
+  "94": "GD",
+  "95": "VS",
+  "96": "VS",
+  "97": "FO",
+  "98": "GD",
+  "99": "LIN",
+  "100": "OD",
+  "101": "FN",
+  "102": "HM",
+  "103": "GD",
+  "104": "VS",
+  "105": "EX",
+  "106": "FO",
+  "107": "RM",
+  "108": "LIN",
+  "109": "LIN",
+  "110": "FO",
+  "111": "NC",
+  "112": "HM",
+  "113": "OD",
+  "114": "FO",
+  "115": "GD",
+  "116": "VS",
+  "117": "VS",
+  "118": "VS",
+  "119": "OD",
+  "120": "LIN",
+  "121": "GD",
+  "122": "VS",
+  "123": "LIN",
+  "124": "FO",
+  "125": "GD",
+  "126": "SUB",
+  "127": "VS",
+  "128": "HM",
+  "129": "RM",
+  "130": "VS",
+  "131": "VS",
+  "132": "LIN",
+  "133": "RM",
+  "134": "LIN",
+  "135": "GD",
+  "136": "OD",
+  "137": "FO",
+  "138": "FO",
+  "139": "GD",
+  "140": "SUB",
+  "141": "GC",
+  "142": "FO",
+  "143": "VS",
+  "144": "GD",
+  "145": "VS",
+  "146": "HM",
+  "147": "FN",
+  "148": "GD",
+  "149": "LIN",
+  "150": "LIN",
+  "151": "VS",
+  "152": "RM",
+  "153": "OD",
+  "154": "VS",
+  "155": "FO",
+  "156": "GD",
+  "157": "FO",
+  "158": "GD",
+  "159": "LIN",
+  "160": "VS",
+  "161": "GD",
+  "162": "VS",
+  "163": "HM",
+  "164": "VS",
+  "165": "RM",
+  "166": "OD",
+  "167": "LIN",
+  "168": "SUB",
+  "169": "GD",
+  "170": "HM",
+  "171": "GD",
+  "172": "LIN",
+  "173": "GD",
+  "174": "LIN",
+  "175": "LIN",
+  "176": "VS",
+  "177": "FO",
+  "178": "GD",
+  "179": "VS",
+  "180": "LIN",
+  "181": "VS",
+  "182": "GD",
+  "183": "VS",
+  "184": "OD",
+  "185": "NC",
+  "186": "OD",
+  "187": "FO",
+  "188": "NC",
+  "189": "VS",
+  "190": "VS",
+  "191": "SUB",
+  "192": "HM",
+  "193": "NC",
+  "194": "LIN",
+  "195": "NC",
+  "196": "FO",
+  "197": "VS",
+  "198": "GD",
+  "199": "FO",
+  "200": "EX",
+  "201": "EX",
+  "202": "GD",
+  "203": "VS",
+  "204": "GD",
+  "205": "VS",
+  "206": "RM"
+ },
+ "fam": [
+  [
+   "x dy/dx = y(log y − log x + 1): solution y = x e^{cx}",
+   [
+    1,
+    112,
+    192
+   ]
+  ],
+  [
+   "dy/dx + 1 = e^{x+y} (put x + y = v)",
+   [
+    15,
+    20
+   ]
+  ],
+  [
+   "Radioactive mass disintegrates to one-third: time = (1/k) log 3",
+   [
+    26,
+    45
+   ]
+  ],
+  [
+   "Parabolas with latus rectum 4a and axis parallel to x-axis: DE, order or degree",
+   [
+    23,
+    28,
+    63
+   ]
+  ],
+  [
+   "dy/dx = y + k with y(0) given: find y(log 2)",
+   [
+    29,
+    76,
+    151
+   ]
+  ],
+  [
+   "Order and degree of √(1 + 1/(y′)²) = (y″)^{3/2}",
+   [
+    36,
+    49
+   ]
+  ],
+  [
+   "Curve with slope (y − 1)/(x² + x) through (1, 0)",
+   [
+    50,
+    96
+   ]
+  ],
+  [
+   "Body cools 100 → 60 °C in t min at 20 °C: time or temperature later",
+   [
+    51,
+    75,
+    188
+   ]
+  ],
+  [
+   "dy/dx = (ax + by + c)²: put v = ax + by + c",
+   [
+    54,
+    126,
+    140,
+    191
+   ]
+  ],
+  [
+   "Assets fall at a rate ∝ √(assets): when bankrupt",
+   [
+    18,
+    65,
+    129,
+    133,
+    152
+   ]
+  ],
+  [
+   "Volume changes at a rate ∝ surface area (raindrop, mothball, balloon): dr/dt constant",
+   [
+    48,
+    66,
+    78,
+    107,
+    165
+   ]
+  ],
+  [
+   "Order and degree of 3 − (y‴)^{7/3} = (y′)^5",
+   [
+    68,
+    88
+   ]
+  ],
+  [
+   "e^{−x}(y+1)dy + (cos²x − sin 2x)y dx = 0, y(0) = 1",
+   [
+    69,
+    203
+   ]
+  ],
+  [
+   "(1 + t²) + (x − e^{tan⁻¹t}) dt/dx = 0: IF or solution",
+   [
+    62,
+    132
+   ]
+  ],
+  [
+   "(x + y) dy/dx = 1 type: treat as linear in x",
+   [
+    74,
+    85,
+    108
+   ]
+  ],
+  [
+   "Parabolas with vertex at origin, axis along y-axis ↔ x dy/dx = 2y",
+   [
+    93,
+    104
+   ]
+  ],
+  [
+   "(1 + x²) dy/dx + 2xy = 4x², curve through the origin",
+   [
+    99,
+    123
+   ]
+  ],
+  [
+   "x = sin t, y = f(t): value of (1 − x²)y″ − xy′",
+   [
+    101,
+    147
+   ]
+  ],
+  [
+   "DE of y = eˣ(A cos x + B sin x)",
+   [
+    106,
+    199
+   ]
+  ],
+  [
+   "y + d/dx(xy) = x(sin x + log x): IF or solution",
+   [
+    109,
+    120
+   ]
+  ],
+  [
+   "Ax² + By² = 1: its DE, order and degree",
+   [
+    110,
+    155
+   ]
+  ],
+  [
+   "Circles touching the y-axis at the origin (centre on x-axis)",
+   [
+    114,
+    187
+   ]
+  ],
+  [
+   "Wet sheet loses half its moisture in 1 hour: time to lose 90% / 99%",
+   [
+    115,
+    182
+   ]
+  ],
+  [
+   "dy/dx + sin((x+y)/2) = sin((x−y)/2)",
+   [
+    116,
+    162
+   ]
+  ],
+  [
+   "(a + f(x))/(b + y) · dy/dx = −f′(x) (e.g. (2 + sin x)/(1 + y)): find y at a point",
+   [
+    118,
+    143,
+    189,
+    190
+   ]
+  ],
+  [
+   "Population doubles (40,000 → 80,000): population after another equal period",
+   [
+    121,
+    173
+   ]
+  ],
+  [
+   "Bacteria grow by 10% / 20% in 2 hours: time to double",
+   [
+    125,
+    148
+   ]
+  ],
+  [
+   "Order of DE whose general solution has combinable constants (C₁ + C₂, C e^{x+C'})",
+   [
+    100,
+    153,
+    166
+   ]
+  ],
+  [
+   "Money doubles in 6 years under continuous compounding: amount after 33 years",
+   [
+    135,
+    198
+   ]
+  ],
+  [
+   "Initial decay rate of a substance with half-life h (−m₀ log 2 / h)",
+   [
+    156,
+    169,
+    202
+   ]
+  ],
+  [
+   "Ice ball melts at a rate ∝ amount, half melts in T min: amount/time later",
+   [
+    14,
+    158
+   ]
+  ],
+  [
+   "Bacteria double in T hours: count after 3T hours",
+   [
+    161,
+    204
+   ]
+  ],
+  [
+   "Body cools from 80 °C in 30 min in a room: temperature after 1 hour",
+   [
+    185,
+    195
+   ]
+  ],
+  [
+   "e^{dy/dx} = x (or x + 1): solve",
+   [
+    6,
+    205
+   ]
+  ],
+  [
+   "x log x · dy/dx + y = 2 log x or 2x log x (IF = log x)",
+   [
+    30,
+    150
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   186,
+   "[(1+(y′)²)/y″]^{3/2} = kx squares to (1+y′²)³ = k²x²(y″)²: order 2, degree 2, i.e. option C, not A (degree 3)"
+  ]
+ ],
+ "notes": "Questions 207 (= #164 e^{y−x} dy/dx = y(sin x+cos x)/(1+y log y)), 209 (= #190 (2+sin x)…) and 210 (radioactive decay 27 → 8 g) on s035 are outside my range but repeat part-1 set-ups; part 2 should join them to those families. No misfiled questions. #84 options print e^{1/2} for e^{t/2} (typo; key B fine). #17 and #37 (quadratic in the derivative) are put under FN."
+}

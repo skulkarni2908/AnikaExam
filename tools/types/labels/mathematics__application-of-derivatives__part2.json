@@ -1,0 +1,627 @@
+{
+ "chapter": "mathematics__application-of-derivatives",
+ "range": [
+  211,
+  420
+ ],
+ "types": {
+  "MON": {
+   "name": "Increasing / decreasing: intervals or parameter condition",
+   "method": "Find f'(x), factorise and check its sign; 'monotonic for all x' means f' >= 0 (or <= 0) everywhere (discriminant < 0, or bound sin/cos terms)"
+  },
+  "EXT": {
+   "name": "Maxima / minima of a given function",
+   "method": "Solve f'(x)=0, test with f'' or sign change; compare end values on a closed interval; given extreme points -> f'(point)=0 gives the parameters"
+  },
+  "OPT": {
+   "name": "Optimisation word problems (with a constraint)",
+   "method": "Write the quantity in one variable using the constraint, set derivative = 0 (or use AM-GM), check it is a max/min"
+  },
+  "TN": {
+   "name": "Tangent / normal: slope, equation, point of contact, unknown constants",
+   "method": "Slope m = dy/dx at the point (implicit or parametric dy/dx = (dy/dt)/(dx/dt)); normal slope -1/m; parallel/perpendicular/vertical conditions; y - y1 = m(x - x1)"
+  },
+  "TI": {
+   "name": "Tangent / normal intercepts, triangle area, distance from origin",
+   "method": "Write the tangent/normal equation, find x- and y-intercepts, then area = 1/2|x-int||y-int| or perpendicular distance from the origin"
+  },
+  "AC": {
+   "name": "Angle between curves / orthogonal curves",
+   "method": "Find the intersection, slopes m1, m2 there; tan θ = |(m1 - m2)/(1 + m1 m2)|; orthogonal: m1 m2 = -1"
+  },
+  "RT": {
+   "name": "Rate of change / related rates",
+   "method": "Write the relation (V, S, A, similar triangles, Pythagoras), differentiate w.r.t. t by the chain rule and substitute; dA/dB = (dA/dt)/(dB/dt)"
+  },
+  "AP": {
+   "name": "Approximation using differentials",
+   "method": "f(a + h) ≈ f(a) + h f'(a), angles converted to radians"
+  },
+  "RM": {
+   "name": "Rolle's theorem / Lagrange's mean value theorem",
+   "method": "Rolle: f(a) = f(b), solve f'(c) = 0 in (a,b); LMVT: f'(c) = (f(b) - f(a))/(b - a); bound f(b) using a bound on f'"
+  },
+  "KIN": {
+   "name": "Motion in a straight line",
+   "method": "v = ds/dt, a = dv/dt; body stops / max height when v = 0"
+  },
+  "DM": {
+   "name": "Derivative of a function defined by a functional or differential relation",
+   "method": "Solve the functional equation for f (or differentiate the given combination) and then evaluate the derivative"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "211": "EXT",
+  "212": "TN",
+  "213": "AP",
+  "214": "MON",
+  "215": "RM",
+  "216": "TN",
+  "217": "EXT",
+  "218": "TN",
+  "219": "RT",
+  "220": "EXT",
+  "221": "TI",
+  "222": "RT",
+  "223": "EXT",
+  "224": "MON",
+  "225": "EXT",
+  "226": "TN",
+  "227": "RM",
+  "228": "RT",
+  "229": "RM",
+  "230": "MON",
+  "231": "TN",
+  "232": "RM",
+  "233": "OPT",
+  "234": "TN",
+  "235": "AC",
+  "236": "RT",
+  "237": "OPT",
+  "238": "AP",
+  "239": "AC",
+  "240": "MON",
+  "241": "RT",
+  "242": "EXT",
+  "243": "MON",
+  "244": "EXT",
+  "245": "RT",
+  "246": "TN",
+  "247": "X",
+  "248": "RM",
+  "249": "MON",
+  "250": "RM",
+  "251": "MON",
+  "252": "KIN",
+  "253": "RT",
+  "254": "EXT",
+  "255": "OPT",
+  "256": "RT",
+  "257": "RT",
+  "258": "TN",
+  "259": "RT",
+  "260": "TN",
+  "261": "MON",
+  "262": "MON",
+  "263": "EXT",
+  "264": "RT",
+  "265": "RM",
+  "266": "RM",
+  "267": "AP",
+  "268": "EXT",
+  "269": "OPT",
+  "270": "RT",
+  "272": "MON",
+  "273": "X",
+  "274": "TN",
+  "275": "X",
+  "276": "RT",
+  "277": "RT",
+  "278": "AC",
+  "279": "RT",
+  "280": "TN",
+  "281": "MON",
+  "282": "RT",
+  "283": "RT",
+  "284": "RT",
+  "285": "MON",
+  "286": "TN",
+  "287": "OPT",
+  "288": "EXT",
+  "289": "TN",
+  "290": "EXT",
+  "291": "RT",
+  "292": "MON",
+  "293": "AC",
+  "294": "TN",
+  "295": "OPT",
+  "296": "MON",
+  "297": "MON",
+  "298": "TN",
+  "299": "RT",
+  "300": "TN",
+  "301": "MON",
+  "302": "EXT",
+  "303": "MON",
+  "304": "OPT",
+  "305": "RT",
+  "306": "RT",
+  "307": "EXT",
+  "308": "KIN",
+  "309": "TN",
+  "310": "EXT",
+  "311": "OPT",
+  "312": "MON",
+  "313": "KIN",
+  "314": "RT",
+  "315": "TN",
+  "316": "EXT",
+  "317": "MON",
+  "318": "EXT",
+  "319": "OPT",
+  "320": "MON",
+  "321": "EXT",
+  "322": "OPT",
+  "323": "TN",
+  "324": "RT",
+  "325": "TN",
+  "326": "EXT",
+  "327": "MON",
+  "328": "X",
+  "329": "RT",
+  "330": "MON",
+  "331": "AC",
+  "332": "RT",
+  "333": "MON",
+  "334": "TN",
+  "335": "RT",
+  "336": "OPT",
+  "337": "KIN",
+  "338": "TN",
+  "339": "MON",
+  "340": "AP",
+  "341": "OPT",
+  "342": "TN",
+  "343": "EXT",
+  "344": "AP",
+  "345": "OPT",
+  "346": "TN",
+  "347": "RT",
+  "348": "RM",
+  "349": "MON",
+  "350": "RT",
+  "351": "TN",
+  "352": "X",
+  "353": "MON",
+  "354": "RM",
+  "355": "AP",
+  "356": "TN",
+  "357": "OPT",
+  "358": "TN",
+  "359": "AP",
+  "360": "TN",
+  "361": "OPT",
+  "362": "TN",
+  "363": "MON",
+  "364": "AP",
+  "365": "KIN",
+  "366": "OPT",
+  "367": "KIN",
+  "368": "RT",
+  "369": "EXT",
+  "370": "TN",
+  "371": "AP",
+  "372": "TN",
+  "373": "RT",
+  "374": "TN",
+  "375": "KIN",
+  "376": "OPT",
+  "377": "RM",
+  "378": "KIN",
+  "379": "RM",
+  "380": "RT",
+  "381": "RT",
+  "382": "TN",
+  "383": "EXT",
+  "384": "MON",
+  "385": "AP",
+  "386": "KIN",
+  "387": "RT",
+  "388": "TN",
+  "389": "EXT",
+  "390": "EXT",
+  "391": "TN",
+  "392": "MON",
+  "393": "RT",
+  "394": "TN",
+  "395": "EXT",
+  "396": "RT",
+  "397": "AP",
+  "398": "RM",
+  "399": "OPT",
+  "400": "TI",
+  "401": "TN",
+  "402": "OPT",
+  "403": "KIN",
+  "404": "EXT",
+  "405": "TN",
+  "406": "TN",
+  "407": "KIN",
+  "408": "TN",
+  "409": "AP",
+  "410": "KIN",
+  "411": "TN",
+  "412": "TN",
+  "413": "AC",
+  "414": "EXT",
+  "415": "OPT",
+  "416": "X",
+  "417": "MON",
+  "418": "MON",
+  "419": "EXT",
+  "420": "EXT"
+ },
+ "fam": [
+  [
+   "Max/min of 2x³ - 15x² + 36x - 48 on {x : x² + 20 ≤ 9x}",
+   [
+    211,
+    223,
+    263,
+    307
+   ]
+  ],
+  [
+   "Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2",
+   [
+    212
+   ]
+  ],
+  [
+   "Approximate a cube root (∛63, ∛64.04, (0.007)^{1/3})",
+   [
+    213,
+    340,
+    409
+   ]
+  ],
+  [
+   "Rolle's theorem for a cubic with unknown coefficients (e.g. x³+px²+qx+5 on [1,3], c = 2+1/√3): find the coefficients",
+   [
+    215,
+    229
+   ]
+  ],
+  [
+   "Line is tangent to y² = ax³ + b (or 2y² = ax² + b) at a given point: find a, b",
+   [
+    218,
+    294,
+    342,
+    362,
+    370,
+    391,
+    405
+   ]
+  ],
+  [
+   "Slope of the normal to x = √t, y = t - 1/√t at t = 4",
+   [
+    231,
+    382
+   ]
+  ],
+  [
+   "Sheet of paper with margins: dimensions for maximum printed area",
+   [
+    233
+   ]
+  ],
+  [
+   "Curves cutting orthogonally (e.g. y² = 6x and 9x² + by² = 16): find the parameter",
+   [
+    235,
+    278,
+    331
+   ]
+  ],
+  [
+   "Ladder sliding against a wall: rate of top or foot",
+   [
+    236,
+    241,
+    245,
+    257
+   ]
+  ],
+  [
+   "f(x) = sin⁴x + cos⁴x: interval where it increases",
+   [
+    240
+   ]
+  ],
+  [
+   "Minimum value of (1 - x + x²)/(1 + x + x²)",
+   [
+    242,
+    316,
+    326,
+    404
+   ]
+  ],
+  [
+   "f = x³ - 3(a-2)x² + 3ax + 7 increasing on (0,1], decreasing on [1,5]: root of (f(x) - 14)/(x - 1)² = 0",
+   [
+    243,
+    272,
+    297
+   ]
+  ],
+  [
+   "Firm's production rate dP/dx = 100 - 12√x: new production level with more workers",
+   [
+    247,
+    273
+   ]
+  ],
+  [
+   "Parallelepiped on i+αj+k, j+αk, αi+k: α for maximum/minimum volume",
+   [
+    254,
+    268
+   ]
+  ],
+  [
+   "Open tank with square base holding 4000 cm³: minimum surface area",
+   [
+    255
+   ]
+  ],
+  [
+   "Square: area changes at a given rate, find rate of change of perimeter",
+   [
+    256,
+    347
+   ]
+  ],
+  [
+   "Line ax+by+c=0 is normal to xy = 1 (or xy + 7 = 0): signs of a and b",
+   [
+    258
+   ]
+  ],
+  [
+   "Tangent to xy + ax + by = 0 at (1,1) has slope 2: find a combination of a, b",
+   [
+    226,
+    260
+   ]
+  ],
+  [
+   "Cone with r = h/2 (melting cone / emptying conical tank): rate of radius or water level",
+   [
+    264
+   ]
+  ],
+  [
+   "f(1) given and f'(x) ≤ 5: maximum value of f(5)",
+   [
+    265
+   ]
+  ],
+  [
+   "Normal to y = f(x) at (3,4) makes angle 3π/4 with the x-axis: find f'(3)",
+   [
+    274,
+    298
+   ]
+  ],
+  [
+   "Iron ball of radius 10 cm coated with ice melting at 50 cm³/min: rate the thickness decreases",
+   [
+    276,
+    283,
+    299
+   ]
+  ],
+  [
+   "Cylinder whose radius and height change at given rates: rate of change of volume",
+   [
+    277,
+    282
+   ]
+  ],
+  [
+   "Rate of change of volume of a sphere w.r.t. its surface area (dV/dS = r/2)",
+   [
+    279
+   ]
+  ],
+  [
+   "Balloon of radius 6 cm, surface area increasing at 2 cm²/s: rate of increase of volume",
+   [
+    253,
+    332
+   ]
+  ],
+  [
+   "x^25 (1-x)^75 on [0,1]: point of maximum",
+   [
+    288,
+    419
+   ]
+  ],
+  [
+   "Water poured at 36 m³ per unit time into a cylinder of base radius 3 m: rate the level rises",
+   [
+    291,
+    335
+   ]
+  ],
+  [
+   "Fixed wire / perimeter for a circular sector flower bed: radius for maximum area",
+   [
+    295,
+    304,
+    361
+   ]
+  ],
+  [
+   "f(x) = (x+2)e^{-x}: increasing / decreasing intervals",
+   [
+    303,
+    349
+   ]
+  ],
+  [
+   "Stone dropped in a lake: rate of increase of the area of the circular wave",
+   [
+    306,
+    329,
+    387
+   ]
+  ],
+  [
+   "Radius of a circle (plate, oil blot) grows at a given rate: rate of increase of area",
+   [
+    314,
+    350,
+    368,
+    373
+   ]
+  ],
+  [
+   "Cubic ax³+bx²+cx+5 touches x-axis at (-2,0) and has gradient 3 at the y-axis",
+   [
+    309
+   ]
+  ],
+  [
+   "Minimum value of x log x",
+   [
+    310,
+    390
+   ]
+  ],
+  [
+   "Rectangle of maximum area inscribed in a circle of radius r",
+   [
+    311,
+    357,
+    415
+   ]
+  ],
+  [
+   "Velocity v = 6t - t²/6, s = 0 at t = 0: distance travelled in 3 s",
+   [
+    313,
+    410
+   ]
+  ],
+  [
+   "f(x) = log x / x: maximum value, minimum or increasing interval",
+   [
+    369,
+    395
+   ]
+  ],
+  [
+   "Split a number into two parts: extremise a combination of powers (x³+y², x²y, x³y², xy²)",
+   [
+    319,
+    336,
+    402
+   ]
+  ],
+  [
+   "(a sin x + b cos x)/(c sin x + d cos x) monotonic for all x: condition",
+   [
+    320
+   ]
+  ],
+  [
+   "Point on y² = 2(x - 3) where the normal is parallel to y - 2x + 1 = 0",
+   [
+    323,
+    412
+   ]
+  ],
+  [
+   "Sphere volume changing at a given rate: rate of change of radius",
+   [
+    324
+   ]
+  ],
+  [
+   "Points on y = x³ - 3x² - 9x + 5 where the tangent is parallel to the x-axis",
+   [
+    325,
+    411
+   ]
+  ],
+  [
+   "log(1+x) - 2x/(2+x) (or log x - 2x/(x+2)): where it increases",
+   [
+    327,
+    363,
+    418
+   ]
+  ],
+  [
+   "Tangent to y = 4xe^x at (-1, -4/e)",
+   [
+    338,
+    408
+   ]
+  ],
+  [
+   "Approximate value of a polynomial f(x) at a nearby point (e.g. f(3.02), f(1.1))",
+   [
+    344,
+    355,
+    359,
+    385,
+    397
+   ]
+  ],
+  [
+   "LMVT for x + 1/x on [1,3]: find c",
+   [
+    348,
+    377
+   ]
+  ],
+  [
+   "Approximate log₁₀ of a number near a power of 10 (log₁₀ 998, log₁₀ 99)",
+   [
+    267,
+    364
+   ]
+  ],
+  [
+   "Approximate value of an inverse trig function (sin⁻¹0.51, tan⁻¹0.999)",
+   [
+    371
+   ]
+  ],
+  [
+   "s = 2 + 27t - t³: distance covered when the particle stops / reverses",
+   [
+    308,
+    386
+   ]
+  ],
+  [
+   "Point where the tangent to an implicit curve is vertical (parallel to y-axis)",
+   [
+    374
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#271 does not exist in the sheets (numbering jumps 270 -> 272). Misfiled: 247, 273 -> differential equations / integrals (integrate dP/dx); 275 -> differentiation (chain rule); 328 -> differential equations (Newton's law of cooling); 352 -> differentiation (implicit); 416 -> numerical methods (Newton-Raphson, old syllabus). Family 'Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2' also includes part-1 #207 (not in a part-1 family). 'Max/min of 2x³-15x²+36x-48' family reused for the 3x³-18x²+27x-40 on {x²+30 ≤ 11x} variant (same set-up, new numbers). Key caveats, not listed as wrong: #308/#386 key 56 is the position s(3); the distance actually moved from t=0 is 54 (not an option). #337 key D needs S(4) = 16 (literal 'distance 16 from start' gives -2). #328 key B has the right form but the constant 0.0301 is log₁₀2/10, should be ln2/10 = 0.0693; no option is exactly right. #353 key B assumes a > 1. #351 point (2,5) is not on y = sin(πx/4) (typo in source)."
+}

@@ -1,0 +1,572 @@
+{
+"chapter": "mathematics__probability",
+"range": [
+1,
+215
+],
+"types": {
+"CL": {
+"name": "Classical probability by counting (dice, cards, numbers, balls)",
+"method": "P = n(A)/n(S); count favourable outcomes directly or with nCr"
+},
+"AR": {
+"name": "Probability from arrangements (seating, letters, stacking)",
+"method": "Count favourable permutations (gap method, blocks, circular (n−1)!) and divide by total arrangements"
+},
+"ODD": {
+"name": "Odds in favour / against",
+"method": "Odds in favour a:b ⇔ P = a/(a+b); odds against a:b ⇔ P = b/(a+b)"
+},
+"SET": {
+"name": "Addition rule and event algebra",
+"method": "P(A∪B) = P(A)+P(B)−P(A∩B), De Morgan, P(A∩B') = P(A)−P(A∩B), exhaustive events sum to 1"
+},
+"IND": {
+"name": "Independent events: product rule (exactly one, at least one, majority)",
+"method": "P(A∩B) = P(A)P(B); at least one = 1 − ∏(1−pᵢ); add the cases for exactly k"
+},
+"CP": {
+"name": "Conditional probability",
+"method": "P(A|B) = P(A∩B)/P(B) on a reduced sample space"
+},
+"BAY": {
+"name": "Total probability and Bayes' theorem",
+"method": "P(A) = Σ P(Eᵢ)P(A|Eᵢ); P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ)/Σ P(Eⱼ)P(A|Eⱼ)"
+},
+"PMF": {
+"name": "Given p.m.f./c.d.f. table or formula: find k, probabilities, mean, variance",
+"method": "Σp = 1 to find k; E(X) = Σxp, Var = Σx²p − (Σxp)²; P(X=x) = F(x) − F(previous)"
+},
+"RVD": {
+"name": "Build the distribution of X from an experiment (draws, games, winnings)",
+"method": "List values of X, find each probability by counting (often nCr without replacement), then E(X) or Var(X)"
+},
+"BIN": {
+"name": "Binomial probability P(X = r), at least / at most, mode",
+"method": "P(X=r) = nCr pʳ qⁿ⁻ʳ; at least one = 1 − qⁿ; mode near (n+1)p"
+},
+"BMV": {
+"name": "Binomial parameters: mean np, variance npq, or a relation between P(X=r) values",
+"method": "Use np, npq (or ratio of nCr pʳqⁿ⁻ʳ terms) to find n and p, then the asked quantity"
+},
+"CON": {
+"name": "Continuous random variable: p.d.f. and c.d.f.",
+"method": "∫f = 1 to find k; P(a<X<b) = ∫ₐᵇ f dx = F(b) − F(a)"
+},
+"SER": {
+"name": "Repeated trials until an event (geometric series)",
+"method": "Sum an infinite geometric series of probabilities of the form qⁿ⁻¹p"
+}
+},
+"q": {
+"1": "BIN",
+"2": "RVD",
+"3": "CL",
+"4": "BIN",
+"5": "PMF",
+"6": "CL",
+"7": "AR",
+"8": "BMV",
+"9": "PMF",
+"10": "BIN",
+"11": "PMF",
+"12": "IND",
+"13": "BIN",
+"14": "PMF",
+"15": "CP",
+"16": "AR",
+"17": "BIN",
+"18": "RVD",
+"19": "BIN",
+"20": "CON",
+"21": "CL",
+"22": "BIN",
+"23": "CON",
+"24": "ODD",
+"25": "BMV",
+"26": "CON",
+"27": "ODD",
+"28": "BIN",
+"29": "PMF",
+"30": "BAY",
+"31": "BMV",
+"32": "PMF",
+"33": "CL",
+"34": "BIN",
+"35": "PMF",
+"36": "SER",
+"37": "BMV",
+"38": "CON",
+"39": "BAY",
+"40": "BIN",
+"41": "RVD",
+"42": "BAY",
+"43": "CL",
+"44": "BMV",
+"45": "CON",
+"46": "RVD",
+"47": "BIN",
+"48": "CON",
+"49": "BAY",
+"50": "BIN",
+"51": "CON",
+"52": "SET",
+"53": "BIN",
+"54": "PMF",
+"55": "CL",
+"56": "BMV",
+"57": "RVD",
+"58": "BIN",
+"59": "PMF",
+"60": "BAY",
+"61": "IND",
+"62": "IND",
+"63": "PMF",
+"64": "PMF",
+"65": "BIN",
+"66": "AR",
+"67": "PMF",
+"68": "PMF",
+"69": "BIN",
+"70": "BIN",
+"71": "PMF",
+"72": "SET",
+"73": "BIN",
+"74": "RVD",
+"75": "BAY",
+"76": "BIN",
+"77": "PMF",
+"78": "PMF",
+"79": "BIN",
+"80": "BIN",
+"81": "RVD",
+"82": "PMF",
+"83": "CP",
+"84": "BMV",
+"85": "CON",
+"86": "CL",
+"87": "CL",
+"88": "BMV",
+"89": "BMV",
+"90": "PMF",
+"91": "PMF",
+"92": "PMF",
+"93": "AR",
+"94": "BIN",
+"95": "CL",
+"96": "CL",
+"97": "SER",
+"98": "BIN",
+"99": "BIN",
+"100": "PMF",
+"101": "CON",
+"102": "CL",
+"103": "BAY",
+"104": "BIN",
+"105": "RVD",
+"106": "PMF",
+"107": "PMF",
+"108": "BIN",
+"109": "CP",
+"110": "PMF",
+"111": "BIN",
+"112": "CON",
+"113": "IND",
+"114": "BIN",
+"115": "RVD",
+"116": "BAY",
+"117": "CON",
+"118": "IND",
+"119": "BIN",
+"120": "RVD",
+"121": "BIN",
+"122": "RVD",
+"123": "CON",
+"124": "ODD",
+"125": "BIN",
+"126": "PMF",
+"127": "PMF",
+"128": "SET",
+"129": "BMV",
+"130": "PMF",
+"131": "PMF",
+"132": "AR",
+"133": "RVD",
+"134": "BAY",
+"135": "PMF",
+"136": "BIN",
+"137": "BMV",
+"138": "RVD",
+"139": "PMF",
+"140": "CL",
+"141": "BIN",
+"142": "PMF",
+"143": "RVD",
+"144": "IND",
+"145": "CL",
+"146": "PMF",
+"147": "CON",
+"148": "BMV",
+"149": "PMF",
+"150": "BIN",
+"151": "IND",
+"152": "PMF",
+"153": "PMF",
+"154": "IND",
+"155": "BMV",
+"156": "RVD",
+"157": "BIN",
+"158": "CL",
+"159": "PMF",
+"160": "PMF",
+"161": "CL",
+"162": "BIN",
+"163": "PMF",
+"164": "IND",
+"165": "PMF",
+"166": "BMV",
+"167": "PMF",
+"168": "BMV",
+"169": "IND",
+"170": "BIN",
+"171": "IND",
+"172": "BIN",
+"173": "PMF",
+"174": "RVD",
+"175": "BMV",
+"176": "PMF",
+"177": "ODD",
+"178": "IND",
+"179": "BMV",
+"180": "BIN",
+"181": "PMF",
+"182": "CL",
+"183": "PMF",
+"184": "BMV",
+"185": "PMF",
+"186": "IND",
+"187": "RVD",
+"188": "BIN",
+"189": "PMF",
+"190": "SET",
+"191": "PMF",
+"192": "BIN",
+"193": "BMV",
+"194": "PMF",
+"195": "BIN",
+"196": "BMV",
+"197": "PMF",
+"198": "BIN",
+"199": "RVD",
+"200": "BIN",
+"201": "BMV",
+"202": "PMF",
+"203": "CL",
+"204": "BAY",
+"205": "PMF",
+"206": "BIN",
+"207": "RVD",
+"208": "PMF",
+"209": "CL",
+"210": "BIN",
+"211": "BIN",
+"212": "BIN",
+"213": "CON",
+"214": "IND",
+"215": "CL"
+},
+"fam": [
+[
+"X takes 0,1,2,3 with mean 1.3, P(X=3)=2P(X=1), P(X=2)=0.3: find P(X=0)",
+[
+9,
+78,
+153
+]
+],
+[
+"Table X=1,2,3 with probabilities 1/5, 2/5, 2/5: mean and variance",
+[
+5,
+35
+]
+],
+[
+"Fair die: odds in favour of a perfect square",
+[
+24,
+27
+]
+],
+[
+"Binomial n=6 with 9P(X=4)=P(X=2): find p or q",
+[
+37,
+44
+]
+],
+[
+"Table X=1..8: P(E∪F) with E = X prime, F = X<4 (or X≤3)",
+[
+63,
+68,
+77,
+163,
+176
+]
+],
+[
+"6 boys and 3 girls in a row: girls at both ends and no two girls together",
+[
+66,
+93
+]
+],
+[
+"Table X=2,3,4 with 0.2, 0.5, 0.3: standard deviation",
+[
+67,
+92
+]
+],
+[
+"P(A)=0.4 per trial, three independent trials: A happens at least once",
+[
+69,
+94
+]
+],
+[
+"Table k, 2k, 4k, 2k, k on X=0..4",
+[
+11,
+139
+]
+],
+[
+"Two candidates (husband–wife or friends) with given selection chances: exactly one selected",
+[
+12,
+151,
+186
+]
+],
+[
+"Coin tossed n times: least n so that P(at least one head) exceeds a given value",
+[
+17,
+172
+]
+],
+[
+"Larger of two numbers drawn without replacement from 1..n: E(X)",
+[
+18,
+133
+]
+],
+[
+"Two dice thrown 4 times, a doublet is a success",
+[
+65,
+108
+]
+],
+[
+"Guessing every answer on a multiple-choice exam: probability of a score or of 4+ correct",
+[
+73,
+162,
+192
+]
+],
+[
+"Items drawn from a lot with defectives (without replacement): distribution of the number of defectives",
+[
+74,
+120
+]
+],
+[
+"Fair coin, X~B(n,1/2): value of r where P(X=r) is maximum",
+[
+79,
+136
+]
+],
+[
+"Binomial ratio P(X=k)/P(X=k−1)",
+[
+80,
+141
+]
+],
+[
+"Two coins tossed, fixed winnings for 2, 1, 0 heads: variance of the winnings",
+[
+81,
+105
+]
+],
+[
+"p.m.f. P(X=x) = ⁿCₓ/2ⁿ: compare probabilities or find mean and variance",
+[
+82,
+126,
+167
+]
+],
+[
+"Binomial with mean 2 and variance 1: P(X≤1), P(X>1) or P(X≥1)",
+[
+84,
+179,
+184
+]
+],
+[
+"Binomial with kP(X=0)=P(X=1): find p, then a ratio of probabilities or the variance",
+[
+89,
+129,
+148
+]
+],
+[
+"Hours of study p.m.f. with kx and k(c−x) pieces",
+[
+90,
+107
+]
+],
+[
+"Box with known balls and x unknown balls: find x from the probability that all drawn are one colour",
+[
+95,
+102
+]
+],
+[
+"Number of Sundays/Mondays (53) or Saturdays (52) in a year",
+[
+96,
+161
+]
+],
+[
+"P(not a sportsperson/swimmer) given: probability that n−1 out of n are",
+[
+99,
+104
+]
+],
+[
+"Given c.d.f. table 0.1, 0.3, 0.5, 0.65, ...: ratio of probabilities",
+[
+100,
+127
+]
+],
+[
+"Table with k, 2k, k², 2k, 5k² (6k²+5k=1)",
+[
+106,
+160,
+191
+]
+],
+[
+"Table 0, k, 2k, 2k, 3k, k², 2k², 7k²+k (or similar p, p² table): find k or P(X≥6)",
+[
+110,
+152,
+189
+]
+],
+[
+"Two-digit numbers with a fixed product of digits, 4 picks with replacement: event at least 3 times",
+[
+125,
+150
+]
+],
+[
+"P(X=x) = k(x+1)(1/a)ˣ for x = 0,1,2,...: find k, P(X=0) or P(X=1)",
+[
+131,
+135,
+149,
+165,
+205
+]
+],
+[
+"Three coins tossed: paid for all heads or all tails, pays otherwise: expected gain",
+[
+143,
+174
+]
+],
+[
+"Independent A, B: given P(A∪B) and one probability, find the other",
+[
+144,
+169
+]
+],
+[
+"5 trials with P(1 success)=0.4096 and P(2 successes)=0.2048: find P(3) or P(4)",
+[
+175,
+201
+]
+],
+[
+"Two cards drawn with replacement: number of kings/queens/jacks (distribution, mean, P(X≥1), E(X²))",
+[
+88,
+195,
+196,
+200,
+211
+]
+],
+[
+"Candidate given N problems, solves each with probability p: unable to solve at most / fewer than two",
+[
+188,
+212
+]
+],
+[
+"Odds for three independent events (ships, critics): exactly two or majority",
+[
+62,
+214
+]
+],
+[
+"X~B(n,1/2): P(|X−a| ≤ b)",
+[
+4,
+111,
+198
+]
+],
+[
+"Die game: win or lose an amount depending on the face, expected winnings",
+[
+46,
+199
+]
+],
+[
+"Same question repeated (as #213)",
+[
+213
+]
+]
+],
+"doubtful_keys": [],
+"notes": "No misfiled questions. 32: question text truncated in the source (condition on a, b missing), key not checked. 36: wording of the winning rule is unclear; key not checked. 188: as worded (solve prob 3/7, unable at most two) no option matches; options assume the 4/7 event happens at least 18 times, so key B fits the intended reading. 213: the given f(x) is negative for x>1/√2 (not a valid p.d.f.), but key C matches the integral. All other keys checked by working where feasible."
+}

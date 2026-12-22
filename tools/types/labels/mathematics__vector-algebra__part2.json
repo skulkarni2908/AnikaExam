@@ -1,0 +1,766 @@
+{
+ "chapter": "mathematics__vector-algebra",
+ "range": [
+  257,
+  514
+ ],
+ "types": {
+  "COL": {
+   "name": "Components: unit vector, parallel / collinear / perpendicular conditions",
+   "method": "Parallel ⇒ components proportional (a×b=0); perpendicular ⇒ a·b=0; unit vector = v/|v|; vector of length k along v = k·v/|v|"
+  },
+  "DOT": {
+   "name": "Dot product: magnitudes and angles by squaring |a±b±c|",
+   "method": "Expand |a+b|² = |a|²+|b|²+2a·b (and the 3-vector version); a·b = |a||b|cosθ; perpendicular ⇒ dot = 0"
+  },
+  "PRJ": {
+   "name": "Projection of a vector on a vector or a line",
+   "method": "Scalar projection of a on b = a·b/|b|; projection vector = (a·b/|b|²)b; on a line use its unit direction"
+  },
+  "DC": {
+   "name": "Direction cosines and angles with the axes",
+   "method": "l=cosα, m=cosβ, n=cosγ with l²+m²+n²=1; r = |r|(l i + m j + n k); projection on axes = |components|"
+  },
+  "CRS": {
+   "name": "Cross product: area, sine of angle, normal vector",
+   "method": "|a×b| = |a||b|sinθ; triangle area = ½|AB×AC|, parallelogram = |a×b| (from diagonals ½|d₁×d₂|); unit normal = (a×b)/|a×b|"
+  },
+  "STD": {
+   "name": "Scalar triple product as a determinant: volume, coplanarity, parameter",
+   "method": "[a b c] = 3×3 determinant of components; parallelepiped = |[abc]|, tetrahedron = |[abc]|/6, coplanar ⇔ [abc]=0, altitude = volume/base area"
+  },
+  "STI": {
+   "name": "Scalar triple product properties (symbolic)",
+   "method": "Linearity and cyclic swaps: [pa+qb, rb+sc, tc+ua] = (prt+qsu)[abc]; repeated vector ⇒ 0; [a×b b×c c×a] = [abc]²; reciprocal vectors a·(b×c)/[abc]=1"
+  },
+  "VTP": {
+   "name": "Vector triple product expansion",
+   "method": "a×(b×c) = (a·c)b − (a·b)c, (a×b)×c = (a·c)b − (b·c)a; compare coefficients of non-collinear vectors to get angles/values"
+  },
+  "VEQ": {
+   "name": "Solve a vector equation for an unknown vector",
+   "method": "r×b = c×b ⇒ r = c+λb; a×b=c, a·b=β ⇒ a = (b×c+βb)/|b|²; vector in plane of a,b ⊥ c is along (a×b)×c, or write xa+yb and impose dot conditions"
+  },
+  "LC": {
+   "name": "Express a vector as a linear combination / solve for components",
+   "method": "Write d = xa+yb+zc (or take dot products) and solve the resulting linear equations"
+  },
+  "SEC": {
+   "name": "Section formula and position vectors in a triangle",
+   "method": "Internal r = (mb+na)/(m+n), external (mb−na)/(m−n); angle bisector divides opposite side in ratio of adjacent sides; cevian intersection by equating two parametric forms; incentre = (aA+bB+cC)/(a+b+c)"
+  },
+  "GEO": {
+   "name": "Vector addition in geometric figures",
+   "method": "Use triangle/polygon law and centroid/circumcentre/orthocentre relations (e.g. PA+PB+PC = 3PG, PA+PB+PC = PH for circumcentre P); check sides/diagonals for square, rhombus, rectangle"
+  },
+  "TH": {
+   "name": "Theory: meaningful vector expressions",
+   "method": "Dot gives a scalar, cross needs two vectors: check what each operation can act on"
+  }
+ },
+ "q": {
+  "257": "STD",
+  "258": "VTP",
+  "259": "VTP",
+  "260": "VEQ",
+  "261": "VTP",
+  "262": "STI",
+  "263": "SEC",
+  "264": "VEQ",
+  "265": "CRS",
+  "266": "CRS",
+  "267": "VEQ",
+  "268": "DOT",
+  "269": "VTP",
+  "270": "STI",
+  "271": "VEQ",
+  "272": "VEQ",
+  "273": "VEQ",
+  "274": "VTP",
+  "275": "VTP",
+  "276": "STI",
+  "277": "STD",
+  "278": "COL",
+  "279": "COL",
+  "280": "STD",
+  "281": "VTP",
+  "282": "DOT",
+  "283": "VTP",
+  "284": "DOT",
+  "285": "DOT",
+  "286": "VEQ",
+  "287": "VTP",
+  "288": "DOT",
+  "289": "VTP",
+  "290": "COL",
+  "291": "DOT",
+  "292": "VTP",
+  "293": "STD",
+  "294": "VTP",
+  "295": "VEQ",
+  "296": "VTP",
+  "298": "STI",
+  "299": "PRJ",
+  "300": "COL",
+  "301": "CRS",
+  "302": "GEO",
+  "303": "PRJ",
+  "304": "VEQ",
+  "305": "LC",
+  "306": "CRS",
+  "307": "DOT",
+  "308": "PRJ",
+  "309": "CRS",
+  "310": "CRS",
+  "311": "DOT",
+  "313": "CRS",
+  "314": "VTP",
+  "315": "CRS",
+  "316": "COL",
+  "317": "STD",
+  "318": "STD",
+  "319": "DOT",
+  "320": "VTP",
+  "321": "VEQ",
+  "322": "VTP",
+  "323": "DOT",
+  "324": "VTP",
+  "325": "VEQ",
+  "326": "DOT",
+  "327": "LC",
+  "328": "STD",
+  "329": "PRJ",
+  "330": "COL",
+  "331": "PRJ",
+  "332": "VTP",
+  "333": "VEQ",
+  "334": "VTP",
+  "335": "VEQ",
+  "336": "PRJ",
+  "337": "STI",
+  "338": "DOT",
+  "339": "COL",
+  "340": "GEO",
+  "341": "SEC",
+  "342": "DOT",
+  "343": "COL",
+  "344": "STI",
+  "345": "STD",
+  "346": "STD",
+  "347": "VEQ",
+  "348": "PRJ",
+  "349": "VEQ",
+  "350": "STD",
+  "351": "CRS",
+  "352": "PRJ",
+  "353": "COL",
+  "354": "CRS",
+  "355": "VTP",
+  "356": "DOT",
+  "357": "VTP",
+  "358": "GEO",
+  "359": "CRS",
+  "360": "PRJ",
+  "361": "STI",
+  "362": "DOT",
+  "363": "VEQ",
+  "364": "STD",
+  "365": "COL",
+  "366": "STD",
+  "367": "DOT",
+  "368": "CRS",
+  "369": "SEC",
+  "370": "CRS",
+  "371": "CRS",
+  "372": "CRS",
+  "373": "DOT",
+  "374": "LC",
+  "375": "DOT",
+  "376": "STD",
+  "377": "SEC",
+  "378": "PRJ",
+  "379": "VEQ",
+  "380": "STD",
+  "381": "VEQ",
+  "382": "PRJ",
+  "383": "DOT",
+  "384": "VEQ",
+  "385": "COL",
+  "386": "DOT",
+  "387": "STI",
+  "388": "DOT",
+  "389": "DC",
+  "390": "SEC",
+  "391": "DOT",
+  "392": "DOT",
+  "393": "CRS",
+  "394": "VTP",
+  "395": "STI",
+  "396": "STD",
+  "397": "DOT",
+  "398": "STI",
+  "399": "LC",
+  "400": "VEQ",
+  "401": "COL",
+  "402": "DOT",
+  "403": "PRJ",
+  "404": "SEC",
+  "405": "VTP",
+  "406": "VTP",
+  "407": "PRJ",
+  "408": "STD",
+  "409": "DOT",
+  "410": "STD",
+  "411": "COL",
+  "412": "SEC",
+  "413": "STD",
+  "414": "SEC",
+  "415": "CRS",
+  "416": "DOT",
+  "418": "STI",
+  "419": "COL",
+  "420": "CRS",
+  "421": "CRS",
+  "423": "GEO",
+  "424": "COL",
+  "425": "CRS",
+  "426": "DOT",
+  "427": "DOT",
+  "428": "STI",
+  "429": "DOT",
+  "430": "CRS",
+  "431": "LC",
+  "432": "STI",
+  "433": "DOT",
+  "434": "DOT",
+  "435": "COL",
+  "436": "LC",
+  "437": "LC",
+  "438": "SEC",
+  "439": "SEC",
+  "440": "STI",
+  "441": "STD",
+  "442": "COL",
+  "443": "STI",
+  "444": "STD",
+  "445": "STI",
+  "446": "STD",
+  "447": "GEO",
+  "448": "STI",
+  "449": "STI",
+  "450": "STD",
+  "451": "GEO",
+  "452": "STI",
+  "453": "STD",
+  "454": "STD",
+  "455": "DOT",
+  "456": "STD",
+  "457": "STD",
+  "458": "STI",
+  "459": "SEC",
+  "460": "STD",
+  "461": "STI",
+  "462": "COL",
+  "463": "COL",
+  "464": "VTP",
+  "465": "STD",
+  "466": "SEC",
+  "467": "SEC",
+  "468": "STD",
+  "469": "STD",
+  "470": "SEC",
+  "471": "STD",
+  "472": "STI",
+  "473": "VTP",
+  "474": "STD",
+  "475": "COL",
+  "476": "STI",
+  "477": "STD",
+  "478": "COL",
+  "479": "STI",
+  "480": "STI",
+  "481": "STI",
+  "482": "STI",
+  "483": "SEC",
+  "484": "GEO",
+  "485": "STD",
+  "486": "GEO",
+  "487": "SEC",
+  "488": "GEO",
+  "489": "LC",
+  "490": "STD",
+  "491": "STI",
+  "492": "DOT",
+  "493": "CRS",
+  "494": "STD",
+  "495": "STD",
+  "496": "GEO",
+  "497": "STI",
+  "498": "CRS",
+  "499": "DOT",
+  "500": "STI",
+  "501": "STI",
+  "502": "SEC",
+  "503": "STD",
+  "504": "LC",
+  "505": "CRS",
+  "506": "CRS",
+  "507": "VTP",
+  "508": "SEC",
+  "509": "STI",
+  "510": "COL",
+  "511": "DOT",
+  "512": "DOT",
+  "513": "STI",
+  "514": "VEQ"
+ },
+ "fam": [
+  [
+   "a×(a×c) + b = 0 with |a|=|b|=1, |c|=2: angle between a and c",
+   [
+    259,
+    292
+   ]
+  ],
+  [
+   "r×b = c×b and r·a = 0: find r",
+   [
+    260,
+    272,
+    286,
+    347,
+    379
+   ]
+  ],
+  [
+   "(2a−b)·[(a×b)×(a+2b)] with a, b perpendicular unit vectors",
+   [
+    261,
+    294,
+    473
+   ]
+  ],
+  [
+   "Triple product of combinations like [a+b b+c c+a] in terms of [abc]",
+   [
+    262,
+    337,
+    344,
+    398,
+    418,
+    428,
+    432,
+    440,
+    445,
+    448,
+    452,
+    458,
+    461,
+    472,
+    480,
+    481,
+    482,
+    500
+   ]
+  ],
+  [
+   "a·b = β and a×b = c: find the unknown vector",
+   [
+    264,
+    273,
+    295,
+    335,
+    400
+   ]
+  ],
+  [
+   "Area of a parallelogram from its diagonals: ½|d₁×d₂|",
+   [
+    265,
+    415,
+    506
+   ]
+  ],
+  [
+   "Lagrange identity (a·b)² + |a×b|² = |a|²|b|²",
+   [
+    266,
+    301,
+    351,
+    372,
+    393,
+    420,
+    421,
+    498
+   ]
+  ],
+  [
+   "Vector coplanar with a and b and perpendicular to a given vector: find it",
+   [
+    267,
+    271,
+    304,
+    325
+   ]
+  ],
+  [
+   "Projection of b on a equals projection of c on a, b ⊥ c: |a ± b ± c|",
+   [
+    268,
+    285,
+    311
+   ]
+  ],
+  [
+   "a·c = |c|, |c−a| given, angle between a×b and c given: |(a×b)×c| or a·c",
+   [
+    269,
+    275,
+    283,
+    314,
+    320,
+    332,
+    394,
+    406
+   ]
+  ],
+  [
+   "Reciprocal vectors p = b×c/[abc] etc.: sum of dot products",
+   [
+    270,
+    443,
+    501
+   ]
+  ],
+  [
+   "Max/min volume of a parallelepiped whose edges contain a parameter",
+   [
+    277,
+    364
+   ]
+  ],
+  [
+   "a, b, c = pi+j+qk mutually orthogonal: find (p, q)",
+   [
+    278
+   ]
+  ],
+  [
+   "a + λb (or b + λa) ⊥ c: find λ",
+   [
+    279,
+    316,
+    330,
+    365,
+    411,
+    419,
+    424
+   ]
+  ],
+  [
+   "a×(b×c) = k(b+c) or b/2: angle between a and b",
+   [
+    281,
+    296,
+    322
+   ]
+  ],
+  [
+   "Angle obtuse for every value of the variable: range of the parameter",
+   [
+    282
+   ]
+  ],
+  [
+   "Vectors with a, b, c (or m, n, p) coplanar: relation among them (GP, sum of 1/(1−a))",
+   [
+    293,
+    376,
+    446,
+    457
+   ]
+  ],
+  [
+   "Side AD of parallelogram ABCD rotated to AD' ⊥ AB: cos α",
+   [
+    303,
+    308
+   ]
+  ],
+  [
+   "Point of intersection of r×a = b×a and r×b = a×b",
+   [
+    321
+   ]
+  ],
+  [
+   "a + kb ⊥ ma + nb for unit vectors: angle between a and b",
+   [
+    323,
+    326
+   ]
+  ],
+  [
+   "Volume of a tetrahedron with given vertices: find p",
+   [
+    328
+   ]
+  ],
+  [
+   "Projection of a segment PQ on a line with given direction ratios",
+   [
+    329,
+    403
+   ]
+  ],
+  [
+   "(a×b)×c = (1/3)|b||c|a: sin or cosec of angle between b and c",
+   [
+    334
+   ]
+  ],
+  [
+   "a = i−k, b = xi+j+(1−x)k, c = yi+xj+(1+x−y)k: [abc] depends on",
+   [
+    346,
+    380
+   ]
+  ],
+  [
+   "a + b + c = 0 with given magnitudes: angle, |c| or a·b+b·c+c·a",
+   [
+    291,
+    356,
+    362,
+    373,
+    416,
+    429,
+    492,
+    512
+   ]
+  ],
+  [
+   "|a|=√3, |b|=5, b·c=10, a ⊥ b×c: |a×(b×c)|",
+   [
+    287,
+    289,
+    357
+   ]
+  ],
+  [
+   "Projection of 2i+j+k (or 2i+3j+k) on the normal to the plane of i+j+k and i+2j+3k",
+   [
+    336,
+    348,
+    360,
+    382
+   ]
+  ],
+  [
+   "Vector in the plane of two given vectors with a given projection on a third (1/√3 or √(2/3))",
+   [
+    333,
+    349,
+    381,
+    384,
+    514
+   ]
+  ],
+  [
+   "Number or sum of real values of λ for which λi+j+k, i+λj+k, i+j+λk (or with λ²) are coplanar",
+   [
+    257,
+    350
+   ]
+  ],
+  [
+   "Vector projection of PQ on AB for given points",
+   [
+    331,
+    352
+   ]
+  ],
+  [
+   "Dot-product conditions on position vectors: the point is the orthocentre",
+   [
+    302,
+    358
+   ]
+  ],
+  [
+   "Area of parallelogram on 3a+2b, a+3b (or 3a+b, a+3b) from the area on a, b",
+   [
+    315,
+    359,
+    430
+   ]
+  ],
+  [
+   "Area of a triangle with a variable vertex is √6: find the variable",
+   [
+    309,
+    368
+   ]
+  ],
+  [
+   "Figure with |u|, |v| and a 150° angle marked: |u×v|",
+   [
+    306,
+    370
+   ]
+  ],
+  [
+   "c = xi+(x−2)j−k lies in the plane of i+j+k and i−j+2k: find x",
+   [
+    366,
+    465
+   ]
+  ],
+  [
+   "a + pb collinear with c and b + qc collinear with a",
+   [
+    305,
+    374
+   ]
+  ],
+  [
+   "Axes rotated: components (1, 2p) become (1, p+1); find p",
+   [
+    300,
+    385
+   ]
+  ],
+  [
+   "a·[(b+c)×(a+b+c)] or a·[(b×c)×(a+b+c)]: value",
+   [
+    276,
+    395,
+    476
+   ]
+  ],
+  [
+   "Each vector perpendicular to the sum of the other two: |a+b+c|",
+   [
+    391,
+    427,
+    434
+   ]
+  ],
+  [
+   "a = 2λ²i+4λj+k and b = 7i−2j+λk make an obtuse angle: range of λ",
+   [
+    388,
+    397
+   ]
+  ],
+  [
+   "a = 4i+13j−18k written as xb+yc with b = i−2j+3k, c = 2i+3j−4k",
+   [
+    327,
+    399
+   ]
+  ],
+  [
+   "AB and AC (e.g. 3i+4k, 5i−2j+4k) given: length of the median through A",
+   [
+    263,
+    404,
+    466
+   ]
+  ],
+  [
+   "2i−j±k, i+2j−3k and 3i+λj+5k coplanar: find λ",
+   [
+    408,
+    413,
+    454,
+    494
+   ]
+  ],
+  [
+   "Maximum of [u v w] with w a unit vector = |u×v|",
+   [
+    410
+   ]
+  ],
+  [
+   "Bisector of an angle of a triangle meets the opposite side at D: find D or |AD|",
+   [
+    412,
+    439
+   ]
+  ],
+  [
+   "a = 3i+j−k, b = 2i−j+(7 or 23)k, c = 7i−j+23k: coplanar, collinear or perpendicular?",
+   [
+    396,
+    441
+   ]
+  ],
+  [
+   "Two unit vectors with |a+b| given (e.g. their sum is a unit vector): angle or |a−b|",
+   [
+    433
+   ]
+  ],
+  [
+   "Quadrilateral with M, N mid-points of two opposite sides: AD + BC = t·MN",
+   [
+    423,
+    451,
+    484
+   ]
+  ],
+  [
+   "Volume of tetrahedron A(−1,2,3), B(3,−2,1), C(2,1,3), D(−1,−2,4)",
+   [
+    453,
+    460
+   ]
+  ],
+  [
+   "(a×b)·(a×c) for given a, b, c",
+   [
+    405,
+    464
+   ]
+  ],
+  [
+   "c = (x−2)a + b and d = (2x+1)a − b collinear: find x",
+   [
+    442,
+    475
+   ]
+  ],
+  [
+   "Vertices 4i−2j, i+4j−3k, −i+5j+k: angle ABC",
+   [
+    367,
+    499
+   ]
+  ],
+  [
+   "2a + 3b − 5c = 0: ratio in which C divides AB",
+   [
+    377,
+    502
+   ]
+  ],
+  [
+   "Lines through 6a−4b+4c, −4c and −a−2b−3c, a+2b−5c: point of intersection",
+   [
+    487,
+    508
+   ]
+  ],
+  [
+   "Centroid, orthocentre and circumcentre (Euler line): vector relation",
+   [
+    486,
+    496
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Numbers 297, 312, 417, 422 do not exist in this range. All keys in range were checked by working; none look wrong. #395 as printed, a·[(b×c)×(a+b+c)], is not 0 in general (e.g. a=b=i, c=j gives −1); it is a misprint of #276/#476 a·[(b+c)×(a+b+c)] = 0, and key D (0) matches the intended problem. #261 and #294/#473 are the same (2a−b)·[(a×b)×(a+2b)] problem; #261's a is not a unit vector as printed (typo), key C (−5) matches the intended version. #508 is #487 with options in a, b, c: the meeting point −4c is not offered, so key D (None of these) is right. The part-1 family 'Vectors with a, b, c ... coplanar' now also holds the c = GM of a and b questions (#376, #446, #457). Some families were broadened: median family (#263, #404, #466), plane-projection family (#333, #349, #381, #384, #514)."
+}
