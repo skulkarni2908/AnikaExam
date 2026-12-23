@@ -121,6 +121,11 @@
    "Mean free path λ = 1/(√2πd²n); at constant volume n is unchanged, so λ stays 1500 d (A), not (373/273)×1500 d (B, which would be the constant-pressure answer)"
   ],
   [
+   "physics__magnetism-and-matter",
+   75,
+   "The couple MB sinθ halves when θ goes from 90° to 30°, so the magnet must be rotated through 60° = sin⁻¹(0.866), option A; key D (sin⁻¹0.5 = 30°) is the final angle with the field, not the angle of rotation"
+  ],
+  [
    "physics__ray-optics",
    69,
    "Objective of a compound microscope has short focal length and small aperture (as #204 keys D); key C 'small and large' looks wrong; correct is D"
@@ -355,6 +360,10 @@
   [
    "physics__heat-and-thermodynamics",
    "No misfiled questions. Added one type HM (modes of heat transfer: #365, #607). #326: with v = 61 m/s, M = 3RT/v² ≈ 2 kg/mol, so key '2' only works with M read in kg/mol (probably v was 1.93 km/s in the original). #313 prints no emissivity ratio (key implies 81:1); grouped with the emissivity-ratio family. #560 key D says 'molecules in one mole'; PV/kT is really the number of molecules in the sample. #393/#510: exact rise is 406%, key '400%' approx. #351: exact 4.76%, key 4.70%."
+  ],
+  [
+   "physics__magnetism-and-matter",
+   "64 -> physics__electromagnetic-induction (Lenz's law, induced current in a coil). #44: with 30 oscillations/min (T = 2 s) and B doubled, T = √2 s, which is not among the options; key A (2/√3 s) reads 'increased by two times' as B becoming 3B, so the key is left as given."
   ],
   [
    "physics__moving-charges-and-magnetism",

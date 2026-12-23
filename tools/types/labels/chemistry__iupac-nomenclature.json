@@ -1,0 +1,451 @@
+{
+ "chapter": "chemistry__iupac-nomenclature",
+ "range": [
+  1,
+  132
+ ],
+ "types": {
+  "CN": {
+   "name": "Common/trivial name ↔ IUPAC name",
+   "method": "Recall the structure behind the common name (allyl, crotyl, catechol, mesityl oxide, isobutyl…), then name it by IUPAC rules (or the reverse)"
+  },
+  "ST": {
+   "name": "IUPAC name of an open-chain structure (bond-line or condensed)",
+   "method": "Longest chain containing the principal group and multiple bonds; lowest locants to suffix, then double bond, then substituents; alphabetical order breaks ties; ethers as alkoxyalkanes"
+  },
+  "CY": {
+   "name": "IUPAC name of a ring compound (cycloalkane derivatives, substituted benzene, bicyclic)",
+   "method": "Ring is parent; C1 at the principal group (-ol, -one), else lowest locant set; tie → first in alphabetical order gets lower number"
+  },
+  "PF": {
+   "name": "Polyfunctional compounds: principal functional group priority and naming",
+   "method": "Priority: -COOH > -SO₃H > -COOR > -COCl > -CONH₂ > -CN > -CHO > >C=O > -OH > -NH₂ > C=C > C≡C; highest is the suffix, rest are prefixes (formyl, hydroxy, oxo)"
+  },
+  "HC": {
+   "name": "Heterocycles: heteroatom and formula (furan, thiophene, pyrrole, pyridine, pyran, piperidine, THF)",
+   "method": "Recall: furan/pyran/THF → O, thiophene → S, pyrrole/pyridine/piperidine → N; pyridine C₅H₅N, furan has 2 C=C"
+  },
+  "CB": {
+   "name": "Carbinol system names of alcohols",
+   "method": "Treat CH₃OH as carbinol; name the groups replacing its H atoms (tert-butyl alcohol = trimethylcarbinol)"
+  },
+  "HS": {
+   "name": "Theory: homologous series and naming systems",
+   "method": "Same functional group and general formula, successive members differ by -CH₂- (14 g/mol), similar chemical properties; common names of acids come from their sources"
+  },
+  "BL": {
+   "name": "Structure or formula from a name (bond-line formula, molecular formula)",
+   "method": "Draw the parent chain from the name, place substituents at their locants, then count C, H, heteroatoms"
+  },
+  "DC": {
+   "name": "Counting: primary/secondary/tertiary carbons, sp³ carbons, H atoms, groups, isomeric radicals",
+   "method": "Draw the full structure; primary C bonded to one C, sp³ = all single bonds; count each kind"
+  }
+ },
+ "q": {
+  "1": "ST",
+  "2": "CN",
+  "3": "ST",
+  "4": "CN",
+  "5": "HS",
+  "6": "CN",
+  "7": "CY",
+  "8": "PF",
+  "9": "ST",
+  "10": "ST",
+  "11": "CY",
+  "12": "CY",
+  "13": "CN",
+  "14": "CB",
+  "15": "HS",
+  "16": "CN",
+  "17": "HC",
+  "18": "CB",
+  "19": "CY",
+  "20": "HC",
+  "21": "CN",
+  "22": "PF",
+  "23": "CN",
+  "24": "ST",
+  "25": "PF",
+  "26": "CY",
+  "27": "PF",
+  "28": "CY",
+  "29": "PF",
+  "30": "ST",
+  "31": "CY",
+  "32": "CN",
+  "33": "CY",
+  "34": "HC",
+  "35": "ST",
+  "36": "PF",
+  "37": "CY",
+  "38": "HC",
+  "39": "CY",
+  "40": "PF",
+  "41": "HC",
+  "42": "CN",
+  "43": "HC",
+  "44": "DC",
+  "45": "PF",
+  "46": "PF",
+  "47": "PF",
+  "48": "BL",
+  "49": "CY",
+  "50": "CY",
+  "51": "ST",
+  "52": "CN",
+  "53": "CN",
+  "54": "CN",
+  "55": "PF",
+  "56": "CN",
+  "57": "CY",
+  "58": "ST",
+  "59": "ST",
+  "60": "PF",
+  "61": "DC",
+  "62": "CY",
+  "63": "HC",
+  "64": "ST",
+  "65": "ST",
+  "66": "PF",
+  "67": "BL",
+  "68": "CY",
+  "69": "CN",
+  "70": "CN",
+  "71": "PF",
+  "72": "CN",
+  "73": "CY",
+  "74": "DC",
+  "75": "ST",
+  "76": "CY",
+  "77": "ST",
+  "78": "CN",
+  "79": "CN",
+  "80": "CN",
+  "81": "BL",
+  "82": "ST",
+  "83": "PF",
+  "84": "CN",
+  "85": "CN",
+  "86": "CN",
+  "87": "CN",
+  "88": "CN",
+  "89": "ST",
+  "90": "BL",
+  "91": "CY",
+  "92": "CN",
+  "93": "ST",
+  "94": "DC",
+  "95": "CN",
+  "96": "HC",
+  "97": "ST",
+  "98": "CN",
+  "99": "ST",
+  "100": "CN",
+  "101": "ST",
+  "102": "HC",
+  "103": "CN",
+  "104": "PF",
+  "105": "HS",
+  "106": "ST",
+  "107": "HS",
+  "108": "CY",
+  "109": "DC",
+  "110": "CN",
+  "111": "CN",
+  "112": "CN",
+  "113": "BL",
+  "114": "CN",
+  "115": "CN",
+  "116": "CY",
+  "117": "BL",
+  "118": "CN",
+  "119": "CN",
+  "120": "DC",
+  "121": "ST",
+  "122": "DC",
+  "123": "ST",
+  "124": "CN",
+  "125": "BL",
+  "126": "DC",
+  "127": "CY",
+  "128": "ST",
+  "129": "HS",
+  "130": "CN",
+  "131": "ST",
+  "132": "ST"
+ },
+ "fam": [
+  [
+   "Phenol common names ↔ benzene-diol/triol (catechol, resorcinol, hydroquinone/quinol, pyrogallol, phloroglucinol)",
+   [
+    13,
+    21,
+    23,
+    32,
+    42,
+    52,
+    70,
+    72,
+    78,
+    95,
+    100,
+    112
+   ]
+  ],
+  [
+   "Which heterocycle contains N / O / S (furan, thiophene, pyrrole, pyridine, pyran, piperidine, THF)",
+   [
+    17,
+    20,
+    34,
+    38,
+    41,
+    43,
+    63,
+    102
+   ]
+  ],
+  [
+   "Carbinol name of tert-/sec-butyl alcohol",
+   [
+    14,
+    18
+   ]
+  ],
+  [
+   "Molar mass difference between neighbouring homologues (14 g)",
+   [
+    15,
+    105
+   ]
+  ],
+  [
+   "True/false statements about a homologous series",
+   [
+    5,
+    107
+   ]
+  ],
+  [
+   "IUPAC name of allyl compounds (allyl bromide, allylamine)",
+   [
+    2,
+    16,
+    80
+   ]
+  ],
+  [
+   "Molecular formula of allyl chloride / 3-bromopropene",
+   [
+    113,
+    117
+   ]
+  ],
+  [
+   "IUPAC name of glycerol (propane-1,2,3-triol)",
+   [
+    56,
+    79
+   ]
+  ],
+  [
+   "IUPAC name of mesityl oxide (4-methylpent-3-en-2-one)",
+   [
+    86,
+    119
+   ]
+  ],
+  [
+   "Crotyl alcohol: but-2-en-1-ol",
+   [
+    69,
+    92
+   ]
+  ],
+  [
+   "IUPAC name of isobutyl chloride/bromide (1-halo-2-methylpropane)",
+   [
+    110,
+    114
+   ]
+  ],
+  [
+   "N-substituted amine names (N-ethyl-N-methylpropan-2-amine, N,N-dimethylmethanamine)",
+   [
+    54,
+    93
+   ]
+  ],
+  [
+   "Bond-line: CH₃CH=CH–CH(CH₃)–NH₂ (pent-3-en-2-amine)",
+   [
+    9,
+    82
+   ]
+  ],
+  [
+   "Bond-line: 3-bromo/chloro-4-methylhex-3-ene",
+   [
+    24,
+    58,
+    64,
+    97
+   ]
+  ],
+  [
+   "Bond-line: 4-bromo/chloro-3-methylpent-2-ene",
+   [
+    35,
+    51,
+    101
+   ]
+  ],
+  [
+   "Bond-line: 2-iodo/bromo-4,5-dimethylhept-3-ene",
+   [
+    65,
+    75
+   ]
+  ],
+  [
+   "(CH₃)₄C: 2,2-dimethylpropane",
+   [
+    59,
+    99
+   ]
+  ],
+  [
+   "Ether from structure: name as alkoxyalkane",
+   [
+    1,
+    121,
+    131,
+    132
+   ]
+  ],
+  [
+   "Methoxy-dimethylcyclobutane: 3-methoxy-1,1-dimethylcyclobutane",
+   [
+    31,
+    37,
+    49,
+    62
+   ]
+  ],
+  [
+   "Methoxy-dimethylcyclobutane: 2-methoxy-1,1-dimethylcyclobutane",
+   [
+    19,
+    57
+   ]
+  ],
+  [
+   "Dimethylcyclopentanol: 2,5-dimethylcyclopentanol",
+   [
+    28,
+    39
+   ]
+  ],
+  [
+   "Ethyl-methylcyclopentanol: 2-ethyl-5-methylcyclopentanol",
+   [
+    33,
+    68
+   ]
+  ],
+  [
+   "Ethyl-methylcycloheptanol: 3-ethyl-6-methylcycloheptanol",
+   [
+    11,
+    108
+   ]
+  ],
+  [
+   "2-Chloro-4-methylcyclohexanone",
+   [
+    73,
+    91
+   ]
+  ],
+  [
+   "Benzene ring with CHO, COOH, CH₃: 5-formyl-2-methylbenzoic acid",
+   [
+    22,
+    104
+   ]
+  ],
+  [
+   "Benzene ring with OH, CHO, CH₃: 3-hydroxy-5-methylbenzaldehyde",
+   [
+    27,
+    36
+   ]
+  ],
+  [
+   "Benzene ring with OH, COOH, C₂H₅: ethyl-hydroxybenzoic acid",
+   [
+    40,
+    46
+   ]
+  ],
+  [
+   "Benzene ring with COOH, OH, CH₃: 3-hydroxy-4-methylbenzoic acid",
+   [
+    45,
+    83
+   ]
+  ],
+  [
+   "Which group has the highest priority for the principal functional group",
+   [
+    25,
+    29,
+    55,
+    60
+   ]
+  ],
+  [
+   "Correct priority order of functional groups",
+   [
+    8,
+    47
+   ]
+  ],
+  [
+   "Number of sp³ carbons in a given compound",
+   [
+    61,
+    74
+   ]
+  ],
+  [
+   "Number of primary (secondary, tertiary) carbon atoms",
+   [
+    94,
+    109,
+    120
+   ]
+  ],
+  [
+   "Choose the correct bond-line formula for a given name/formula",
+   [
+    48,
+    81,
+    125
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   40,
+   "Locant set {1,3,5} is the same both ways, so the alphabetically first prefix (ethyl) gets the lower number: 3-ethyl-5-hydroxybenzoic acid = option C, not D"
+  ],
+  [
+   46,
+   "Same structure as #40: correct name is 3-ethyl-5-hydroxybenzoic acid = option C, not D"
+  ]
+ ],
+ "notes": "No misfiled questions. Heterocycle formula question #96 is typed HC but not in the heterocycle family."
+}

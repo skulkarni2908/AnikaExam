@@ -1,0 +1,396 @@
+{
+ "chapter": "physics__magnetism-and-matter",
+ "range": [
+  1,
+  113
+ ],
+ "types": {
+  "MP": {
+   "name": "Theory: properties of dia-, para- and ferromagnetic materials",
+   "method": "Recall sign/size of χ, behaviour in a field, temperature dependence, hysteresis (retentivity, coercivity), domains, Curie point, uses (soft iron, shielding)"
+  },
+  "REL": {
+   "name": "Relations between B, H, M, χ and μ",
+   "method": "μ = B/H with B = Φ/A; B = μ₀(H + M); χ = M/H; μᵣ = 1 + χ; μ = μ₀μᵣ"
+  },
+  "MAG": {
+   "name": "Intensity of magnetisation from moment and volume",
+   "method": "M = m/V, with V = mass/density, l×A, πr²l or N atoms in a domain (M = Nm/V)"
+  },
+  "CUR": {
+   "name": "Curie's law",
+   "method": "χ = C/T (M = CB/T), so χ₁T₁ = χ₂T₂ (use kelvin)"
+  },
+  "SOL": {
+   "name": "Solenoid or toroid with a magnetic core",
+   "method": "H = nI; B = μ₀μᵣnI = μ₀nI(1+χ); M = χH; percentage increase in B = χ×100"
+  },
+  "WT": {
+   "name": "Dipole in a uniform field: torque, work, potential energy, pole force",
+   "method": "τ = MB sinθ; W = MB(cosθ₁ − cosθ₂); U = −MB cosθ; F = mB on each pole, M = m×l"
+  },
+  "OSC": {
+   "name": "Oscillating magnet (vibration magnetometer)",
+   "method": "T = 2π√(I/MB), f ∝ √(MB/I); for cut or stacked magnets find the new I and M"
+  },
+  "ORB": {
+   "name": "Magnetic moment of a current loop or orbiting electron",
+   "method": "m = NIA (loop of wire length L: r = L/2π); electron: μ = (e/2m)L, opposite to L; Bohr magneton eh/4πm"
+  },
+  "FLD": {
+   "name": "Field of a bar magnet / short dipole at axial and equatorial points",
+   "method": "B_axial = (μ₀/4π)·2M/d³, B_eq = (μ₀/4π)·M/d³ (long magnet: 2Md/(d²−l²)²); add perpendicular fields as vectors"
+  },
+  "EM": {
+   "name": "Earth's magnetism: dip and horizontal component",
+   "method": "B_H = B cosδ, B_V = B sinδ"
+  },
+  "CUT": {
+   "name": "Cutting, bending or combining magnets: new magnetic moment or pole strength",
+   "method": "Pole strength m stays the same along the length; M = m × distance between the poles (semicircle: 2L/π, L-shape: L/√2); add moments as vectors"
+  },
+  "TH": {
+   "name": "Theory: magnets, field lines and definitions",
+   "method": "Recall: field lines inside a magnet run S→N, magnetisation = moment per unit volume, dipole moment is a property of the magnet, potential on the bisector is zero"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "MP",
+  "2": "WT",
+  "3": "REL",
+  "4": "REL",
+  "5": "REL",
+  "6": "ORB",
+  "7": "MAG",
+  "8": "REL",
+  "9": "REL",
+  "10": "OSC",
+  "11": "MP",
+  "12": "OSC",
+  "13": "SOL",
+  "14": "MAG",
+  "15": "REL",
+  "16": "MP",
+  "17": "SOL",
+  "18": "REL",
+  "19": "MP",
+  "20": "SOL",
+  "21": "CUR",
+  "22": "WT",
+  "23": "MAG",
+  "24": "MP",
+  "25": "MP",
+  "26": "MP",
+  "27": "SOL",
+  "28": "MP",
+  "29": "OSC",
+  "30": "REL",
+  "31": "REL",
+  "32": "SOL",
+  "33": "MP",
+  "34": "MAG",
+  "35": "MP",
+  "36": "REL",
+  "37": "ORB",
+  "38": "REL",
+  "39": "ORB",
+  "40": "REL",
+  "41": "OSC",
+  "42": "REL",
+  "43": "MP",
+  "44": "OSC",
+  "45": "MP",
+  "46": "MP",
+  "47": "MP",
+  "48": "MAG",
+  "49": "SOL",
+  "50": "CUR",
+  "51": "CUT",
+  "52": "MP",
+  "53": "REL",
+  "54": "REL",
+  "55": "MAG",
+  "56": "CUT",
+  "57": "REL",
+  "58": "OSC",
+  "59": "WT",
+  "60": "ORB",
+  "61": "MAG",
+  "62": "REL",
+  "63": "REL",
+  "64": "X",
+  "65": "REL",
+  "66": "MP",
+  "67": "MP",
+  "68": "MP",
+  "69": "WT",
+  "70": "CUT",
+  "71": "MAG",
+  "72": "MP",
+  "73": "MAG",
+  "74": "MP",
+  "75": "WT",
+  "76": "CUR",
+  "77": "EM",
+  "78": "MP",
+  "79": "FLD",
+  "80": "REL",
+  "81": "MAG",
+  "82": "CUT",
+  "83": "MP",
+  "84": "FLD",
+  "85": "REL",
+  "86": "MAG",
+  "87": "FLD",
+  "88": "CUT",
+  "89": "REL",
+  "90": "REL",
+  "91": "WT",
+  "92": "TH",
+  "93": "TH",
+  "94": "CUR",
+  "95": "CUT",
+  "96": "FLD",
+  "97": "MP",
+  "98": "REL",
+  "99": "MAG",
+  "100": "MP",
+  "101": "TH",
+  "102": "FLD",
+  "103": "MP",
+  "104": "CUR",
+  "105": "WT",
+  "106": "SOL",
+  "107": "REL",
+  "108": "CUT",
+  "109": "MP",
+  "110": "OSC",
+  "111": "MP",
+  "112": "MP",
+  "113": "TH"
+ },
+ "fam": [
+  [
+   "Iron rod/bar in a field H with flux Φ through area A: find its permeability",
+   [
+    4,
+    8,
+    15,
+    18,
+    38,
+    57,
+    80,
+    98,
+    107
+   ]
+  ],
+  [
+   "Relation between B, H, μ₀ and χ: B/H = μ₀(1+χ)",
+   [
+    9,
+    36,
+    42,
+    85
+   ]
+  ],
+  [
+   "Toroid filled with a material of susceptibility χ: percentage increase in B",
+   [
+    13,
+    27
+   ]
+  ],
+  [
+   "Field inside a solenoid with an iron core: B = μ₀nI(1+χ)",
+   [
+    20,
+    106
+   ]
+  ],
+  [
+   "Solenoid (n turns/m, current I) with a core of given μᵣ: magnetisation of the core",
+   [
+    32,
+    49
+   ]
+  ],
+  [
+   "Sample of given mass and density with given moment: magnetisation",
+   [
+    14,
+    55,
+    73,
+    86
+   ]
+  ],
+  [
+   "Bar magnet of given length, cross-section and moment: intensity of magnetisation",
+   [
+    34,
+    61,
+    99
+   ]
+  ],
+  [
+   "Cylindrical rod 5 cm long, 1 cm diameter, M = 5.3×10³ A/m: dipole moment",
+   [
+    48,
+    81
+   ]
+  ],
+  [
+   "Cubic domain with N atoms of moment m each: magnetisation",
+   [
+    7,
+    71
+   ]
+  ],
+  [
+   "Susceptibility ↔ relative permeability (μᵣ = 1 + χ)",
+   [
+    30,
+    65,
+    90
+   ]
+  ],
+  [
+   "Susceptibility of a rod given: absolute permeability μ = μ₀(1+χ)",
+   [
+    40,
+    53,
+    54
+   ]
+  ],
+  [
+   "Relative permeability ↔ absolute permeability (μ = μ₀μᵣ)",
+   [
+    62,
+    63
+   ]
+  ],
+  [
+   "Magnetised rod/wire bent into a semicircle: new moment",
+   [
+    51,
+    70
+   ]
+  ],
+  [
+   "Magnetised wire bent into an L-shape: new moment",
+   [
+    56,
+    82
+   ]
+  ],
+  [
+   "Material for an electromagnet (soft iron: low retentivity, low coercivity)",
+   [
+    1,
+    52
+   ]
+  ],
+  [
+   "Magnetic shielding is done with a soft ferromagnetic material",
+   [
+    24,
+    46
+   ]
+  ],
+  [
+   "Graph of χ against T for a diamagnetic substance",
+   [
+    19,
+    28
+   ]
+  ],
+  [
+   "Materials with negative susceptibility",
+   [
+    33,
+    83
+   ]
+  ],
+  [
+   "Susceptibility of a paramagnetic substance is small and positive",
+   [
+    26,
+    72,
+    100
+   ]
+  ],
+  [
+   "Curie's law in the form M = CB/T",
+   [
+    50,
+    104
+   ]
+  ],
+  [
+   "Paramagnetic χ at one temperature: find χ at another",
+   [
+    76,
+    94
+   ]
+  ],
+  [
+   "Ferromagnet heated above its Curie temperature",
+   [
+    43,
+    111
+   ]
+  ],
+  [
+   "Torque on a magnet at different angles to the field (τ ∝ sinθ)",
+   [
+    69,
+    75
+   ]
+  ],
+  [
+   "Oscillating magnet: frequency or period when the field B changes",
+   [
+    12,
+    44
+   ]
+  ],
+  [
+   "Oscillating magnet with changed moment of inertia and magnetic moment",
+   [
+    10,
+    58
+   ]
+  ],
+  [
+   "Diamagnetic body (gold sphere etc.) is repelled / pushed out of a field",
+   [
+    74,
+    112
+   ]
+  ],
+  [
+   "Two short magnets kept perpendicular: resultant field at a point",
+   [
+    79,
+    96
+   ]
+  ],
+  [
+   "Dipole in a field: extreme potential energy / maximum work in rotating it",
+   [
+    59,
+    105
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   75,
+   "The couple MB sinθ halves when θ goes from 90° to 30°, so the magnet must be rotated through 60° = sin⁻¹(0.866), option A; key D (sin⁻¹0.5 = 30°) is the final angle with the field, not the angle of rotation"
+  ]
+ ],
+ "notes": "64 -> physics__electromagnetic-induction (Lenz's law, induced current in a coil). #44: with 30 oscillations/min (T = 2 s) and B doubled, T = √2 s, which is not among the options; key A (2/√3 s) reads 'increased by two times' as B becoming 3B, so the key is left as given."
+}
