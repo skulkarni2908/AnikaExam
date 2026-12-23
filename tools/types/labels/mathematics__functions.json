@@ -1,0 +1,317 @@
+{
+ "chapter": "mathematics__functions",
+ "range": [
+  1,
+  111
+ ],
+ "types": {
+  "DOM": {
+   "name": "Domain of a function",
+   "method": "Collect conditions: denominator ≠ 0, expression under √ ≥ 0 (>0 if also in denominator), log argument > 0, sin⁻¹/cos⁻¹ argument in [−1,1], ⁿCᵣ needs n ≥ r ≥ 0 integers; intersect"
+  },
+  "RNG": {
+   "name": "Range of a function",
+   "method": "Put y = f(x) and solve for x (discriminant ≥ 0 for quadratic/quadratic), or use bounds of the building blocks (x² ≥ 0, aˣ > 0, sin x ≤ 1); range of f(x) = 1 + 1/(…) from min of (…)"
+  },
+  "CMP": {
+   "name": "Composite functions f∘g: evaluate, simplify or find f",
+   "method": "Substitute g(x) into f; to find f from f(g(x)), put t = g(x) and rewrite; (ax+b)/(cx−a) is self-inverse so f∘f = x"
+  },
+  "INV": {
+   "name": "Inverse function",
+   "method": "Write y = f(x), solve for x, swap; f⁻¹(k) = the x with f(x) = k; (f∘g)⁻¹ = g⁻¹∘f⁻¹"
+  },
+  "FE": {
+   "name": "Functional equations",
+   "method": "Replace x by the paired argument (1−x, 1/x) and solve the two equations simultaneously; for f(x+y) = f(x)f(y)-types put x = y = 0, then differentiate"
+  },
+  "ID": {
+   "name": "Evaluate f, use its identities, or find its constants from given values",
+   "method": "Substitute directly; log((1+x)/(1−x)) gives f(2x/(1+x²)) = 2f(x); cos/cosh-type product-to-sum identities; equate values/coefficients to find a, b, c"
+  },
+  "GIF": {
+   "name": "Greatest integer [x] and fractional part {x}",
+   "method": "[x] = n ⇔ n ≤ x < n+1; {x} = x − [x] ∈ [0,1); for negative x, [−1.4] = −2 and {−1.4} = 0.6; {x} + {−x} = 1 for non-integer x"
+  },
+  "OO": {
+   "name": "One-one / onto (injective, surjective, bijective)",
+   "method": "One-one: f(a) = f(b) ⇒ a = b (or strictly monotonic); onto: range = codomain; |x|, x² are many-one on R"
+  },
+  "EO": {
+   "name": "Even/odd functions and period",
+   "method": "Check f(−x) = f(x) (even) or −f(x) (odd); period of cos(kx) = 2π/|k|, of |cos x| or |sin x| = π"
+  },
+  "REL": {
+   "name": "Relations: is it a function? domain and range of a relation",
+   "method": "A function maps every element of A to exactly one image; list the pairs to read off domain and range"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "ID",
+  "2": "DOM",
+  "3": "GIF",
+  "4": "FE",
+  "5": "RNG",
+  "6": "DOM",
+  "7": "GIF",
+  "8": "DOM",
+  "9": "CMP",
+  "10": "RNG",
+  "11": "INV",
+  "12": "DOM",
+  "13": "DOM",
+  "14": "CMP",
+  "15": "CMP",
+  "16": "DOM",
+  "17": "CMP",
+  "18": "CMP",
+  "19": "DOM",
+  "20": "CMP",
+  "21": "DOM",
+  "22": "CMP",
+  "23": "FE",
+  "24": "INV",
+  "25": "DOM",
+  "26": "CMP",
+  "27": "DOM",
+  "28": "EO",
+  "29": "GIF",
+  "30": "INV",
+  "31": "ID",
+  "32": "CMP",
+  "33": "INV",
+  "34": "ID",
+  "35": "GIF",
+  "36": "OO",
+  "37": "RNG",
+  "38": "GIF",
+  "39": "INV",
+  "40": "INV",
+  "41": "CMP",
+  "42": "DOM",
+  "43": "DOM",
+  "44": "CMP",
+  "45": "ID",
+  "46": "DOM",
+  "48": "CMP",
+  "49": "INV",
+  "50": "RNG",
+  "51": "DOM",
+  "52": "FE",
+  "53": "CMP",
+  "54": "CMP",
+  "55": "CMP",
+  "56": "DOM",
+  "57": "INV",
+  "58": "CMP",
+  "59": "GIF",
+  "60": "DOM",
+  "61": "RNG",
+  "62": "OO",
+  "63": "FE",
+  "64": "CMP",
+  "65": "RNG",
+  "66": "CMP",
+  "67": "INV",
+  "68": "CMP",
+  "69": "OO",
+  "70": "ID",
+  "71": "GIF",
+  "72": "CMP",
+  "73": "DOM",
+  "74": "RNG",
+  "75": "GIF",
+  "76": "DOM",
+  "77": "GIF",
+  "78": "REL",
+  "79": "DOM",
+  "80": "ID",
+  "81": "INV",
+  "82": "REL",
+  "83": "RNG",
+  "84": "INV",
+  "85": "INV",
+  "86": "GIF",
+  "87": "DOM",
+  "88": "CMP",
+  "89": "ID",
+  "90": "DOM",
+  "91": "ID",
+  "92": "CMP",
+  "94": "ID",
+  "95": "EO",
+  "96": "INV",
+  "97": "CMP",
+  "98": "DOM",
+  "99": "DOM",
+  "100": "EO",
+  "101": "CMP",
+  "102": "CMP",
+  "103": "RNG",
+  "104": "EO",
+  "105": "ID",
+  "106": "OO",
+  "107": "FE",
+  "108": "ID",
+  "109": "CMP",
+  "110": "INV",
+  "111": "X"
+ },
+ "fam": [
+  [
+   "Domain of 1/√(|x| − x) or 1/√(x + |x|)",
+   [
+    2,
+    6,
+    79
+   ]
+  ],
+  [
+   "Domain of √(x − a) + √(b − x)",
+   [
+    12,
+    27,
+    76
+   ]
+  ],
+  [
+   "Domain of y defined by 2ˣ + 2ʸ = 2 (or eˣ + e^f(x) = e)",
+   [
+    21,
+    42,
+    43,
+    51,
+    56
+   ]
+  ],
+  [
+   "[x]² − 5[x] + 6 = 0: solution set",
+   [
+    7,
+    29,
+    38
+   ]
+  ],
+  [
+   "Evaluate an expression in [x] and {x} at a given decimal (e.g. f(−1.4), f(π))",
+   [
+    71,
+    75,
+    77
+   ]
+  ],
+  [
+   "f(x) = log((1−x)/(1+x)): value of f(2x/(1+x²)), f((3x+x³)/(1+3x²)) etc.",
+   [
+    1,
+    31,
+    45
+   ]
+  ],
+  [
+   "Product identity: f(x)f(y) for f = cos(log x) or (2ˣ+2⁻ˣ)/2",
+   [
+    70,
+    105
+   ]
+  ],
+  [
+   "Find a quadratic's coefficients from given values f(0), f(1), f(2)…",
+   [
+    80,
+    89,
+    108
+   ]
+  ],
+  [
+   "f(x) = x² − 3x + 4 and f(x) = f(2x + 1): find x",
+   [
+    91,
+    94
+   ]
+  ],
+  [
+   "f(x) = (ax+b)/(cx−a) is its own inverse: f∘f = x, f⁻¹ = f, f(f(f(2)))",
+   [
+    22,
+    41,
+    81,
+    88,
+    97,
+    109
+   ]
+  ],
+  [
+   "f(x) = (a−x)/(a+x) with f∘f = x: find f(−1/2) or f(−1/5)",
+   [
+    48,
+    64,
+    68
+   ]
+  ],
+  [
+   "f = (3x+4)/(5x−7), g = (7x+4)/(5x−3) (g = f⁻¹): f(g(x)), (g∘f)(3)",
+   [
+    55,
+    92
+   ]
+  ],
+  [
+   "Given g(x) = 1 ± √x and f(g(x)): find f(6) or f(f(x))",
+   [
+    14,
+    54
+   ]
+  ],
+  [
+   "f∘g = g∘f for linear f and g: condition / find k",
+   [
+    17,
+    101
+   ]
+  ],
+  [
+   "Inverse of a linear-fractional f(x) = (ax+b)/(cx+d)",
+   [
+    11,
+    24,
+    49
+   ]
+  ],
+  [
+   "(f∘g)⁻¹ for given f and g (e.g. f = 2x−3, g = x³+5)",
+   [
+    33,
+    57,
+    96
+   ]
+  ],
+  [
+   "Range of (x² + ax + b)/(x² + x + 1)",
+   [
+    5,
+    37
+   ]
+  ],
+  [
+   "f(x+y) = f(x)f(y)-type equation with f′(0) given: find f′(3) or f(4)",
+   [
+    63,
+    107
+   ]
+  ],
+  [
+   "Period of a trigonometric function (cos πx, |cos x|)",
+   [
+    100,
+    104
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "111 -> calculus of finite differences (operators Δ, ∇; numerical methods), not functions. #47 and #93 are not in the source (no sheet). Keys spot-checked by working: 5, 14, 15, 17, 20, 22, 24, 26, 30, 35, 37, 44, 48, 52, 54, 57, 58, 59, 60, 61, 63, 77, 80, 82, 89, 90, 91, 94, 97, 101, 107, 108 all agree."
+}

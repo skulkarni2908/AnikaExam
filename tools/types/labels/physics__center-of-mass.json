@@ -1,0 +1,223 @@
+{
+ "chapter": "physics__center-of-mass",
+ "range": [
+  1,
+  64
+ ],
+ "types": {
+  "CM": {
+   "name": "Locating the centre of mass (particles, rods, spheres); shifting a particle",
+   "method": "x_cm = Σmᵢxᵢ/Σmᵢ (rod mass ∝ length, at its midpoint); to keep CM fixed m₁d₁ = m₂d₂, both moved towards the CM"
+  },
+  "HE": {
+   "name": "Head-on collision with coefficient of restitution",
+   "method": "Momentum conservation + e = (v₂ − v₁)/(u₁ − u₂); equal masses: v₂ = u(1+e)/2; body stops after hitting M at rest ⇒ e = m/M; elastic equal masses exchange velocities"
+  },
+  "PI": {
+   "name": "Perfectly inelastic and two-dimensional collisions (vector momentum)",
+   "method": "Conserve momentum as a vector: v = (m₁u₁ + m₂u₂)/(m₁+m₂) per component; KE loss = ½m₁u² − ½(m₁+m₂)v²; elastic equal masses at an angle: V² = V₁² + V₂²"
+  },
+  "RB": {
+   "name": "Ball dropped on the floor: rebound with e",
+   "method": "v = √(2gh), rebound speed = e·v, rebound height = e²h"
+  },
+  "EX": {
+   "name": "Explosion and recoil (momentum of the parts)",
+   "method": "Initial momentum (often zero) = vector sum of fragment momenta; KE ratio = M₂/M₁ for two parts from rest; rocket works on momentum conservation"
+  },
+  "IM": {
+   "name": "Impulse and force from rate of change of momentum",
+   "method": "J = Δp = m(v − u) (rebound: m(u+v)); F = Δp/Δt; stream of balls on a wall F = 2nmu; belt/gas: F = v·dm/dt; area under F–t = Δp"
+  },
+  "EQ": {
+   "name": "Equilibrium of a rod: moments about a support",
+   "method": "Take moments: w₁d₁ = w₂d₂; reaction on knife-edge A = W(r − x)/r"
+  },
+  "SP": {
+   "name": "Springs: cutting a spring and series combination",
+   "method": "k ∝ 1/length; series: total extension = f(1/K₁ + 1/K₂)"
+  },
+  "TH": {
+   "name": "Theory: elastic/inelastic collisions and conservation laws",
+   "method": "Elastic: KE and momentum conserved, e = 1; inelastic: only momentum conserved; rocket: linear momentum"
+  }
+ },
+ "q": {
+  "1": "PI",
+  "2": "HE",
+  "3": "CM",
+  "4": "HE",
+  "5": "CM",
+  "6": "CM",
+  "7": "TH",
+  "8": "HE",
+  "9": "EX",
+  "10": "PI",
+  "11": "CM",
+  "12": "IM",
+  "13": "HE",
+  "14": "HE",
+  "15": "IM",
+  "16": "HE",
+  "17": "CM",
+  "18": "CM",
+  "19": "HE",
+  "20": "IM",
+  "21": "HE",
+  "22": "EQ",
+  "23": "CM",
+  "24": "IM",
+  "25": "EQ",
+  "26": "EX",
+  "27": "SP",
+  "28": "PI",
+  "29": "RB",
+  "30": "PI",
+  "31": "TH",
+  "32": "RB",
+  "33": "SP",
+  "34": "CM",
+  "35": "HE",
+  "36": "TH",
+  "37": "HE",
+  "38": "IM",
+  "39": "HE",
+  "40": "IM",
+  "41": "IM",
+  "42": "HE",
+  "43": "HE",
+  "44": "PI",
+  "45": "PI",
+  "46": "RB",
+  "47": "CM",
+  "48": "IM",
+  "49": "EX",
+  "50": "IM",
+  "51": "PI",
+  "52": "TH",
+  "53": "TH",
+  "54": "IM",
+  "55": "EX",
+  "56": "CM",
+  "57": "IM",
+  "58": "PI",
+  "59": "EX",
+  "60": "PI",
+  "61": "EX",
+  "62": "HE",
+  "63": "IM",
+  "64": "IM"
+ },
+ "fam": [
+  [
+   "Elastic collision of equal blocks, first moves off at θ with speed V₁: speed of second",
+   [
+    1,
+    60
+   ]
+  ],
+  [
+   "M moving along x with V sticks to 2M moving along y with 3V: final velocity",
+   [
+    10,
+    30
+   ]
+  ],
+  [
+   "Moving body comes to rest after hitting a body at rest: coefficient of restitution",
+   [
+    4,
+    14,
+    19,
+    39,
+    42
+   ]
+  ],
+  [
+   "Elastic collision where the two masses exchange velocities: ratio of masses",
+   [
+    8,
+    37,
+    43
+   ]
+  ],
+  [
+   "Sphere hits identical sphere at rest with restitution e: velocity ratio",
+   [
+    13,
+    35,
+    62
+   ]
+  ],
+  [
+   "One particle moved by d towards the CM: how far must the other move",
+   [
+    23,
+    47,
+    56
+   ]
+  ],
+  [
+   "Stationary body explodes into two parts: ratio of kinetic energies",
+   [
+    9,
+    59
+   ]
+  ],
+  [
+   "Ball falls from 20 m, e = 0.4: velocity after first rebound",
+   [
+    29,
+    46
+   ]
+  ],
+  [
+   "Balls (molecules) hit a wall elastically n per second: force or momentum change per second",
+   [
+    20,
+    38,
+    41,
+    48
+   ]
+  ],
+  [
+   "Explosion into three parts, two moving perpendicular: momentum/velocity of the third",
+   [
+    49,
+    61
+   ]
+  ],
+  [
+   "Bodies stick together after collision: common velocity",
+   [
+    44,
+    45,
+    51
+   ]
+  ],
+  [
+   "Perfectly elastic collision: KE conserved, e = 1",
+   [
+    7,
+    52
+   ]
+  ],
+  [
+   "Ball rebounds from a wall or bat: impulse / force",
+   [
+    50,
+    63,
+    64
+   ]
+  ],
+  [
+   "Three identical bodies at the vertices of an equilateral triangle: centre of mass",
+   [
+    17,
+    34
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#27 and #33 are spring questions (spring constant of cut spring, springs in series); kept in this chapter as type SP, but they could belong with laws of motion/elasticity. #22, #25 are rod equilibrium (moments). All keys checked numerically; none found wrong. #44 has a typo '⁴2m' meaning 2m."
+}

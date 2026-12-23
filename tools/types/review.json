@@ -66,6 +66,11 @@
    "ae^x + be^{2x} + ce^{3x} + d = 0 has only 3 independent constants (divide by d), so order 3 (option C), not 4 (D)"
   ],
   [
+   "mathematics__differentiation",
+   182,
+   "For t = 3^x = √3 > 1, sin⁻¹(2t/(1+t²)) = π − 2tan⁻¹t, so f′(1/2) = −√3·log√3 (option C), not +√3·log√3 (key A)"
+  ],
+  [
    "mathematics__indefinite-integration",
    404,
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
@@ -333,6 +338,18 @@
    "Numbers 287 and 288 do not appear on the sheets (s048 jumps 286 -> 289). #207 repeats part-1 #164 (no part-1 family existed; family 'e^{y−x} dy/dx = y(sin x + cos x)/(1 + y log y)' created with only #207: add #164). #210 and #342 (27 g -> 8 g) form a new family, not one of the part-1 radioactive families. #209 and #265 joined the part-1 (2 + sin x) family. #300/#411 labelled EX (IF x makes it exact). #344 (2f = f′) labelled FN. #364 (DE from tan⁻¹x + tan⁻¹y = c) is FO but in the tan⁻¹ family with solve questions #215, #385. #414 key D 'None of these' is right since y‴ = 0 is not offered. No misfiled questions."
   ],
   [
+   "mathematics__differentiation",
+   "#153 does not exist in the sheets (numbering skips it); 186 questions labelled. #23 (3x²+4xy+5y²=0) is degenerate (only real point is the origin) but key y/x is the intended homogeneous answer. All keys worked out except #4, #86, #130, #181 (standard results, consistent)."
+  ],
+  [
+   "mathematics__differentiation",
+   "204 -> mathematics__application-of-derivatives (extreme points of f). 208 -> mathematics__limits-continuity-and-differentiability (where is x/(1+|x|) differentiable). No new types added; all part-1 codes reused. #194 read as the standard ∛(1+3x)∜(1+4x)⁵√(1+5x)/(⁷√(1+7x)⁸√(1+8x)) (key C = 1 fits). #248 sin⁻¹((5x+12√(1−x²))/13): sign of answer depends on the x-range, which is not given; key C (−1/√(1−x²)) not flagged. #265 question text is garbled LaTeX (sin⁻¹(3x−4x³), likely for x in (1/2,1)); key B fits that. #346 (x²−y²)/(x²+y²) = 100 is degenerate (no real non-zero points) but key A is the formal answer. All other keys worked out and consistent."
+  ],
+  [
+   "mathematics__functions",
+   "111 -> calculus of finite differences (operators Δ, ∇; numerical methods), not functions. #47 and #93 are not in the source (no sheet). Keys spot-checked by working: 5, 14, 15, 17, 20, 22, 24, 26, 30, 35, 37, 44, 48, 52, 54, 57, 58, 59, 60, 61, 63, 77, 80, 82, 89, 90, 91, 94, 97, 101, 107, 108 all agree."
+  ],
+  [
    "mathematics__indefinite-integration",
    "#131 and #160 do not exist on the sheets (209 questions). #212 on s035 is outside range and not labelled. All keys checked by working; none found wrong. Types assigned by the dominant step when a question chains methods (e.g. substitution then parts -> SUB). #129 and #199 are the same question; #157 and #204 same integrand; #178/#192/#209 same integrand; #181/#206 same integrand."
   ],
@@ -419,6 +436,10 @@
   [
    "physics__capacitor",
    "No misfiled questions. Keys checked on most numericals; none found wrong. #96 'work done in charging' keyed as energy stored (3/4 CV²); battery work would be 3/2 CV², wording ambiguous so not flagged. Some network diagrams (#5, #22, #99, #101, #102, #124, #131, #153, #155) were not re-solved."
+  ],
+  [
+   "physics__center-of-mass",
+   "#27 and #33 are spring questions (spring constant of cut spring, springs in series); kept in this chapter as type SP, but they could belong with laws of motion/elasticity. #22, #25 are rod equilibrium (moments). All keys checked numerically; none found wrong. #44 has a typo '⁴2m' meaning 2m."
   ],
   [
    "physics__circular-motion",

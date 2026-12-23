@@ -1,0 +1,137 @@
+{
+ "chapter": "mathematics__ellipse",
+ "range": [
+  1,
+  35
+ ],
+ "types": {
+  "BF": {
+   "name": "Basic features from the equation: e, foci, focal radii",
+   "method": "Complete the square to (x−h)²/a² + (y−k)²/b² = 1; e² = 1 − b²/a² (smaller over larger), foci at distance ae from centre on the major axis, SP + S'P = 2a"
+  },
+  "FE": {
+   "name": "Find the ellipse or a parameter from given data",
+   "method": "Use b² = a²(1 − e²), LR = 2b²/a, focus (±ae, 0), centre = midpoint of foci; match foci with another conic"
+  },
+  "GE": {
+   "name": "Focal triangle: end of minor axis or point P with foci S, S'",
+   "method": "B = (0, b), S = (±ae, 0): ∠SBS' = 90° → b = ae (e = 1/√2), equilateral → 2ae = a; area of ΔPSS' = ½·2ae·|y|"
+  },
+  "TC": {
+   "name": "Tangent and normal conditions, tangent-axes triangle",
+   "method": "y = mx + c touches when c² = a²m² + b²; tangent of slope m meets axes at (−c/m, 0), (0, c); normal condition a²sec²α + b²cosec²α = (a² − b²)²/p²"
+  },
+  "PC": {
+   "name": "Tangents from an external point: chord of contact",
+   "method": "Chord of contact xx₁/a² + yy₁/b² = 1; intersect with ellipse, or homogenise to get the pair of lines through O"
+  },
+  "PA": {
+   "name": "Parametric form and eccentric angle",
+   "method": "Point (a cosθ, b sinθ): read θ from cosθ = x/a, sinθ = y/b; eliminate t to get the ellipse"
+  },
+  "AR": {
+   "name": "Area and diameter properties",
+   "method": "Ellipse area πab (quadrant πab/4); max inscribed rectangle sides a√2, b√2; semi-conjugate diameters CP² + CD² = a² + b²"
+  }
+ },
+ "q": {
+  "1": "TC",
+  "2": "BF",
+  "3": "PC",
+  "4": "GE",
+  "5": "GE",
+  "6": "PA",
+  "7": "BF",
+  "8": "TC",
+  "9": "FE",
+  "10": "TC",
+  "11": "TC",
+  "12": "GE",
+  "13": "PA",
+  "14": "TC",
+  "15": "PA",
+  "16": "BF",
+  "17": "AR",
+  "18": "FE",
+  "19": "BF",
+  "20": "GE",
+  "21": "AR",
+  "22": "GE",
+  "23": "BF",
+  "24": "AR",
+  "25": "BF",
+  "26": "BF",
+  "27": "FE",
+  "28": "PC",
+  "29": "TC",
+  "30": "BF",
+  "31": "TC",
+  "32": "TC",
+  "33": "TC",
+  "34": "FE",
+  "35": "FE"
+ },
+ "fam": [
+  [
+   "Line px + qy + k = 0 touches the ellipse: find k",
+   [
+    1,
+    10,
+    32
+   ]
+  ],
+  [
+   "Tangent with given slope meets the axes at A, B: area of ΔOAB",
+   [
+    8,
+    31
+   ]
+  ],
+  [
+   "Tangent making equal intercepts on the axes: equation or area of ΔOAB",
+   [
+    14,
+    29
+   ]
+  ],
+  [
+   "Angle SBS' at end of minor axis is right angle (or ΔSBS' equilateral): find e",
+   [
+    4,
+    20,
+    22
+   ]
+  ],
+  [
+   "Eccentricity of an ellipse with x/y terms (complete the square)",
+   [
+    7,
+    19,
+    23
+   ]
+  ],
+  [
+   "Foci of an ellipse given by its equation",
+   [
+    16,
+    25
+   ]
+  ],
+  [
+   "Eccentric angle of a given point on the ellipse",
+   [
+    6,
+    13
+   ]
+  ],
+  [
+   "Tangents from an external point to the ellipse: chord AB or angle QR subtends at O",
+   [
+    3,
+    28
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "All keys checked by working; none look wrong. #1 and #32 are the same question (key B vs A only because option order differs)."
+}
