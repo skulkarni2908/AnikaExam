@@ -467,7 +467,28 @@ function account(){ // add elapsed time to the question being viewed
 }
 
 /* ---------------- Test UI ---------------- */
+/* ---- exam-portal style summary before submitting ---- */
+function qStatus(i){ const a=!!T.ans[i], m=!!T.mark[i], v=!!(T.visited&&T.visited[i]);
+  return a&&m?"am":a?"a":m?"m":v?"na":"nv" }
+function statusCounts(from,to){ const c={a:0,na:0,nv:0,m:0,am:0,g:0,n:to-from};
+  for(let i=from;i<to;i++){ c[qStatus(i)]++; if(T.guess[i]&&T.ans[i]) c.g++ } return c }
+function showSubmitSummary(SC,onYes){
+  account(); const secs=T.sections?T.sections.map((c,k)=>({name:c.name,a:c.a,b:c.b,cur:k===T.sec,done:k<T.sec})):[{name:"All questions",a:0,b:T.qs.length,cur:true}];
+  const cols=[["n","Total"],["a","Answered"],["na","Not answered"],["nv","Not visited"],["m","Marked for review"],["am","Answered & marked"],["g","Guessed"]];
+  const rows=secs.map(sc=>{const c=statusCounts(sc.a,sc.b);return `<tr${sc.cur?' style="font-weight:600"':""}><td>${esc(sc.name)}${sc.done?' <span class="muted">(submitted)</span>':""}</td>${cols.map(([k])=>`<td class="num">${c[k]}</td>`).join("")}</tr>`}).join("");
+  const last=!T.sections||T.sec===T.sections.length-1;
+  const msg=T.sections&&!last?"Once you submit this section you cannot come back to it.":"Once you submit, the test ends and is graded.";
+  const d=document.createElement("div"); d.id="subsum";
+  d.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:flex;align-items:center;justify-content:center;padding:12px";
+  d.innerHTML=`<div class="card" style="max-width:860px;width:100%;max-height:90vh;overflow:auto;margin:0"><h2>${T.sections&&!last?"Submit section "+(T.sec+1)+"?":"Submit the test?"}</h2>
+    <div style="overflow-x:auto"><table><tr><th>Section</th>${cols.map(([,l])=>`<th class="num">${l}</th>`).join("")}</tr>${rows}</table></div>
+    <p class="muted" style="margin:10px 0">${msg} "Marked for review" questions without an answer score nothing; "Answered & marked" ones are graded.</p>
+    <div class="row"><button id="subno">Go back to the test</button><span class="sp"></span><button class="pri" id="subyes">${T.sections&&!last?"Submit section":"Submit test"}</button></div></div>`;
+  document.body.appendChild(d);
+  $("#subno").onclick=()=>d.remove(); $("#subyes").onclick=()=>{ d.remove(); onYes() };
+}
 function renderTest(){
+  (T.visited=T.visited||[])[T.i]=1;
   view="test"; document.body.classList.add("testing");
   $("#hdrhome").classList.remove("hide");
   const SC=T.sections?T.sections[T.sec]:null, lo=SC?SC.a:0, hi=SC?SC.b:T.qs.length;
@@ -495,9 +516,7 @@ function renderTest(){
   $("#gs").onchange=()=>{T.guess[T.i]=$("#gs").checked;renderTest()};
   $("#clr").onclick=()=>{T.ans[T.i]=null;renderTest()};
   $("#submit").onclick=()=>{
-    const un=T.ans.filter((a,i)=>!a&&i>=lo&&i<hi).length;
-    if(SC){ if(confirm((un?`${un} question(s) in this section are unanswered. `:"")+(T.sec<T.sections.length-1?"Submit this section? You cannot come back to it.":"Submit the paper?"))) nextSection(false); return }
-    if(confirm(un?`${un} question(s) are unanswered. Submit anyway?`:"Submit the test?")) finish(false);
+    showSubmitSummary(SC, ()=>{ if(SC) nextSection(false); else finish(false) });
   };
   if(T.perQ>0||T.limit>0) tick();
 }
@@ -607,7 +626,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.22-1515"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.23-1910"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
