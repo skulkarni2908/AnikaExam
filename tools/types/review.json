@@ -16,6 +16,16 @@
    "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
   ],
   [
+   "chemistry__iupac-nomenclature",
+   40,
+   "Locant set {1,3,5} is the same both ways, so the alphabetically first prefix (ethyl) gets the lower number: 3-ethyl-5-hydroxybenzoic acid = option C, not D"
+  ],
+  [
+   "chemistry__iupac-nomenclature",
+   46,
+   "Same structure as #40: correct name is 3-ethyl-5-hydroxybenzoic acid = option C, not D"
+  ],
+  [
    "chemistry__p-block-elements",
    109,
    "Chlorinating property is shown by PCl5 chlorinating Sn (option B: 2PCl5 + Sn -> SnCl4 + 2PCl3); option C (key) is just thermal decomposition. Correct is likely B."
@@ -204,6 +214,10 @@
   [
    "chemistry__ionic-equilibrum",
    "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
+  ],
+  [
+   "chemistry__iupac-nomenclature",
+   "No misfiled questions. Heterocycle formula question #96 is typed HC but not in the heterocycle family."
   ],
   [
    "chemistry__liquid-solution",
