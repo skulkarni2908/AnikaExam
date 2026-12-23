@@ -1,0 +1,747 @@
+{
+"chapter": "physics__electrostatics",
+"range": [
+1,
+237
+],
+"types": {
+"CF": {
+"name": "Coulomb's law: force, force ratios, medium, equilibrium of charges",
+"method": "F = kq₁q₂/r² (÷K in a medium); for zero net force balance kq/r² terms; equal force in medium ⇒ r_air = r√K"
+},
+"EP": {
+"name": "Field or potential at a point from point-charge arrangements (incl. null points)",
+"method": "Superpose E = kq/r² as vectors, V = Σkq/r as scalars; use symmetry (polygons, opposite charges cancel)"
+},
+"PE": {
+"name": "Potential energy of a charge system; work done moving a charge",
+"method": "U = Σ kqᵢqⱼ/rᵢⱼ over pairs; W = qΔV = U_f − U_i; equipotential / symmetric path ⇒ W = 0"
+},
+"ED": {
+"name": "Field/potential of continuous distributions (line, sheet, arc, sphere)",
+"method": "Line E = 2kλ/r; sheet σ/2ε₀; conductor surface σ/ε₀; sphere outside kQ/r² = σR²/ε₀r², solid sphere surface ρR/3ε₀; semicircular arc V = λ/4ε₀"
+},
+"GL": {
+"name": "Gauss's law and electric flux",
+"method": "φ = q_enclosed/ε₀ (independent of surface size/shape); symmetric share (cube face q/6ε₀, corner q/8ε₀); uniform field φ = E·A"
+},
+"CS": {
+"name": "Charged conducting spheres: sharing charge, σ, common potential, drops",
+"method": "V = kQ/R; connected spheres share V ⇒ Q ∝ R, σ ∝ 1/R; n drops coalesce ⇒ V_big = n^(2/3)V; pressure σ²/2ε₀"
+},
+"DP": {
+"name": "Electric dipole: torque, potential energy, work, field/potential",
+"method": "τ = pE sinθ, U = −pE cosθ, W = pE(cosθ₁ − cosθ₂); E_axial = 2kp/r³ = 2E_eq; V_axial = kp/r²"
+},
+"MO": {
+"name": "Charged particle in a field: acceleration, speed, KE, equilibrium, orbit",
+"method": "F = qE, a = qE/m; ½mv² = qV = qEd; balance qE = mg; circular orbit kq₁q₂/r² = mv²/r"
+},
+"VG": {
+"name": "Field from potential and potential from field",
+"method": "E = −dV/dx (slope of V–x graph), ΔV = −∫E dx, uniform field V = Ed; ρ = −ε₀∇²V"
+},
+"DI": {
+"name": "Dielectrics, polar molecules, permittivity",
+"method": "Recall: field inside dielectric reduced (E/K); polar = centres of +/− charge don't coincide (H₂O); K = ε/ε₀"
+},
+"T": {
+"name": "Theory: field lines, equipotentials, conductors, Van de Graaff, charge basics, dimensions",
+"method": "Recall properties (lines never cross, ⟂ equipotentials, no W on equipotential; E = 0 inside conductor; q = ne; dimension formulas)"
+}
+},
+"q": {
+"1": "MO",
+"2": "DI",
+"3": "PE",
+"4": "DP",
+"5": "CS",
+"6": "CS",
+"7": "ED",
+"8": "CF",
+"9": "CS",
+"10": "CF",
+"11": "CS",
+"12": "CF",
+"13": "PE",
+"14": "CS",
+"15": "CF",
+"16": "ED",
+"17": "ED",
+"18": "GL",
+"19": "DI",
+"20": "PE",
+"21": "EP",
+"22": "MO",
+"23": "PE",
+"24": "PE",
+"25": "CF",
+"26": "ED",
+"27": "PE",
+"28": "CF",
+"29": "DI",
+"30": "T",
+"31": "EP",
+"32": "DI",
+"33": "CF",
+"34": "EP",
+"35": "CF",
+"36": "CS",
+"37": "PE",
+"38": "MO",
+"39": "CS",
+"40": "DP",
+"41": "PE",
+"42": "CF",
+"43": "DP",
+"44": "EP",
+"45": "PE",
+"46": "CF",
+"47": "DI",
+"48": "DP",
+"49": "CS",
+"50": "DP",
+"51": "PE",
+"52": "GL",
+"53": "PE",
+"54": "ED",
+"55": "CF",
+"56": "GL",
+"57": "ED",
+"58": "CF",
+"59": "CS",
+"60": "GL",
+"61": "GL",
+"62": "T",
+"63": "CS",
+"64": "CF",
+"65": "VG",
+"66": "GL",
+"67": "DP",
+"68": "GL",
+"69": "CF",
+"70": "CS",
+"71": "EP",
+"72": "T",
+"73": "EP",
+"74": "CS",
+"75": "CF",
+"76": "PE",
+"77": "CF",
+"78": "CS",
+"79": "CF",
+"80": "PE",
+"81": "DI",
+"82": "ED",
+"83": "EP",
+"84": "CF",
+"85": "PE",
+"86": "GL",
+"87": "GL",
+"88": "ED",
+"89": "EP",
+"90": "DP",
+"91": "GL",
+"92": "CS",
+"93": "PE",
+"94": "GL",
+"95": "CS",
+"96": "CS",
+"97": "VG",
+"98": "GL",
+"99": "MO",
+"100": "PE",
+"101": "CF",
+"102": "DP",
+"103": "GL",
+"104": "CS",
+"105": "EP",
+"106": "DI",
+"107": "EP",
+"108": "CF",
+"109": "PE",
+"110": "T",
+"111": "EP",
+"112": "GL",
+"113": "DP",
+"114": "MO",
+"115": "EP",
+"116": "EP",
+"117": "MO",
+"118": "CF",
+"119": "T",
+"120": "PE",
+"121": "CF",
+"122": "DP",
+"123": "EP",
+"124": "EP",
+"125": "T",
+"126": "GL",
+"127": "GL",
+"128": "GL",
+"129": "GL",
+"130": "PE",
+"131": "GL",
+"132": "MO",
+"133": "ED",
+"134": "CS",
+"135": "EP",
+"136": "MO",
+"137": "CF",
+"138": "CF",
+"139": "EP",
+"140": "DP",
+"141": "T",
+"142": "EP",
+"143": "PE",
+"144": "PE",
+"145": "GL",
+"146": "VG",
+"147": "ED",
+"148": "DP",
+"149": "ED",
+"151": "ED",
+"152": "DP",
+"153": "PE",
+"154": "T",
+"155": "CS",
+"156": "DP",
+"157": "PE",
+"158": "T",
+"160": "PE",
+"161": "DP",
+"162": "MO",
+"163": "CF",
+"164": "PE",
+"165": "MO",
+"166": "PE",
+"167": "MO",
+"168": "VG",
+"169": "DP",
+"170": "VG",
+"171": "EP",
+"172": "ED",
+"173": "GL",
+"174": "CF",
+"175": "CF",
+"176": "PE",
+"177": "CF",
+"178": "GL",
+"179": "CF",
+"180": "VG",
+"181": "MO",
+"182": "CS",
+"183": "DI",
+"184": "CF",
+"185": "ED",
+"186": "DP",
+"187": "GL",
+"188": "GL",
+"189": "DP",
+"190": "T",
+"191": "GL",
+"192": "GL",
+"193": "EP",
+"194": "MO",
+"195": "T",
+"196": "CF",
+"197": "GL",
+"198": "CS",
+"199": "CF",
+"200": "EP",
+"201": "ED",
+"202": "VG",
+"203": "CF",
+"204": "PE",
+"205": "CF",
+"206": "MO",
+"207": "CS",
+"208": "CS",
+"209": "CS",
+"210": "MO",
+"211": "MO",
+"212": "CF",
+"213": "T",
+"214": "CS",
+"215": "CF",
+"217": "CS",
+"218": "DP",
+"219": "ED",
+"220": "CS",
+"221": "MO",
+"222": "GL",
+"223": "T",
+"224": "GL",
+"225": "GL",
+"226": "ED",
+"227": "ED",
+"228": "T",
+"229": "DI",
+"230": "T",
+"231": "DI",
+"232": "ED",
+"233": "PE",
+"234": "ED",
+"235": "ED",
+"236": "GL",
+"237": "T"
+},
+"fam": [
+[
+"Charge 2e, mass 2m/4m in field E: acceleration",
+[
+1,
+221
+]
+],
+[
+"Polar molecules: pick the right/wrong statement",
+[
+2,
+32,
+47
+]
+],
+[
+"Pick the polar molecule from diagrams (H₂O)",
+[
+81,
+231
+]
+],
+[
+"Three equal charges at vertices of an equilateral triangle: potential energy",
+[
+3,
+85,
+233
+]
+],
+[
+"Dipole orientation for maximum/minimum potential energy",
+[
+4,
+113,
+218
+]
+],
+[
+"Two spheres at the same potential (connected/touched): ratio of σ or field",
+[
+5,
+59,
+63,
+155,
+207,
+209
+]
+],
+[
+"Potential at centre of a uniformly charged semicircular arc / half rings",
+[
+7,
+57,
+133,
+219
+]
+],
+[
+"Potential at common centre of concentric spheres with given σ",
+[
+9,
+92
+]
+],
+[
+"Same force in a medium of dielectric constant K: new distance",
+[
+10,
+33,
+42,
+58,
+138
+]
+],
+[
+"Charged sphere touched to another: charge shared in ratio of radii",
+[
+11,
+134
+]
+],
+[
+"Uncharged ball touches one of two charged balls, placed at midpoint: force on it",
+[
+12,
+75,
+184
+]
+],
+[
+"Work moving a charge between corners of a square with charge at centre",
+[
+13,
+130
+]
+],
+[
+"+8q and −2q on x-axis: point of zero field / proton equilibrium",
+[
+15,
+101,
+105,
+111,
+124
+]
+],
+[
+"Field near a charged conductor surface (σ/ε₀) vs plane sheet",
+[
+16,
+82
+]
+],
+[
+"Line charge: field at distance r ⇔ linear charge density",
+[
+17,
+235
+]
+],
+[
+"Flux entering φ₁ and leaving φ₂: charge enclosed",
+[
+18,
+127,
+131
+]
+],
+[
+"Field inside a dielectric placed in external field",
+[
+19,
+29,
+106
+]
+],
+[
+"q and q at distance 2a/4r with −2q at midpoint: potential energy",
+[
+20,
+27,
+164
+]
+],
+[
+"2q, −q, −q at triangle vertices: field and potential at centre",
+[
+21,
+139,
+171
+]
+],
+[
+"Work W to move charge q from −10/−5 V to V: find V",
+[
+24,
+100,
+143
+]
+],
+[
+"Charges +2C and +6C (or 3μC, 8μC) with negative charge added to each: new force",
+[
+25,
+69,
+205
+]
+],
+[
+"Maximum charge on a spherical conductor in a field of given intensity",
+[
+26,
+185
+]
+],
+[
+"Charge at centre between two equal charges for equilibrium",
+[
+28,
+55,
+212
+]
+],
+[
+"Work done moving a charge on an equipotential surface",
+[
+30,
+119
+]
+],
+[
+"Square with +q,+q,−q,−q: potential midway between two like charges",
+[
+34,
+89,
+123,
+193,
+200
+]
+],
+[
+"One charge doubled and distance halved: force becomes n times",
+[
+35,
+77,
+196
+]
+],
+[
+"n charged drops coalesce: potential of big drop",
+[
+39,
+74,
+78,
+96,
+104
+]
+],
+[
+"Two dipoles P and 8P/27P on a line: point of zero field",
+[
+40,
+161
+]
+],
+[
+"Three charges at triangle/line vertices: find Q for zero potential energy",
+[
+41,
+45,
+76,
+93,
+144,
+160,
+166,
+176,
+204
+]
+],
+[
+"Work done rotating a dipole from parallel position (π vs π/3, 90°)",
+[
+43,
+102,
+140,
+152,
+189
+]
+],
+[
+"Hexagon +q,−q,−q,+q,+Q,−q: field at centre is n times that due to Q",
+[
+44,
+71,
+116
+]
+],
+[
+"Dipole in uniform field: torque τ = pE sinθ (find q, length or τ)",
+[
+48,
+50,
+67,
+90,
+169
+]
+],
+[
+"q₂ moved 2 cm towards q₁ (10 cm apart): increase in potential energy / work",
+[
+53,
+80,
+120
+]
+],
+[
+"Field of a plane sheet vs distance",
+[
+54,
+232
+]
+],
+[
+"Charge at centre of a cube: flux through one/two opposite faces",
+[
+60,
+86,
+192,
+222
+]
+],
+[
+"Flux unchanged when Gaussian surface/balloon size or shape changes",
+[
+61,
+66,
+68,
+126,
+129,
+173,
+178,
+187,
+188,
+224,
+225
+]
+],
+[
+"Three charges on a line: find Q for zero net force on an end charge",
+[
+64,
+79,
+118,
+175
+]
+],
+[
+"Properties of electric lines of force: right/wrong statement",
+[
+72,
+141,
+190
+]
+],
+[
+"2μC and −3μC 1 m apart: point of zero potential",
+[
+73,
+107
+]
+],
+[
+"Hexagon with equal charge at each vertex: potential at centre",
+[
+83,
+135
+]
+],
+[
+"Three charges at square corners: F₁₂/F₁₃",
+[
+84,
+174,
+177
+]
+],
+[
+"Net flux through closed surface from enclosed charges only",
+[
+87,
+128,
+191
+]
+],
+[
+"Field on surface of a solid sphere with volume charge density",
+[
+88,
+149,
+201
+]
+],
+[
+"Hollow cylinder with charge q inside: flux through a flat end given curved-surface flux",
+[
+91,
+94,
+103,
+197
+]
+],
+[
+"Flux from a charged conducting sphere of given diameter and σ",
+[
+98,
+145
+]
+],
+[
+"Charge accelerated from rest in uniform field: speed, KE or q/m",
+[
+99,
+132,
+162,
+210
+]
+],
+[
+"Q +10% and q −10%: change in 100 N force",
+[
+108,
+179
+]
+],
+[
+"Work moving q along an arc around Q",
+[
+109,
+153
+]
+],
+[
+"Particles q and 4q fall through same potential: ratio of speeds",
+[
+114,
+211
+]
+],
+[
+"Potential on the axis of a dipole",
+[
+122,
+186
+]
+],
+[
+"Van de Graaff generator",
+[
+125,
+223
+]
+],
+[
+"Short dipole: axial vs equatorial field",
+[
+148,
+156
+]
+],
+[
+"Field outside a charged sphere in terms of σ: E = σR²/ε₀r²",
+[
+151,
+226,
+227,
+234
+]
+],
+[
+"Field E = kx² î: potential difference between origin and x",
+[
+168,
+180
+]
+],
+[
+"Hollow/charged sphere: PD between surface and nR gives field at nR",
+[
+208,
+214,
+217
+]
+]
+],
+"doubtful_keys": [],
+"notes": "No misfiled questions; chapter has no capacitor questions. #150, #159, #216 do not exist. Keys checked by working; none confidently wrong. Caveats: #64 as printed (charges at 0, d/3, 2d/3) gives Q = −q, not an option; key −4q/9 fits positions 0, d/3, d (likely a typo in the source). #87 net flux is −2/ε₀; key gives the magnitude 2/ε₀. #137 key +2√2 is the magnitude of Q/q. #6 key assumes each shell's own charge sits on its surface (the stated 'neglect induction')."
+}

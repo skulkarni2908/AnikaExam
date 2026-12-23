@@ -112,6 +112,10 @@
    "Question #78 does not exist in the sheets (s013 jumps from #77 to #79), so 289 questions are labelled. No misfiled questions. #134 (ethylene glycol forces) keyed D 'intramolecular hydrogen bonding': intermolecular H-bonding is the main force, but that is not an option, so the key was left alone. #111 (C5H12O structure) could not be checked from the drawings. Q 106/109/168/215 compare amines/acids but fit PR."
   ],
   [
+   "chemistry__aldehyde-and-ketone",
+   "Misfiled: 46 -> alcohol-phenols-and-ethers (phenol + CCl4/NaOH gives salicylic acid); 53 -> alcohol-phenols-and-ethers (acid hydration of 1-methylcyclohexene); 204 -> carboxylic-acids-and-its-derivatives (HVZ reaction). #192 is oddly worded (which alcohol needs acidic KMnO4; key 2-methylpropan-2-ol) but the key was kept. #143 shows H2 instead of H2O as by-product; the answer (Clemmensen) is unaffected. Many near-identical repeats in this chapter (Etard, Rosenmund, Stephen, nitrile + Grignard, iodoform)."
+  ],
+  [
    "chemistry__biomolecules",
    "No #65 in the source (sheet s011 jumps 64→66). Misfiled: 43 -> environmental-chemistry (green chemistry: Drath–Frost adipic acid; glucose is the answer, so could stay), 187 -> environmental-chemistry (same), 262 -> polymers (rayon). Vitamins (VH) and terpenes kept here as the source has them in this chapter. Chapter is almost all recall; NC is the only numerical type."
   ],
@@ -222,6 +226,10 @@
   [
    "physics__electromagnetic-induction",
    "130 -> physics__alternating-current (LC oscillation after a capacitor is charged). Numbers 204, 216, 260 do not appear on the sheets. Transformer questions (119, 153) kept in this chapter as type TR, since the MHT CET (Maharashtra) syllabus teaches transformers under electromagnetic induction. #131 (square loop moving wholly inside a uniform field) should physically give zero heat, but no option is zero; the key B assumes the loop is leaving the field, so it is left unflagged. #35 (iron core inserted into a steady-current solenoid) is keyed 'current decreases', i.e. the momentary back emf during insertion."
+  ],
+  [
+   "physics__electrostatics",
+   "No misfiled questions; chapter has no capacitor questions. #150, #159, #216 do not exist. Keys checked by working; none confidently wrong. Caveats: #64 as printed (charges at 0, d/3, 2d/3) gives Q = −q, not an option; key −4q/9 fits positions 0, d/3, d (likely a typo in the source). #87 net flux is −2/ε₀; key gives the magnitude 2/ε₀. #137 key +2√2 is the magnitude of Q/q. #6 key assumes each shell's own charge sits on its surface (the stated 'neglect induction')."
   ],
   [
    "physics__fluid-mechanics",

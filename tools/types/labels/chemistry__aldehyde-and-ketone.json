@@ -1,0 +1,721 @@
+{
+ "chapter": "chemistry__aldehyde-and-ketone",
+ "range": [
+  1,
+  234
+ ],
+ "types": {
+  "NR": {
+   "name": "Named reactions: match name, reagent or equation",
+   "method": "Etard = CrO2Cl2/CS2 on ArCH3; Rosenmund = H2, Pd-BaSO4 on RCOCl; Stephen = SnCl2/HCl on RCN; Gattermann-Koch = CO, HCl/AlCl3; Clemmensen = Zn-Hg/conc. HCl; Wolff-Kishner = NH2NH2 then KOH/ethylene glycol"
+  },
+  "PR": {
+   "name": "Preparation of aldehydes/ketones: product, reagent or starting compound",
+   "method": "Trace the route: RCOCl->RCHO (Rosenmund), RCN->RCHO (Stephen, DIBAL-H keeps C=C), ester->RCHO (DIBAL-H), RCN+R'MgX->RCOR', R2Cd+R'COCl->RCOR', ArCH3+CrO2Cl2->ArCHO, dry distillation of Ca salts, gem-dihalide hydrolysis"
+  },
+  "GR": {
+   "name": "Grignard addition to carbonyl: type of alcohol / find the reactant",
+   "method": "HCHO -> 1° (one C more), RCHO -> 2°, R2CO -> 3°; split the product alcohol at the carbinol carbon to get carbonyl + RMgX"
+  },
+  "NA": {
+   "name": "Reactivity towards nucleophilic addition (HCN etc.)",
+   "method": "HCHO > RCHO > ArCHO > R2CO; more alkyl/aryl groups = more +I/resonance and steric hindrance = less reactive"
+  },
+  "AD": {
+   "name": "Addition / addition-elimination products (NH3 derivatives, alcohols, HCN)",
+   "method": "NH2OH -> oxime, NH2NH2 -> hydrazone, PhNHNH2 -> phenylhydrazone, NH2NHCONH2 -> semicarbazone; ROH -> hemiacetal then acetal (diol -> cyclic ketal); HCN -> cyanohydrin; HCHO + NH3 -> urotropine"
+  },
+  "AC": {
+   "name": "Aldol and Cannizzaro: alpha-H rule and products",
+   "method": "Alpha-H present -> aldol (dil. base) -> beta-hydroxy carbonyl -> heat -> alpha,beta-unsaturated; no alpha-H -> Cannizzaro (conc. base, disproportionation; in crossed, HCHO becomes formate)"
+  },
+  "OR": {
+   "name": "Oxidation / reduction of carbonyl compounds: product",
+   "method": "Oxidation (KMnO4, HNO3, CrO3) -> acid; LiAlH4/NaBH4 -> alcohol keeping C=C, H2/Ni also saturates C=C; Clemmensen/Wolff-Kishner -> CH2"
+  },
+  "T": {
+   "name": "Distinguishing tests: Tollens, Fehling, Schiff, iodoform",
+   "method": "Aldehydes give Tollens silver mirror, Schiff magenta, Fehling red ppt (not ArCHO); iodoform needs CH3CO- or CH3CH(OH)- group (ethanal, ethanol, methyl ketones, propan-2-ol)"
+  },
+  "PP": {
+   "name": "Physical properties: boiling point order",
+   "method": "Boiling point rises with molar mass in the homologous series; branched isomer lower"
+  },
+  "CL": {
+   "name": "Classification, structure, nomenclature and uses (recall)",
+   "method": "Simple/symmetrical vs mixed ketones, aromatic vs aliphatic, formulae (CnH2nO), carbonyl sp2 carbon with 3 sigma bonds, formalin = 40% HCHO, common names and uses"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "NR",
+  "2": "T",
+  "3": "T",
+  "4": "NA",
+  "5": "CL",
+  "6": "NR",
+  "7": "NR",
+  "8": "NR",
+  "9": "AC",
+  "10": "T",
+  "11": "CL",
+  "12": "PR",
+  "13": "AD",
+  "14": "AC",
+  "15": "CL",
+  "16": "AD",
+  "17": "NA",
+  "18": "OR",
+  "19": "GR",
+  "20": "PR",
+  "21": "T",
+  "22": "NR",
+  "23": "AC",
+  "24": "AC",
+  "25": "AD",
+  "26": "T",
+  "27": "NR",
+  "28": "GR",
+  "29": "NR",
+  "30": "CL",
+  "31": "PR",
+  "32": "CL",
+  "33": "CL",
+  "34": "GR",
+  "35": "PR",
+  "36": "NR",
+  "37": "PR",
+  "38": "PR",
+  "39": "PR",
+  "40": "PR",
+  "41": "PR",
+  "42": "OR",
+  "43": "NR",
+  "44": "T",
+  "45": "OR",
+  "46": "X",
+  "47": "AC",
+  "48": "NA",
+  "49": "T",
+  "50": "T",
+  "51": "CL",
+  "52": "NR",
+  "53": "X",
+  "54": "GR",
+  "55": "AD",
+  "56": "AD",
+  "57": "AC",
+  "58": "AC",
+  "59": "T",
+  "60": "PR",
+  "61": "NR",
+  "62": "NR",
+  "63": "GR",
+  "64": "NR",
+  "65": "PP",
+  "66": "PR",
+  "67": "AC",
+  "68": "T",
+  "69": "NR",
+  "70": "NR",
+  "71": "CL",
+  "72": "PP",
+  "73": "PR",
+  "74": "PP",
+  "75": "PR",
+  "76": "AD",
+  "77": "T",
+  "78": "AC",
+  "79": "PP",
+  "80": "NR",
+  "81": "PR",
+  "82": "PR",
+  "83": "PR",
+  "84": "AD",
+  "85": "AC",
+  "86": "NR",
+  "87": "GR",
+  "88": "CL",
+  "89": "AC",
+  "90": "AD",
+  "91": "PR",
+  "92": "PR",
+  "93": "PR",
+  "94": "PR",
+  "95": "CL",
+  "96": "PR",
+  "97": "PR",
+  "98": "NR",
+  "99": "OR",
+  "100": "AD",
+  "101": "T",
+  "102": "PR",
+  "103": "PR",
+  "104": "CL",
+  "105": "NR",
+  "106": "T",
+  "107": "GR",
+  "108": "AC",
+  "109": "NR",
+  "110": "T",
+  "111": "OR",
+  "112": "NR",
+  "113": "PR",
+  "114": "GR",
+  "115": "NR",
+  "116": "PR",
+  "117": "NR",
+  "118": "PR",
+  "119": "CL",
+  "120": "PR",
+  "121": "GR",
+  "122": "NR",
+  "123": "NR",
+  "124": "PR",
+  "125": "AC",
+  "126": "NR",
+  "127": "AC",
+  "128": "NR",
+  "129": "AC",
+  "130": "PR",
+  "131": "NR",
+  "132": "AD",
+  "133": "T",
+  "134": "CL",
+  "135": "T",
+  "136": "OR",
+  "137": "AC",
+  "138": "NR",
+  "139": "PR",
+  "140": "CL",
+  "141": "T",
+  "142": "AD",
+  "143": "NR",
+  "144": "PR",
+  "145": "PR",
+  "146": "NR",
+  "147": "NR",
+  "148": "OR",
+  "149": "OR",
+  "150": "NR",
+  "151": "T",
+  "152": "AC",
+  "153": "T",
+  "154": "NA",
+  "155": "AC",
+  "156": "NR",
+  "157": "GR",
+  "158": "CL",
+  "159": "AC",
+  "160": "GR",
+  "161": "OR",
+  "162": "PR",
+  "163": "PR",
+  "164": "AC",
+  "165": "PR",
+  "166": "NR",
+  "167": "NR",
+  "168": "PR",
+  "169": "PR",
+  "170": "NR",
+  "171": "PP",
+  "172": "OR",
+  "173": "T",
+  "174": "GR",
+  "175": "NR",
+  "176": "T",
+  "177": "PR",
+  "178": "NR",
+  "179": "NR",
+  "180": "PR",
+  "181": "PR",
+  "182": "PR",
+  "183": "NR",
+  "184": "GR",
+  "185": "NR",
+  "186": "NA",
+  "187": "AD",
+  "188": "GR",
+  "189": "CL",
+  "190": "NR",
+  "191": "PR",
+  "192": "PR",
+  "193": "CL",
+  "194": "PR",
+  "195": "PR",
+  "196": "T",
+  "197": "PR",
+  "198": "NR",
+  "199": "PR",
+  "200": "PR",
+  "201": "PR",
+  "202": "PR",
+  "203": "PR",
+  "204": "X",
+  "205": "CL",
+  "206": "AC",
+  "207": "NR",
+  "208": "CL",
+  "209": "T",
+  "210": "AD",
+  "211": "OR",
+  "212": "T",
+  "213": "NA",
+  "214": "T",
+  "215": "AD",
+  "216": "AD",
+  "217": "NR",
+  "218": "NR",
+  "219": "PR",
+  "220": "CL",
+  "221": "AC",
+  "222": "AD",
+  "223": "AC",
+  "224": "NR",
+  "225": "PR",
+  "226": "AC",
+  "227": "PR",
+  "228": "T",
+  "229": "GR",
+  "230": "AC",
+  "231": "AC",
+  "232": "T",
+  "233": "CL",
+  "234": "AC"
+ },
+ "fam": [
+  [
+   "Etard reaction: name it or its reagent (chromyl chloride)",
+   [
+    1,
+    7,
+    52,
+    69,
+    123,
+    167,
+    179,
+    198,
+    218
+   ]
+  ],
+  [
+   "Toluene + CrO2Cl2/CS2 then H3O+: product",
+   [
+    39,
+    83,
+    102,
+    118,
+    120
+   ]
+  ],
+  [
+   "Rosenmund reduction: reagent/catalyst (H2, Pd-BaSO4)",
+   [
+    36,
+    61,
+    109,
+    128,
+    147,
+    166,
+    178
+   ]
+  ],
+  [
+   "Which equation represents Rosenmund reduction",
+   [
+    29,
+    126,
+    156,
+    207
+   ]
+  ],
+  [
+   "Acyl chloride + H2/Pd-BaSO4: name the reaction",
+   [
+    150,
+    190
+   ]
+  ],
+  [
+   "Rosenmund reduction of benzoyl chloride: product",
+   [
+    31,
+    124,
+    168,
+    203
+   ]
+  ],
+  [
+   "Rosenmund reduction: identify the substrate (acyl chloride)",
+   [
+    12,
+    197
+   ]
+  ],
+  [
+   "Which equation is Stephen reaction",
+   [
+    105,
+    185
+   ]
+  ],
+  [
+   "Nitrile + SnCl2/HCl then H3O+ (Stephen): product",
+   [
+    37,
+    73,
+    81,
+    96,
+    103,
+    130
+   ]
+  ],
+  [
+   "Which equation represents Wolff-Kishner reduction",
+   [
+    64,
+    122
+   ]
+  ],
+  [
+   "Hydrazine then KOH/ethylene glycol: name the reaction",
+   [
+    70,
+    117
+   ]
+  ],
+  [
+   "First-step product of Wolff-Kishner reduction (hydrazone)",
+   [
+    6,
+    98
+   ]
+  ],
+  [
+   "Ethyl phenyl ketone + NH2NH2 then KOH/glycol: product",
+   [
+    111,
+    136
+   ]
+  ],
+  [
+   "Which equation represents Clemmensen reduction",
+   [
+    112,
+    115,
+    183
+   ]
+  ],
+  [
+   "C=O to CH2 with Zn-Hg/conc. HCl: name the reaction",
+   [
+    22,
+    27,
+    62,
+    86,
+    143,
+    170
+   ]
+  ],
+  [
+   "Gattermann-Koch formylation: reagent",
+   [
+    80,
+    131,
+    146,
+    175
+   ]
+  ],
+  [
+   "Benzonitrile + C6H5MgBr then H3O+ -> benzophenone (product or reagent)",
+   [
+    38,
+    40,
+    92,
+    93,
+    177,
+    181,
+    200
+   ]
+  ],
+  [
+   "Alkyl nitrile + Grignard then hydrolysis: ketone",
+   [
+    20,
+    60,
+    191
+   ]
+  ],
+  [
+   "Nitrile + DIBAL-H then H3O+: aldehyde (C=C kept)",
+   [
+    35,
+    66,
+    75,
+    91,
+    144,
+    162,
+    201
+   ]
+  ],
+  [
+   "Ester + DIBAL-H: aldehyde",
+   [
+    41,
+    169
+   ]
+  ],
+  [
+   "CH3MgBr + CdCl2 then CH3COCl: product",
+   [
+    82,
+    113,
+    145
+   ]
+  ],
+  [
+   "Dialkyl cadmium + acyl chloride: find the acyl chloride or ketone",
+   [
+    94,
+    116,
+    165,
+    195,
+    219
+   ]
+  ],
+  [
+   "Which carbonyl gives a tertiary alcohol with Grignard",
+   [
+    28,
+    63
+   ]
+  ],
+  [
+   "Aldehyde (not HCHO) + Grignard gives secondary alcohol",
+   [
+    19,
+    54,
+    174
+   ]
+  ],
+  [
+   "HCHO + Grignard: primary alcohol / what is not formed",
+   [
+    107,
+    121
+   ]
+  ],
+  [
+   "Carbonyl + C2H5MgBr gives 3-methylpentan-3-ol: find the carbonyl",
+   [
+    114,
+    160
+   ]
+  ],
+  [
+   "Carbonyl + Grignard gives tertiary butyl/pentyl alcohol: find A",
+   [
+    184,
+    229
+   ]
+  ],
+  [
+   "Which aldehyde undergoes (or not) Cannizzaro reaction",
+   [
+    14,
+    24,
+    226
+   ]
+  ],
+  [
+   "HCHO + benzaldehyde with conc. NaOH (crossed Cannizzaro): products",
+   [
+    67,
+    85,
+    129
+   ]
+  ],
+  [
+   "Cannizzaro reaction is a disproportionation",
+   [
+    58,
+    127,
+    155
+   ]
+  ],
+  [
+   "Acetone aldol then dehydration: mesityl oxide (4-methylpent-3-en-2-one)",
+   [
+    9,
+    71,
+    108,
+    125,
+    159,
+    221
+   ]
+  ],
+  [
+   "Ethanal with dil. NaOH then heat: but-2-enal",
+   [
+    78,
+    164
+   ]
+  ],
+  [
+   "Ethanal + propanal crossed aldol: products / number of products",
+   [
+    57,
+    152
+   ]
+  ],
+  [
+   "Nature of aldol reaction (nucleophilic addition-elimination)",
+   [
+    23,
+    89,
+    137
+   ]
+  ],
+  [
+   "Reagent to make semicarbazone from ketone",
+   [
+    25,
+    55,
+    76,
+    84,
+    90
+   ]
+  ],
+  [
+   "Ketone + NH3 derivative (NH2OH, NH2NH2, PhNHNH2): product",
+   [
+    13,
+    56,
+    215
+   ]
+  ],
+  [
+   "Carbonyl + alcohol/diol: hemiacetal, acetal or cyclic ketal",
+   [
+    16,
+    142
+   ]
+  ],
+  [
+   "Which compound gives Schiff test (pink/magenta)",
+   [
+    10,
+    26,
+    77,
+    133,
+    173
+   ]
+  ],
+  [
+   "Which compound gives Tollens silver mirror",
+   [
+    3,
+    44,
+    101,
+    106,
+    135,
+    176
+   ]
+  ],
+  [
+   "Which compound does (not) give the iodoform/haloform test",
+   [
+    49,
+    50,
+    68,
+    110,
+    141,
+    196,
+    209,
+    212,
+    214,
+    228
+   ]
+  ],
+  [
+   "Iodoform reaction of acetone/acetaldehyde: identify reagent or product",
+   [
+    59,
+    151,
+    153
+   ]
+  ],
+  [
+   "Most / least reactive carbonyl towards nucleophilic addition or HCN",
+   [
+    4,
+    17,
+    154,
+    186,
+    213
+   ]
+  ],
+  [
+   "Highest / lowest boiling aldehyde in the series",
+   [
+    65,
+    72,
+    74,
+    79,
+    171
+   ]
+  ],
+  [
+   "LiAlH4 (vs H2/Ni) on CH3CH=CHCH2CHO",
+   [
+    45,
+    99,
+    172
+   ]
+  ],
+  [
+   "Simple / symmetrical / mixed ketone",
+   [
+    5,
+    88,
+    119,
+    140
+   ]
+  ],
+  [
+   "Benzophenone / benzaldehyde: what type of compound",
+   [
+    11,
+    15
+   ]
+  ],
+  [
+   "Formalin: composition or use",
+   [
+    51,
+    208,
+    233
+   ]
+  ],
+  [
+   "Aldehyde with buttery odour (butyraldehyde)",
+   [
+    95,
+    158
+   ]
+  ],
+  [
+   "Dry distillation of calcium salts: carbonyl product",
+   [
+    199,
+    202,
+    225
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Misfiled: 46 -> alcohol-phenols-and-ethers (phenol + CCl4/NaOH gives salicylic acid); 53 -> alcohol-phenols-and-ethers (acid hydration of 1-methylcyclohexene); 204 -> carboxylic-acids-and-its-derivatives (HVZ reaction). #192 is oddly worded (which alcohol needs acidic KMnO4; key 2-methylpropan-2-ol) but the key was kept. #143 shows H2 instead of H2O as by-product; the answer (Clemmensen) is unaffected. Many near-identical repeats in this chapter (Etard, Rosenmund, Stephen, nitrile + Grignard, iodoform)."
+}
