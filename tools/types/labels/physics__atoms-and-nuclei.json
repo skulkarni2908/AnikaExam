@@ -1,0 +1,814 @@
+{
+ "chapter": "physics__atoms-and-nuclei",
+ "range": [
+  1,
+  250
+ ],
+ "types": {
+  "BR": {
+   "name": "Bohr orbit kinematics: radius, speed, frequency, period, acceleration, force, de Broglie λ",
+   "method": "rₙ = 0.53 n²/Z Å, vₙ = 2.18×10⁶ Z/n m/s (v = e²/2ε₀nh), f ∝ Z²/n³, T ∝ n³, a ∝ n⁻⁴, F ∝ n⁻⁴; mvr = nh/2π ⇒ λ = 2πr/n ∝ n"
+  },
+  "BE": {
+   "name": "Bohr orbit energies: KE, PE, TE, ionisation/excitation energy, Z²/n² scaling",
+   "method": "Eₙ = −13.6 Z²/n² eV; KE = −TE = −PE/2 = e²/8πε₀r; E ∝ 1/L²; going up: PE and TE rise, KE falls"
+  },
+  "BQ": {
+   "name": "Angular momentum quantisation L = nh/2π (atom, diatomic rotation, particle in B field)",
+   "method": "L = nh/2π (find n from Eₙ first); rotational E = L²/2I = n²h²/8π²I; in field B: qvB = mv²/r with mvr = nh/2π ⇒ E = nhqB/4πm"
+  },
+  "MM": {
+   "name": "Orbiting electron as current loop: magnetic moment, field at nucleus, gyromagnetic ratio",
+   "method": "i = ev/2πr, μ = iπr² = (e/2m)L = neh/4πm ∝ n (opposite to L, ratio e/2m independent of n); B = μ₀i/2r ∝ n⁻⁵ = μ₀πm²e⁷/8ε₀³h⁵ for ground state"
+  },
+  "SP": {
+   "name": "Hydrogen spectrum: wavelength/frequency/energy of a line, ratios, series limits",
+   "method": "1/λ = RZ²(1/n₁² − 1/n₂²), E = 13.6Z²(1/n₁² − 1/n₂²) eV, λ(nm) = 1240/E(eV); first line nearest jump (longest λ), series limit from ∞; recoil v = h/mλ; Ritz: ν(limit₁) − ν(line) = ν(limit₂)"
+  },
+  "SI": {
+   "name": "Spectral series: identify series/region of a transition, number of lines",
+   "method": "Lyman (→1) UV, Balmer (→2) visible, Paschen (→3), Brackett (→4), Pfund (→5) infrared; lines from level n = n(n−1)/2; find n from absorbed energy first"
+  },
+  "RD": {
+   "name": "Radioactive decay law: N, activity, half-life, mean life, decay constant",
+   "method": "N = N₀e^(−λt) = N₀(½)^(t/T), A = λN = N ln2/T, T = 0.693/λ, τ = 1/λ (1 − 1/e ≈ 63% decays in τ); count half-lives where possible"
+  },
+  "NR": {
+   "name": "Nuclear reactions and α/β decay: balance A and Z, count particles, isotopes/isobars",
+   "method": "α: A−4, Z−2; β⁻: Z+1; β⁺: Z−1; γ: no change; nα = ΔA/4, nβ = 2nα − ΔZ; conserve A and Z (β⁺ with neutrino); α + 2β⁻ gives an isotope"
+  },
+  "MD": {
+   "name": "Mass defect and binding energy",
+   "method": "Δm = Zmₚ + Nmₙ − M (nucleus lighter than its nucleons), BE = Δm·c²"
+  },
+  "NS": {
+   "name": "Nuclear size and density",
+   "method": "R = R₀A^(1/3) ⇒ nuclear density independent of A; for a break-up use momentum conservation m₁v₁ = m₂v₂ then R ∝ m^(1/3)"
+  },
+  "TH": {
+   "name": "Theory: Bohr postulates, nature of β-particles, neutrino",
+   "method": "Recall: stationary orbits do not radiate (velocity direction still changes); β⁻ from n → p + e⁻ + ν̄; neutrino ~zero mass, zero charge"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "SI",
+  "2": "NR",
+  "3": "RD",
+  "4": "RD",
+  "5": "BR",
+  "6": "BR",
+  "7": "RD",
+  "8": "SP",
+  "9": "NR",
+  "10": "SP",
+  "11": "RD",
+  "12": "SP",
+  "13": "BR",
+  "14": "BQ",
+  "15": "RD",
+  "16": "TH",
+  "17": "RD",
+  "18": "SP",
+  "19": "BQ",
+  "20": "SI",
+  "21": "MM",
+  "22": "SP",
+  "23": "NR",
+  "24": "BE",
+  "25": "BQ",
+  "26": "RD",
+  "27": "SP",
+  "28": "BQ",
+  "29": "BE",
+  "30": "BR",
+  "31": "MM",
+  "32": "RD",
+  "33": "SP",
+  "34": "RD",
+  "35": "BR",
+  "36": "BR",
+  "37": "RD",
+  "38": "BR",
+  "39": "BQ",
+  "40": "BE",
+  "41": "RD",
+  "42": "SP",
+  "43": "MM",
+  "44": "RD",
+  "45": "BE",
+  "46": "NS",
+  "47": "BR",
+  "48": "BR",
+  "49": "SI",
+  "50": "BR",
+  "51": "BR",
+  "52": "BE",
+  "53": "RD",
+  "54": "SP",
+  "55": "SP",
+  "56": "BR",
+  "57": "MM",
+  "58": "BQ",
+  "59": "BR",
+  "60": "BE",
+  "61": "BR",
+  "62": "RD",
+  "63": "BE",
+  "64": "BE",
+  "65": "RD",
+  "66": "MM",
+  "67": "SP",
+  "68": "RD",
+  "69": "SP",
+  "70": "SP",
+  "71": "BQ",
+  "72": "BR",
+  "73": "RD",
+  "74": "SI",
+  "75": "NR",
+  "76": "RD",
+  "77": "BE",
+  "78": "NR",
+  "79": "NR",
+  "80": "SP",
+  "81": "BQ",
+  "82": "SP",
+  "83": "RD",
+  "84": "BR",
+  "85": "SP",
+  "86": "SP",
+  "87": "NR",
+  "88": "BR",
+  "89": "SP",
+  "90": "SP",
+  "91": "BE",
+  "92": "RD",
+  "93": "MD",
+  "94": "BR",
+  "95": "SP",
+  "96": "BR",
+  "97": "NR",
+  "98": "RD",
+  "99": "BR",
+  "100": "BR",
+  "101": "BQ",
+  "102": "SP",
+  "103": "RD",
+  "104": "BR",
+  "105": "BR",
+  "106": "BE",
+  "107": "BR",
+  "108": "SI",
+  "109": "BR",
+  "110": "BE",
+  "111": "SP",
+  "112": "SP",
+  "113": "SP",
+  "114": "RD",
+  "115": "SP",
+  "116": "BR",
+  "117": "BQ",
+  "118": "NR",
+  "119": "SP",
+  "120": "SP",
+  "121": "BE",
+  "122": "BR",
+  "123": "BE",
+  "124": "SP",
+  "125": "RD",
+  "126": "SP",
+  "127": "BR",
+  "128": "MM",
+  "129": "SP",
+  "130": "BQ",
+  "131": "RD",
+  "132": "NR",
+  "133": "RD",
+  "134": "SP",
+  "135": "SP",
+  "136": "SP",
+  "137": "BE",
+  "138": "BQ",
+  "139": "MM",
+  "140": "BR",
+  "141": "RD",
+  "142": "BR",
+  "143": "BR",
+  "144": "SP",
+  "145": "SP",
+  "146": "BR",
+  "147": "SP",
+  "148": "SP",
+  "149": "BR",
+  "150": "SP",
+  "151": "BR",
+  "152": "SP",
+  "153": "BE",
+  "154": "RD",
+  "155": "BR",
+  "156": "SP",
+  "157": "BR",
+  "158": "BE",
+  "159": "SP",
+  "160": "BE",
+  "161": "SI",
+  "162": "RD",
+  "163": "SP",
+  "164": "BQ",
+  "165": "SP",
+  "166": "MM",
+  "167": "BR",
+  "168": "SP",
+  "169": "BE",
+  "170": "SI",
+  "171": "MM",
+  "172": "RD",
+  "173": "BR",
+  "174": "SP",
+  "175": "RD",
+  "176": "SP",
+  "177": "BE",
+  "178": "SP",
+  "179": "BE",
+  "180": "SP",
+  "181": "MM",
+  "182": "BQ",
+  "183": "BE",
+  "184": "BE",
+  "185": "RD",
+  "186": "NS",
+  "187": "BR",
+  "188": "SP",
+  "189": "BR",
+  "190": "SP",
+  "191": "RD",
+  "192": "X",
+  "193": "MM",
+  "194": "SI",
+  "195": "BE",
+  "196": "BR",
+  "197": "BR",
+  "198": "SI",
+  "199": "RD",
+  "200": "SP",
+  "201": "BR",
+  "202": "BE",
+  "203": "NR",
+  "204": "SP",
+  "205": "BQ",
+  "206": "BR",
+  "207": "BR",
+  "208": "SP",
+  "209": "BE",
+  "210": "SI",
+  "211": "BR",
+  "212": "BR",
+  "213": "BE",
+  "214": "BE",
+  "215": "MM",
+  "216": "SP",
+  "217": "BR",
+  "218": "RD",
+  "219": "SP",
+  "220": "RD",
+  "221": "BR",
+  "222": "SP",
+  "223": "SI",
+  "224": "SP",
+  "225": "BQ",
+  "226": "MM",
+  "227": "SP",
+  "228": "SP",
+  "229": "MM",
+  "230": "SP",
+  "231": "RD",
+  "232": "TH",
+  "233": "SP",
+  "234": "MM",
+  "235": "BE",
+  "236": "BR",
+  "237": "BR",
+  "238": "BR",
+  "239": "BR",
+  "240": "BR",
+  "241": "BR",
+  "242": "BR",
+  "243": "BE",
+  "244": "TH",
+  "245": "NS",
+  "246": "MD",
+  "247": "TH",
+  "248": "RD",
+  "249": "SI",
+  "250": "MD"
+ },
+ "fam": [
+  [
+   "Which spectral series lies in the UV / visible region",
+   [
+    1,
+    108,
+    210
+   ]
+  ],
+  [
+   "Which transition emits the highest-frequency (or longest/shortest-wavelength) photon",
+   [
+    22,
+    80,
+    82,
+    200,
+    233
+   ]
+  ],
+  [
+   "λ for 4→3 given λ for 3→2 in hydrogen (= 20λ/7)",
+   [
+    8,
+    159,
+    216,
+    219
+   ]
+  ],
+  [
+   "λ for 4→2 (2nd Balmer line) given λ for 3→2 (= 20λ/27)",
+   [
+    54,
+    85,
+    136,
+    227
+   ]
+  ],
+  [
+   "Figure: transitions 3→1 and 2→1, ratio λ₁/λ₂ = x/32",
+   [
+    55,
+    115
+   ]
+  ],
+  [
+   "Ratio of first-line wavelengths (or frequencies) of two series",
+   [
+    12,
+    69,
+    89,
+    119,
+    224
+   ]
+  ],
+  [
+   "Ratio of shortest wavelengths (series limits) of two series",
+   [
+    18,
+    86,
+    90,
+    111,
+    113
+   ]
+  ],
+  [
+   "Ratio of longest to shortest wavelength within one series",
+   [
+    112,
+    145,
+    178
+   ]
+  ],
+  [
+   "Recoil velocity of an H atom after the electron jumps to the ground state",
+   [
+    10,
+    120,
+    163
+   ]
+  ],
+  [
+   "Relation between series-limit and first-line frequencies/wavelengths (Ritz)",
+   [
+    67,
+    135,
+    190,
+    230
+   ]
+  ],
+  [
+   "Balmer formula λ = xm²/(m²−4): find x in terms of R",
+   [
+    42,
+    165
+   ]
+  ],
+  [
+   "Balmer series limit: frequency or wave number of the last line",
+   [
+    95,
+    126,
+    152,
+    156,
+    188
+   ]
+  ],
+  [
+   "Ratio of photon energies: (i) n→n−1 versus (ii) highest level → n",
+   [
+    70,
+    102,
+    176,
+    204
+   ]
+  ],
+  [
+   "Shortest Balmer λ = shortest Brackett λ of a hydrogen-like atom: find Z",
+   [
+    33,
+    144
+   ]
+  ],
+  [
+   "Photon from an H transition falls on a metal: n or stopping potential",
+   [
+    27,
+    228
+   ]
+  ],
+  [
+   "Transition from n=6 to 1 is UV; which gives infrared",
+   [
+    74,
+    170
+   ]
+  ],
+  [
+   "Jump from 4th to 2nd orbit gives which line",
+   [
+    161,
+    223
+   ]
+  ],
+  [
+   "Maximum number of spectral lines from a given excited state",
+   [
+    49,
+    194,
+    249
+   ]
+  ],
+  [
+   "de Broglie wavelength of the electron in the nth orbit of radius r",
+   [
+    6,
+    30,
+    104,
+    127,
+    149,
+    237,
+    241
+   ]
+  ],
+  [
+   "de Broglie wavelength ratio between two orbits",
+   [
+    35,
+    167,
+    189,
+    217
+   ]
+  ],
+  [
+   "de Broglie wavelength on moving from ground state to an excited state (increase/decrease)",
+   [
+    51,
+    94,
+    197
+   ]
+  ],
+  [
+   "Moment of inertia of the electron in the 2nd Bohr orbit",
+   [
+    5,
+    142
+   ]
+  ],
+  [
+   "Bohr model for a charged particle in a magnetic field: energy of nth level",
+   [
+    14,
+    58,
+    138,
+    225
+   ]
+  ],
+  [
+   "Rotational energy of a diatomic molecule using Bohr quantisation",
+   [
+    19,
+    71,
+    81,
+    117,
+    164,
+    205
+   ]
+  ],
+  [
+   "KE of the electron in an orbit of radius r is proportional to",
+   [
+    24,
+    60,
+    64,
+    169
+   ]
+  ],
+  [
+   "Energy to excite H from ground state to next level (10.2 eV)",
+   [
+    29,
+    106,
+    243
+   ]
+  ],
+  [
+   "Orbital magnetic moment proportional to n",
+   [
+    31,
+    43,
+    66,
+    171,
+    229
+   ]
+  ],
+  [
+   "Relation between orbital magnetic moment and angular momentum",
+   [
+    57,
+    139,
+    181,
+    193,
+    226
+   ]
+  ],
+  [
+   "Magnetic field at the nucleus due to the electron in the ground state: expression",
+   [
+    21,
+    166,
+    215
+   ]
+  ],
+  [
+   "Magnetic field at the centre due to the electron in nth orbit ∝ n⁻⁵",
+   [
+    128,
+    234
+   ]
+  ],
+  [
+   "Disintegration rate falls from X to Y per minute in a few minutes: decay constant",
+   [
+    32,
+    68,
+    73,
+    231
+   ]
+  ],
+  [
+   "Percentage decayed in a whole number of half-lives",
+   [
+    34,
+    98,
+    131
+   ]
+  ],
+  [
+   "Two samples with decay constants kλ and λ, same N₀: time for ratio to become 1/e^m",
+   [
+    17,
+    65,
+    83,
+    92,
+    185
+   ]
+  ],
+  [
+   "Activity falls to 1/k in t days: activity after a multiple of t",
+   [
+    15,
+    26,
+    154
+   ]
+  ],
+  [
+   "Activity N₀ at t=0 and N₀/e at t=3 min: half-life",
+   [
+    41,
+    76
+   ]
+  ],
+  [
+   "Ratio of activities of two samples with half-lives T₁, T₂ and nuclei N₁, N₂",
+   [
+    53,
+    133,
+    199
+   ]
+  ],
+  [
+   "Rate of change of activity is proportional to T⁻²",
+   [
+    103,
+    218
+   ]
+  ],
+  [
+   "Time between x% decay and y% decay",
+   [
+    162,
+    175
+   ]
+  ],
+  [
+   "Energy E in 2nd orbit of H: energy in 3rd/5th orbit of He",
+   [
+    40,
+    91,
+    123,
+    179
+   ]
+  ],
+  [
+   "Ratio of total energy in 2nd orbit of H to that of He⁺",
+   [
+    63,
+    153
+   ]
+  ],
+  [
+   "Angular momentum of the electron in a level of given energy",
+   [
+    28,
+    182
+   ]
+  ],
+  [
+   "Angular momentum in 4th orbit if it is l in 3rd",
+   [
+    39,
+    101
+   ]
+  ],
+  [
+   "Orbital speed becomes one-third: radius of that orbit",
+   [
+    72,
+    100
+   ]
+  ],
+  [
+   "Changes in KE, PE and TE on a transition",
+   [
+    45,
+    110,
+    177,
+    195,
+    213
+   ]
+  ],
+  [
+   "Ratio of KE to PE or TE in a Bohr orbit",
+   [
+    158,
+    183,
+    214
+   ]
+  ],
+  [
+   "Total energy versus angular momentum: E ∝ L⁻²",
+   [
+    52,
+    160,
+    184,
+    209
+   ]
+  ],
+  [
+   "Force on the electron ∝ n⁻⁴",
+   [
+    47,
+    146,
+    207
+   ]
+  ],
+  [
+   "Orbital period of the electron in the nth orbit: formula",
+   [
+    48,
+    107,
+    151,
+    155,
+    201
+   ]
+  ],
+  [
+   "Ratio of centripetal acceleration in 3rd and 5th orbits",
+   [
+    56,
+    157,
+    187,
+    212
+   ]
+  ],
+  [
+   "Orbital (centripetal) acceleration in terms of h, m, r",
+   [
+    96,
+    236
+   ]
+  ],
+  [
+   "Frequency of revolution ∝ n⁻³",
+   [
+    88,
+    238
+   ]
+  ],
+  [
+   "Which product/ratio of Bohr quantities varies as n^x",
+   [
+    59,
+    84,
+    239
+   ]
+  ],
+  [
+   "Radii of the first four Bohr orbits: ratio",
+   [
+    50,
+    196
+   ]
+  ],
+  [
+   "Radius of an orbit from the first-orbit radius (or n from the radius)",
+   [
+    122,
+    173,
+    242
+   ]
+  ],
+  [
+   "Electron in a stationary orbit: does it radiate",
+   [
+    16,
+    232
+   ]
+  ],
+  [
+   "Ratio of nuclear densities of two nuclei",
+   [
+    46,
+    245
+   ]
+  ],
+  [
+   "Binding energy of ₈O¹⁷ in terms of M_O, M_p, M_n",
+   [
+    93,
+    246
+   ]
+  ],
+  [
+   "Number of α and β particles from parent to end nucleus",
+   [
+    79,
+    118
+   ]
+  ],
+  [
+   "Isotope of the parent formed: one α and two β",
+   [
+    78,
+    132
+   ]
+  ],
+  [
+   "Decay sequence given as Z changes: identify the particles",
+   [
+    9,
+    97
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   179,
+   "Same set-up as #40/#91: E in 2nd orbit of H is E, so He (Z=2) 3rd orbit = 4/9 × 4E = 16E/9, option C, not A (4E/9)"
+  ],
+  [
+   140,
+   "v ∝ 1/n, so going from n=2 to n=1 the speed doubles: 100% increase (D); 50% (key B) only if the change is measured against the final speed"
+  ]
+ ],
+ "notes": "192 -> dual nature of radiation and matter (de Broglie wavelength in a potential step). #93 and #246 (binding energy of O-17): every option has M_O first, so the keyed option is the right formula with its sign reversed; key accepted. #198: Brackett listed as both 'infrared' and 'near infrared'; key D accepted. #163 says 'mass of photon' (typo for atom). Bohr-model questions are split by method: BR (kinematics), BE (energies), BQ (L = nh/2π uses), MM (magnetic moment/field). Most keys checked by working; none others found wrong."
+}

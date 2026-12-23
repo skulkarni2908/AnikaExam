@@ -41,6 +41,16 @@
    "As printed, -2y+8=0 and 3x-y+4=0 meet at (0,4), so the line through the origin is x=0, which is not an option; key B (5x-4y=0) suggests a typo in the question"
   ],
   [
+   "physics__atoms-and-nuclei",
+   179,
+   "Same set-up as #40/#91: E in 2nd orbit of H is E, so He (Z=2) 3rd orbit = 4/9 × 4E = 16E/9, option C, not A (4E/9)"
+  ],
+  [
+   "physics__atoms-and-nuclei",
+   140,
+   "v ∝ 1/n, so going from n=2 to n=1 the speed doubles: 100% increase (D); 50% (key B) only if the change is measured against the final speed"
+  ],
+  [
    "physics__electromagnetic-induction",
    101,
    "e vs dI/dt for an inductor is a straight line through the origin with negative slope (e = −L dI/dt), which is figure B = option (A); key B points to figure A (constant line). #62 and #73, the same question, are keyed to the straight-line figure"
@@ -182,6 +192,10 @@
   [
    "mathematics__vector-algebra",
    "Numbers 297, 312, 417, 422 do not exist in this range. All keys in range were checked by working; none look wrong. #395 as printed, a·[(b×c)×(a+b+c)], is not 0 in general (e.g. a=b=i, c=j gives −1); it is a misprint of #276/#476 a·[(b+c)×(a+b+c)] = 0, and key D (0) matches the intended problem. #261 and #294/#473 are the same (2a−b)·[(a×b)×(a+2b)] problem; #261's a is not a unit vector as printed (typo), key C (−5) matches the intended version. #508 is #487 with options in a, b, c: the meeting point −4c is not offered, so key D (None of these) is right. The part-1 family 'Vectors with a, b, c ... coplanar' now also holds the c = GM of a and b questions (#376, #446, #457). Some families were broadened: median family (#263, #404, #466), plane-projection family (#333, #349, #381, #384, #514)."
+  ],
+  [
+   "physics__atoms-and-nuclei",
+   "192 -> dual nature of radiation and matter (de Broglie wavelength in a potential step). #93 and #246 (binding energy of O-17): every option has M_O first, so the keyed option is the right formula with its sign reversed; key accepted. #198: Brackett listed as both 'infrared' and 'near infrared'; key D accepted. #163 says 'mass of photon' (typo for atom). Bohr-model questions are split by method: BR (kinematics), BE (energies), BQ (L = nh/2π uses), MM (magnetic moment/field). Most keys checked by working; none others found wrong."
   ],
   [
    "physics__current-electricity",
