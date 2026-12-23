@@ -361,6 +361,10 @@
    "DET (out of syllabus) = #5, 16, 59, 80, 102, 203, 212, 213 as instructed (#203, #213 are consistency-of-system questions solved by a determinant). No misfiled questions. All keys checked by working where feasible; none found wrong (#129 has a likely typo '2-1' for '2-i' in the matrix but key is plausible; #99, #15 not fully re-derived). Same matrices recur across different set-ups (e.g. [3 2 6;1 1 2;2 2 5] in #27, #130, #156; [1 2 3;-1 1 2;1 2 4] in #133, #141, #194; [1 0 0;3 3 0;5 2 -1] in #112, #198) but these are not grouped as families since the questions differ."
   ],
   [
+   "mathematics__parabola",
+   "Questions #31 and #40 are absent from the sheets (41 questions). All keys checked by working; none look wrong. #32 wording ('intercepts of the latus rectum') means segments of a focal chord."
+  ],
+  [
    "mathematics__probability",
    "No misfiled questions. 32: question text truncated in the source (condition on a, b missing), key not checked. 36: wording of the winning rule is unclear; key not checked. 188: as worded (solve prob 3/7, unable at most two) no option matches; options assume the 4/7 event happens at least 18 times, so key B fits the intended reading. 213: the given f(x) is negative for x>1/√2 (not a valid p.d.f.), but key C matches the integral. All other keys checked by working where feasible."
   ],
@@ -495,6 +499,10 @@
   [
    "physics__waves",
    "No #481 in the sheets (s080 ends at #480, s081 starts at #482). New family 'Sonometer wire in unison with fork; length reduced by 1 cm gives x beats: fork frequency' has only #348 here; part-1 #244 is the same set-up, please add 244 when merging. #338: key 87.5 m/s reads the '20% drop' as receding frequency = 0.8 × source frequency (same reading as part-1 #232). #385, #388: a closed pipe has no 2nd harmonic; keys correspond to the 3rd harmonic (first overtone). #394 repeats part-1 #132 (key 1800 Hz is the 3rd harmonic). #287/#462: key 2/3 cm treats 0.8 cm as the total end correction for both ends (1.2r); per-end 0.6r would give 4/3 cm. #447: key A accepted, though D (amplitude 0.02 m vs 0.04 m max) is arguably also wrong. #295/#304/#330/#368/#408/#439 are the same question with options reordered (all keys = 10 g, correct). No misfiled questions."
+  ],
+  [
+   "physics__work-energy-and-power",
+   "#41 is not in the data (range has 48 questions). All numeric keys checked and correct. #23 (carpet unrolled, ΔPE of centre of mass) and #21 (bullet KE → heat) placed in EC; #46 (radius and frequency doubled, KE ×16) in KP."
   ]
  ]
 }
