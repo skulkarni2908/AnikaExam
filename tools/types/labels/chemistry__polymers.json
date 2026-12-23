@@ -1,0 +1,763 @@
+{
+ "chapter": "chemistry__polymers",
+ "range": [
+  1,
+  248
+ ],
+ "types": {
+  "M": {
+   "name": "Monomers of a polymer, or polymer from given monomers / repeat unit",
+   "method": "Recall monomer pairs: nylon-6,6 = adipic acid + hexamethylenediamine, nylon-6 = caprolactam, terylene = ethylene glycol + terephthalic acid, glyptal = ethylene glycol + phthalic acid, bakelite/novolac = phenol + HCHO, Buna-S = butadiene + styrene, Buna-N = butadiene + acrylonitrile, neoprene = chloroprene, natural rubber = isoprene, Teflon = CF2=CF2, PAN = CH2=CHCN, PHBV = 3-hydroxybutanoic + 3-hydroxypentanoic acid, dextron = lactic + glycolic acid"
+  },
+  "C": {
+   "name": "Classification by structure and molecular forces",
+   "method": "Linear (HDPE, PVC), branched (LDPE), cross-linked (bakelite, melamine, urea-formaldehyde, vulcanised rubber); elastomer (rubbers) < fibre (nylon, polyester) by intermolecular force; thermoplastic softens on heating and can be remoulded, thermosetting is cross-linked and cannot"
+  },
+  "P": {
+   "name": "Classification by polymerisation: addition/condensation, ring-opening, homo/copolymer",
+   "method": "Addition = from C=C monomers (polythene, PVC, PAN, Teflon, rubbers); condensation = loses small molecule (nylons, polyesters, resins); ring-opening = nylon-6 from caprolactam; copolymer = two different monomers (Buna-S, Buna-N, nylon-6,6, terylene, PHBV)"
+  },
+  "S": {
+   "name": "Source: natural, semisynthetic, synthetic; biodegradable polymers",
+   "method": "Semisynthetic = chemically treated natural polymer (cellulose nitrate/acetate, viscose and cuprammonium rayon); biodegradable = PHBV, nylon-2-nylon-6, dextron; natural = cotton, linen (flax), wool (sheep), rubber"
+  },
+  "K": {
+   "name": "Chemical class / linkage: polyamide, polyester, element present",
+   "method": "Polyamide (-CO-NH-): nylons, urea-formaldehyde; polyester (-COO-): terylene/dacron, glyptal, PHBV, polycarbonate; check elements in the repeat unit (N, F)"
+  },
+  "U": {
+   "name": "Uses and properties of a named polymer",
+   "method": "Recall the use table: HDPE shampoo bottles, LDPE bags, PS disposable cups, PVC pipes/raincoats, Teflon non-stick/oil seals, PAN wool substitute, nylon-6,6 bristles/sutures, nylon-6 tyre cords, glyptal paints, melamine crockery, bakelite handles, polycarbonate helmets/LCD, polyacrylamide electrophoresis gel"
+  },
+  "R": {
+   "name": "Rubber: natural rubber, synthetic rubbers and vulcanisation",
+   "method": "Natural rubber = cis-polyisoprene, linear, coiled, weak van der Waals; vulcanisation = heating with S (accelerator zinc xanthate) forming S cross-links, raises tensile strength; neoprene, Buna-S facts"
+  },
+  "PR": {
+   "name": "Preparation conditions: catalysts, initiators, process steps",
+   "method": "HDPE: Ziegler-Natta (TiCl4 + Al(C2H5)3), low pressure; LDPE: O2/peroxide, high pressure 1000-2000 atm; free-radical initiators (peroxide, persulphate) for addition polymers; dacron: zinc acetate + Sb2O3; viscose: cellulose + NaOH, then CS2 to cellulose xanthate"
+  }
+ },
+ "q": {
+  "1": "M",
+  "2": "U",
+  "3": "C",
+  "4": "K",
+  "5": "M",
+  "6": "K",
+  "7": "M",
+  "8": "C",
+  "9": "M",
+  "10": "M",
+  "11": "S",
+  "12": "P",
+  "13": "C",
+  "14": "R",
+  "15": "S",
+  "16": "M",
+  "17": "U",
+  "18": "U",
+  "19": "M",
+  "20": "M",
+  "21": "K",
+  "22": "K",
+  "23": "C",
+  "24": "P",
+  "25": "U",
+  "26": "M",
+  "27": "C",
+  "28": "P",
+  "29": "M",
+  "30": "C",
+  "31": "U",
+  "32": "M",
+  "33": "U",
+  "34": "P",
+  "35": "P",
+  "36": "U",
+  "37": "PR",
+  "38": "P",
+  "39": "U",
+  "40": "U",
+  "41": "U",
+  "42": "M",
+  "43": "R",
+  "44": "C",
+  "45": "M",
+  "46": "K",
+  "47": "K",
+  "48": "R",
+  "49": "PR",
+  "50": "P",
+  "51": "P",
+  "52": "M",
+  "53": "C",
+  "54": "C",
+  "55": "M",
+  "56": "M",
+  "57": "M",
+  "58": "C",
+  "59": "M",
+  "60": "C",
+  "61": "U",
+  "62": "M",
+  "63": "U",
+  "64": "K",
+  "65": "M",
+  "66": "U",
+  "67": "U",
+  "68": "M",
+  "69": "K",
+  "70": "U",
+  "71": "K",
+  "72": "S",
+  "73": "U",
+  "74": "M",
+  "75": "M",
+  "76": "K",
+  "77": "M",
+  "78": "U",
+  "79": "U",
+  "80": "P",
+  "81": "M",
+  "82": "C",
+  "83": "M",
+  "84": "U",
+  "85": "M",
+  "86": "C",
+  "87": "P",
+  "88": "C",
+  "89": "PR",
+  "90": "P",
+  "91": "C",
+  "92": "M",
+  "93": "M",
+  "94": "U",
+  "95": "S",
+  "96": "U",
+  "97": "K",
+  "98": "M",
+  "99": "U",
+  "100": "U",
+  "101": "K",
+  "102": "K",
+  "103": "M",
+  "104": "S",
+  "105": "C",
+  "106": "M",
+  "107": "M",
+  "108": "U",
+  "109": "C",
+  "110": "U",
+  "111": "M",
+  "112": "S",
+  "113": "C",
+  "114": "P",
+  "115": "R",
+  "116": "P",
+  "117": "PR",
+  "118": "R",
+  "119": "P",
+  "120": "P",
+  "121": "U",
+  "122": "C",
+  "123": "P",
+  "124": "M",
+  "125": "C",
+  "126": "U",
+  "127": "M",
+  "128": "U",
+  "129": "C",
+  "130": "M",
+  "131": "R",
+  "132": "M",
+  "133": "PR",
+  "134": "C",
+  "135": "U",
+  "136": "C",
+  "137": "U",
+  "138": "M",
+  "139": "R",
+  "140": "P",
+  "141": "P",
+  "142": "PR",
+  "143": "M",
+  "144": "S",
+  "145": "C",
+  "146": "C",
+  "147": "M",
+  "148": "P",
+  "149": "K",
+  "150": "U",
+  "151": "U",
+  "152": "M",
+  "153": "U",
+  "155": "U",
+  "156": "U",
+  "157": "U",
+  "158": "U",
+  "159": "R",
+  "160": "U",
+  "161": "U",
+  "162": "C",
+  "163": "M",
+  "164": "C",
+  "165": "M",
+  "166": "PR",
+  "167": "PR",
+  "168": "M",
+  "169": "M",
+  "170": "C",
+  "171": "S",
+  "172": "M",
+  "173": "U",
+  "174": "U",
+  "175": "U",
+  "176": "M",
+  "177": "C",
+  "178": "S",
+  "179": "U",
+  "180": "U",
+  "181": "M",
+  "182": "M",
+  "183": "P",
+  "184": "PR",
+  "185": "M",
+  "186": "M",
+  "187": "P",
+  "188": "U",
+  "190": "M",
+  "191": "R",
+  "192": "PR",
+  "193": "P",
+  "194": "M",
+  "195": "S",
+  "196": "M",
+  "197": "U",
+  "198": "U",
+  "199": "M",
+  "200": "S",
+  "201": "C",
+  "202": "PR",
+  "203": "M",
+  "204": "U",
+  "205": "C",
+  "206": "M",
+  "207": "U",
+  "208": "C",
+  "209": "M",
+  "210": "S",
+  "211": "M",
+  "212": "K",
+  "213": "PR",
+  "214": "M",
+  "215": "C",
+  "216": "C",
+  "217": "K",
+  "218": "C",
+  "219": "U",
+  "220": "M",
+  "221": "M",
+  "222": "M",
+  "223": "M",
+  "224": "C",
+  "225": "P",
+  "226": "M",
+  "227": "M",
+  "228": "C",
+  "229": "C",
+  "230": "S",
+  "231": "M",
+  "232": "U",
+  "233": "S",
+  "234": "M",
+  "235": "U",
+  "236": "U",
+  "237": "M",
+  "238": "U",
+  "239": "C",
+  "240": "K",
+  "241": "M",
+  "242": "U",
+  "243": "PR",
+  "244": "M",
+  "245": "M",
+  "246": "M",
+  "247": "M",
+  "248": "K"
+ },
+ "fam": [
+  [
+   "Monomers of nylon-6,6 / nylon salt (adipic acid + hexamethylenediamine)",
+   [
+    1,
+    65,
+    168,
+    245
+   ]
+  ],
+  [
+   "Monomers of PHBV (3-hydroxybutanoic + 3-hydroxypentanoic acid), either direction",
+   [
+    7,
+    9,
+    74,
+    106,
+    214,
+    220
+   ]
+  ],
+  [
+   "Monomers of dextron (lactic acid + glycolic acid), either direction",
+   [
+    203,
+    231,
+    234,
+    237
+   ]
+  ],
+  [
+   "Monomer of natural rubber (isoprene / 2-methyl-1,3-butadiene)",
+   [
+    5,
+    59,
+    77,
+    138,
+    211,
+    241
+   ]
+  ],
+  [
+   "Monomers of bakelite / novolac (phenol + formaldehyde)",
+   [
+    20,
+    45,
+    130,
+    206,
+    223
+   ]
+  ],
+  [
+   "Monomers of glyptal (ethylene glycol + phthalic acid)",
+   [
+    26,
+    85
+   ]
+  ],
+  [
+   "Monomers of terylene / dacron (ethylene glycol + terephthalic acid)",
+   [
+    56,
+    62,
+    93,
+    103,
+    182,
+    246,
+    247
+   ]
+  ],
+  [
+   "Monomers of Buna-S / SBR (1,3-butadiene + styrene)",
+   [
+    42,
+    124,
+    186,
+    209
+   ]
+  ],
+  [
+   "Buna-N from 1,3-butadiene + acrylonitrile",
+   [
+    19,
+    111,
+    127
+   ]
+  ],
+  [
+   "Monomer of neoprene (chloroprene)",
+   [
+    75,
+    172,
+    199,
+    226
+   ]
+  ],
+  [
+   "Monomer of Teflon (CF2=CF2)",
+   [
+    55,
+    132,
+    147,
+    169,
+    185,
+    221
+   ]
+  ],
+  [
+   "Monomer of PAN / orlon (acrylonitrile, vinyl cyanide)",
+   [
+    10,
+    52,
+    83,
+    98,
+    163,
+    165
+   ]
+  ],
+  [
+   "Monomer of thermocol / polystyrene (styrene)",
+   [
+    81,
+    143
+   ]
+  ],
+  [
+   "Nylon-6 from caprolactam",
+   [
+    190,
+    196
+   ]
+  ],
+  [
+   "Monomer of PVC (vinyl chloride)",
+   [
+    176,
+    194
+   ]
+  ],
+  [
+   "Polyacrylamide from acrylamide",
+   [
+    107,
+    152
+   ]
+  ],
+  [
+   "Identify the urea-formaldehyde resin structure",
+   [
+    29,
+    92
+   ]
+  ],
+  [
+   "Polymer for shampoo bottles (HDPE)",
+   [
+    25,
+    33,
+    157
+   ]
+  ],
+  [
+   "Polymer for disposable cups and plates (polystyrene)",
+   [
+    36,
+    96,
+    150,
+    155
+   ]
+  ],
+  [
+   "Polymer for surgical sutures (nylon-6,6)",
+   [
+    61,
+    63,
+    153
+   ]
+  ],
+  [
+   "Wool substitute (polyacrylonitrile)",
+   [
+    66,
+    94
+   ]
+  ],
+  [
+   "Polymer used in paints",
+   [
+    17,
+    79,
+    99,
+    232
+   ]
+  ],
+  [
+   "Bristles for brushes (nylon-6,6)",
+   [
+    151,
+    156
+   ]
+  ],
+  [
+   "Tyre cords (nylon-6)",
+   [
+    135,
+    174
+   ]
+  ],
+  [
+   "Oil seals (Teflon)",
+   [
+    73,
+    158
+   ]
+  ],
+  [
+   "Transparent / bulletproof helmets (polycarbonate, Lexan)",
+   [
+    2,
+    238
+   ]
+  ],
+  [
+   "Handles of cookers (bakelite)",
+   [
+    204,
+    236
+   ]
+  ],
+  [
+   "Polymer for tyres (Buna-S / SBR)",
+   [
+    175,
+    180
+   ]
+  ],
+  [
+   "Crockery / dinnerware (melamine)",
+   [
+    128,
+    219
+   ]
+  ],
+  [
+   "Pick the thermosetting polymer",
+   [
+    23,
+    30,
+    60,
+    82,
+    122,
+    136
+   ]
+  ],
+  [
+   "Pick the thermoplastic polymer",
+   [
+    86,
+    113,
+    201,
+    205
+   ]
+  ],
+  [
+   "True / false statement about thermoplastic polymers",
+   [
+    105,
+    216,
+    228,
+    239
+   ]
+  ],
+  [
+   "Pick the elastomer",
+   [
+    3,
+    109,
+    134,
+    146,
+    215
+   ]
+  ],
+  [
+   "Natural rubber / Buna-S belongs to which class",
+   [
+    53,
+    54
+   ]
+  ],
+  [
+   "Pick the fibre",
+   [
+    88,
+    91,
+    125
+   ]
+  ],
+  [
+   "Pick the branched-chain polymer (LDPE)",
+   [
+    27,
+    129,
+    170
+   ]
+  ],
+  [
+   "Pick the cross-linked polymer",
+   [
+    58,
+    177,
+    218
+   ]
+  ],
+  [
+   "Pick the polymer without cross-linking",
+   [
+    13,
+    229
+   ]
+  ],
+  [
+   "Pick the linear polymer",
+   [
+    145,
+    224
+   ]
+  ],
+  [
+   "Pick the condensation polymer",
+   [
+    24,
+    28,
+    87
+   ]
+  ],
+  [
+   "Pick the addition polymer",
+   [
+    35,
+    50,
+    90,
+    225
+   ]
+  ],
+  [
+   "Which is NOT an addition polymer",
+   [
+    34,
+    116
+   ]
+  ],
+  [
+   "Polymer made by ring-opening polymerisation (nylon-6)",
+   [
+    12,
+    120,
+    123
+   ]
+  ],
+  [
+   "Pick the homopolymer",
+   [
+    38,
+    119,
+    148,
+    193
+   ]
+  ],
+  [
+   "Pick the copolymer",
+   [
+    80,
+    114,
+    140,
+    141,
+    187
+   ]
+  ],
+  [
+   "Pick the semisynthetic / not semisynthetic polymer",
+   [
+    11,
+    95,
+    171,
+    233
+   ]
+  ],
+  [
+   "Pick the biodegradable polymer",
+   [
+    15,
+    72,
+    112,
+    144,
+    200,
+    210
+   ]
+  ],
+  [
+   "Accelerator for vulcanisation (zinc xanthate)",
+   [
+    14,
+    139
+   ]
+  ],
+  [
+   "Catalyst for HDPE (Ziegler-Natta)",
+   [
+    49,
+    184,
+    213,
+    243
+   ]
+  ],
+  [
+   "NOT true about the preparation/properties of LDPE or HDPE",
+   [
+    133,
+    142,
+    167
+   ]
+  ],
+  [
+   "Polymer that needs (or does not need) a peroxide initiator",
+   [
+    89,
+    166
+   ]
+  ],
+  [
+   "Viscose rayon: first step / cellulose xanthate formula",
+   [
+    37,
+    117
+   ]
+  ],
+  [
+   "NOT true about natural rubber",
+   [
+    118,
+    131
+   ]
+  ],
+  [
+   "Polymer with (or without) an ester linkage / polyester",
+   [
+    46,
+    47,
+    71,
+    102,
+    212
+   ]
+  ],
+  [
+   "Polymer with (or without) a -CO-NH- linkage",
+   [
+    64,
+    76,
+    97,
+    101
+   ]
+  ],
+  [
+   "Nylon is a polyamide",
+   [
+    21,
+    69,
+    240,
+    248
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#154 and #189 do not exist in the sheets (246 questions). Theory-only chapter: types are recall categories. Keys #14 (zinc butyl xanthate) and #139 (zinc ethyl xanthate) give different answers to the same accelerator question; the textbook wording should be checked, so neither is listed as doubtful. #40 (PVC for cooking-oil bottles) and #161 (polyacrylamide for electrical/telecom hardware) look unusual but follow the source textbook's use tables, so they are left as is."
+}

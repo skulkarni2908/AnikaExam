@@ -112,6 +112,10 @@
    "#304 not present in sheets. Approximate-key cases (closest option, not wrong): #200 (exact 21.33 vs D 21.44), #177/#226/#231/#247/#279 use n2/n1 approximation. #271 gives Kf of water 7.74 (unphysical, but consistent with the data given). #278 option D omits the factor 1000 but is the intended answer. #3 key B (NaNO3 > NaCl > Na2SO4 trend with T) left as is."
   ],
   [
+   "chemistry__polymers",
+   "#154 and #189 do not exist in the sheets (246 questions). Theory-only chapter: types are recall categories. Keys #14 (zinc butyl xanthate) and #139 (zinc ethyl xanthate) give different answers to the same accelerator question; the textbook wording should be checked, so neither is listed as doubtful. #40 (PVC for cooking-oil bottles) and #161 (polyacrylamide for electrical/telecom hardware) look unusual but follow the source textbook's use tables, so they are left as is."
+  ],
+  [
    "chemistry__solid-state",
    "225 -> nanochemistry (MH Std 12 Green Chemistry and Nanochemistry; no such chapter in data, nearest is chemistry__environmental-chemistry): 2-D nanostructure question. Exact duplicates: 211=216, 212=217. Keys spot-checked by calculation for most numericals; none found wrong. #325 (NaCl/KCl 'not isomorphous') follows the Maharashtra textbook convention, consistent with #249."
   ],
