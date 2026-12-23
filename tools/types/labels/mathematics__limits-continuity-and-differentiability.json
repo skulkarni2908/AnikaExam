@@ -1,0 +1,698 @@
+{
+ "chapter": "mathematics__limits-continuity-and-differentiability",
+ "range": [
+  1,
+  244
+ ],
+ "types": {
+  "SL": {
+   "name": "Limit as x→0 using standard limits / expansions",
+   "method": "sin x/x→1, (aˣ−1)/x→log a, log(1+x)/x→1, 1−cos kx≈k²x²/2; factorise aˣbˣ−aˣ−bˣ+1=(aˣ−1)(bˣ−1); continuity ⇒ f(0)=this limit"
+  },
+  "TA": {
+   "name": "Limit as x→a (a≠0): trig/exponential at π/4, π/2, π, 1, 2",
+   "method": "Put x=a+h (h→0) and reduce to standard limits, or factor / use L'Hôpital"
+  },
+  "ALG": {
+   "name": "Algebraic limits: factorise, rationalise, roots",
+   "method": "Cancel the common factor, rationalise, (xⁿ−aⁿ)/(x−a)→naⁿ⁻¹, (1+x)ⁿ≈1+nx; for a finite limit the numerator must vanish at the point"
+  },
+  "INF": {
+   "name": "Limits at infinity and of sequences/sums",
+   "method": "Divide by the highest power, rationalise ∞−∞, use Σk=n(n+1)/2, Σk²,Σk³ formulas"
+  },
+  "ONE": {
+   "name": "Indeterminate powers (1^∞, 0^0, ∞^0)",
+   "method": "lim f^g = e^{lim g(f−1)} for 1^∞; otherwise take log"
+  },
+  "DER": {
+   "name": "Limit using given derivative values",
+   "method": "Recognise [f(x)−f(a)]/(x−a)=f′(a) or apply L'Hôpital with given f(a), f′(a) (Leibniz for integrals)"
+  },
+  "PW": {
+   "name": "Piecewise function: find constants for continuity",
+   "method": "At each break point set LHL = RHL = f(a) and solve for the constants"
+  },
+  "LR": {
+   "name": "One-sided limits: continuity / limit-existence check",
+   "method": "Compute LHL and RHL separately for |x|, [x], e^{1/x}, x·sin(1/x), sign-type pieces and compare with f(a)"
+  },
+  "DC": {
+   "name": "Count or locate points of discontinuity",
+   "method": "Find where the denominator is 0 / the function is undefined, and where [x] or a piece boundary causes a jump"
+  },
+  "DIF": {
+   "name": "Differentiability: LHD vs RHD, non-differentiable points",
+   "method": "Compare left and right derivatives at the joint/kink; |g(x)| has a kink where g=0 unless a factor also vanishes"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "SL",
+  "2": "DER",
+  "3": "TA",
+  "4": "SL",
+  "5": "TA",
+  "6": "TA",
+  "7": "ONE",
+  "8": "SL",
+  "9": "SL",
+  "10": "SL",
+  "11": "SL",
+  "12": "INF",
+  "13": "SL",
+  "14": "SL",
+  "15": "INF",
+  "16": "SL",
+  "17": "INF",
+  "18": "DC",
+  "19": "LR",
+  "20": "TA",
+  "21": "TA",
+  "22": "DIF",
+  "23": "PW",
+  "24": "INF",
+  "25": "PW",
+  "26": "SL",
+  "27": "LR",
+  "28": "ALG",
+  "29": "ONE",
+  "30": "TA",
+  "31": "SL",
+  "32": "ALG",
+  "33": "SL",
+  "34": "INF",
+  "35": "DC",
+  "36": "TA",
+  "37": "ALG",
+  "38": "LR",
+  "39": "SL",
+  "40": "TA",
+  "41": "SL",
+  "42": "DIF",
+  "43": "INF",
+  "44": "ALG",
+  "45": "SL",
+  "46": "TA",
+  "47": "INF",
+  "48": "INF",
+  "49": "SL",
+  "50": "SL",
+  "51": "ALG",
+  "52": "ALG",
+  "53": "LR",
+  "54": "LR",
+  "55": "ONE",
+  "56": "SL",
+  "57": "PW",
+  "58": "PW",
+  "59": "DC",
+  "60": "SL",
+  "61": "SL",
+  "62": "INF",
+  "63": "SL",
+  "64": "DER",
+  "65": "SL",
+  "66": "TA",
+  "67": "ONE",
+  "68": "LR",
+  "69": "ALG",
+  "70": "SL",
+  "71": "ONE",
+  "72": "PW",
+  "73": "PW",
+  "74": "ONE",
+  "75": "PW",
+  "76": "INF",
+  "77": "INF",
+  "78": "PW",
+  "79": "LR",
+  "80": "SL",
+  "81": "PW",
+  "82": "SL",
+  "83": "ALG",
+  "84": "LR",
+  "85": "ALG",
+  "86": "PW",
+  "87": "ALG",
+  "88": "TA",
+  "89": "ONE",
+  "90": "TA",
+  "91": "PW",
+  "92": "TA",
+  "93": "DC",
+  "94": "TA",
+  "95": "SL",
+  "96": "PW",
+  "97": "TA",
+  "98": "LR",
+  "99": "ONE",
+  "100": "SL",
+  "101": "PW",
+  "102": "TA",
+  "103": "DC",
+  "104": "INF",
+  "105": "SL",
+  "106": "ALG",
+  "107": "ALG",
+  "108": "X",
+  "109": "SL",
+  "111": "ONE",
+  "112": "LR",
+  "113": "TA",
+  "114": "ALG",
+  "115": "ONE",
+  "116": "SL",
+  "117": "LR",
+  "118": "TA",
+  "119": "DIF",
+  "120": "SL",
+  "121": "DER",
+  "122": "ALG",
+  "123": "INF",
+  "124": "DC",
+  "125": "SL",
+  "126": "PW",
+  "127": "DC",
+  "128": "DER",
+  "129": "SL",
+  "130": "PW",
+  "131": "PW",
+  "132": "SL",
+  "133": "LR",
+  "134": "PW",
+  "135": "ALG",
+  "136": "DIF",
+  "137": "PW",
+  "138": "DIF",
+  "139": "SL",
+  "140": "ALG",
+  "141": "ALG",
+  "142": "PW",
+  "143": "SL",
+  "144": "PW",
+  "145": "TA",
+  "146": "DC",
+  "147": "PW",
+  "148": "ALG",
+  "149": "INF",
+  "150": "PW",
+  "151": "LR",
+  "152": "SL",
+  "153": "X",
+  "154": "DIF",
+  "155": "ONE",
+  "156": "DC",
+  "157": "DIF",
+  "158": "DIF",
+  "159": "SL",
+  "160": "PW",
+  "161": "TA",
+  "162": "PW",
+  "163": "LR",
+  "164": "SL",
+  "165": "ONE",
+  "166": "PW",
+  "167": "ALG",
+  "168": "PW",
+  "169": "INF",
+  "170": "PW",
+  "171": "SL",
+  "172": "ALG",
+  "173": "SL",
+  "174": "DC",
+  "175": "SL",
+  "176": "DIF",
+  "177": "TA",
+  "178": "PW",
+  "179": "PW",
+  "180": "TA",
+  "181": "TA",
+  "182": "PW",
+  "183": "ONE",
+  "184": "LR",
+  "185": "SL",
+  "186": "PW",
+  "187": "ALG",
+  "188": "PW",
+  "189": "ALG",
+  "190": "INF",
+  "192": "INF",
+  "193": "DC",
+  "194": "SL",
+  "195": "SL",
+  "196": "TA",
+  "197": "SL",
+  "198": "DIF",
+  "199": "DC",
+  "200": "DC",
+  "201": "ONE",
+  "202": "LR",
+  "203": "SL",
+  "204": "SL",
+  "205": "ONE",
+  "206": "TA",
+  "207": "SL",
+  "208": "PW",
+  "209": "PW",
+  "210": "ONE",
+  "211": "SL",
+  "212": "DIF",
+  "213": "LR",
+  "214": "LR",
+  "215": "SL",
+  "216": "SL",
+  "217": "PW",
+  "218": "ONE",
+  "219": "ONE",
+  "220": "DIF",
+  "221": "SL",
+  "222": "LR",
+  "223": "SL",
+  "224": "TA",
+  "225": "DIF",
+  "226": "SL",
+  "227": "DIF",
+  "228": "DIF",
+  "229": "ONE",
+  "230": "PW",
+  "231": "INF",
+  "232": "SL",
+  "233": "PW",
+  "234": "SL",
+  "235": "ONE",
+  "236": "INF",
+  "237": "INF",
+  "238": "SL",
+  "239": "LR",
+  "240": "ONE",
+  "241": "SL",
+  "242": "DIF",
+  "243": "DIF",
+  "244": "DIF"
+ },
+ "fam": [
+  [
+   "aˣbˣ − aˣ − bˣ + 1 type numerator (factorises to (aˣ−1)(bˣ−1)) over 1−cos / trig·log / √a−√(b+cos x) at 0",
+   [
+    1,
+    11,
+    39,
+    63,
+    70,
+    171,
+    232
+   ]
+  ],
+  [
+   "(aˣ−1)ⁿ over a product of tan/sin and log(1+…) at 0: find the constant",
+   [
+    41,
+    45,
+    80,
+    105
+   ]
+  ],
+  [
+   "3ˣ+3⁻ˣ−2 (or 9ˣ−2·3ˣ+1) over log(1+kx)·tan: continuity value",
+   [
+    14,
+    33,
+    56
+   ]
+  ],
+  [
+   "1 − cos(1 − cos kx) over x⁴-type",
+   [
+    8,
+    16
+   ]
+  ],
+  [
+   "8 cos-product: 1 − cos(x/2) − cos(x/4) + cos(x/2)cos(x/4) over x⁴/x⁸",
+   [
+    31,
+    139
+   ]
+  ],
+  [
+   "a − (cos x + sin x)ⁿ over 1 − sin 2x at π/4",
+   [
+    3,
+    30
+   ]
+  ],
+  [
+   "tan/cot/√2cos x − 1 expression over (x − π/4) or (cot x − 1) at π/4",
+   [
+    20,
+    88,
+    90,
+    113
+   ]
+  ],
+  [
+   "Trig expression at π/2 over (π − 2x)ⁿ",
+   [
+    5,
+    94,
+    102,
+    145
+   ]
+  ],
+  [
+   "1 ± cos(k(x−a)) over (x−a)²: continuity value",
+   [
+    40,
+    46,
+    118
+   ]
+  ],
+  [
+   "(1 − sin x + cos x)/(1 + sin x + cos x) at π (or with 2x at π/2)",
+   [
+    180,
+    196,
+    206
+   ]
+  ],
+  [
+   "2^{2x−2} − 2ˣ + 1 over sin²(x−1) at 1",
+   [
+    21,
+    161
+   ]
+  ],
+  [
+   "aˣ + a^{3−x} − c over a^{3−x} − a^{3/2} at 2",
+   [
+    92,
+    97
+   ]
+  ],
+  [
+   "sin(π cos²x) over kx² at 0",
+   [
+    65,
+    116,
+    159
+   ]
+  ],
+  [
+   "cos ax − cos bx over x² (or over cos cx − cos bx)",
+   [
+    61,
+    132,
+    185,
+    238
+   ]
+  ],
+  [
+   "e^{x²} − cos kx over x² (or sin x·log(1+2x))",
+   [
+    60,
+    164,
+    216
+   ]
+  ],
+  [
+   "(eᵏˣ−1) or log(1+kx) times sin x° over x² (degrees)",
+   [
+    194,
+    207,
+    221
+   ]
+  ],
+  [
+   "(eᵏˣ−1)·tan/sin kx over x² = given value: find k",
+   [
+    211,
+    234
+   ]
+  ],
+  [
+   "[log(1+ax) − log(1−bx)]/x at 0",
+   [
+    50,
+    120,
+    215,
+    226
+   ]
+  ],
+  [
+   "(aˣ − bˣ)/(kˣ − 1) with f(0) given: find k",
+   [
+    49,
+    204
+   ]
+  ],
+  [
+   "Difference of nth roots over difference of nth roots at 0, e.g. (256−8x)^{1/4}−4 over 16−4(64+3x)^{1/3}",
+   [
+    44,
+    51,
+    83
+   ]
+  ],
+  [
+   "(√(a+2x) − √(3x))/(√(3a+x) − 2√x) as x→a",
+   [
+    140,
+    141
+   ]
+  ],
+  [
+   "(x² − ax + b)/(x − 1) = L at 1: find a + b",
+   [
+    107,
+    148,
+    167
+   ]
+  ],
+  [
+   "1/(x−a) − k/(x³ − 3x² + 2x) type difference at a",
+   [
+    52,
+    135
+   ]
+  ],
+  [
+   "f = 5 − |x−2| max at α, g = |x+1| min at β: limit at −αβ",
+   [
+    122,
+    172
+   ]
+  ],
+  [
+   "lim [(x²+x+1)/(x+1) or (x³+1)/(x²+1) − (ax+b)] at ∞ = c: find a, b",
+   [
+    12,
+    34,
+    104
+   ]
+  ],
+  [
+   "Sum of kᵖ over a power of n (or 1 − nᵖ⁺¹) as n→∞",
+   [
+    24,
+    76,
+    190,
+    231
+   ]
+  ],
+  [
+   "Root of a polynomial minus x at ∞ (∛(x³+6x²+1) − x, √(x²+5x−7) − x)",
+   [
+    17,
+    192
+   ]
+  ],
+  [
+   "((5x−8)/(8−3x))^{3/(2x−4)} at x = 2",
+   [
+    29,
+    111,
+    155
+   ]
+  ],
+  [
+   "[tan(π/4 + x)]^{1/x} at 0",
+   [
+    55,
+    205,
+    210,
+    219
+   ]
+  ],
+  [
+   "((1 + tan x)/(1 + sin x))^{cosec x} at 0",
+   [
+    99,
+    165
+   ]
+  ],
+  [
+   "(Ratio of linear/quadratic polynomials)^{linear} as x→∞",
+   [
+    74,
+    229,
+    240
+   ]
+  ],
+  [
+   "(log-type base → 1)^{1/log x} at x = 1: (log₃3x)^{logₓ8}, (log ex)^{1/log x}",
+   [
+    71,
+    235
+   ]
+  ],
+  [
+   "Piecewise 8ˣ−4ˣ−2ˣ+1 over x² and eˣ sin x + x + λ log 4: value of k·e^λ",
+   [
+    75,
+    78
+   ]
+  ],
+  [
+   "Piecewise 1 − cos 4x over x², a, √x/(√(16+√x) − 4): find a (or k)",
+   [
+    72,
+    96,
+    130,
+    144,
+    166
+   ]
+  ],
+  [
+   "Piecewise x + a√2 sin x, 2x cot x + b, a cos 2x − b sin x on [0, π]",
+   [
+    73,
+    101,
+    131,
+    142,
+    182
+   ]
+  ],
+  [
+   "Piecewise −2 sin x, a sin x + b, cos x on [−π, π]",
+   [
+    58,
+    91,
+    179,
+    233
+   ]
+  ],
+  [
+   "Piecewise ax² + bx + 1 for |2x − 3| ≥ 2 and 3x + 2 otherwise",
+   [
+    23,
+    147,
+    168
+   ]
+  ],
+  [
+   "Piecewise ax + 1 (x ≤ 3) and bx + 3 (x > 3)",
+   [
+    25,
+    209
+   ]
+  ],
+  [
+   "Piecewise sin ax/x + 3, 2x + 7 (or x + 5), √(x² + 8) − b on [−2, 2]",
+   [
+    126,
+    150
+   ]
+  ],
+  [
+   "Piecewise (x−a)/|x−a| + a, a + b, |x−a|/(x−a) + b: continuous at a",
+   [
+    134,
+    162,
+    170
+   ]
+  ],
+  [
+   "Piecewise (√(1+mx) − √(1−mx))/x and (2x+1)/(x−2) on [−1, 1]: find m",
+   [
+    137,
+    186
+   ]
+  ],
+  [
+   "x or |x| (or 2x) over |x| + x² at 0",
+   [
+    84,
+    117,
+    133,
+    163
+   ]
+  ],
+  [
+   "Sign-type functions |x|/x, (x−|x|)/x, |x−2|/(x−2): continuity at the break",
+   [
+    53,
+    198,
+    202,
+    213
+   ]
+  ],
+  [
+   "Which function is discontinuous at 0: (1+x)^{2/x}, sin x − cos x, (e^{1/x}−1)/(e^{1/x}+1), (e^{5x}−e^{2x})/sin 3x",
+   [
+    38,
+    214
+   ]
+  ],
+  [
+   "x·sin(1/x) at 0: continuity / differentiability",
+   [
+    222,
+    225,
+    239
+   ]
+  ],
+  [
+   "Number of points of discontinuity of 1/g(|x|) (log|x²−1|, x² − 5|x| + 6)",
+   [
+    18,
+    35
+   ]
+  ],
+  [
+   "Discontinuities of [x] on a given interval",
+   [
+    146,
+    193
+   ]
+  ],
+  [
+   "f = x for x ≤ 0, 0 for x > 0: continuity and differentiability at 0",
+   [
+    176,
+    220
+   ]
+  ],
+  [
+   "Set of non-differentiability of a |x| combination with sin|x| / e^|x| and (x − π)",
+   [
+    119,
+    138
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   66,
+   "√(2−2cos((x−5)(x−7)))/(x−5) = |x−5||x−7|/(x−5)·(→): LHL = −2, RHL = +2, so the limit does not exist; key B (−2) is only the left-hand limit"
+  ],
+  [
+   124,
+   "[x]·cos((2x−1)π/2) = [x]·sin(πx), which is 0 on both sides of every integer, so f is continuous everywhere: correct is B (no x), not C"
+  ]
+ ],
+ "notes": "108 -> application of derivatives (minimum of sin⁴x + cos⁴x). 153 -> not a limits question (continuous compounding A = Pe^{rt}; could be kept as an 'application of e'). #72: third piece as printed ((16+√x)^{1/2} − 4)/16 tends to 0; it is the misprinted version of √x/(√(16+√x) − 4) in its family, key 8 assumes the correct form. #168 question text is garbled LaTeX (same set-up as #23/#147). Continuity 'find k / f(a)' questions are typed by the limit technique (SL/TA/ALG/ONE); PW is used only when constants appear in several pieces."
+}

@@ -31,6 +31,16 @@
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
   ],
   [
+   "mathematics__limits-continuity-and-differentiability",
+   66,
+   "√(2−2cos((x−5)(x−7)))/(x−5) = |x−5||x−7|/(x−5)·(→): LHL = −2, RHL = +2, so the limit does not exist; key B (−2) is only the left-hand limit"
+  ],
+  [
+   "mathematics__limits-continuity-and-differentiability",
+   124,
+   "[x]·cos((2x−1)π/2) = [x]·sin(πx), which is 0 on both sides of every integer, so f is continuous everywhere: correct is B (no x), not C"
+  ],
+  [
    "mathematics__mathematical-reasoning",
    49,
    "p∨q ≡ ~p→q, converse q→~p, its negation is p∧q (option B); key D ~p∧~q is the negation of p∨q itself"
@@ -146,6 +156,10 @@
    "#271 does not exist in the sheets (numbering jumps 270 -> 272). Misfiled: 247, 273 -> differential equations / integrals (integrate dP/dx); 275 -> differentiation (chain rule); 328 -> differential equations (Newton's law of cooling); 352 -> differentiation (implicit); 416 -> numerical methods (Newton-Raphson, old syllabus). Family 'Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2' also includes part-1 #207 (not in a part-1 family). 'Max/min of 2x³-15x²+36x-48' family reused for the 3x³-18x²+27x-40 on {x²+30 ≤ 11x} variant (same set-up, new numbers). Key caveats, not listed as wrong: #308/#386 key 56 is the position s(3); the distance actually moved from t=0 is 54 (not an option). #337 key D needs S(4) = 16 (literal 'distance 16 from start' gives -2). #328 key B has the right form but the constant 0.0301 is log₁₀2/10, should be ln2/10 = 0.0693; no option is exactly right. #353 key B assumes a > 1. #351 point (2,5) is not on y = sin(πx/4) (typo in source)."
   ],
   [
+   "mathematics__definite-integration",
+   "Question numbers 78, 106, 111, 132 and 260 do not appear on any sheet (258 questions labelled). #8: the integrand inside ∫₀^{f(x)} is missing from the source image; labelled as written (key fits ∫₀^{f(x)} dt = f(x)). #197: upper limit printed as 28 is almost certainly 2 (options match ∫₁²). #218: integrand print is garbled; key not checked. #137 (find f from f′) and #199 (c.d.f. from p.d.f.) are borderline for this chapter but kept as SB. #3 uses ∫₀^π log sin x = k to express ∫₀^{π/4} log(1+tan x); key C (−k/8) checks out."
+  ],
+  [
    "mathematics__differential-equations",
    "Questions 207 (= #164 e^{y−x} dy/dx = y(sin x+cos x)/(1+y log y)), 209 (= #190 (2+sin x)…) and 210 (radioactive decay 27 → 8 g) on s035 are outside my range but repeat part-1 set-ups; part 2 should join them to those families. No misfiled questions. #84 options print e^{1/2} for e^{t/2} (typo; key B fine). #17 and #37 (quadratic in the derivative) are put under FN."
   ],
@@ -160,6 +174,10 @@
   [
    "mathematics__indefinite-integration",
    "#253 does not exist on the sheets (210 questions). Definite integrals misfiled here: 306, 376, 379, 381, 398, 416 -> mathematics__definite-integration. #305 question text is garbled on the sheet (only options visible); labelled from options as ∫tan⁻¹(sec x − tan x)dx = πx/4 − x²/4 (key D consistent), key not verifiable. All other keys checked by working. Same rule as part 1: substitution then parts -> SUB. Repeats: 222=260, 223=329, 224=268, 233=280, 237=274=278, 248=327, 262=292, 263=293, 264=294, 265=291, 266=349=361, 296=315=377, 307=406, 311=421, 322=417, 324=394, 330=413, 336=422, 370=403, 312=385, 326=418, 215=271, 247=254 (and part-1 #209)."
+  ],
+  [
+   "mathematics__limits-continuity-and-differentiability",
+   "108 -> application of derivatives (minimum of sin⁴x + cos⁴x). 153 -> not a limits question (continuous compounding A = Pe^{rt}; could be kept as an 'application of e'). #72: third piece as printed ((16+√x)^{1/2} − 4)/16 tends to 0; it is the misprinted version of √x/(√(16+√x) − 4) in its family, key 8 assumes the correct form. #168 question text is garbled LaTeX (same set-up as #23/#147). Continuity 'find k / f(a)' questions are typed by the limit technique (SL/TA/ALG/ONE); PW is used only when constants appear in several pieces."
   ],
   [
    "mathematics__mathematical-reasoning",

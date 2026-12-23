@@ -1,0 +1,728 @@
+{
+ "chapter": "mathematics__definite-integration",
+ "range": [
+  1,
+  263
+ ],
+ "types": {
+  "KP": {
+   "name": "King's property: replace x by a+b−x",
+   "method": "I = ∫ₐᵇ f(a+b−x) dx; add to the original (f(x)/(f(x)+f(a+b−x)) gives (b−a)/2; x·f(sin x) on [0,π] gives (π/2)∫f(sin x); odd-under-swap integrands give 0)"
+  },
+  "EO": {
+   "name": "Odd/even functions over symmetric limits",
+   "method": "∫₋ₐᵃ odd = 0, even = 2∫₀ᵃ; f(x)/(1+aˣ) over [−a,a] = ∫₀ᵃ f(x) for even f; x→1/x giving I = −I"
+  },
+  "MG": {
+   "name": "Modulus, greatest-integer and piecewise integrands",
+   "method": "Find break points (zeros of |·|, integer points of [·]), split the interval and integrate each piece"
+  },
+  "SB": {
+   "name": "Substitution or direct antiderivative",
+   "method": "Choose t (t = √(x+b), eˣ, log x, tan x, x = a sin θ …) or integrate a polynomial directly; solve for a parameter if asked"
+  },
+  "SF": {
+   "name": "Standard forms and partial fractions",
+   "method": "Complete the square for 1/(ax²+bx+c) and √(…); dx/(a+b cos x) via t = tan(x/2) (∫₀^π = π/√(a²−b²)); split rational functions into partial fractions; numerator = A·denominator + B·(denominator)′"
+  },
+  "TR": {
+   "name": "Trigonometric simplification and powers",
+   "method": "Use identities (half-angle, 1+cos x = 2cos²(x/2), factorising cos 3x+1, sec⁴ = (1+tan²)sec²) and Wallis formula for ∫₀^{π/2} sinᵐ cosⁿ"
+  },
+  "BP": {
+   "name": "Integration by parts and eˣ[f + f′]",
+   "method": "∫u v′ = uv − ∫u′v (inverse trig, log, x·sec² …); ∫eˣ[f(x)+f′(x)] = eˣ f(x); ∫[f + x f′] = x f"
+  },
+  "LS": {
+   "name": "Standard log-trig integrals",
+   "method": "∫₀^{π/2} log sin x = ∫₀^{π/2} log cos x = −(π/2) log 2; ∫₀^{π/4} log(1+tan x) = (π/8) log 2; log tan over [0,π/2] = 0"
+  },
+  "IT": {
+   "name": "Inverse-trig identity simplification",
+   "method": "Rewrite the inverse-trig argument: tan⁻¹(1/(1−x+x²)) = tan⁻¹x − tan⁻¹(x−1), tan⁻¹a + tan⁻¹(1/a) = ±π/2 (sign of a), tan⁻¹(2x/(1−x²)) = 2tan⁻¹x, then integrate"
+  },
+  "RF": {
+   "name": "Reduction formula Iₙ",
+   "method": "Integrate by parts (or use tan² = sec² − 1) to link Iₙ with Iₙ₋₁ or Iₙ₋₂, e.g. Iₙ + Iₙ₋₂ = 1/(n−1) for ∫₀^{π/4} tanⁿx"
+  },
+  "AD": {
+   "name": "Additivity over sub-intervals",
+   "method": "∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ and ∫ₐᵇ = −∫ᵇₐ; combine the given integrals"
+  },
+  "LIM": {
+   "name": "Limit of a sum as a definite integral",
+   "method": "Write the sum as (1/n)Σ f(r/n) → ∫₀¹ f(x) dx"
+  },
+  "FTC": {
+   "name": "Integral as a function: Leibniz rule, periodicity",
+   "method": "d/dx ∫ₐ^{g(x)} f(t) dt = f(g(x)) g′(x); for periodic integrands ∫₀^{x+T} = ∫₀^x + ∫₀^T"
+  },
+  "NUM": {
+   "name": "Simpson's rule (numerical integration)",
+   "method": "∫ ≈ (h/3)[y₀ + 4(y₁+y₃+…) + 2(y₂+y₄+…) + yₙ], h = (b−a)/n"
+  }
+ },
+ "q": {
+  "1": "KP",
+  "2": "MG",
+  "3": "LS",
+  "4": "SB",
+  "5": "TR",
+  "6": "EO",
+  "7": "LIM",
+  "8": "FTC",
+  "9": "TR",
+  "10": "KP",
+  "11": "EO",
+  "12": "BP",
+  "13": "BP",
+  "14": "AD",
+  "15": "KP",
+  "16": "KP",
+  "17": "LS",
+  "18": "TR",
+  "19": "FTC",
+  "20": "SF",
+  "21": "IT",
+  "22": "SF",
+  "23": "AD",
+  "24": "MG",
+  "25": "SB",
+  "26": "SF",
+  "27": "SB",
+  "28": "EO",
+  "29": "MG",
+  "30": "SB",
+  "31": "RF",
+  "32": "MG",
+  "33": "EO",
+  "34": "RF",
+  "35": "MG",
+  "36": "SB",
+  "37": "MG",
+  "38": "SB",
+  "39": "SB",
+  "40": "MG",
+  "41": "MG",
+  "42": "KP",
+  "43": "MG",
+  "44": "SB",
+  "45": "MG",
+  "46": "FTC",
+  "47": "SB",
+  "48": "SF",
+  "49": "MG",
+  "50": "KP",
+  "51": "RF",
+  "52": "IT",
+  "53": "KP",
+  "54": "KP",
+  "55": "SB",
+  "56": "MG",
+  "57": "EO",
+  "58": "SB",
+  "59": "EO",
+  "60": "SB",
+  "61": "KP",
+  "62": "SF",
+  "63": "EO",
+  "64": "BP",
+  "65": "SB",
+  "66": "MG",
+  "67": "SB",
+  "68": "TR",
+  "69": "BP",
+  "70": "LIM",
+  "71": "KP",
+  "72": "BP",
+  "73": "MG",
+  "74": "KP",
+  "75": "BP",
+  "76": "EO",
+  "77": "EO",
+  "79": "KP",
+  "80": "SB",
+  "81": "EO",
+  "82": "KP",
+  "83": "IT",
+  "84": "KP",
+  "85": "SB",
+  "86": "SF",
+  "87": "KP",
+  "88": "SF",
+  "89": "IT",
+  "90": "SB",
+  "91": "KP",
+  "92": "MG",
+  "93": "SB",
+  "94": "KP",
+  "95": "MG",
+  "96": "EO",
+  "97": "SB",
+  "98": "EO",
+  "99": "MG",
+  "100": "BP",
+  "101": "MG",
+  "102": "EO",
+  "103": "SB",
+  "104": "KP",
+  "105": "SB",
+  "107": "LS",
+  "108": "MG",
+  "109": "LS",
+  "110": "SB",
+  "112": "MG",
+  "113": "SB",
+  "114": "EO",
+  "115": "SB",
+  "116": "EO",
+  "117": "EO",
+  "118": "SB",
+  "119": "KP",
+  "120": "KP",
+  "121": "RF",
+  "122": "IT",
+  "123": "SB",
+  "124": "SB",
+  "125": "EO",
+  "126": "MG",
+  "127": "MG",
+  "128": "KP",
+  "129": "SF",
+  "130": "SB",
+  "131": "KP",
+  "133": "EO",
+  "134": "KP",
+  "135": "BP",
+  "136": "SB",
+  "137": "SB",
+  "138": "SB",
+  "139": "BP",
+  "140": "TR",
+  "141": "SB",
+  "142": "MG",
+  "143": "EO",
+  "144": "KP",
+  "145": "LS",
+  "146": "MG",
+  "147": "SB",
+  "148": "EO",
+  "149": "SB",
+  "150": "EO",
+  "151": "SF",
+  "152": "FTC",
+  "153": "TR",
+  "154": "MG",
+  "155": "EO",
+  "156": "TR",
+  "157": "SF",
+  "158": "SB",
+  "159": "SB",
+  "160": "EO",
+  "161": "TR",
+  "162": "MG",
+  "163": "SB",
+  "164": "SF",
+  "165": "EO",
+  "166": "TR",
+  "167": "KP",
+  "168": "MG",
+  "169": "SB",
+  "170": "MG",
+  "171": "KP",
+  "172": "MG",
+  "173": "KP",
+  "174": "MG",
+  "175": "KP",
+  "176": "SF",
+  "177": "IT",
+  "178": "MG",
+  "179": "SF",
+  "180": "SB",
+  "181": "MG",
+  "182": "SB",
+  "183": "KP",
+  "184": "IT",
+  "185": "SF",
+  "186": "EO",
+  "187": "KP",
+  "188": "MG",
+  "189": "SB",
+  "190": "BP",
+  "191": "LS",
+  "192": "SF",
+  "193": "SF",
+  "194": "MG",
+  "195": "IT",
+  "196": "KP",
+  "197": "SB",
+  "198": "IT",
+  "199": "SB",
+  "200": "KP",
+  "201": "SB",
+  "202": "SB",
+  "203": "KP",
+  "204": "KP",
+  "205": "SF",
+  "206": "EO",
+  "207": "SB",
+  "208": "SB",
+  "209": "LS",
+  "210": "SF",
+  "211": "EO",
+  "212": "TR",
+  "213": "SF",
+  "214": "KP",
+  "215": "MG",
+  "216": "EO",
+  "217": "TR",
+  "218": "KP",
+  "219": "IT",
+  "220": "EO",
+  "221": "SB",
+  "222": "KP",
+  "223": "KP",
+  "224": "SB",
+  "225": "IT",
+  "226": "KP",
+  "227": "EO",
+  "228": "TR",
+  "229": "KP",
+  "230": "EO",
+  "231": "SB",
+  "232": "KP",
+  "233": "KP",
+  "234": "KP",
+  "235": "SB",
+  "236": "EO",
+  "237": "SB",
+  "238": "SF",
+  "239": "BP",
+  "240": "MG",
+  "241": "LS",
+  "242": "KP",
+  "243": "EO",
+  "244": "SF",
+  "245": "TR",
+  "246": "SF",
+  "247": "LS",
+  "248": "KP",
+  "249": "NUM",
+  "250": "KP",
+  "251": "EO",
+  "252": "KP",
+  "253": "LS",
+  "254": "IT",
+  "255": "KP",
+  "256": "SB",
+  "257": "KP",
+  "258": "NUM",
+  "259": "BP",
+  "261": "NUM",
+  "262": "IT",
+  "263": "TR"
+ },
+ "fam": [
+  [
+   "(a − x)²/(x² + (a − x)²) over limits adding to a: answer (b − a)/2",
+   [
+    1,
+    252
+   ]
+  ],
+  [
+   "∫|ax − b| dx over [0, c]",
+   [
+    2,
+    43,
+    37,
+    154,
+    178,
+    127,
+    181,
+    194
+   ]
+  ],
+  [
+   "∫₁² dx/(x(1 + log x)²): put t = 1 + log x",
+   [
+    4,
+    197
+   ]
+  ],
+  [
+   "(cos 3x + 1)/(2 cos x − 1) over [0, π/2]",
+   [
+    9,
+    263
+   ]
+  ],
+  [
+   "Over a trig range with limits adding to π/2: 1/(1 + tanⁿx), 1/(1 + cotⁿx), √cot/(√cot + √tan), ⁿ√sin/(ⁿ√sin + ⁿ√cos), ⁿ√sec/(ⁿ√sec + ⁿ√cosec), tan/(tan + cot)",
+   [
+    10,
+    94,
+    104,
+    144,
+    200,
+    204,
+    222,
+    226,
+    232,
+    242,
+    250
+   ]
+  ],
+  [
+   "(1/x)·sin¹⁰¹ or cosec¹⁰¹(x − 1/x) over [1/2, 2]: answer 0",
+   [
+    11,
+    76
+   ]
+  ],
+  [
+   "Given ∫ f over two intervals, find ∫ f over a third (e.g. ∫₋₁⁴ f and ∫₂⁴(k − f))",
+   [
+    14,
+    23
+   ]
+  ],
+  [
+   "∫₀^{π/4} log(1 + tan x) dx (or log((sin x + cos x)/cos x))",
+   [
+    17,
+    107,
+    109,
+    191
+   ]
+  ],
+  [
+   "tan⁻¹(1/(1 − x + x²)), cot⁻¹(1 + x² − x) or tan⁻¹(1 − x + x²) over [0, 1]",
+   [
+    21,
+    52,
+    83
+   ]
+  ],
+  [
+   "∫ x[x] dx over an interval",
+   [
+    24,
+    66,
+    174
+   ]
+  ],
+  [
+   "1/((x − a)(x − b)) over an interval: partial fractions",
+   [
+    26,
+    185
+   ]
+  ],
+  [
+   "dx/((x + a)√(x + b)): put t = √(x + b)",
+   [
+    27,
+    93
+   ]
+  ],
+  [
+   "f(x)/(1 + eˣ) or f(x)/(1 + aˣ) over [−a, a] with f even: equals ∫₀ᵃ f",
+   [
+    28,
+    59,
+    102,
+    114,
+    150,
+    186,
+    251
+   ]
+  ],
+  [
+   "√((1 − x)/(1 + x)) over [0, 1] (or √((4 − x)/(4 + x)) over [0, 4])",
+   [
+    30,
+    141,
+    158,
+    163
+   ]
+  ],
+  [
+   "Iₙ = ∫₀^{π/4} tanⁿx dx: value of Iₙ + Iₙ₊₂",
+   [
+    34,
+    121
+   ]
+  ],
+  [
+   "∫ x²[x] dx over an interval",
+   [
+    35,
+    101
+   ]
+  ],
+  [
+   "∫₀ᵃ xᵐ(a − x)ⁿ dx: use the a − x property",
+   [
+    42,
+    167,
+    203,
+    229,
+    234
+   ]
+  ],
+  [
+   "eˣ√(eˣ − 1)/(eˣ + k) from 0 to log(k + 2): put t = √(eˣ − 1)",
+   [
+    44,
+    55,
+    58
+   ]
+  ],
+  [
+   "∫ₐᵇ x³ dx = 0 with a second condition: find a and b",
+   [
+    47,
+    169
+   ]
+  ],
+  [
+   "∫ dx/(a + b cos x) or dx/(a + b sin x) over [0, π] or [0, π/2]",
+   [
+    48,
+    129,
+    157,
+    176,
+    192
+   ]
+  ],
+  [
+   "1/(1 + 2^{cos x}) or e^{cos x}/(e^{cos x} + e^{−cos x}) over [0, π]",
+   [
+    50,
+    196
+   ]
+  ],
+  [
+   "x sin x/(1 + cos²x) over [0, π] or [−π, π] (also x tan x/(sec x + cos x))",
+   [
+    53,
+    134,
+    183
+   ]
+  ],
+  [
+   "(sin x − cos x)/(1 ± sin x cos x) over [0, π/2] or a symmetric range: answer 0",
+   [
+    54,
+    187,
+    223,
+    255
+   ]
+  ],
+  [
+   "∫ polynomial from a fixed limit to k = given value (or inequality): find k",
+   [
+    25,
+    60,
+    67,
+    202,
+    221
+   ]
+  ],
+  [
+   "∫₀ᵃ dx/(1 + 4x²)-type (or 2 + 8x², 2 + 18x²) = given value: find a",
+   [
+    62,
+    164,
+    193,
+    238
+   ]
+  ],
+  [
+   "∫[1/log x − 1/(log x)²] from 2 to e = a + b/log 2",
+   [
+    64,
+    190
+   ]
+  ],
+  [
+   "f(a + b − x) = f(x): ∫ x f(x) in terms of ∫ f(x) (ratio or area R₁, R₂)",
+   [
+    71,
+    128,
+    131,
+    171
+   ]
+  ],
+  [
+   "sin((eˣ − 1)/(eˣ + 1)) over [log ½, log 2]: answer 0",
+   [
+    77,
+    165
+   ]
+  ],
+  [
+   "log x²/(log x² + log(a − x)²) over limits adding to a",
+   [
+    79,
+    91
+   ]
+  ],
+  [
+   "1/(a + √x) over [0, b]: put t = √x",
+   [
+    80,
+    237
+   ]
+  ],
+  [
+   "(x² + log((π − x)/(π + x))·cos x) over [−π/2, π/2]",
+   [
+    81,
+    117
+   ]
+  ],
+  [
+   "√x/(√x + √(a + b − x)) over [a, b]: answer (b − a)/2",
+   [
+    84,
+    233
+   ]
+  ],
+  [
+   "x/(1 + sin x) or x/(1 + cos α sin x) over limits adding to π",
+   [
+    87,
+    248
+   ]
+  ],
+  [
+   "tan⁻¹(f) + tan⁻¹(1/f) with f = x/(x² + 1) or x/(x² − 1): sign changes with x",
+   [
+    89,
+    177,
+    195
+   ]
+  ],
+  [
+   "√(1 + x + x²) − √(1 − x + x²) over [−1, 1]: answer 0",
+   [
+    96,
+    216
+   ]
+  ],
+  [
+   "∫ dx/(sin 2x (tan⁵x + cot⁵x)) over [π/6, π/4]",
+   [
+    113,
+    115
+   ]
+  ],
+  [
+   "∫ sec^{2/3}x cosec^{4/3}x over [π/6, π/3]",
+   [
+    123,
+    124
+   ]
+  ],
+  [
+   "∫ dx/(1 + cos x) over [π/4, 3π/4] or [0, π/2]",
+   [
+    140,
+    161,
+    217
+   ]
+  ],
+  [
+   "∫₀²[x] dx + ∫₀²|x − 1| dx",
+   [
+    142,
+    162
+   ]
+  ],
+  [
+   "log((a − x)/(a + x)) or log((2 − sin x)/(2 + sin x)) over symmetric limits: answer 0",
+   [
+    148,
+    155,
+    206,
+    211,
+    243
+   ]
+  ],
+  [
+   "∫ [x] (or [x + c], [2x], k[x]) over an interval",
+   [
+    108,
+    146,
+    172,
+    215,
+    240
+   ]
+  ],
+  [
+   "x·sinⁿx·cosᵐx over [0, π]: use (π/2)∫ sinⁿx cosᵐx",
+   [
+    173,
+    257
+   ]
+  ],
+  [
+   "√((a − x)/x) or √(x/(a − x)) over [0, a]",
+   [
+    182,
+    207,
+    235
+   ]
+  ],
+  [
+   "tan⁻¹((2x − 1)/(1 + x − x²)) over [0, 1]: answer 0",
+   [
+    184,
+    198,
+    225,
+    262
+   ]
+  ],
+  [
+   "1/(x² + bx + c) over an interval: complete the square",
+   [
+    20,
+    210
+   ]
+  ],
+  [
+   "∫ sin²x over [0, π/2] or [−π/2, π/2]",
+   [
+    212,
+    228
+   ]
+  ],
+  [
+   "Given ∫ log cos (or log sin), find ∫ log sec / log cosec over [0, π/2]",
+   [
+    241,
+    253
+   ]
+  ],
+  [
+   "eˣ[f(x) + f′(x)] over an interval (e.g. eˣ(1/x + log x), eˣ(log sin x + cot x))",
+   [
+    12,
+    100,
+    259
+   ]
+  ],
+  [
+   "Simpson's rule for a given integral with n subintervals",
+   [
+    249,
+    258,
+    261
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Question numbers 78, 106, 111, 132 and 260 do not appear on any sheet (258 questions labelled). #8: the integrand inside ∫₀^{f(x)} is missing from the source image; labelled as written (key fits ∫₀^{f(x)} dt = f(x)). #197: upper limit printed as 28 is almost certainly 2 (options match ∫₁²). #218: integrand print is garbled; key not checked. #137 (find f from f′) and #199 (c.d.f. from p.d.f.) are borderline for this chapter but kept as SB. #3 uses ∫₀^π log sin x = k to express ∫₀^{π/4} log(1+tan x); key C (−k/8) checks out."
+}
