@@ -653,6 +653,7 @@ function renderResult(filter){
       <b>Q${i+1}</b> <span class="tag">${SUBJ[r.q.subj]}</span><span class="muted">${esc(CH[r.q.ch].name)} · MHT CET ${esc(r.q.tag)}</span>${r.q.ty?` <span class="tag">${esc(tyName(r.q))}</span>`:""}</div>
       <div><span class="chip ${r.st}">${r.st==="ok"?"Correct":r.st==="bad"?"Wrong":"Skipped"}</span>${T.perQ>0&&T.time[i]>T.perQ?'<span class="chip skip">over time</span>':""}${T.guess[i]?'<span class="chip skip">guessed'+(r.st==="ok"?" · lucky":"")+'</span>':""}Your answer: <b>${r.a||"—"}</b> &nbsp; Correct: <b>${r.q.ans}</b> &nbsp; <span class="muted">${fmt(T.time[i])}</span></div></div>
       <img class="qimg" loading="lazy" src="${esc(r.q.img)}" alt="">
+      ${(D.notes||{})[r.q.img.slice(4)]?`<div style="background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 10px;border-radius:6px;margin-top:8px;font-size:14px"><b>Note on this question:</b> ${esc(D.notes[r.q.img.slice(4)])}</div>`:""}
       <details class="sol" data-sol="${esc(r.q.img.slice(4))}" ${r.st!=="ok"||T.guess[i]?"open":""}><summary>Solution</summary><div class="solbody muted">Loading…</div></details>
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
@@ -674,7 +675,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.23-2130"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.23-2045"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
