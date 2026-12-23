@@ -1,0 +1,601 @@
+{
+ "chapter": "mathematics__matrices-and-determinants",
+ "range": [
+  1,
+  213
+ ],
+ "types": {
+  "INV": {
+   "name": "Inverse of a given matrix (or an element / unknown entries of A⁻¹)",
+   "method": "A⁻¹ = adj A / |A| (2×2: swap diagonal, negate off-diagonal, divide by ad − bc); for unknowns use A·A⁻¹ = I or match cofactors"
+  },
+  "RL": {
+   "name": "Reversal law: (AB)⁻¹, (B⁻¹A⁻¹)⁻¹",
+   "method": "(AB)⁻¹ = B⁻¹A⁻¹ and (B⁻¹A⁻¹)⁻¹ = AB; or multiply AB first and invert the 2×2 product"
+  },
+  "CH": {
+   "name": "Cayley–Hamilton / matrix polynomial = 0 → A⁻¹",
+   "method": "2×2: A² − (tr A)A + |A|I = 0; multiply a given polynomial by A⁻¹ to get A⁻¹ = xA + yI, or reduce A² to a linear expression"
+  },
+  "ADJ": {
+   "name": "Adjoint and determinant properties",
+   "method": "A(adj A) = |A|I, |adj A| = |A|ⁿ⁻¹, adj(adj A) = |A|ⁿ⁻²A, (adj A)⁻¹ = A/|A|, |A⁻¹| = 1/|A|, |kA| = kⁿ|A|"
+  },
+  "CF": {
+   "name": "Cofactors, adjoint entries and cofactor-expansion sums",
+   "method": "Cᵢⱼ = (−1)ⁱ⁺ʲMᵢⱼ; adj A = transpose of cofactor matrix; Σ aᵢⱼCᵢⱼ along the same row = |A|, along a different row = 0"
+  },
+  "SNG": {
+   "name": "Singular / non-invertible condition",
+   "method": "A⁻¹ does not exist ⇔ |A| = 0: expand the determinant and solve for the parameter"
+  },
+  "SYS": {
+   "name": "Solve AX = B or a matrix equation using the inverse",
+   "method": "X = A⁻¹B (or solve the equations directly); for XA = B use X = BA⁻¹"
+  },
+  "PW": {
+   "name": "Powers and special matrices (rotation, involutory, periodic, nilpotent)",
+   "method": "Find the pattern: A² = I ⇒ A⁻¹ = A; Aᵏ = I ⇒ A⁻¹ = Aᵏ⁻¹; rotation R(α)ⁿ = R(nα), R(α)⁻¹ = R(−α); diagonal → power each entry"
+  },
+  "PROP": {
+   "name": "Symmetric / skew-symmetric matrices",
+   "method": "A = ½(A + Aᵀ) + ½(A − Aᵀ); odd-order skew-symmetric has |A| = 0; (AB)ᵀ = BᵀAᵀ"
+  },
+  "MUL": {
+   "name": "Matrix multiplication, algebra and row operations",
+   "method": "Multiply row × column, simplify the expression, or apply the elementary row operation"
+  },
+  "DET": {
+   "name": "Determinants (out of current syllabus)",
+   "method": "Evaluate / simplify the determinant using row-column operations and properties"
+  }
+ },
+ "q": {
+  "1": "RL",
+  "2": "PW",
+  "3": "INV",
+  "4": "INV",
+  "5": "DET",
+  "6": "ADJ",
+  "7": "CH",
+  "8": "INV",
+  "9": "ADJ",
+  "10": "INV",
+  "11": "ADJ",
+  "12": "SYS",
+  "13": "INV",
+  "14": "CH",
+  "15": "RL",
+  "16": "DET",
+  "17": "SYS",
+  "18": "SNG",
+  "19": "CH",
+  "20": "SYS",
+  "21": "CH",
+  "22": "INV",
+  "23": "INV",
+  "24": "ADJ",
+  "25": "INV",
+  "26": "CF",
+  "27": "SYS",
+  "28": "CH",
+  "29": "ADJ",
+  "30": "INV",
+  "31": "CF",
+  "32": "INV",
+  "33": "INV",
+  "34": "MUL",
+  "35": "ADJ",
+  "36": "SYS",
+  "37": "INV",
+  "38": "INV",
+  "39": "PROP",
+  "40": "CH",
+  "41": "RL",
+  "42": "INV",
+  "43": "CH",
+  "44": "INV",
+  "45": "ADJ",
+  "46": "RL",
+  "47": "INV",
+  "48": "ADJ",
+  "49": "PW",
+  "50": "ADJ",
+  "51": "INV",
+  "52": "MUL",
+  "53": "INV",
+  "54": "PW",
+  "55": "SYS",
+  "56": "PW",
+  "57": "INV",
+  "58": "ADJ",
+  "59": "DET",
+  "60": "CH",
+  "61": "CH",
+  "62": "ADJ",
+  "63": "PW",
+  "64": "ADJ",
+  "65": "RL",
+  "66": "INV",
+  "67": "INV",
+  "68": "ADJ",
+  "69": "CF",
+  "70": "SYS",
+  "71": "INV",
+  "72": "CH",
+  "73": "CF",
+  "74": "CH",
+  "75": "PW",
+  "76": "ADJ",
+  "77": "PROP",
+  "78": "CH",
+  "79": "SYS",
+  "80": "DET",
+  "81": "INV",
+  "82": "PROP",
+  "83": "CF",
+  "84": "INV",
+  "85": "CH",
+  "86": "CH",
+  "87": "SYS",
+  "88": "INV",
+  "89": "SYS",
+  "90": "INV",
+  "91": "INV",
+  "92": "PW",
+  "93": "INV",
+  "94": "CF",
+  "95": "ADJ",
+  "96": "CH",
+  "97": "PW",
+  "98": "ADJ",
+  "99": "SNG",
+  "100": "ADJ",
+  "101": "ADJ",
+  "102": "DET",
+  "103": "SYS",
+  "104": "CH",
+  "105": "RL",
+  "106": "ADJ",
+  "107": "RL",
+  "108": "CH",
+  "109": "ADJ",
+  "110": "CF",
+  "111": "CH",
+  "112": "ADJ",
+  "113": "CH",
+  "114": "CF",
+  "115": "INV",
+  "116": "CH",
+  "117": "INV",
+  "118": "SYS",
+  "119": "CF",
+  "120": "INV",
+  "121": "SYS",
+  "122": "CF",
+  "123": "ADJ",
+  "124": "RL",
+  "125": "CH",
+  "126": "INV",
+  "127": "INV",
+  "128": "ADJ",
+  "129": "SNG",
+  "130": "INV",
+  "131": "CF",
+  "132": "SNG",
+  "133": "ADJ",
+  "134": "SYS",
+  "135": "RL",
+  "136": "INV",
+  "137": "ADJ",
+  "138": "CF",
+  "139": "SNG",
+  "140": "CH",
+  "141": "ADJ",
+  "142": "SYS",
+  "143": "ADJ",
+  "144": "ADJ",
+  "145": "RL",
+  "146": "ADJ",
+  "147": "SNG",
+  "148": "SYS",
+  "149": "CF",
+  "150": "INV",
+  "151": "INV",
+  "152": "PW",
+  "153": "CF",
+  "154": "INV",
+  "155": "CF",
+  "156": "INV",
+  "157": "RL",
+  "158": "PW",
+  "159": "SNG",
+  "160": "CF",
+  "161": "INV",
+  "162": "INV",
+  "163": "CH",
+  "164": "INV",
+  "165": "CH",
+  "166": "CF",
+  "167": "PW",
+  "168": "SYS",
+  "169": "SNG",
+  "170": "RL",
+  "171": "CF",
+  "172": "INV",
+  "173": "CH",
+  "174": "RL",
+  "175": "INV",
+  "176": "SYS",
+  "177": "PW",
+  "178": "SNG",
+  "179": "SNG",
+  "180": "CF",
+  "181": "CF",
+  "182": "PW",
+  "183": "ADJ",
+  "184": "RL",
+  "185": "INV",
+  "186": "RL",
+  "187": "SNG",
+  "188": "CH",
+  "189": "ADJ",
+  "190": "CH",
+  "191": "ADJ",
+  "192": "PW",
+  "193": "CH",
+  "194": "MUL",
+  "195": "CF",
+  "196": "SNG",
+  "197": "ADJ",
+  "198": "INV",
+  "199": "INV",
+  "200": "RL",
+  "201": "CF",
+  "202": "INV",
+  "203": "DET",
+  "204": "ADJ",
+  "205": "INV",
+  "206": "INV",
+  "207": "CF",
+  "208": "SYS",
+  "209": "INV",
+  "210": "ADJ",
+  "211": "MUL",
+  "212": "DET",
+  "213": "DET"
+ },
+ "fam": [
+  [
+   "A = [2 −3; 5 −7]: A + A⁻¹, A − A⁻¹ or 2A − 3A⁻¹",
+   [
+    4,
+    8,
+    115,
+    162
+   ]
+  ],
+  [
+   "2×2 (or 3×3) A: write A⁻¹ = xA + yI and find x, y or a combination",
+   [
+    7,
+    21,
+    72,
+    74,
+    85,
+    96,
+    111,
+    140,
+    163
+   ]
+  ],
+  [
+   "A = [4 5; 2 1] (A² − 5A − 6I = 0): find A⁻¹",
+   [
+    14,
+    165
+   ]
+  ],
+  [
+   "A = [2 −1; −1 2] with A² − 4A + 3I = 0: find A⁻¹",
+   [
+    116,
+    188
+   ]
+  ],
+  [
+   "Given a matrix polynomial = 0 ((A − 3I)(A − 5I) = 0, A² − A + I = 0 …): express A⁻¹ or A + kA⁻¹",
+   [
+    40,
+    60,
+    61,
+    86,
+    108,
+    190,
+    193
+   ]
+  ],
+  [
+   "Inverse / adj / det of a quadratic in A (A² − 2A, A² − 5A, 2A² + 5A, 3A² + 12A) for a 2×2 A",
+   [
+    19,
+    78,
+    104,
+    113,
+    125
+   ]
+  ],
+  [
+   "2×2 A: find constants in A² + xA + yI = 0 or A² = 8A + kI",
+   [
+    43,
+    173
+   ]
+  ],
+  [
+   "A = [0 1 2; 1 2 3; 3 a 1] and its inverse: find A⁻¹ or the unknown entries",
+   [
+    10,
+    33,
+    150,
+    151,
+    209
+   ]
+  ],
+  [
+   "A = [1 2 3; 1 1 5; 2 4 7] and A⁻¹ with unknown entries",
+   [
+    13,
+    126,
+    136
+   ]
+  ],
+  [
+   "A = [2 0 −1; 5 1 0; 0 1 3] and A⁻¹ with unknowns α, β, γ",
+   [
+    53,
+    172
+   ]
+  ],
+  [
+   "Element in a given row and column of A⁻¹",
+   [
+    42,
+    47,
+    51,
+    130,
+    164
+   ]
+  ],
+  [
+   "Reversal law: (AB)⁻¹ = B⁻¹A⁻¹ or (B⁻¹A⁻¹)⁻¹ = AB",
+   [
+    1,
+    15,
+    41,
+    46,
+    65,
+    105,
+    107,
+    124,
+    135,
+    145,
+    157,
+    170,
+    174,
+    184,
+    186,
+    200
+   ]
+  ],
+  [
+   "A = [5a −b; 3 2] (or [2a −3b; 3 2]) with A·adj A = AAᵀ: find 5a + b",
+   [
+    45,
+    62,
+    76,
+    95,
+    143
+   ]
+  ],
+  [
+   "A = [1 −1 1; 0 2 −3; 2 1 0], B = adj A, C = 5A: find |adj B| / |C|",
+   [
+    11,
+    64
+   ]
+  ],
+  [
+   "A(adj A) = kI: find k or |A|",
+   [
+    128,
+    133,
+    137,
+    141,
+    144,
+    191,
+    197
+   ]
+  ],
+  [
+   "A = [x 3 2; 1 y 4; 2 2 z] with xyz = 60, 8x + 4y + 3z = 20: find A·adj A",
+   [
+    106,
+    123
+   ]
+  ],
+  [
+   "Given adj A with an unknown α and |A|: find α (|adj A| = |A|²)",
+   [
+    98,
+    100,
+    101
+   ]
+  ],
+  [
+   "A + adj A for a 2×2 matrix (= trace × I)",
+   [
+    50,
+    109
+   ]
+  ],
+  [
+   "Cofactor expansion sums: a₂₁A₂₁ + a₂₂A₂₂ + a₂₃A₂₃ = |A| (or 0 with another row's cofactors)",
+   [
+    73,
+    94,
+    110,
+    114,
+    131,
+    160,
+    180,
+    195,
+    201,
+    207
+   ]
+  ],
+  [
+   "Cofactors of the elements of a given row or column (or the cofactor matrix)",
+   [
+    83,
+    138,
+    155,
+    166,
+    171
+   ]
+  ],
+  [
+   "Given A and adj A with unknown entries: find them",
+   [
+    119,
+    153
+   ]
+  ],
+  [
+   "Adjoint identities: (adj A)⁻¹, adj(adj A), adj(A⁻¹) in terms of |A|",
+   [
+    24,
+    68,
+    210
+   ]
+  ],
+  [
+   "Half-angle matrix [1 tan(θ/2); −tan(θ/2) 1] (or cot): A⁻¹, A⁻¹B or AᵀA⁻¹",
+   [
+    37,
+    67,
+    71,
+    93
+   ]
+  ],
+  [
+   "Inverse of a rotation / reflection matrix [cos θ −sin θ; sin θ cos θ]",
+   [
+    81,
+    152,
+    185,
+    202,
+    205,
+    206
+   ]
+  ],
+  [
+   "3×3 rotation matrix [cos −sin 0; sin cos 0; 0 0 1]: adj A or (adj A)⁻¹",
+   [
+    35,
+    149
+   ]
+  ],
+  [
+   "Powers of the rotation matrix: A(α)ⁿ = A(nα), then invert",
+   [
+    49,
+    158
+   ]
+  ],
+  [
+   "System x − y + z = 4, 2x + y − 3z = 0, x + y + z = 2",
+   [
+    79,
+    87,
+    134
+   ]
+  ],
+  [
+   "A = [1 3 3; 1 4 4; 1 3 4], AX = [12 15 13]ᵀ: find x² + y² + z²",
+   [
+    70,
+    168
+   ]
+  ],
+  [
+   "A = [1 −1 1; 2 −1 0; 3 3 −4], AX = [1 1 2]ᵀ: find x + y + z",
+   [
+    142,
+    176
+   ]
+  ],
+  [
+   "(A⁻¹ + B)X = C or ((A⁻¹)² + B)X = 0: find x, y",
+   [
+    17,
+    36
+   ]
+  ],
+  [
+   "Singular 3×3 matrix with one unknown entry: find it",
+   [
+    18,
+    159,
+    169,
+    178,
+    196
+   ]
+  ],
+  [
+   "2×2 matrix [λ i; i −λ] or [k 2; −2 −k]: A⁻¹ does not exist",
+   [
+    132,
+    147
+   ]
+  ],
+  [
+   "Which of the given matrices is invertible?",
+   [
+    139,
+    187
+   ]
+  ],
+  [
+   "AX = I for a 2×2 A ([1 2; 4 3] or [1 2; 3 4]): find X",
+   [
+    120,
+    161,
+    199
+   ]
+  ],
+  [
+   "(A + B)⁻¹ for given 2×2 A and B",
+   [
+    91,
+    175
+   ]
+  ],
+  [
+   "A = [0 0 −1; 0 −1 0; −1 0 0]: A⁻¹ = A",
+   [
+    54,
+    177
+   ]
+  ],
+  [
+   "Non-coplanar vectors î + aĵ + a²k̂ … and |a a² 1+a³; …| = 0: find abc",
+   [
+    59,
+    212
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "DET (out of syllabus) = #5, 16, 59, 80, 102, 203, 212, 213 as instructed (#203, #213 are consistency-of-system questions solved by a determinant). No misfiled questions. All keys checked by working where feasible; none found wrong (#129 has a likely typo '2-1' for '2-i' in the matrix but key is plausible; #99, #15 not fully re-derived). Same matrices recur across different set-ups (e.g. [3 2 6;1 1 2;2 2 5] in #27, #130, #156; [1 2 3;-1 1 2;1 2 4] in #133, #141, #194; [1 0 0;3 3 0;5 2 -1] in #112, #198) but these are not grouped as families since the questions differ."
+}

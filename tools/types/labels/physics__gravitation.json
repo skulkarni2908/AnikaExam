@@ -1,0 +1,644 @@
+{
+ "chapter": "physics__gravitation",
+ "range": [
+  1,
+  201
+ ],
+ "types": {
+  "GV": {
+   "name": "Variation of g with height and depth (weight, pendulum, capillary rise at height/depth)",
+   "method": "g_h = g R²/(R+h)² ≈ g(1−2h/R) for h≪R; g_d = g(1−d/R); weight ∝ g, T ∝ 1/√g, frequency ∝ √g, seconds-pendulum length ∝ g, capillary rise ∝ 1/g"
+  },
+  "GR": {
+   "name": "Effect of earth's rotation and latitude on g",
+   "method": "g_φ = g − ω²R cos²φ; equator g − ω²R, poles g; weight becomes fraction k: ω = √((1−k)g/R); weightless: ω = √(g/R)"
+  },
+  "DN": {
+   "name": "g, mass and density of a planet; comparing g on planets",
+   "method": "g = GM/R² = (4/3)πGρR; g ∝ M/R², g ∝ ρR, ρ = 3g/(4πGR); pendulum on a planet: T ∝ 1/√g, l ∝ g"
+  },
+  "NF": {
+   "name": "Newton's law of gravitation: force between masses and systems of particles",
+   "method": "F = Gm₁m₂/r²; add forces as vectors (symmetry cancels); particles circling under mutual attraction: net inward force = mv²/r"
+  },
+  "FP": {
+   "name": "Gravitational field and potential: spheres, shells, null point, path independence",
+   "method": "Outside sphere E = GM/r², inside E = GMr/R³; shell: zero inside; V = −GM/r; null point between m and M at distance d√m/(√m+√M) from m; work is path-independent"
+  },
+  "PE": {
+   "name": "Gravitational PE change and energy conservation for a falling body",
+   "method": "ΔU = GMm(1/r₁ − 1/r₂) = mgh/(1+h/R); released from r₀: v² = 2GM(1/R − 1/r₀)"
+  },
+  "ES": {
+   "name": "Escape velocity and vertical projection (max height, speed at infinity)",
+   "method": "vₑ = √(2GM/R) = √(2gR) = R√(8πGρ/3) (∝ R√ρ, ∝ √(M/R)); projected with v = kvₑ: h = Rk²/(1−k²); general h = v²R/(2gR−v²); v_∞² = v² − vₑ²; from a point between two bodies: ½v² = ΣGMᵢ/rᵢ"
+  },
+  "OR": {
+   "name": "Orbital speed, period, Kepler's third law, geostationary orbit, angular momentum of satellite",
+   "method": "v₀ = √(GM/r) ∝ 1/√r; T = 2π√(r³/GM), T² ∝ r³; near surface T = √(3π/Gρ); geostationary r³ = gR²/ω²; L = m√(GMr); force ∝ r⁻ⁿ → T² ∝ rⁿ⁺¹; independent of satellite mass"
+  },
+  "EN": {
+   "name": "Satellite energies: KE, PE, total, binding energy, launch energy",
+   "method": "KE = GMm/2r, PE = −GMm/r, E = −GMm/2r = PE/2 = −KE; BE = −E; launch from surface to orbit r: GMm(1/R − 1/2r); energy to raise to h : energy to orbit at h = 2h : R"
+  },
+  "TH": {
+   "name": "Theory: Kepler's laws, satellite launch speeds, statements",
+   "method": "Recall: v = critical → circular, between critical and escape → elliptical; planet fastest at perihelion; gravitational force on earth shown by its revolution"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "OR",
+  "2": "GV",
+  "3": "EN",
+  "4": "PE",
+  "5": "ES",
+  "6": "EN",
+  "7": "FP",
+  "8": "FP",
+  "9": "FP",
+  "10": "OR",
+  "11": "ES",
+  "12": "NF",
+  "13": "GV",
+  "14": "GV",
+  "15": "OR",
+  "16": "OR",
+  "17": "GV",
+  "18": "GV",
+  "19": "GV",
+  "20": "OR",
+  "21": "GR",
+  "22": "PE",
+  "23": "GV",
+  "24": "ES",
+  "25": "OR",
+  "26": "GR",
+  "27": "ES",
+  "28": "ES",
+  "29": "DN",
+  "30": "GV",
+  "31": "FP",
+  "32": "GV",
+  "33": "GR",
+  "34": "GV",
+  "35": "GV",
+  "36": "GV",
+  "37": "DN",
+  "38": "DN",
+  "39": "FP",
+  "40": "PE",
+  "41": "GV",
+  "42": "OR",
+  "43": "OR",
+  "44": "GV",
+  "45": "EN",
+  "46": "OR",
+  "47": "ES",
+  "48": "ES",
+  "49": "NF",
+  "50": "GV",
+  "51": "OR",
+  "52": "GR",
+  "53": "GV",
+  "54": "EN",
+  "55": "DN",
+  "56": "GV",
+  "57": "OR",
+  "58": "EN",
+  "59": "ES",
+  "60": "DN",
+  "61": "GV",
+  "62": "OR",
+  "63": "GV",
+  "64": "PE",
+  "65": "ES",
+  "66": "OR",
+  "67": "OR",
+  "68": "ES",
+  "69": "EN",
+  "70": "OR",
+  "71": "GV",
+  "72": "ES",
+  "73": "DN",
+  "74": "GV",
+  "75": "GV",
+  "76": "NF",
+  "77": "OR",
+  "78": "ES",
+  "79": "EN",
+  "80": "GV",
+  "81": "FP",
+  "82": "GR",
+  "83": "PE",
+  "84": "DN",
+  "85": "GV",
+  "86": "DN",
+  "87": "GV",
+  "88": "PE",
+  "89": "NF",
+  "90": "ES",
+  "91": "GV",
+  "92": "GV",
+  "93": "GV",
+  "94": "GV",
+  "95": "OR",
+  "96": "OR",
+  "97": "EN",
+  "98": "GR",
+  "99": "PE",
+  "100": "ES",
+  "101": "NF",
+  "102": "TH",
+  "103": "DN",
+  "104": "EN",
+  "105": "OR",
+  "106": "DN",
+  "107": "NF",
+  "108": "GV",
+  "109": "GV",
+  "110": "GV",
+  "111": "ES",
+  "112": "PE",
+  "113": "GV",
+  "114": "ES",
+  "115": "GV",
+  "116": "GR",
+  "117": "ES",
+  "118": "GV",
+  "119": "EN",
+  "120": "ES",
+  "121": "OR",
+  "122": "GV",
+  "123": "OR",
+  "124": "ES",
+  "125": "TH",
+  "126": "ES",
+  "127": "OR",
+  "128": "DN",
+  "129": "OR",
+  "130": "GR",
+  "131": "DN",
+  "132": "OR",
+  "133": "OR",
+  "134": "DN",
+  "135": "GV",
+  "136": "NF",
+  "137": "DN",
+  "138": "TH",
+  "139": "OR",
+  "140": "OR",
+  "141": "GR",
+  "142": "DN",
+  "143": "ES",
+  "144": "EN",
+  "145": "GV",
+  "146": "ES",
+  "147": "GV",
+  "148": "EN",
+  "149": "GV",
+  "150": "GV",
+  "151": "ES",
+  "152": "ES",
+  "153": "GV",
+  "154": "GV",
+  "155": "OR",
+  "156": "OR",
+  "157": "GV",
+  "158": "ES",
+  "159": "ES",
+  "160": "ES",
+  "161": "OR",
+  "162": "EN",
+  "163": "EN",
+  "164": "GR",
+  "165": "FP",
+  "166": "ES",
+  "167": "GR",
+  "168": "DN",
+  "169": "DN",
+  "170": "ES",
+  "171": "OR",
+  "172": "ES",
+  "173": "OR",
+  "174": "OR",
+  "175": "EN",
+  "176": "OR",
+  "177": "NF",
+  "178": "OR",
+  "179": "ES",
+  "180": "GR",
+  "181": "GV",
+  "182": "EN",
+  "183": "X",
+  "184": "FP",
+  "185": "EN",
+  "186": "ES",
+  "187": "ES",
+  "188": "GV",
+  "189": "GV",
+  "190": "EN",
+  "191": "GV",
+  "192": "FP",
+  "193": "ES",
+  "194": "DN",
+  "195": "TH",
+  "196": "DN",
+  "197": "GV",
+  "198": "OR",
+  "199": "EN",
+  "200": "PE",
+  "201": "OR"
+ },
+ "fam": [
+  [
+   "Radius of the geostationary orbit in terms of g, R and ω (r³ = gR²/ω²)",
+   [
+    1,
+    10,
+    96,
+    123,
+    171
+   ]
+  ],
+  [
+   "Capillary tube taken down a mine of depth d: ratio of rises",
+   [
+    2,
+    44
+   ]
+  ],
+  [
+   "Minimum energy to launch a satellite from the surface into orbit at altitude 2R or 3R",
+   [
+    3,
+    54,
+    182
+   ]
+  ],
+  [
+   "Body released from rest at height/distance: speed or KE on reaching the surface (or a lower level)",
+   [
+    4,
+    64,
+    83,
+    99,
+    112
+   ]
+  ],
+  [
+   "Body projected up with a fraction of escape velocity (or of escape KE), or with speed v: maximum height",
+   [
+    5,
+    11,
+    28,
+    47,
+    59,
+    90,
+    100,
+    166,
+    170,
+    186,
+    187
+   ]
+  ],
+  [
+   "Satellite KE at height 3R (= mgR/8)",
+   [
+    6,
+    185
+   ]
+  ],
+  [
+   "Field ratio E₁/E₂ at r₁ > R and r₂ < R of a uniform sphere",
+   [
+    7,
+    9,
+    31,
+    81
+   ]
+  ],
+  [
+   "Null point between two masses: its position or the potential there",
+   [
+    8,
+    165,
+    192
+   ]
+  ],
+  [
+   "Equal masses moving on a circle under mutual gravitational attraction: speed or period",
+   [
+    12,
+    49,
+    136
+   ]
+  ],
+  [
+   "Statements: g decreases going up or down; g same at height h and depth h?",
+   [
+    13,
+    30
+   ]
+  ],
+  [
+   "Period of a satellite when its orbit radius is changed (T ∝ r^{3/2}), incl. from geostationary/24 h",
+   [
+    16,
+    46,
+    140
+   ]
+  ],
+  [
+   "Height h and depth d with the same g (or same change in g): d = 2h",
+   [
+    17,
+    188
+   ]
+  ],
+  [
+   "Simple pendulum taken to height R or 2R: ratio of periods",
+   [
+    19,
+    23,
+    41,
+    53,
+    93
+   ]
+  ],
+  [
+   "Orbital speed of one planet/satellite from another's, given orbit radii (v ∝ 1/√r)",
+   [
+    20,
+    25,
+    42,
+    43,
+    77,
+    133,
+    155,
+    178
+   ]
+  ],
+  [
+   "Earth's spin needed so equatorial weight becomes a fraction (or zero) of present value",
+   [
+    21,
+    26,
+    33,
+    52,
+    98,
+    167
+   ]
+  ],
+  [
+   "Increase in PE on raising a body to height h (mgh/(1+h/R)), or height for a given PE gain",
+   [
+    22,
+    88,
+    200
+   ]
+  ],
+  [
+   "Escape from a point on the line joining earth and moon (midway, d/3 or 2d/3)",
+   [
+    24,
+    78,
+    111,
+    114,
+    120,
+    159
+   ]
+  ],
+  [
+   "Escape velocity on a planet with given mass and radius ratios",
+   [
+    27,
+    124,
+    146,
+    160,
+    172,
+    193
+   ]
+  ],
+  [
+   "Ratio of g on two planets from density and radius ratios (g ∝ ρR)",
+   [
+    29,
+    37,
+    86,
+    106,
+    194,
+    196
+   ]
+  ],
+  [
+   "Pendulum frequency at depth R/4, R/3 or R/2",
+   [
+    32,
+    71,
+    91,
+    149
+   ]
+  ],
+  [
+   "Depth at which g becomes g/n (or g/(n−1), g/2n)",
+   [
+    34,
+    36,
+    61,
+    92,
+    118,
+    153,
+    154,
+    189
+   ]
+  ],
+  [
+   "Weight or g at height R/2 (or R)",
+   [
+    35,
+    50,
+    122,
+    145,
+    147
+   ]
+  ],
+  [
+   "Planet with same g as earth but k times the density: its radius",
+   [
+    55,
+    60
+   ]
+  ],
+  [
+   "Satellite close to a planet's surface: period in terms of density (T = √(3π/Gρ))",
+   [
+    15,
+    51,
+    67,
+    127,
+    198
+   ]
+  ],
+  [
+   "Angular momentum of an orbiting satellite/planet (L = m√(GMr) ∝ √r)",
+   [
+    57,
+    62,
+    129,
+    132,
+    161,
+    174
+   ]
+  ],
+  [
+   "Ratio of KE to PE (or PE to KE) of an orbiting satellite",
+   [
+    58,
+    104
+   ]
+  ],
+  [
+   "Height at which g becomes g/n (g/3, g/9, g/16, 36% of g)",
+   [
+    63,
+    74,
+    75,
+    80,
+    94,
+    113,
+    150,
+    157,
+    191
+   ]
+  ],
+  [
+   "Escape velocity on a planet with given density and radius ratios (vₑ ∝ R√ρ)",
+   [
+    65,
+    68,
+    72,
+    126,
+    143,
+    158
+   ]
+  ],
+  [
+   "Gravity force ∝ r⁻ⁿ: how the period depends on orbit radius",
+   [
+    66,
+    95
+   ]
+  ],
+  [
+   "Two planets/satellites: ratio of periods from ratio of radii, or vice versa",
+   [
+    70,
+    121,
+    139
+   ]
+  ],
+  [
+   "Two identical spheres in contact: gravitational force ∝ R⁴ρ²",
+   [
+    76,
+    89
+   ]
+  ],
+  [
+   "Ratio of energy to raise a satellite to height h to energy to put it into orbit there (2h : R)",
+   [
+    79,
+    97,
+    148,
+    163
+   ]
+  ],
+  [
+   "Three masses at the corners of a triangle of side L/3: force on a mass at the midpoint of a side",
+   [
+    101,
+    177
+   ]
+  ],
+  [
+   "Satellite speed vs critical/escape velocity: what orbit results",
+   [
+    102,
+    138
+   ]
+  ],
+  [
+   "Seconds pendulum taken to a planet of different mass and radius: period or length",
+   [
+    103,
+    137,
+    169
+   ]
+  ],
+  [
+   "Weight at depth R/2 (half way to the centre)",
+   [
+    108,
+    110,
+    115,
+    181
+   ]
+  ],
+  [
+   "Difference of g between the poles and the equator",
+   [
+    116,
+    130
+   ]
+  ],
+  [
+   "Body projected with kvₑ (k > 1): speed when it escapes",
+   [
+    117,
+    152,
+    179
+   ]
+  ],
+  [
+   "Binding energy given: find potential energy",
+   [
+    119,
+    175
+   ]
+  ],
+  [
+   "g on the moon is g/6 and density ratio 5/3: radius of the moon",
+   [
+    131,
+    168
+   ]
+  ],
+  [
+   "Two satellites at heights R & 2R or 2R & 3R: ratio of kinetic energies",
+   [
+    144,
+    162
+   ]
+  ],
+  [
+   "Satellites of different masses in the same orbit: which quantity is the same",
+   [
+    156,
+    173,
+    176,
+    201
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   182,
+   "Launch energy to altitude 2R = GMm/R − GMm/6R = 5GMm/6R (option D); key says B. Same question #54 is keyed 5GMm/6R"
+  ]
+ ],
+ "notes": "183 -> physics__units-and-measurement-and-dimensions (order of magnitude of earth-orbit diameter vs earth). 139: ratio of distances is 4 (8^(2/3)); key C '3 times' only works as '3 times greater than', no option 4 — left as is. 79/97/148/163 keyed 2h:R treat 'energy to put it into orbit' as the extra KE at height h."
+}

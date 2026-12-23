@@ -36,6 +36,11 @@
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
   ],
   [
+   "mathematics__inverse-trigonometric-functions",
+   66,
+   "y = sin⁻¹(2x/(1+x²)) + sec⁻¹((1+x²)/(1−x²)) equals π for x > 1 (at x = √3: π/3 + 2π/3), so dy/dx = 0, option C; key A (=1) comes from ignoring the branch of sin⁻¹"
+  ],
+  [
    "mathematics__limits-continuity-and-differentiability",
    66,
    "√(2−2cos((x−5)(x−7)))/(x−5) = |x−5||x−7|/(x−5)·(→): LHL = −2, RHL = +2, so the limit does not exist; key B (−2) is only the left-hand limit"
@@ -74,6 +79,11 @@
    "physics__electromagnetic-induction",
    168,
    "emf induced per turn = (MI/t)/N = MI/(Nt), option D; key A (MI/t) is the total emf, not per turn"
+  ],
+  [
+   "physics__gravitation",
+   182,
+   "Launch energy to altitude 2R = GMm/R − GMm/6R = 5GMm/6R (option D); key says B. Same question #54 is keyed 5GMm/6R"
   ],
   [
    "physics__heat-and-thermodynamics",
@@ -206,12 +216,20 @@
    "#253 does not exist on the sheets (210 questions). Definite integrals misfiled here: 306, 376, 379, 381, 398, 416 -> mathematics__definite-integration. #305 question text is garbled on the sheet (only options visible); labelled from options as ∫tan⁻¹(sec x − tan x)dx = πx/4 − x²/4 (key D consistent), key not verifiable. All other keys checked by working. Same rule as part 1: substitution then parts -> SUB. Repeats: 222=260, 223=329, 224=268, 233=280, 237=274=278, 248=327, 262=292, 263=293, 264=294, 265=291, 266=349=361, 296=315=377, 307=406, 311=421, 322=417, 324=394, 330=413, 336=422, 370=403, 312=385, 326=418, 215=271, 247=254 (and part-1 #209)."
   ],
   [
+   "mathematics__inverse-trigonometric-functions",
+   "No misfiled questions. #54: sin⁻¹4x + sin⁻¹4√3x = −π/2 holds only for x = −1/8 (key A '±1/8' is the intended option). Many exact duplicates across papers (see families). CONV = question asks a trig value of an inverse expression; SUM = answer is itself an inverse value or an inverse sum is split/combined (incl. derivative questions that reduce by splitting tan⁻¹)."
+  ],
+  [
    "mathematics__limits-continuity-and-differentiability",
    "108 -> application of derivatives (minimum of sin⁴x + cos⁴x). 153 -> not a limits question (continuous compounding A = Pe^{rt}; could be kept as an 'application of e'). #72: third piece as printed ((16+√x)^{1/2} − 4)/16 tends to 0; it is the misprinted version of √x/(√(16+√x) − 4) in its family, key 8 assumes the correct form. #168 question text is garbled LaTeX (same set-up as #23/#147). Continuity 'find k / f(a)' questions are typed by the limit technique (SL/TA/ALG/ONE); PW is used only when constants appear in several pieces."
   ],
   [
    "mathematics__mathematical-reasoning",
    "#179 has a typo in the question (asks p∧q twice; meant p∨q); key consistent with #159. #255, #261, #262, #264, #265, #271 are Boolean algebra (older syllabus) but kept in this chapter as type BA/DU. Circuit-only checks for #78, #100, #131, #133, #230 not verified (small diagrams)."
+  ],
+  [
+   "mathematics__matrices-and-determinants",
+   "DET (out of syllabus) = #5, 16, 59, 80, 102, 203, 212, 213 as instructed (#203, #213 are consistency-of-system questions solved by a determinant). No misfiled questions. All keys checked by working where feasible; none found wrong (#129 has a likely typo '2-1' for '2-i' in the matrix but key is plausible; #99, #15 not fully re-derived). Same matrices recur across different set-ups (e.g. [3 2 6;1 1 2;2 2 5] in #27, #130, #156; [1 2 3;-1 1 2;1 2 4] in #133, #141, #194; [1 0 0;3 3 0;5 2 -1] in #112, #198) but these are not grouped as families since the questions differ."
   ],
   [
    "mathematics__probability",
@@ -264,6 +282,10 @@
   [
    "physics__fluid-mechanics",
    "No misfiled questions. Many verbatim repeats (whole chapter is heavily repeated). #45 key D (Re > 2000 = unsteady) conflicts with #37 key C (Re 1450 = changing from streamline to turbulent); depends on textbook convention (Maharashtra textbook: 1000-2000 unsteady), so not listed as doubtful. #292 and #325 have garbled area fractions in source (read as 1/9 and A/9; keys 9 cm and 3h consistent with that). #158 and #311 print T with wrong exponents (72 N/m, 75x10^3 N/m); keys match T = 0.072/0.075 N/m."
+  ],
+  [
+   "physics__gravitation",
+   "183 -> physics__units-and-measurement-and-dimensions (order of magnitude of earth-orbit diameter vs earth). 139: ratio of distances is 4 (8^(2/3)); key C '3 times' only works as '3 times greater than', no option 4 — left as is. 79/97/148/163 keyed 2h:R treat 'energy to put it into orbit' as the extra KE at height h."
   ],
   [
    "physics__heat-and-thermodynamics",

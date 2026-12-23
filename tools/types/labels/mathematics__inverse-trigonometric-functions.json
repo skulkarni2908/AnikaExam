@@ -1,0 +1,679 @@
+{
+ "chapter": "mathematics__inverse-trigonometric-functions",
+ "range": [
+  1,
+  218
+ ],
+ "types": {
+  "PV": {
+   "name": "Principal values and f⁻¹(f(θ)) reduction",
+   "method": "Use the principal ranges (sin⁻¹: [−π/2,π/2], cos⁻¹: [0,π], tan⁻¹: (−π/2,π/2), cot⁻¹: (0,π)); for f⁻¹(f(θ)) shift θ into that range; f⁻¹(−x) rules"
+  },
+  "COMP": {
+   "name": "Complementary identities (sin⁻¹x + cos⁻¹x = π/2 etc.)",
+   "method": "Replace cos⁻¹x by π/2 − sin⁻¹x (same for tan/cot, sec/cosec), then solve the linear/quadratic in one inverse function"
+  },
+  "SUM": {
+   "name": "Combine inverses with the tan⁻¹ addition formula",
+   "method": "Convert each term to tan⁻¹ (or sin⁻¹/cos⁻¹) and use tan⁻¹x ± tan⁻¹y = tan⁻¹((x ± y)/(1 ∓ xy)) (+π if xy > 1), 2tan⁻¹x = tan⁻¹(2x/(1−x²)); split tan⁻¹((a−b)/(1+ab)) = tan⁻¹a − tan⁻¹b before differentiating"
+  },
+  "CONV": {
+   "name": "Trig value of an inverse-trig expression (right triangle)",
+   "method": "Let θ = f⁻¹(x), draw the right triangle to read the other ratios, then expand sin/cos/tan of the sum, difference, double or nested angle"
+  },
+  "SUB": {
+   "name": "Substitution x = tanθ / sinθ / cosθ to simplify",
+   "method": "Put x = tanθ (or sinθ, cosθ, x² = cos2θ) so 2x/(1+x²) = sin2θ, (1−x²)/(1+x²) = cos2θ, √(1±sin x) forms etc.; mind the branch; then evaluate, solve or differentiate"
+  },
+  "EQ": {
+   "name": "Solve an equation in inverse-trig functions",
+   "method": "Move terms, take tan (or sin/cos) of both sides using the addition formula, solve the algebraic equation and reject roots outside the domain/principal range"
+  },
+  "SER": {
+   "name": "Telescoping tan⁻¹ / cot⁻¹ series",
+   "method": "Write the general term as tan⁻¹((b−a)/(1+ab)) = tan⁻¹b − tan⁻¹a (e.g. 1/(n²+n+1), 1/(2n²)) and cancel; tan⁻¹∞ = π/2"
+  },
+  "RNG": {
+   "name": "Range, max/min and extreme-value conditions",
+   "method": "Put t = sin⁻¹x so cos⁻¹x = π/2 − t and use t's range; a sum of three inverses at its maximum (3π, 3π/2) forces each one to its extreme value"
+  },
+  "ID": {
+   "name": "Algebraic relation from a given sum of inverses",
+   "method": "Take cos/tan of both sides, or put x = cosA etc. with A+B+C = π: e.g. tan⁻¹ sum = π ⇒ a+b+c = abc, = π/2 ⇒ Σxy = 1; cos⁻¹x − cos⁻¹y = α ⇒ x² − 2xy cosα + y² = sin²α"
+  },
+  "DOM": {
+   "name": "Domain and function properties",
+   "method": "Require arguments of sin⁻¹/cos⁻¹ in [−1,1] (and the rest of the formula defined); use oddness/monotonicity and the standard derivatives d/dx sin⁻¹x = 1/√(1−x²) etc."
+  }
+ },
+ "q": {
+  "1": "CONV",
+  "2": "ID",
+  "3": "SUM",
+  "4": "CONV",
+  "5": "RNG",
+  "6": "CONV",
+  "7": "RNG",
+  "8": "SUB",
+  "9": "SUB",
+  "10": "SUM",
+  "11": "RNG",
+  "12": "SUB",
+  "13": "EQ",
+  "14": "SUM",
+  "15": "SUM",
+  "16": "EQ",
+  "17": "COMP",
+  "18": "SUM",
+  "19": "SUB",
+  "20": "COMP",
+  "21": "SER",
+  "22": "PV",
+  "23": "SUM",
+  "24": "PV",
+  "25": "EQ",
+  "26": "CONV",
+  "27": "SUM",
+  "28": "CONV",
+  "29": "SUM",
+  "30": "RNG",
+  "31": "SER",
+  "32": "DOM",
+  "33": "SUB",
+  "34": "PV",
+  "35": "SUM",
+  "36": "SUB",
+  "37": "COMP",
+  "38": "PV",
+  "39": "SUM",
+  "40": "PV",
+  "41": "SUM",
+  "42": "RNG",
+  "43": "PV",
+  "44": "PV",
+  "45": "CONV",
+  "46": "RNG",
+  "47": "SUM",
+  "48": "SUB",
+  "49": "SER",
+  "50": "CONV",
+  "51": "SUB",
+  "52": "CONV",
+  "53": "SER",
+  "54": "EQ",
+  "55": "EQ",
+  "56": "SUB",
+  "57": "COMP",
+  "58": "EQ",
+  "59": "SUM",
+  "60": "PV",
+  "61": "RNG",
+  "62": "COMP",
+  "63": "CONV",
+  "64": "CONV",
+  "65": "EQ",
+  "66": "SUB",
+  "67": "PV",
+  "68": "SUB",
+  "69": "EQ",
+  "70": "SUB",
+  "71": "EQ",
+  "72": "SUM",
+  "73": "SUB",
+  "74": "ID",
+  "75": "PV",
+  "76": "SUM",
+  "77": "COMP",
+  "78": "SER",
+  "79": "COMP",
+  "80": "SUM",
+  "81": "SUM",
+  "82": "SUM",
+  "83": "DOM",
+  "84": "EQ",
+  "85": "PV",
+  "86": "COMP",
+  "87": "DOM",
+  "88": "COMP",
+  "89": "SUB",
+  "90": "SUB",
+  "91": "CONV",
+  "92": "SUM",
+  "93": "COMP",
+  "94": "SUB",
+  "95": "CONV",
+  "96": "CONV",
+  "97": "COMP",
+  "98": "SUM",
+  "99": "SUB",
+  "100": "EQ",
+  "101": "CONV",
+  "102": "PV",
+  "103": "ID",
+  "104": "SUM",
+  "105": "PV",
+  "106": "DOM",
+  "107": "SUB",
+  "108": "PV",
+  "109": "SUM",
+  "110": "RNG",
+  "111": "DOM",
+  "112": "CONV",
+  "113": "CONV",
+  "114": "EQ",
+  "115": "CONV",
+  "116": "SUM",
+  "117": "EQ",
+  "118": "SUB",
+  "119": "CONV",
+  "120": "SUB",
+  "121": "COMP",
+  "122": "EQ",
+  "123": "EQ",
+  "124": "CONV",
+  "125": "SER",
+  "126": "ID",
+  "127": "SUM",
+  "128": "SUB",
+  "129": "RNG",
+  "130": "CONV",
+  "131": "COMP",
+  "132": "PV",
+  "133": "SUM",
+  "134": "CONV",
+  "135": "EQ",
+  "136": "CONV",
+  "137": "CONV",
+  "138": "COMP",
+  "139": "SUM",
+  "140": "PV",
+  "141": "CONV",
+  "142": "SUM",
+  "143": "DOM",
+  "144": "PV",
+  "145": "ID",
+  "146": "EQ",
+  "147": "EQ",
+  "148": "SUB",
+  "149": "COMP",
+  "150": "SER",
+  "151": "ID",
+  "152": "EQ",
+  "153": "CONV",
+  "154": "PV",
+  "155": "CONV",
+  "156": "SUB",
+  "157": "CONV",
+  "158": "CONV",
+  "159": "CONV",
+  "160": "ID",
+  "161": "PV",
+  "162": "SUB",
+  "163": "EQ",
+  "164": "SUM",
+  "165": "EQ",
+  "166": "SUM",
+  "167": "PV",
+  "168": "SUM",
+  "169": "RNG",
+  "170": "EQ",
+  "171": "CONV",
+  "172": "PV",
+  "173": "PV",
+  "174": "ID",
+  "175": "SUB",
+  "176": "PV",
+  "177": "COMP",
+  "178": "EQ",
+  "179": "SUM",
+  "180": "COMP",
+  "181": "SUM",
+  "182": "SUM",
+  "183": "PV",
+  "184": "EQ",
+  "185": "CONV",
+  "186": "SUB",
+  "187": "SUB",
+  "188": "PV",
+  "189": "SUB",
+  "190": "SER",
+  "191": "SUM",
+  "192": "EQ",
+  "193": "PV",
+  "194": "SUM",
+  "195": "COMP",
+  "196": "PV",
+  "197": "CONV",
+  "198": "ID",
+  "199": "RNG",
+  "200": "PV",
+  "201": "CONV",
+  "202": "SUM",
+  "203": "PV",
+  "204": "PV",
+  "205": "SUM",
+  "206": "PV",
+  "207": "SUM",
+  "208": "EQ",
+  "209": "SUB",
+  "210": "SUB",
+  "211": "COMP",
+  "212": "SUB",
+  "213": "SUM",
+  "214": "EQ",
+  "215": "PV",
+  "216": "PV",
+  "217": "PV",
+  "218": "SUB"
+ },
+ "fam": [
+  [
+   "tan⁻¹ of (√(5±2√6))/(1∓√6) = a ± tan⁻¹√2",
+   [
+    10,
+    41
+   ]
+  ],
+  [
+   "Range of a·sin⁻¹x + b·cos⁻¹x",
+   [
+    5,
+    7
+   ]
+  ],
+  [
+   "(sin⁻¹x)ⁿ + (cos⁻¹x)ⁿ: minimum / range",
+   [
+    30,
+    42,
+    46
+   ]
+  ],
+  [
+   "(tan⁻¹x)² + (cot⁻¹x)² = 5π²/8",
+   [
+    37,
+    57,
+    131
+   ]
+  ],
+  [
+   "sin⁻¹(x/a) + cosec⁻¹(a/b) = π/2: find x",
+   [
+    17,
+    86,
+    88
+   ]
+  ],
+  [
+   "a·sin⁻¹x + b·cos⁻¹x = c: find x or another combination",
+   [
+    20,
+    79,
+    195,
+    211
+   ]
+  ],
+  [
+   "cos(2cos⁻¹x + sin⁻¹x) at x = 1/5",
+   [
+    62,
+    97,
+    121,
+    180
+   ]
+  ],
+  [
+   "sin(sin⁻¹(1/5) + cos⁻¹x) = 1",
+   [
+    77,
+    177
+   ]
+  ],
+  [
+   "Sum of three inverses at its extreme (3π or 3π/2): find a power sum",
+   [
+    11,
+    110,
+    129,
+    169,
+    199
+   ]
+  ],
+  [
+   "tan⁻¹ sum of three = π ⇒ a+b+c = abc",
+   [
+    145,
+    174
+   ]
+  ],
+  [
+   "tan⁻¹ sum of three = π/2 ⇒ xy+yz+zx",
+   [
+    74,
+    198
+   ]
+  ],
+  [
+   "cos⁻¹x − cos⁻¹(y/k) = α ⇒ k²x² − 2kxy cosα + y²",
+   [
+    126,
+    151,
+    160
+   ]
+  ],
+  [
+   "Add/subtract principal values of standard values (e.g. sin⁻¹(−1/2) + cos⁻¹(−√3/2))",
+   [
+    44,
+    75,
+    85,
+    144,
+    173,
+    176,
+    183,
+    203,
+    206
+   ]
+  ],
+  [
+   "Ratio of principal values (tan⁻¹√3 − sec⁻¹(−2)) / (…)",
+   [
+    43,
+    108,
+    217
+   ]
+  ],
+  [
+   "Single f⁻¹(f(θ)) with θ outside the principal range",
+   [
+    102,
+    132,
+    154,
+    172,
+    196,
+    200
+   ]
+  ],
+  [
+   "Sum of several f⁻¹(f(θ)) terms (sin⁻¹(sin a) + cos⁻¹(cos b) + …)",
+   [
+    22,
+    34,
+    188
+   ]
+  ],
+  [
+   "cos⁻¹[(1/√2)(cos 9π/10 − sin 9π/10)]",
+   [
+    60,
+    105
+   ]
+  ],
+  [
+   "tan⁻¹(1/3)+tan⁻¹(1/5)+tan⁻¹(1/7)+tan⁻¹(1/8) = π/4",
+   [
+    3,
+    166,
+    179,
+    202,
+    213
+   ]
+  ],
+  [
+   "sin⁻¹(4/5) + sin⁻¹(5/13) + sin⁻¹(16/65) (= π/2)",
+   [
+    92,
+    104,
+    139
+   ]
+  ],
+  [
+   "sin⁻¹(3/5) + cos⁻¹(12/13) = sin⁻¹P",
+   [
+    81,
+    191
+   ]
+  ],
+  [
+   "cos of sin⁻¹(3/5) + cos⁻¹(12/13) / cos⁻¹(4/5) + cos⁻¹(12/13)",
+   [
+    95,
+    194
+   ]
+  ],
+  [
+   "tan⁻¹2 + tan⁻¹3",
+   [
+    164,
+    181
+   ]
+  ],
+  [
+   "2tan⁻¹(1/3) with tan⁻¹(3/4) or cos⁻¹(3/5)",
+   [
+    168,
+    205
+   ]
+  ],
+  [
+   "2tan⁻¹(1/2) + tan⁻¹(1/k)",
+   [
+    72,
+    142
+   ]
+  ],
+  [
+   "x, y, z in AP/GP and tan⁻¹x, tan⁻¹y, tan⁻¹z in AP",
+   [
+    98,
+    133
+   ]
+  ],
+  [
+   "tan⁻¹(ax) + tan⁻¹(bx) = π/4: solve or size of solution set",
+   [
+    114,
+    122,
+    146,
+    163,
+    178,
+    184,
+    214
+   ]
+  ],
+  [
+   "tan⁻¹√(x(x+1)) + sin⁻¹√(x²+x+1) = π/2",
+   [
+    117,
+    123,
+    165
+   ]
+  ],
+  [
+   "tan⁻¹((1−x)/(1+x)) = ½tan⁻¹x",
+   [
+    135,
+    152,
+    170,
+    208
+   ]
+  ],
+  [
+   "tan(sin⁻¹(3/5) or cos⁻¹(4/5) + tan⁻¹(2/3))",
+   [
+    130,
+    158,
+    185,
+    197
+   ]
+  ],
+  [
+   "cot(cosec⁻¹(5/3) + tan⁻¹(2/3))",
+   [
+    4,
+    112
+   ]
+  ],
+  [
+   "tan(2tan⁻¹(1/5) ± π/4)",
+   [
+    50,
+    101,
+    159
+   ]
+  ],
+  [
+   "tan of a principal-value difference like tan(sin⁻¹(3/5) − 2cos⁻¹(2/√5))",
+   [
+    52,
+    64
+   ]
+  ],
+  [
+   "tan²(sec⁻¹a), cot²(cosec⁻¹b), sec²(tan⁻¹c) via 1 + tan² = sec²",
+   [
+    28,
+    63,
+    141
+   ]
+  ],
+  [
+   "sin(cot⁻¹(x+1)) = cos(tan⁻¹x)",
+   [
+    113,
+    134,
+    157
+   ]
+  ],
+  [
+   "√(1+x²)[{x cos(cot⁻¹x) + sin(cot⁻¹x)}² − 1]^½",
+   [
+    91,
+    115
+   ]
+  ],
+  [
+   "Nested chain like cos(tan⁻¹(sin(cot⁻¹x)))",
+   [
+    136,
+    155
+   ]
+  ],
+  [
+   "sin(2 sin⁻¹0.8)",
+   [
+    153,
+    171
+   ]
+  ],
+  [
+   "sin(3 sin⁻¹a) via sin3θ = 3s − 4s³",
+   [
+    33,
+    210
+   ]
+  ],
+  [
+   "3sin⁻¹(2x/(1+x²)) − 4cos⁻¹((1−x²)/(1+x²)) + 2tan⁻¹(2x/(1−x²)) = π/3",
+   [
+    19,
+    68
+   ]
+  ],
+  [
+   "tan{½sin⁻¹(2x/(1+x²)) + ½cos⁻¹((1−y²)/(1+y²))}",
+   [
+    8,
+    156
+   ]
+  ],
+  [
+   "cot⁻¹(√cosα) − tan⁻¹(√cosα) = x: find sin x",
+   [
+    51,
+    90
+   ]
+  ],
+  [
+   "2tan⁻¹(cos x) = tan⁻¹(2cosec x)",
+   [
+    73,
+    187,
+    218
+   ]
+  ],
+  [
+   "tan⁻¹[(√(1+x²) ± √(1−x²))/(√(1+x²) ∓ √(1−x²))] (or with x for x²)",
+   [
+    94,
+    148,
+    186
+   ]
+  ],
+  [
+   "y = tan⁻¹√((1+sin x)/(1−sin x)): y′(π/6)",
+   [
+    56,
+    189
+   ]
+  ],
+  [
+   "Derivative of one inverse function w.r.t. another (substitute, both become multiples of θ)",
+   [
+    99,
+    209
+   ]
+  ],
+  [
+   "Derivative of cos⁻¹((u²−1)/(u²+1)) type (= 2tan⁻¹u form)",
+   [
+    107,
+    212
+   ]
+  ],
+  [
+   "y = tan⁻¹((a+bx)/(b−ax)) + tan⁻¹(kx/(1+mx²)): dy/dx",
+   [
+    59,
+    82,
+    116
+   ]
+  ],
+  [
+   "y = tan⁻¹(log(e/xᵃ)/log(exᵃ)) + tan⁻¹(…): derivative is 0",
+   [
+    29,
+    182
+   ]
+  ],
+  [
+   "y = tan⁻¹(1/(1+x+x²)) + tan⁻¹(1/(x²+3x+3)) + …: derivative",
+   [
+    53,
+    190
+   ]
+  ],
+  [
+   "Σ tan⁻¹(1/(n²+n+1)) (or cot⁻¹(1+n(n+1)))",
+   [
+    31,
+    150
+   ]
+  ],
+  [
+   "Σ tan⁻¹(1/(2r²)) (or cot⁻¹(2r²))",
+   [
+    49,
+    125
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   66,
+   "y = sin⁻¹(2x/(1+x²)) + sec⁻¹((1+x²)/(1−x²)) equals π for x > 1 (at x = √3: π/3 + 2π/3), so dy/dx = 0, option C; key A (=1) comes from ignoring the branch of sin⁻¹"
+  ]
+ ],
+ "notes": "No misfiled questions. #54: sin⁻¹4x + sin⁻¹4√3x = −π/2 holds only for x = −1/8 (key A '±1/8' is the intended option). Many exact duplicates across papers (see families). CONV = question asks a trig value of an inverse expression; SUM = answer is itself an inverse value or an inverse sum is split/combined (incl. derivative questions that reduce by splitting tan⁻¹)."
+}
