@@ -1,0 +1,355 @@
+{
+ "chapter": "mathematics__trigonometric-equations",
+ "range": [
+  1,
+  110
+ ],
+ "types": {
+  "GS": {
+   "name": "General solution from standard forms (direct or after factorising)",
+   "method": "Reduce to sin x = sin α → nπ + (−1)ⁿα, cos x = cos α → 2nπ ± α, tan x = tan α → nπ + α (or sin²/cos²/tan² x = sin²α → nπ ± α); drop factors that cannot vanish"
+  },
+  "QE": {
+   "name": "Quadratic (or cubic) in one trig ratio",
+   "method": "Use sin² + cos² = 1, sec² = 1 + tan² etc. to get a polynomial in one ratio, solve it, reject values outside [−1, 1] or where the equation is undefined, then write the solution"
+  },
+  "AB": {
+   "name": "a cos x + b sin x = c",
+   "method": "Divide by √(a² + b²) to get cos(x − α) = c/√(a² + b²); solvable only if |c| ≤ √(a² + b²); for two roots use tan((α+β)/2) = b/a"
+  },
+  "SP": {
+   "name": "Sum-to-product and multiple-angle equations",
+   "method": "Pair terms with sin C ± sin D, cos C ± cos D (e.g. sin x + sin 5x = 2 sin 3x cos 2x), factor; tan A + tan B + tan C = tan A tan B tan C when A + B + C = nπ"
+  },
+  "PS": {
+   "name": "Principal solutions / solutions in [0, 2π) and common solutions",
+   "method": "Find the reference angle, place it in the quadrants allowed by the sign (sin, cos, tan) of each equation; for two equations take the angle satisfying both"
+  },
+  "CNT": {
+   "name": "Number of solutions in a given interval",
+   "method": "Solve (factor or quadratic), then count every value in the interval period by period, excluding points where tan, sec etc. are undefined"
+  },
+  "EX": {
+   "name": "Special forms: exponential, range-bound and trig-of-trig equations",
+   "method": "81^{sin²x} + 81^{cos²x}: put t = 81^{sin²x}, t + 81/t = 30; use ranges (sin⁴ + cos⁴ ∈ [½, 1], |cos x| < 1, max values) or equate arguments in tan(π cos θ) = cot(π sin θ)"
+  },
+  "IQ": {
+   "name": "Trig inequality combined with an algebraic inequality",
+   "method": "Solve the trig quadratic for sin x > k, get x-intervals, intersect with the algebraic interval (x in radians)"
+  },
+  "ID": {
+   "name": "Identities and compound-angle manipulation",
+   "method": "Expand sin(A ± B), use (1 + tan A)/(1 − tan A) = tan(π/4 + A), tan A = cot A − 2 cot 2A, componendo-dividendo, then simplify"
+  }
+ },
+ "q": {
+  "1": "GS",
+  "2": "PS",
+  "3": "AB",
+  "4": "CNT",
+  "5": "QE",
+  "6": "QE",
+  "7": "ID",
+  "8": "QE",
+  "9": "GS",
+  "10": "SP",
+  "11": "SP",
+  "12": "CNT",
+  "13": "CNT",
+  "14": "CNT",
+  "15": "GS",
+  "16": "CNT",
+  "17": "SP",
+  "18": "SP",
+  "19": "ID",
+  "20": "AB",
+  "21": "CNT",
+  "22": "GS",
+  "23": "PS",
+  "24": "QE",
+  "25": "GS",
+  "26": "CNT",
+  "27": "EX",
+  "28": "EX",
+  "29": "PS",
+  "30": "PS",
+  "31": "CNT",
+  "32": "CNT",
+  "33": "QE",
+  "34": "EX",
+  "35": "EX",
+  "36": "QE",
+  "37": "SP",
+  "38": "GS",
+  "39": "AB",
+  "40": "AB",
+  "41": "CNT",
+  "42": "PS",
+  "43": "AB",
+  "44": "AB",
+  "45": "EX",
+  "46": "AB",
+  "47": "CNT",
+  "48": "PS",
+  "49": "GS",
+  "50": "IQ",
+  "51": "AB",
+  "52": "ID",
+  "53": "EX",
+  "54": "CNT",
+  "55": "SP",
+  "56": "PS",
+  "57": "CNT",
+  "58": "AB",
+  "59": "EX",
+  "60": "IQ",
+  "61": "GS",
+  "62": "QE",
+  "63": "PS",
+  "64": "PS",
+  "65": "SP",
+  "66": "ID",
+  "67": "QE",
+  "68": "PS",
+  "69": "QE",
+  "70": "EX",
+  "71": "GS",
+  "72": "CNT",
+  "73": "CNT",
+  "74": "EX",
+  "75": "PS",
+  "76": "PS",
+  "77": "CNT",
+  "78": "PS",
+  "79": "PS",
+  "80": "PS",
+  "81": "QE",
+  "82": "CNT",
+  "83": "ID",
+  "84": "ID",
+  "85": "PS",
+  "86": "PS",
+  "87": "GS",
+  "88": "QE",
+  "89": "PS",
+  "90": "GS",
+  "92": "QE",
+  "93": "PS",
+  "94": "ID",
+  "95": "CNT",
+  "96": "GS",
+  "97": "GS",
+  "98": "SP",
+  "99": "SP",
+  "100": "GS",
+  "101": "QE",
+  "102": "GS",
+  "103": "PS",
+  "104": "CNT",
+  "105": "EX",
+  "106": "ID",
+  "107": "CNT",
+  "108": "CNT",
+  "109": "GS",
+  "110": "PS"
+ },
+ "fam": [
+  [
+   "tan x + sec x = 2 cos x: general solution, solution set or number of solutions",
+   [
+    5,
+    42,
+    47,
+    54,
+    64,
+    73,
+    95
+   ]
+  ],
+  [
+   "81^{sin²x} + 81^{cos²x} = 30 in [0, π]",
+   [
+    27,
+    59
+   ]
+  ],
+  [
+   "16^{sin²x} + 16^{cos²x} = 10 in [0, 2π]: number of solutions",
+   [
+    34,
+    74
+   ]
+  ],
+  [
+   "2 sin²x + 5 sin x − 3 = 0 in [0, 3π]: number of solutions",
+   [
+    31,
+    32,
+    77
+   ]
+  ],
+  [
+   "3 sin²x − 7 sin x + 2 = 0 in [0, 5π]: number of solutions",
+   [
+    26,
+    41
+   ]
+  ],
+  [
+   "7 cos x + 5 sin x = 2k + 1 has a solution: number of integer k",
+   [
+    43,
+    51
+   ]
+  ],
+  [
+   "2 sin²x + 3 sin x − 2 > 0 and x² − x − 2 < 0: interval of x",
+   [
+    50,
+    60
+   ]
+  ],
+  [
+   "sin x cos x = 1/4: general solution or values in (0, π/2)",
+   [
+    9,
+    86,
+    103
+   ]
+  ],
+  [
+   "sin θ + sin 4θ + sin 7θ = 0 in (0, π)",
+   [
+    37,
+    72
+   ]
+  ],
+  [
+   "3 cos x ≠ 2 sin x: general solution of sin²x − cos 2x = 2 − sin 2x",
+   [
+    49,
+    100
+   ]
+  ],
+  [
+   "Principal solutions of √3 sec x + 2 = 0 or √3 cosec x + 2 = 0",
+   [
+    63,
+    75,
+    85
+   ]
+  ],
+  [
+   "Principal solutions of cot x = ±√3",
+   [
+    76,
+    80,
+    89
+   ]
+  ],
+  [
+   "2 sin(θ + π/3) = cos(θ − π/6): find tan θ",
+   [
+    84,
+    106
+   ]
+  ],
+  [
+   "3 sin 2θ (or 3 sin θ) = 2 sin 3θ, 0 < θ < π: find sin θ",
+   [
+    36,
+    81
+   ]
+  ],
+  [
+   "tan θ + tan 2θ + tan 3θ and tan θ tan 2θ tan 3θ identity equations",
+   [
+    10,
+    98,
+    99
+   ]
+  ],
+  [
+   "Sum of sines of angles in AP (sin x ± sin 2x/3x + sin 3x/5x) = 0: solutions or count in an interval",
+   [
+    16,
+    65,
+    107
+   ]
+  ],
+  [
+   "θ satisfying two trig equations at once (e.g. sin θ = −½ and tan θ = 1/√3)",
+   [
+    29,
+    48,
+    79
+   ]
+  ],
+  [
+   "cos x ± sin x = ±1: general solution or count",
+   [
+    13,
+    20,
+    46
+   ]
+  ],
+  [
+   "2 cos²θ + 3 cos θ = 2 or 2 sin²x + 7 cos x = 5: permissible value of cos",
+   [
+    88,
+    101
+   ]
+  ],
+  [
+   "tan kθ = ±1: general or principal solutions, or their number",
+   [
+    78,
+    96,
+    108
+   ]
+  ],
+  [
+   "cos 2x = cos x or cos 2θ = sin θ: number of solutions",
+   [
+    4,
+    82
+   ]
+  ],
+  [
+   "Trig ratios in G.P. (sin x, 1, cos 2x or ⅙ sin θ, cos θ, tan θ): general solution",
+   [
+    8,
+    33
+   ]
+  ],
+  [
+   "tan(π cos θ) = cot(π sin θ) or sin(π/4 cot θ) = cos(π/4 tan θ)",
+   [
+    28,
+    35
+   ]
+  ],
+  [
+   "tan²x = k (also via (1 − cos 2x)/(1 + cos 2x) = 3): general solution",
+   [
+    87,
+    109
+   ]
+  ],
+  [
+   "(1 ± tan)/(1 ∓ tan) form: (cos A + sin A)/(cos A − sin A), (1 − tan θ)/(1 + tan θ), (tan 3x − 1)/(tan 3x + 1)",
+   [
+    7,
+    71,
+    97
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   54,
+   "tan θ + sec θ = 2 cos θ in (0, 2π) has only π/6 and 5π/6 (3π/2 makes tan, sec undefined), so the count is 2 = option C, not D (3); #47, #73, #95 give 2 for the same equation"
+  ]
+ ],
+ "notes": "No #91 in the source (109 questions). #42: every option includes 3π/2, where tan and sec are undefined; the correct set is {π/6, 5π/6}, so key C is only the closest option (question flawed). #110 question text is cut off ('where $\\pi'); key C fits π < x < 2π. #61 calls nπ + α a 'principal' solution (source wording). All other keys checked and agree."
+}

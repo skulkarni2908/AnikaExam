@@ -1,0 +1,379 @@
+{
+ "chapter": "mathematics__circle",
+ "range": [
+  1,
+  122
+ ],
+ "types": {
+  "CR": {
+   "name": "Centre, radius and parametric form of a given circle",
+   "method": "x²+y²+2gx+2fy+c=0: centre (−g,−f), r=√(g²+f²−c); circle needs coeff x² = coeff y², no xy; parametric x=−g+r cosθ, y=−f+r sinθ"
+  },
+  "EQ": {
+   "name": "Equation of a circle from given conditions",
+   "method": "(x−h)²+(y−k)²=r²; diameter form (x−x₁)(x−x₂)+(y−y₁)(y−y₂)=0; centre on a line + equidistance; diameters meet at centre; concentric = same g, f; through origin with intercepts a, b: x²+y²−ax−by=0"
+  },
+  "TL": {
+   "name": "Length of tangent, power of a point, nearest/farthest distance",
+   "method": "Tangent length = √S₁; PA·PB = S₁; min/max distance = |d − r|, d + r with d = distance to centre"
+  },
+  "TG": {
+   "name": "Tangent and normal: at a point, with given slope, touching a second curve",
+   "method": "Tangent at (x₁,y₁): T = 0; y = mx ± a√(1+m²) (distance from centre = r); point of contact = foot of perpendicular from centre; normal passes through centre"
+  },
+  "AN": {
+   "name": "Tangents from an external point: angle, quadrilateral area, pair of tangents, director circle",
+   "method": "sin(θ/2) = r/d; area PAOB = r·√S₁; pair of tangents SS₁ = T²; locus for angle 2α: d = r/sinα; perpendicular tangents → director circle r√2"
+  },
+  "CH": {
+   "name": "Chord of a circle: length, mid-point, triangle with centre",
+   "method": "Half-chord = √(r² − p²), p = distance of chord from centre; chord with mid-point: T = S₁; mid-point = foot of perpendicular from centre"
+  },
+  "LP": {
+   "name": "Position of a line relative to a circle",
+   "method": "Compare p (distance from centre to line) with r: p < r cuts, p = r tangent; max distance of circle point from line = p + r"
+  },
+  "TC": {
+   "name": "Two circles: touching, common tangents, common chord, orthogonality",
+   "method": "d vs r₁ ± r₂ (d > r₁+r₂: 4 tangents, = : 3, |r₁−r₂| < d < r₁+r₂: 2, d = |r₁−r₂|: 1); common chord/tangent at contact: S₁ − S₂ = 0; orthogonal: 2g₁g₂ + 2f₁f₂ = c₁ + c₂"
+  }
+ },
+ "q": {
+  "1": "TL",
+  "2": "AN",
+  "3": "TL",
+  "4": "AN",
+  "5": "CH",
+  "6": "EQ",
+  "7": "TG",
+  "8": "CR",
+  "9": "EQ",
+  "10": "TL",
+  "11": "CR",
+  "12": "EQ",
+  "13": "EQ",
+  "14": "EQ",
+  "15": "TG",
+  "16": "EQ",
+  "17": "TG",
+  "18": "TG",
+  "19": "TC",
+  "20": "EQ",
+  "21": "CH",
+  "22": "TG",
+  "23": "AN",
+  "24": "CR",
+  "25": "EQ",
+  "26": "TG",
+  "27": "CR",
+  "28": "EQ",
+  "29": "TC",
+  "30": "AN",
+  "31": "TC",
+  "32": "AN",
+  "33": "TL",
+  "34": "TG",
+  "35": "AN",
+  "36": "TG",
+  "37": "EQ",
+  "38": "TG",
+  "39": "TG",
+  "40": "AN",
+  "41": "TL",
+  "42": "CR",
+  "43": "EQ",
+  "44": "TG",
+  "45": "TC",
+  "46": "TG",
+  "47": "EQ",
+  "48": "EQ",
+  "49": "TC",
+  "50": "CR",
+  "51": "TG",
+  "52": "TG",
+  "53": "EQ",
+  "54": "EQ",
+  "55": "EQ",
+  "56": "EQ",
+  "57": "EQ",
+  "58": "TG",
+  "59": "EQ",
+  "60": "AN",
+  "61": "EQ",
+  "62": "TC",
+  "63": "LP",
+  "64": "EQ",
+  "65": "CR",
+  "66": "TC",
+  "67": "LP",
+  "68": "EQ",
+  "69": "TC",
+  "70": "CR",
+  "71": "TC",
+  "72": "EQ",
+  "73": "AN",
+  "74": "EQ",
+  "75": "TC",
+  "76": "EQ",
+  "77": "CR",
+  "78": "CR",
+  "79": "AN",
+  "80": "EQ",
+  "81": "EQ",
+  "82": "EQ",
+  "83": "TG",
+  "84": "EQ",
+  "85": "EQ",
+  "86": "CH",
+  "87": "TC",
+  "88": "EQ",
+  "89": "TC",
+  "90": "EQ",
+  "91": "EQ",
+  "92": "EQ",
+  "93": "EQ",
+  "94": "CR",
+  "95": "EQ",
+  "96": "EQ",
+  "97": "CH",
+  "98": "CR",
+  "99": "EQ",
+  "100": "CR",
+  "101": "EQ",
+  "102": "CR",
+  "103": "CR",
+  "104": "EQ",
+  "105": "EQ",
+  "106": "EQ",
+  "107": "EQ",
+  "108": "AN",
+  "109": "TC",
+  "110": "TG",
+  "111": "EQ",
+  "112": "TC",
+  "113": "AN",
+  "114": "LP",
+  "115": "TG",
+  "116": "TG",
+  "117": "AN",
+  "118": "AN",
+  "119": "TG",
+  "120": "EQ",
+  "121": "TL",
+  "122": "CR"
+ },
+ "fam": [
+  [
+   "Standard parametric equations of a given circle",
+   [
+    11,
+    50,
+    65,
+    70,
+    77,
+    78,
+    103
+   ]
+  ],
+  [
+   "Parametric equations given: find Cartesian equation / centre and radius",
+   [
+    94,
+    100,
+    102
+   ]
+  ],
+  [
+   "Circle through (2,3) and (4,5) with centre on 4x − y = 3",
+   [
+    13,
+    20,
+    28
+   ]
+  ],
+  [
+   "Circle through (3,7) and (5,5) with centre on x − 4y = 1",
+   [
+    84,
+    92
+   ]
+  ],
+  [
+   "Circle touching two parallel lines (radius = half the distance between them)",
+   [
+    12,
+    93
+   ]
+  ],
+  [
+   "Concentric with a given circle and touching an axis",
+   [
+    54,
+    105
+   ]
+  ],
+  [
+   "Concentric with a given circle and double its area",
+   [
+    47,
+    59
+   ]
+  ],
+  [
+   "Concentric with one circle and passing through the centre of another",
+   [
+    56,
+    76
+   ]
+  ],
+  [
+   "Two lines are diameters (centre = their intersection) and area given",
+   [
+    74,
+    80,
+    81
+   ]
+  ],
+  [
+   "Diameter end-points are the centres of two given circles",
+   [
+    55,
+    95,
+    101
+   ]
+  ],
+  [
+   "Abscissae and ordinates of A, B are roots of quadratics: circle on AB as diameter",
+   [
+    53,
+    64
+   ]
+  ],
+  [
+   "Chord along y = mx of a circle taken as diameter",
+   [
+    85,
+    104
+   ]
+  ],
+  [
+   "Circle through the origin with given x- and y-intercepts",
+   [
+    90,
+    99
+   ]
+  ],
+  [
+   "Centre at origin through vertices of an equilateral triangle: median ↔ radius",
+   [
+    6,
+    37
+   ]
+  ],
+  [
+   "Min and max distance of a point from a circle",
+   [
+    33,
+    41
+   ]
+  ],
+  [
+   "Tangent to x²+y²=5 at (1,−2) also touches a second circle (k or point of contact)",
+   [
+    7,
+    58
+   ]
+  ],
+  [
+   "Tangent at a point of one curve touches a circle: find the constant",
+   [
+    18,
+    44
+   ]
+  ],
+  [
+   "Point of contact when a circle with centre (−1,1) touches x + 2y + 4 = 0",
+   [
+    26,
+    34
+   ]
+  ],
+  [
+   "Area of triangle formed by tangent, normal at a point of x²+y²=4 and the x-axis",
+   [
+    17,
+    39
+   ]
+  ],
+  [
+   "Tangents to a circle parallel or perpendicular to a given line",
+   [
+    22,
+    36,
+    38,
+    83,
+    115
+   ]
+  ],
+  [
+   "Angle between tangents from the origin to (x−7)²+(y+1)²=25",
+   [
+    23,
+    30
+   ]
+  ],
+  [
+   "Area of quadrilateral formed by two tangents from P, the radii and the centre",
+   [
+    32,
+    35,
+    60,
+    73
+   ]
+  ],
+  [
+   "Director circle (locus of perpendicular tangents)",
+   [
+    2,
+    117
+   ]
+  ],
+  [
+   "Locus of a point from which tangents make a given angle",
+   [
+    40,
+    113
+   ]
+  ],
+  [
+   "Number of common tangents to two given circles",
+   [
+    31,
+    45,
+    49,
+    69
+   ]
+  ],
+  [
+   "Two circles touch internally: find the parameter",
+   [
+    19,
+    71
+   ]
+  ],
+  [
+   "x²+y²+8x−6y−24=0 and x²+y²−4x+10y+20=0: touching / common tangent",
+   [
+    75,
+    87
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   72,
+   "No option is correct: the circle centred (1, 3/2) that stays inside the 6 × 7 rectangle has r = 3, giving x²+y²−2x−3y−23/4 = 0. Key D has r = 3.5 and pokes out past x = −2 and x = 4"
+  ]
+ ],
+ "notes": "#42: key A (16) counts only r ≤ 5. If you also require r² > 0, the answer is 10, which is not an option, so the key reflects the setter's intent. #79: 'x²+y²=25x²' is a typo for x²+y²=25 (key D, π/2, matches that). #84 and #92 are the same question; the circle x²+y²+6x+2y−90=0 is option C in one and option D in the other, so both keys are right. #120: c = 1 also satisfies the equation, but (0,1) is already one of the given points, so 14/3 (key B) is correct. #106 asks about the family of circles with a fixed centre; it is worded as a differential-equations question but sits in this chapter. No misfiled questions."
+}

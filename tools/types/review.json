@@ -16,6 +16,11 @@
    "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
   ],
   [
+   "chemistry__p-block-elements",
+   109,
+   "Chlorinating property is shown by PCl5 chlorinating Sn (option B: 2PCl5 + Sn -> SnCl4 + 2PCl3); option C (key) is just thermal decomposition. Correct is likely B."
+  ],
+  [
    "chemistry__states-of-matter",
    51,
    "Same mass at constant T and volume: pressure ∝ 1/M, so H₂ (A) is highest, not Cl₂ (D); cf. #37 keyed A"
@@ -24,6 +29,11 @@
    "chemistry__thermodynamics",
    225,
    "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
+  ],
+  [
+   "mathematics__circle",
+   72,
+   "No option is correct: the circle centred (1, 3/2) that stays inside the 6 × 7 rectangle has r = 3, giving x²+y²−2x−3y−23/4 = 0. Key D has r = 3.5 and pokes out past x = −2 and x = 4"
   ],
   [
    "mathematics__differential-equations",
@@ -64,6 +74,11 @@
    "mathematics__straight-lines-and-pair-of-straight-lines",
    246,
    "As printed, -2y+8=0 and 3x-y+4=0 meet at (0,4), so the line through the origin is x=0, which is not an option; key B (5x-4y=0) suggests a typo in the question"
+  ],
+  [
+   "mathematics__trigonometric-equations",
+   54,
+   "tan θ + sec θ = 2 cos θ in (0, 2π) has only π/6 and 5π/6 (3π/2 makes tan, sec undefined), so the count is 2 = option C, not D (3); #47, #73, #95 give 2 for the same equation"
   ],
   [
    "physics__atoms-and-nuclei",
@@ -190,8 +205,16 @@
    "#304 not present in sheets. Approximate-key cases (closest option, not wrong): #200 (exact 21.33 vs D 21.44), #177/#226/#231/#247/#279 use n2/n1 approximation. #271 gives Kf of water 7.74 (unphysical, but consistent with the data given). #278 option D omits the factor 1000 but is the intended answer. #3 key B (NaNO3 > NaCl > Na2SO4 trend with T) left as is."
   ],
   [
+   "chemistry__p-block-elements",
+   "#27 (IBr lowest thermal stability) and #64 (order ClF > ICl > IBr > BrCl, BrCl lowest) are mutually inconsistent in the source; keys left as given. 142 (CuSO4 + conc. HCl turns yellow) is really d-block chemistry but kept as RX. 107 (duralumin alloy) kept as CMP."
+  ],
+  [
    "chemistry__polymers",
    "#154 and #189 do not exist in the sheets (246 questions). Theory-only chapter: types are recall categories. Keys #14 (zinc butyl xanthate) and #139 (zinc ethyl xanthate) give different answers to the same accelerator question; the textbook wording should be checked, so neither is listed as doubtful. #40 (PVC for cooking-oil bottles) and #161 (polyacrylamide for electrical/telecom hardware) look unusual but follow the source textbook's use tables, so they are left as is."
+  ],
+  [
+   "chemistry__practical-organic-chemistry",
+   "#6 prints sulphate as SO₄³⁻ (source typo for SO₄²⁻). Keys all agree."
   ],
   [
    "chemistry__solid-state",
@@ -212,6 +235,10 @@
   [
    "mathematics__application-of-derivatives",
    "#271 does not exist in the sheets (numbering jumps 270 -> 272). Misfiled: 247, 273 -> differential equations / integrals (integrate dP/dx); 275 -> differentiation (chain rule); 328 -> differential equations (Newton's law of cooling); 352 -> differentiation (implicit); 416 -> numerical methods (Newton-Raphson, old syllabus). Family 'Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2' also includes part-1 #207 (not in a part-1 family). 'Max/min of 2x³-15x²+36x-48' family reused for the 3x³-18x²+27x-40 on {x²+30 ≤ 11x} variant (same set-up, new numbers). Key caveats, not listed as wrong: #308/#386 key 56 is the position s(3); the distance actually moved from t=0 is 54 (not an option). #337 key D needs S(4) = 16 (literal 'distance 16 from start' gives -2). #328 key B has the right form but the constant 0.0301 is log₁₀2/10, should be ln2/10 = 0.0693; no option is exactly right. #353 key B assumes a > 1. #351 point (2,5) is not on y = sin(πx/4) (typo in source)."
+  ],
+  [
+   "mathematics__circle",
+   "#42: key A (16) counts only r ≤ 5. If you also require r² > 0, the answer is 10, which is not an option, so the key reflects the setter's intent. #79: 'x²+y²=25x²' is a typo for x²+y²=25 (key D, π/2, matches that). #84 and #92 are the same question; the circle x²+y²+6x+2y−90=0 is option C in one and option D in the other, so both keys are right. #120: c = 1 also satisfies the equation, but (0,1) is already one of the given points, so 14/3 (key B) is correct. #106 asks about the family of circles with a fixed centre; it is worded as a differential-equations question but sits in this chapter. No misfiled questions."
   ],
   [
    "mathematics__definite-integration",
@@ -258,6 +285,10 @@
    "#372 does not appear on the sheets (s062 jumps from 371 to 373). Repeats of part-1 families with only one member in this part (not listed in fam because of the 2+ rule; please merge): 238 -> 'Three coins tossed: paid for all heads or all tails, pays otherwise: expected gain'; 264 -> 'Binomial with mean 2 and variance 1: P(X≤1), P(X>1) or P(X≥1)'; 277 -> 'Larger of two numbers drawn without replacement from 1..n: E(X)' (asks Var); 304 -> 'Two dice thrown 4 times, a doublet is a success'; 327 -> 'Table 0, k, 2k, 2k, 3k, k², 2k², 7k²+k (or similar p, p² table): find k or P(X≥6)'; 333 -> 'Table X=1,2,3 with probabilities 1/5, 2/5, 2/5: mean and variance' (values 0,1,2, same variance); 343 -> 'Given c.d.f. table 0.1, 0.3, 0.5, 0.65, ...: ratio of probabilities'; 362 -> 'Table k, 2k, 4k, 2k, k on X=0..4'; 387 repeats part-1 #213 exactly (f(x)=3(1−2x²), P(1/4<X<1/3)); no part-1 family exists, suggest pairing 213+387. Truncated in source, keys not checked: 401 (asked probability cut off after 'P(3'), 406 (cut off after 'P(2'). 275 asks 'P(X³2)', read as P(X≥2) (key A fits). 378 shows 5/2⁵, read as ⁵Cₓ/2⁵. No misfiled questions; no new types needed. All other keys checked by working; none found wrong."
   ],
   [
+   "mathematics__properties-of-triangles",
+   "No wrong keys found (all worked). Flawed questions where the key matches the intended mechanical answer: #78 side √3−2 is negative; #114 sine rule gives sinB = 2/√3 > 1 (no such triangle); #133 and #155 use sides 2, 3, 5 (degenerate). #130 (centroid/orthocentre/circumcentre vector relation 2p̄ + h̄ − 3ḡ = 0) is more vectors than trigonometry; labelled GEO here, could be vector-algebra. No question #49 on the sheets."
+  ],
+  [
    "mathematics__straight-lines-and-pair-of-straight-lines",
    "Question numbers 79, 121 and 295 do not appear on any sheet. Misfiled (3D geometry / vectors): 160, 181, 189, 242, 245, 282 -> mathematics__three-dimensional-geometry. Several questions are exact duplicates across papers (e.g. 50=198, 122=126, 137=238, 118=281); keys are consistent within each family."
   ],
@@ -268,6 +299,10 @@
   [
    "mathematics__three-dimensional-geometry",
    "No misfiled questions; reused all 11 part-1 types, no new types. #463 has no sheet entry. Many exact repeats with keys on different letters but the same value (e.g. 306/316/382, 335/368, 340/356, 387/506, 405/519); all checked and consistent. Single-member families reuse part-1 names. #346 (r×a=b×a type intersection), #471 (plane containing two lines), #520 (three planes through a line, det=0, labelled PF) have no family."
+  ],
+  [
+   "mathematics__trigonometric-equations",
+   "No #91 in the source (109 questions). #42: every option includes 3π/2, where tan and sec are undefined; the correct set is {π/6, 5π/6}, so key C is only the closest option (question flawed). #110 question text is cut off ('where $\\pi'); key C fits π < x < 2π. #61 calls nπ + α a 'principal' solution (source wording). All other keys checked and agree."
   ],
   [
    "mathematics__vector-algebra",

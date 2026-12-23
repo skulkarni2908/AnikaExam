@@ -1,0 +1,40 @@
+{
+ "chapter": "chemistry__practical-organic-chemistry",
+ "range": [
+  1,
+  6
+ ],
+ "types": {
+  "IN": {
+   "name": "Instrumental characterisation (FTIR etc.)",
+   "method": "Recall: FTIR shows absorption by functional groups and binding nature; UV-vis confirms nanoparticle formation; XRD gives crystal structure"
+  },
+  "GR": {
+   "name": "Grignard reagent preparation",
+   "method": "Recall: RX + Mg metal in dry ether → RMgX"
+  },
+  "QA": {
+   "name": "Inorganic analysis: radical tests, indicators, precipitation",
+   "method": "Recall: brown ring test for nitrate; fluorescein in AgNO₃/NaCl titration turns pale yellow to reddish pink; Pb²⁺ precipitates Cl⁻, I⁻ and SO₄²⁻"
+  }
+ },
+ "q": {
+  "1": "IN",
+  "2": "GR",
+  "3": "GR",
+  "4": "QA",
+  "5": "QA",
+  "6": "QA"
+ },
+ "fam": [
+  [
+   "Preparation of Grignard reagent: metal or method",
+   [
+    2,
+    3
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#6 prints sulphate as SO₄³⁻ (source typo for SO₄²⁻). Keys all agree."
+}

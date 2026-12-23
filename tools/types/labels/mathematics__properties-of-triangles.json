@@ -1,0 +1,498 @@
+{
+ "chapter": "mathematics__properties-of-triangles",
+ "range": [
+  1,
+  165
+ ],
+ "types": {
+  "SR": {
+   "name": "Sine rule: sides vs sines, angle ratios to side ratios",
+   "method": "a/sinA = b/sinB = c/sinC = 2R; turn sines into sides (or back), check sin ≤ 1 for number of triangles"
+  },
+  "CR": {
+   "name": "Cosine rule: angle from sides, side from two sides and angle, side expressions",
+   "method": "cosA = (b²+c²−a²)/2bc; a² = b²+c²−2bc cosA; substitute and simplify"
+  },
+  "PF": {
+   "name": "Projection formula",
+   "method": "a = b cosC + c cosB (and cyclic); a cos²(C/2) type sums = (a+b+c)/2"
+  },
+  "NA": {
+   "name": "Napier's analogy (tangent rule)",
+   "method": "tan((B−C)/2) = ((b−c)/(b+c)) cot(A/2)"
+  },
+  "HA": {
+   "name": "Half-angle formulas in terms of s",
+   "method": "tan(A/2) = √((s−b)(s−c)/(s(s−a))) = (s−b)(s−c)/Δ; cot(A/2) = s(s−a)/Δ; sin²(A/2) = (s−b)(s−c)/bc, cos²(A/2) = s(s−a)/bc"
+  },
+  "AP": {
+   "name": "Angles in A.P.",
+   "method": "Angles in AP ⇒ B = 60°; then use sine or cosine rule"
+  },
+  "AR": {
+   "name": "Area of a triangle (incl. maximum area)",
+   "method": "Δ = ½ab sinC = √(s(s−a)(s−b)(s−c)); max area for fixed perimeter/side when equilateral or isosceles"
+  },
+  "RR": {
+   "name": "Circumradius, altitudes",
+   "method": "R = a/(2 sinA) = abc/(4Δ); altitude p₁ = 2Δ/a"
+  },
+  "ID": {
+   "name": "Angle identities and nature of the triangle",
+   "method": "Use A+B+C = π (e.g. Σtan = Πtan, Σ tan(A/2)tan(B/2) = 1) or convert a condition to sides to decide isosceles/right/equilateral"
+  },
+  "GEO": {
+   "name": "Geometry in/around a triangle (cevians, medians, cyclic quadrilateral, centres)",
+   "method": "Apply sine/cosine rule in sub-triangles; Apollonius for medians; cyclic quad: opposite angles supplementary"
+  }
+ },
+ "q": {
+  "1": "ID",
+  "2": "AR",
+  "3": "CR",
+  "4": "GEO",
+  "5": "SR",
+  "6": "GEO",
+  "7": "AP",
+  "8": "NA",
+  "9": "AP",
+  "10": "ID",
+  "11": "HA",
+  "12": "PF",
+  "13": "AR",
+  "14": "HA",
+  "15": "ID",
+  "16": "HA",
+  "17": "AP",
+  "18": "CR",
+  "19": "AP",
+  "20": "CR",
+  "21": "HA",
+  "22": "HA",
+  "23": "HA",
+  "24": "ID",
+  "25": "CR",
+  "26": "HA",
+  "27": "CR",
+  "28": "ID",
+  "29": "CR",
+  "30": "CR",
+  "31": "PF",
+  "32": "NA",
+  "33": "GEO",
+  "34": "RR",
+  "35": "SR",
+  "36": "HA",
+  "37": "HA",
+  "38": "CR",
+  "39": "CR",
+  "40": "SR",
+  "41": "AP",
+  "42": "SR",
+  "43": "CR",
+  "44": "CR",
+  "45": "GEO",
+  "46": "RR",
+  "47": "CR",
+  "48": "ID",
+  "50": "SR",
+  "51": "NA",
+  "52": "CR",
+  "53": "ID",
+  "54": "RR",
+  "55": "CR",
+  "56": "HA",
+  "57": "PF",
+  "58": "CR",
+  "59": "HA",
+  "60": "HA",
+  "61": "AP",
+  "62": "NA",
+  "63": "ID",
+  "64": "HA",
+  "65": "CR",
+  "66": "NA",
+  "67": "SR",
+  "68": "HA",
+  "69": "CR",
+  "70": "ID",
+  "71": "CR",
+  "72": "CR",
+  "73": "CR",
+  "74": "HA",
+  "75": "CR",
+  "76": "HA",
+  "77": "PF",
+  "78": "CR",
+  "79": "AR",
+  "80": "CR",
+  "81": "CR",
+  "82": "CR",
+  "83": "CR",
+  "84": "CR",
+  "85": "SR",
+  "86": "ID",
+  "87": "PF",
+  "88": "AP",
+  "89": "CR",
+  "90": "SR",
+  "91": "SR",
+  "92": "ID",
+  "93": "CR",
+  "94": "AP",
+  "95": "PF",
+  "96": "SR",
+  "97": "RR",
+  "98": "CR",
+  "99": "CR",
+  "100": "AP",
+  "101": "CR",
+  "102": "AP",
+  "103": "CR",
+  "104": "CR",
+  "105": "ID",
+  "106": "SR",
+  "107": "CR",
+  "108": "SR",
+  "109": "GEO",
+  "110": "RR",
+  "111": "CR",
+  "112": "SR",
+  "113": "PF",
+  "114": "SR",
+  "115": "CR",
+  "116": "NA",
+  "117": "SR",
+  "118": "AR",
+  "119": "ID",
+  "120": "NA",
+  "121": "CR",
+  "122": "CR",
+  "123": "CR",
+  "124": "CR",
+  "125": "CR",
+  "126": "SR",
+  "127": "SR",
+  "128": "CR",
+  "129": "CR",
+  "130": "GEO",
+  "131": "ID",
+  "132": "AR",
+  "133": "CR",
+  "134": "SR",
+  "135": "ID",
+  "136": "CR",
+  "137": "AP",
+  "138": "SR",
+  "139": "SR",
+  "140": "SR",
+  "141": "AP",
+  "142": "AR",
+  "143": "ID",
+  "144": "ID",
+  "145": "ID",
+  "146": "NA",
+  "147": "ID",
+  "148": "CR",
+  "149": "CR",
+  "150": "HA",
+  "151": "PF",
+  "152": "CR",
+  "153": "CR",
+  "154": "SR",
+  "155": "CR",
+  "156": "SR",
+  "157": "HA",
+  "158": "SR",
+  "159": "RR",
+  "160": "ID",
+  "161": "SR",
+  "162": "ID",
+  "163": "PF",
+  "164": "AR",
+  "165": "CR"
+ },
+ "fam": [
+  [
+   "(a+b+c)(a+b−c) = k·ab (or (a+b+c)(b+c−a) = k·bc): find the angle",
+   [
+    20,
+    25,
+    52
+   ]
+  ],
+  [
+   "13, 14, 15 triangle: sin A, cos A, sin(A/2)",
+   [
+    26,
+    29,
+    73
+   ]
+  ],
+  [
+   "Angles in AP and b : c = √3 : √2 (or 3c² = 2b²): find an angle",
+   [
+    9,
+    17,
+    41,
+    88,
+    141
+   ]
+  ],
+  [
+   "Angles in AP, two larger sides 10 and 9: third side or perimeter",
+   [
+    7,
+    61,
+    100
+   ]
+  ],
+  [
+   "Sums of pairs of sides in a ratio, e.g. (b+c)/11 = (c+a)/12 = (a+b)/13",
+   [
+    5,
+    43,
+    81,
+    103,
+    118,
+    122
+   ]
+  ],
+  [
+   "a = √3+1, b = √3−1, C = 60°: find A − B or the angles",
+   [
+    8,
+    32,
+    120,
+    146
+   ]
+  ],
+  [
+   "Napier's analogy as a formula: tan((B−C)/2) = x·cot(A/2)",
+   [
+    51,
+    66
+   ]
+  ],
+  [
+   "∠B = π/3, ∠C = π/4, D divides BC in 1:3: sin∠BAD / sin∠CAD",
+   [
+    33,
+    45,
+    109
+   ]
+  ],
+  [
+   "Altitudes p₁, p₂, p₃: cosA/p₁ + cosB/p₂ + cosC/p₃",
+   [
+    34,
+    46
+   ]
+  ],
+  [
+   "Right angle at C (or A): sin(A − B) in terms of sides",
+   [
+    35,
+    40,
+    126,
+    140
+   ]
+  ],
+  [
+   "1 ± tan(A/2)·tan(B/2) in terms of s",
+   [
+    16,
+    36
+   ]
+  ],
+  [
+   "(b−c)² cos²(A/2) + (b+c)² sin²(A/2) (or the C version)",
+   [
+    39,
+    115,
+    165
+   ]
+  ],
+  [
+   "a², b², c² in AP: cos3A/cosA + 2 or sin3B/sinB",
+   [
+    38,
+    129
+   ]
+  ],
+  [
+   "cosA/a + cosB/b + cosC/c (sides given or roots of x³ − 11x² + 38x − 40 = 0)",
+   [
+    44,
+    72,
+    133,
+    155
+   ]
+  ],
+  [
+   "(1 + a/c + b/c)(1 + c/b − a/b) for a given angle A",
+   [
+    47,
+    69,
+    125
+   ]
+  ],
+  [
+   "Right angle at R (or B, C); tan of the other two half-angles are roots of ax² + bx + c = 0",
+   [
+    48,
+    53,
+    86,
+    119
+   ]
+  ],
+  [
+   "2cosA/a + cosB/b + 2cosC/c = a/bc + b/ca: find A",
+   [
+    55,
+    75
+   ]
+  ],
+  [
+   "Product of half-angle tan/cot when sides satisfy a linear relation (3a = b+c, a, b, c in AP, ...)",
+   [
+    64,
+    68,
+    74,
+    76,
+    157
+   ]
+  ],
+  [
+   "Perimeter is 6 times the AM of the sines, a = 1: find A",
+   [
+    67,
+    138
+   ]
+  ],
+  [
+   "a cos B = b cos A: nature or area of the triangle",
+   [
+    70,
+    135
+   ]
+  ],
+  [
+   "Sides 3, 5, 7: largest angle",
+   [
+    18,
+    98
+   ]
+  ],
+  [
+   "Smallest angle of a triangle with surd sides",
+   [
+    80,
+    89
+   ]
+  ],
+  [
+   "2ac·sin(½(A − B + C)) type: equals a² + c² − b²",
+   [
+    83,
+    101,
+    136
+   ]
+  ],
+  [
+   "(cos B ± cos C)/(b ± c) + cos A/a",
+   [
+    84,
+    148
+   ]
+  ],
+  [
+   "Angles given or in a ratio (1:2:3, 2:3:7, 5:1:6, π/4 and π/3): ratio of sides",
+   [
+    85,
+    91,
+    108,
+    139,
+    156
+   ]
+  ],
+  [
+   "Angles 4 : 1 : 1: longest side to perimeter",
+   [
+    96,
+    106,
+    112
+   ]
+  ],
+  [
+   "b cos²(C/2) + c cos²(B/2) = 3a/2 type (sides in AP)",
+   [
+    31,
+    87,
+    113,
+    151,
+    163
+   ]
+  ],
+  [
+   "Angles in AP: (a/c) sin 2C + (c/a) sin 2A",
+   [
+    102,
+    137
+   ]
+  ],
+  [
+   "cosA/a = cosB/b = cosC/c: equilateral; area or nature",
+   [
+    10,
+    105,
+    144,
+    147
+   ]
+  ],
+  [
+   "Sides are consecutive integers, largest angle twice the smallest",
+   [
+    104,
+    107
+   ]
+  ],
+  [
+   "b = √3, c = 1, A = 30°: largest angle / angle B",
+   [
+    111,
+    123
+   ]
+  ],
+  [
+   "Area 10√3, B = 60°, perimeter 20: find AC",
+   [
+    132,
+    142
+   ]
+  ],
+  [
+   "(b sinB − c sinC)/sin(B − C)",
+   [
+    134,
+    161
+   ]
+  ],
+  [
+   "cotA, cotB, cotC in AP (or tanA, tanB, tanC in HP): a², b², c² in AP",
+   [
+    27,
+    149
+   ]
+  ],
+  [
+   "cos C = sin A/(2 sin B) type: which two sides are equal",
+   [
+    28,
+    143
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No wrong keys found (all worked). Flawed questions where the key matches the intended mechanical answer: #78 side √3−2 is negative; #114 sine rule gives sinB = 2/√3 > 1 (no such triangle); #133 and #155 use sides 2, 3, 5 (degenerate). #130 (centroid/orthocentre/circumcentre vector relation 2p̄ + h̄ − 3ḡ = 0) is more vectors than trigonometry; labelled GEO here, could be vector-algebra. No question #49 on the sheets."
+}

@@ -1,0 +1,533 @@
+{
+ "chapter": "chemistry__p-block-elements",
+ "range": [
+  1,
+  172
+ ],
+ "types": {
+  "TR": {
+   "name": "Group trends and anomalous behaviour of p-block elements",
+   "method": "Recall down-group trends (size, EN, BDE, density, state, group membership); first member anomalous: small size, high EN, no d-orbitals, forms pπ–pπ bonds"
+  },
+  "OS": {
+   "name": "Oxidation state of an element in a species",
+   "method": "Sum of oxidation numbers = charge (O = −2, F = −1, H = +1); group maximum = group number − 10"
+  },
+  "HY": {
+   "name": "Hydrides (NH3…BiH3, H2O…H2Te, HF…HI): acidity, stability, reducing power",
+   "method": "Down the group E–H bond weakens: acidity and reducing power rise, thermal stability falls; H-bonding only for N, O, F"
+  },
+  "OXA": {
+   "name": "Oxoacids: names, formulae, structure, oxidation state, acid/oxidising strength",
+   "method": "Draw the structure (count S=O, P–OH, lone pairs on central atom); for HOClOn more O → stronger acid, more stable, weaker oxidant"
+  },
+  "OXD": {
+   "name": "Oxides: acidic/basic/amphoteric nature, colour, common names",
+   "method": "Non-metal oxides acidic, Al2O3 amphoteric, CO/NO/N2O neutral; NO2 brown, N2O laughing gas, N2O3 sesquioxide"
+  },
+  "IH": {
+   "name": "Interhalogen compounds: types, state, stability, properties",
+   "method": "XX′n with n = 1,3,5,7 (X larger); stability ∝ EN difference/bond strength (ClF most); covalent, diamagnetic, more reactive than halogens"
+  },
+  "NG": {
+   "name": "Noble gases: uses and xenon compounds (shape, oxidation state)",
+   "method": "Recall uses (He balloons/MRI/wind tunnels, Ar welding/bulbs, Kr miner's lamp, Rn cancer); VSEPR for XeFn/XeOF4/XeO3"
+  },
+  "AL": {
+   "name": "Allotropes and polymorphs (S, P, C, Se/Te/Po, silica)",
+   "method": "Recall allotrope counts, stable forms and properties (rhombic S, red vs white P, fullerene sp2, Bi no allotropy)"
+  },
+  "ST": {
+   "name": "Molecular structure: bond angle, bond length, hybridisation, atomicity",
+   "method": "VSEPR / known structures: P4 60°, S8 107°, O3 128 pm, H2X sp3 with 2 bp + 2 lp"
+  },
+  "RX": {
+   "name": "Reactions: products and role of a reagent",
+   "method": "Recall the textbook reaction (Cl2 + NaOH/NH3, conc. H2SO4, SO2, PCl5, hydrolysis) and identify product or role"
+  },
+  "IND": {
+   "name": "Industrial processes and their catalysts",
+   "method": "Haber (Fe/Mo) → NH3, contact (Pt asbestos/V2O5) → H2SO4/oleum, lead chamber (NO), Ostwald → NO, Deacon → Cl2"
+  },
+  "CMP": {
+   "name": "Important compounds and materials: formula, properties, uses",
+   "method": "Recall: ozone, SO2, Cl2 bleaching, war gases, silicates (SiO4⁴⁻), carborundum, pyrex, alloys"
+  }
+ },
+ "q": {
+  "1": "OXD",
+  "2": "RX",
+  "3": "TR",
+  "4": "TR",
+  "5": "AL",
+  "6": "IND",
+  "7": "IH",
+  "8": "TR",
+  "9": "TR",
+  "10": "NG",
+  "11": "HY",
+  "12": "OXA",
+  "13": "OXA",
+  "14": "OXA",
+  "15": "RX",
+  "16": "AL",
+  "17": "ST",
+  "18": "TR",
+  "19": "OXA",
+  "20": "RX",
+  "21": "OXA",
+  "22": "NG",
+  "23": "CMP",
+  "24": "NG",
+  "25": "AL",
+  "26": "IND",
+  "27": "IH",
+  "28": "HY",
+  "29": "OXA",
+  "30": "OXD",
+  "31": "ST",
+  "32": "RX",
+  "33": "OXA",
+  "34": "HY",
+  "35": "NG",
+  "36": "HY",
+  "37": "IH",
+  "38": "HY",
+  "39": "OS",
+  "40": "NG",
+  "41": "OXA",
+  "42": "TR",
+  "43": "OXD",
+  "44": "OXA",
+  "45": "CMP",
+  "46": "IH",
+  "47": "NG",
+  "48": "OXA",
+  "49": "OXA",
+  "50": "OXA",
+  "51": "IH",
+  "52": "TR",
+  "53": "OXA",
+  "54": "CMP",
+  "55": "HY",
+  "56": "IH",
+  "57": "TR",
+  "58": "HY",
+  "59": "ST",
+  "60": "HY",
+  "61": "TR",
+  "62": "IH",
+  "63": "TR",
+  "64": "IH",
+  "65": "CMP",
+  "66": "IH",
+  "67": "OXA",
+  "68": "TR",
+  "69": "TR",
+  "70": "ST",
+  "71": "AL",
+  "72": "TR",
+  "73": "NG",
+  "74": "OS",
+  "75": "TR",
+  "76": "HY",
+  "77": "HY",
+  "78": "OXA",
+  "79": "HY",
+  "80": "CMP",
+  "81": "IND",
+  "82": "RX",
+  "83": "RX",
+  "84": "IH",
+  "85": "NG",
+  "86": "HY",
+  "87": "RX",
+  "88": "OXA",
+  "89": "HY",
+  "90": "TR",
+  "91": "IH",
+  "92": "NG",
+  "93": "TR",
+  "94": "OS",
+  "95": "NG",
+  "96": "CMP",
+  "97": "AL",
+  "98": "TR",
+  "99": "NG",
+  "100": "NG",
+  "101": "NG",
+  "102": "RX",
+  "103": "OXA",
+  "104": "OXA",
+  "105": "OXA",
+  "106": "OXA",
+  "107": "CMP",
+  "108": "IND",
+  "109": "RX",
+  "110": "OXA",
+  "111": "CMP",
+  "112": "IH",
+  "113": "RX",
+  "114": "OXD",
+  "115": "OXA",
+  "116": "OXA",
+  "117": "OXA",
+  "118": "RX",
+  "119": "OXD",
+  "120": "TR",
+  "121": "CMP",
+  "122": "TR",
+  "123": "HY",
+  "124": "RX",
+  "125": "IND",
+  "126": "NG",
+  "127": "OXD",
+  "128": "OXA",
+  "129": "OXA",
+  "130": "OXA",
+  "131": "OXD",
+  "132": "OXA",
+  "133": "ST",
+  "134": "OXA",
+  "135": "TR",
+  "136": "TR",
+  "137": "OXD",
+  "138": "TR",
+  "139": "OS",
+  "140": "RX",
+  "141": "CMP",
+  "142": "RX",
+  "143": "AL",
+  "144": "OXD",
+  "145": "AL",
+  "146": "HY",
+  "147": "ST",
+  "148": "AL",
+  "149": "OS",
+  "150": "OXA",
+  "151": "IND",
+  "152": "RX",
+  "153": "TR",
+  "154": "HY",
+  "155": "CMP",
+  "156": "AL",
+  "157": "TR",
+  "158": "IND",
+  "159": "NG",
+  "160": "OS",
+  "161": "AL",
+  "162": "IND",
+  "163": "RX",
+  "164": "NG",
+  "165": "OXD",
+  "166": "OXA",
+  "167": "CMP",
+  "168": "HY",
+  "169": "CMP",
+  "170": "CMP",
+  "171": "RX",
+  "172": "RX"
+ },
+ "fam": [
+  [
+   "Nature of Al2O3 (amphoteric)",
+   [
+    1,
+    30
+   ]
+  ],
+  [
+   "Charring of sugar by conc. H2SO4: product / role of acid",
+   [
+    2,
+    32
+   ]
+  ],
+  [
+   "Which element shows anomalous behaviour and why (F, O)",
+   [
+    3,
+    4
+   ]
+  ],
+  [
+   "Number of allotropes of Te / Po / Se",
+   [
+    5,
+    16,
+    97
+   ]
+  ],
+  [
+   "Catalyst in the Haber / contact process",
+   [
+    6,
+    26
+   ]
+  ],
+  [
+   "Catalyst in the lead chamber process (NO)",
+   [
+    151,
+    158
+   ]
+  ],
+  [
+   "Bond dissociation enthalpy order of halogens (Cl2 highest)",
+   [
+    8,
+    9,
+    18
+   ]
+  ],
+  [
+   "Acid strength of hydrogen halides (HF weakest)",
+   [
+    11,
+    77,
+    89
+   ]
+  ],
+  [
+   "Fluorine forms only one oxoacid (HOF)",
+   [
+    12,
+    44
+   ]
+  ],
+  [
+   "Formula of chlorous (halous) acid",
+   [
+    13,
+    48
+   ]
+  ],
+  [
+   "Formula of peroxodisulfuric (Marshall's) acid",
+   [
+    14,
+    105
+   ]
+  ],
+  [
+   "Oxoacid of chlorine with Cl in a given oxidation state",
+   [
+    19,
+    67,
+    88
+   ]
+  ],
+  [
+   "Strongest / weakest oxoacid of chlorine",
+   [
+    21,
+    29,
+    41,
+    78
+   ]
+  ],
+  [
+   "Shapes of xenon compounds (XeF4, XeF6, XeOF4, XeO3)",
+   [
+    22,
+    35
+   ]
+  ],
+  [
+   "Noble gas showing higher / most oxidation states (Xe)",
+   [
+    24,
+    73
+   ]
+  ],
+  [
+   "Thermal stability of interhalogens (ClF most stable)",
+   [
+    27,
+    64,
+    66
+   ]
+  ],
+  [
+   "General properties of interhalogens: which statement is false",
+   [
+    37,
+    51
+   ]
+  ],
+  [
+   "Physical state / colour of interhalogens at 25 °C",
+   [
+    46,
+    56,
+    62,
+    91
+   ]
+  ],
+  [
+   "Acidity order of group 16 hydrides (H2Te most acidic)",
+   [
+    28,
+    34,
+    38,
+    79
+   ]
+  ],
+  [
+   "Thermal stability of hydrides (H2Te, HI least stable)",
+   [
+    55,
+    58,
+    76,
+    86
+   ]
+  ],
+  [
+   "Reducing character of hydrides (H2Te, BiH3 strongest; H2O none)",
+   [
+    36,
+    146,
+    154
+   ]
+  ],
+  [
+   "Which noble gas is used for a given purpose",
+   [
+    10,
+    47,
+    85,
+    92,
+    99,
+    100,
+    101,
+    126
+   ]
+  ],
+  [
+   "Which element does (not) belong to group 15 / 16",
+   [
+    61,
+    72,
+    93,
+    135
+   ]
+  ],
+  [
+   "Halogen / element liquid at room temperature (Br)",
+   [
+    69,
+    98
+   ]
+  ],
+  [
+   "Products of chlorine with ammonia (excess NH3 vs excess Cl2)",
+   [
+    83,
+    87
+   ]
+  ],
+  [
+   "Group 15 element that does not react with conc. H2SO4 (N)",
+   [
+    113,
+    140
+   ]
+  ],
+  [
+   "Lone pairs on Cl in oxoacids of chlorine",
+   [
+    115,
+    116,
+    130
+   ]
+  ],
+  [
+   "S=O / S=S bonds in oxoacids of sulfur",
+   [
+    50,
+    104,
+    129,
+    134
+   ]
+  ],
+  [
+   "Order of oxidising power of halogen oxoacids / perhalate ions",
+   [
+    33,
+    117
+   ]
+  ],
+  [
+   "Polyhalide ion not formed by fluorine",
+   [
+    122,
+    138
+   ]
+  ],
+  [
+   "Common names of nitrogen oxides (laughing gas, sesquioxide)",
+   [
+    131,
+    137,
+    144,
+    165
+   ]
+  ],
+  [
+   "Coloured (brown) oxide of nitrogen: NO2",
+   [
+    114,
+    127
+   ]
+  ],
+  [
+   "Highest / lowest oxidation state of P in its oxoacids",
+   [
+    106,
+    132
+   ]
+  ],
+  [
+   "Pyrophosphoric acid: formula and bonds",
+   [
+    103,
+    110
+   ]
+  ],
+  [
+   "Bond angle in S8 / P4",
+   [
+    70,
+    133
+   ]
+  ],
+  [
+   "Group 15 element without allotropy (Bi)",
+   [
+    143,
+    148
+   ]
+  ],
+  [
+   "Red phosphorus is non-poisonous / its properties",
+   [
+    111,
+    145
+   ]
+  ],
+  [
+   "Counting S or Cl atoms in war gases (mustard gas, tear gas)",
+   [
+    65,
+    80
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   109,
+   "Chlorinating property is shown by PCl5 chlorinating Sn (option B: 2PCl5 + Sn -> SnCl4 + 2PCl3); option C (key) is just thermal decomposition. Correct is likely B."
+  ]
+ ],
+ "notes": "#27 (IBr lowest thermal stability) and #64 (order ClF > ICl > IBr > BrCl, BrCl lowest) are mutually inconsistent in the source; keys left as given. 142 (CuSO4 + conc. HCl turns yellow) is really d-block chemistry but kept as RX. 107 (duralumin alloy) kept as CMP."
+}
