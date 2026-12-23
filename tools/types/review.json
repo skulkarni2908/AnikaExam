@@ -246,6 +246,10 @@
    "Chapter is green chemistry + nanochemistry (Maharashtra Std XII). #53 (NO as homogeneous catalyst in ozone conversion) could also sit in chemical kinetics; kept here."
   ],
   [
+   "chemistry__general-organic-chemistry",
+   "#49, #53, #60 are absent from the sheets (62 questions). #18 key B (NH₃ < RNH₂ < R₂NH < R₃N) is the gas-phase/+I order; in water R₂NH is strongest, but #19 uses the aqueous order. Left as is since the textbook source may intend +I reasoning."
+  ],
+  [
    "chemistry__haloalkanes-and-haloarenes",
    "No misfiled questions. #234 (relative SN1 rate of (CH3)2CH-Br, key D = 1.0) depends on the textbook's rate table; not verified, left as is. #244 says 'sodium and dry acetone' (should be NaI in dry acetone), key B Finkelstein is fine. Multi-step questions are typed by their key step: #71/#233 PR, #231 MT, #203 NU, #236 PR."
   ],

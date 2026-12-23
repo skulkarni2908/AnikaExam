@@ -1,0 +1,222 @@
+{
+ "chapter": "chemistry__general-organic-chemistry",
+ "range": [
+  1,
+  65
+ ],
+ "types": {
+  "EE": {
+   "name": "Identify the electronic effect of a group (+I/−I, +R/−R)",
+   "method": "−I: −NO₂, −CN, −COOH, −COOR, halogens, −NH₂; +I: alkyl groups; −R: groups with C=O, C≡N, NO₂; +R: groups with a lone pair on the attached atom (−OH, −OR, −NHR, −NH₂, halogens)"
+  },
+  "EC": {
+   "name": "Electronic effects: definitions and statements (inductive, resonance, electromeric)",
+   "method": "Inductive = permanent displacement of σ electrons, fades along the chain; resonance = delocalisation of π electrons; electromeric = temporary; match effect to example"
+  },
+  "HC": {
+   "name": "Hyperconjugation: where it occurs and number of structures",
+   "method": "Needs α-C–H next to C⁺, radical or C=C; number of hyperconjugative structures = number of α-hydrogens"
+  },
+  "RI": {
+   "name": "Stability of carbocations, free radicals and substituted ammonium ions",
+   "method": "Stability 3° > 2° > 1° > methyl (+I and hyperconjugation); least stable = most reactive; −I groups (CF₃) destabilise C⁺; more alkyl on N⁺ = more stable"
+  },
+  "RS": {
+   "name": "Bond fission and reactive species: electrophiles, nucleophiles, radicals, energy profile",
+   "method": "Electrophile = electron-deficient (BF₃, SO₃, NO⁺, AlCl₃); nucleophile = lone pair or negative charge (NH₃, H₂O, CN⁻); homolysis gives radicals with 7 electrons on C; SN1: highest peak = TS of slow first step"
+  },
+  "AB": {
+   "name": "Acid and base strength order",
+   "method": "−I/−R groups raise acidity (Cl₃CCOOH, p-nitrophenol); alkyl amines more basic than NH₃ > aniline (lone pair delocalised); benzylamine strongest among aryl amines"
+  },
+  "AR": {
+   "name": "Aromaticity: Hückel rule, π-electron count, benzenoid vs non-benzenoid",
+   "method": "Cyclic, planar, fully conjugated with (4n+2) π electrons; tropone non-benzenoid aromatic; THF and cyclobutadiene non-aromatic"
+  },
+  "ST": {
+   "name": "Structure: hybridisation, counting atoms, homologous series",
+   "method": "Count sp³/sp²/sp carbons from single/double/triple bonds; molecular formula from the structure; homologues differ by CH₂ (14 u)"
+  },
+  "PU": {
+   "name": "Purification and separation methods",
+   "method": "Sublimation separates a sublimable solid (NH₄Cl, I₂) from a non-sublimable one"
+  }
+ },
+ "q": {
+  "1": "RI",
+  "2": "EE",
+  "3": "EC",
+  "4": "EC",
+  "5": "RS",
+  "6": "ST",
+  "7": "ST",
+  "8": "RS",
+  "9": "HC",
+  "10": "EC",
+  "11": "ST",
+  "12": "RI",
+  "13": "EC",
+  "14": "AR",
+  "15": "ST",
+  "16": "ST",
+  "17": "RI",
+  "18": "AB",
+  "19": "AB",
+  "20": "AR",
+  "21": "RI",
+  "22": "AB",
+  "23": "EE",
+  "24": "RI",
+  "25": "AR",
+  "26": "EC",
+  "27": "HC",
+  "28": "RI",
+  "29": "AR",
+  "30": "AR",
+  "31": "AR",
+  "32": "EE",
+  "33": "AB",
+  "34": "EC",
+  "35": "HC",
+  "36": "EE",
+  "37": "RI",
+  "38": "RS",
+  "39": "AB",
+  "40": "EC",
+  "41": "EE",
+  "42": "AR",
+  "43": "EE",
+  "44": "PU",
+  "45": "EE",
+  "46": "RS",
+  "47": "RI",
+  "48": "PU",
+  "50": "EE",
+  "51": "RI",
+  "52": "RS",
+  "54": "RS",
+  "55": "EE",
+  "56": "AB",
+  "57": "AB",
+  "58": "AR",
+  "59": "AB",
+  "61": "RS",
+  "62": "RS",
+  "63": "RS",
+  "64": "EE",
+  "65": "PU"
+ },
+ "fam": [
+  [
+   "Identify the non-benzenoid aromatic compound (tropone)",
+   [
+    20,
+    25,
+    31
+   ]
+  ],
+  [
+   "Carbocation stability: most stable, least stable or most reactive",
+   [
+    1,
+    12,
+    24,
+    47
+   ]
+  ],
+  [
+   "Free radical stability: most or least stable",
+   [
+    28,
+    37,
+    51
+   ]
+  ],
+  [
+   "Most / least stable among NH₄⁺, RNH₃⁺, R₂NH₂⁺, R₃NH⁺",
+   [
+    17,
+    21
+   ]
+  ],
+  [
+   "Order of basic strength of NH₃ and aliphatic amines",
+   [
+    18,
+    19
+   ]
+  ],
+  [
+   "Strongest / weakest base among aniline, N-methylaniline, N,N-dimethylaniline, benzylamine",
+   [
+    22,
+    39
+   ]
+  ],
+  [
+   "Which group shows (or does not show) the −R effect",
+   [
+    32,
+    36,
+    41,
+    45
+   ]
+  ],
+  [
+   "Which group shows (or does not show) the +R effect",
+   [
+    23,
+    50
+   ]
+  ],
+  [
+   "Which group shows +I or −I effect",
+   [
+    2,
+    43,
+    55,
+    64
+   ]
+  ],
+  [
+   "Strongest acid among chloro-substituted acetic acids",
+   [
+    33,
+    57
+   ]
+  ],
+  [
+   "Number of electrons around the carbon of a free radical",
+   [
+    46,
+    62
+   ]
+  ],
+  [
+   "Identify the electrophile / nucleophile or a set of them",
+   [
+    5,
+    54,
+    61,
+    63
+   ]
+  ],
+  [
+   "Separation or purification by sublimation",
+   [
+    44,
+    48,
+    65
+   ]
+  ],
+  [
+   "Number of π electrons in an aromatic compound (pyridine, naphthalene)",
+   [
+    29,
+    30
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#49, #53, #60 are absent from the sheets (62 questions). #18 key B (NH₃ < RNH₂ < R₂NH < R₃N) is the gas-phase/+I order; in water R₂NH is strongest, but #19 uses the aqueous order. Left as is since the textbook source may intend +I reasoning."
+}
