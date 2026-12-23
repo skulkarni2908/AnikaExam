@@ -1,0 +1,814 @@
+{
+ "chapter": "physics__rotational-motion",
+ "range": [
+  1,
+  273
+ ],
+ "types": {
+  "MI": {
+   "name": "Moment of inertia of standard bodies: parallel/perpendicular axis theorems, radius of gyration, composite/cut-out/recast bodies",
+   "method": "Ring MR², disc MR²/2, solid sphere 2/5MR², shell 2/3MR², rod ML²/12 (end ML²/3); I = I_cm + Md², I_z = I_x + I_y, k = √(I/M); wire loops: M ∝ R so I ∝ R³; recast: conserve mass/volume"
+  },
+  "MP": {
+   "name": "Moment of inertia of a system of point masses",
+   "method": "I = Σ m r⊥² (perpendicular distance of each mass from the axis); k = √(I/Σm)"
+  },
+  "KL": {
+   "name": "Rotational KE and angular momentum: K = ½Iω², L = Iω, K = L²/2I",
+   "method": "Use L = Iω, K = ½Iω² = L²/2I = Lω/2; same K → L ∝ √I; same L → K ∝ 1/I; work done = ΔK"
+  },
+  "AM": {
+   "name": "Conservation of angular momentum (shrinking/extending bodies, discs coupled, bullet/impulse on rod)",
+   "method": "I₁ω₁ = I₂ω₂ (angular impulse J·r = Iω); then K = L²/2I; coupled discs: ω = I₁ω₁/(I₁+I₂), loss = I₁I₂ω₁²/2(I₁+I₂)"
+  },
+  "RL": {
+   "name": "Rolling without slipping: KE split, speed/acceleration on an incline",
+   "method": "KE = ½mv²(1 + k²/R²); v = √(2gh/(1+k²/R²)), a = g sinθ/(1+k²/R²); K_rot/K_total = (k²/R²)/(1+k²/R²)"
+  },
+  "TQ": {
+   "name": "Torque, angular acceleration, rotational kinematics and power",
+   "method": "τ = Fr⊥ = Iα = dL/dt, ω = ω₀ + αt, ω² = ω₀² + 2αθ, θ = ω₀t + ½αt²; P = τω; balance of moments Στ = 0"
+  },
+  "EN": {
+   "name": "Energy conservation for a pivoted rod or a mass on a string over a wheel",
+   "method": "mg·Δh_cm = ½Iω² (rod about end I = ML²/3, CM drops L/2·(1−cosθ)); falling bob: mgh = ½mv² + ½Iω², v = ωR"
+  },
+  "PL": {
+   "name": "Angular momentum of a particle (projectile, circular motion, orbit)",
+   "method": "L = m v r⊥ = r × p; circular: L = mvr = mr²ω, F = mv²/r = L²/mr³; projectile at top: L = m v cosθ · H"
+  },
+  "VT": {
+   "name": "Vector cross product: torque r × F, velocity ω × r",
+   "method": "Evaluate the 3×3 determinant (i, j, k; r; F) — order matters: τ = r × F, v = ω × r"
+  },
+  "TH": {
+   "name": "Theory: couples, vector relations, dimensions, statements",
+   "method": "Recall: couple gives pure rotation, moment independent of point; v = ω × r, L = r × p, τ = r × F; torque has dimensions of work"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "MP",
+  "2": "KL",
+  "3": "AM",
+  "4": "EN",
+  "5": "MI",
+  "6": "RL",
+  "7": "MI",
+  "8": "MI",
+  "9": "EN",
+  "10": "PL",
+  "11": "AM",
+  "12": "AM",
+  "13": "PL",
+  "14": "MI",
+  "15": "MI",
+  "16": "MI",
+  "17": "MI",
+  "18": "MI",
+  "19": "KL",
+  "20": "TQ",
+  "21": "MI",
+  "22": "MI",
+  "23": "TH",
+  "24": "TH",
+  "25": "MI",
+  "26": "RL",
+  "27": "KL",
+  "28": "KL",
+  "29": "VT",
+  "30": "EN",
+  "31": "MI",
+  "32": "MI",
+  "33": "AM",
+  "34": "RL",
+  "35": "KL",
+  "36": "RL",
+  "37": "MI",
+  "38": "MI",
+  "39": "MI",
+  "40": "PL",
+  "41": "MP",
+  "42": "MI",
+  "43": "KL",
+  "44": "MI",
+  "45": "MI",
+  "46": "MI",
+  "47": "MI",
+  "48": "TQ",
+  "49": "AM",
+  "50": "RL",
+  "51": "MI",
+  "52": "KL",
+  "53": "RL",
+  "54": "TQ",
+  "55": "AM",
+  "56": "MI",
+  "57": "TQ",
+  "58": "KL",
+  "59": "KL",
+  "60": "MI",
+  "61": "KL",
+  "62": "MI",
+  "63": "MI",
+  "64": "TQ",
+  "65": "RL",
+  "66": "AM",
+  "67": "TQ",
+  "68": "MI",
+  "69": "MI",
+  "70": "EN",
+  "71": "EN",
+  "72": "MI",
+  "73": "AM",
+  "74": "MP",
+  "75": "VT",
+  "76": "MI",
+  "77": "KL",
+  "78": "KL",
+  "79": "MI",
+  "80": "VT",
+  "81": "AM",
+  "82": "KL",
+  "83": "MI",
+  "84": "TQ",
+  "85": "MI",
+  "86": "MI",
+  "87": "RL",
+  "88": "RL",
+  "89": "MI",
+  "90": "RL",
+  "91": "MI",
+  "92": "RL",
+  "93": "VT",
+  "94": "MP",
+  "95": "TQ",
+  "96": "MP",
+  "97": "MI",
+  "98": "MI",
+  "99": "RL",
+  "100": "MI",
+  "101": "EN",
+  "102": "MI",
+  "103": "KL",
+  "104": "MI",
+  "105": "MI",
+  "106": "RL",
+  "107": "KL",
+  "108": "MI",
+  "109": "RL",
+  "110": "MI",
+  "111": "PL",
+  "112": "MI",
+  "113": "EN",
+  "114": "MI",
+  "115": "MI",
+  "116": "MI",
+  "117": "AM",
+  "118": "RL",
+  "119": "MI",
+  "120": "KL",
+  "121": "KL",
+  "122": "KL",
+  "123": "MI",
+  "124": "TH",
+  "125": "MI",
+  "126": "MI",
+  "127": "MI",
+  "128": "RL",
+  "129": "MI",
+  "130": "MI",
+  "131": "RL",
+  "132": "PL",
+  "133": "KL",
+  "134": "MI",
+  "135": "EN",
+  "136": "KL",
+  "137": "RL",
+  "138": "RL",
+  "139": "MI",
+  "140": "TQ",
+  "141": "MI",
+  "142": "AM",
+  "143": "KL",
+  "144": "MI",
+  "145": "PL",
+  "146": "MI",
+  "147": "TQ",
+  "148": "MI",
+  "149": "MI",
+  "150": "MI",
+  "151": "MI",
+  "152": "PL",
+  "153": "MI",
+  "154": "MI",
+  "155": "RL",
+  "156": "MI",
+  "157": "MI",
+  "158": "TQ",
+  "159": "AM",
+  "160": "MI",
+  "161": "MI",
+  "162": "AM",
+  "163": "MI",
+  "164": "MI",
+  "165": "TQ",
+  "166": "MI",
+  "167": "MI",
+  "168": "KL",
+  "169": "AM",
+  "170": "MI",
+  "171": "MI",
+  "172": "MI",
+  "173": "TQ",
+  "174": "KL",
+  "175": "PL",
+  "176": "MI",
+  "177": "KL",
+  "178": "KL",
+  "179": "KL",
+  "180": "MI",
+  "181": "TQ",
+  "182": "KL",
+  "183": "KL",
+  "184": "MI",
+  "185": "MI",
+  "186": "PL",
+  "187": "AM",
+  "188": "MI",
+  "189": "KL",
+  "190": "KL",
+  "191": "KL",
+  "192": "MI",
+  "193": "MI",
+  "194": "TQ",
+  "195": "TQ",
+  "196": "MI",
+  "197": "MI",
+  "198": "KL",
+  "199": "TQ",
+  "200": "MI",
+  "201": "MI",
+  "202": "VT",
+  "203": "MI",
+  "204": "MP",
+  "205": "MI",
+  "206": "MP",
+  "207": "TQ",
+  "208": "MI",
+  "209": "TQ",
+  "210": "KL",
+  "211": "MI",
+  "212": "RL",
+  "213": "MI",
+  "214": "MI",
+  "215": "TQ",
+  "216": "RL",
+  "217": "AM",
+  "218": "KL",
+  "219": "MI",
+  "220": "TQ",
+  "221": "MI",
+  "222": "EN",
+  "223": "MI",
+  "224": "AM",
+  "225": "MI",
+  "226": "PL",
+  "227": "MI",
+  "228": "MI",
+  "229": "MI",
+  "230": "KL",
+  "231": "TQ",
+  "232": "PL",
+  "233": "KL",
+  "234": "KL",
+  "235": "MI",
+  "236": "MI",
+  "237": "AM",
+  "238": "MI",
+  "239": "RL",
+  "240": "TQ",
+  "241": "TQ",
+  "242": "RL",
+  "243": "TQ",
+  "244": "RL",
+  "245": "MI",
+  "246": "X",
+  "247": "KL",
+  "248": "TH",
+  "249": "MI",
+  "250": "AM",
+  "251": "MI",
+  "252": "TH",
+  "253": "AM",
+  "254": "MI",
+  "255": "TQ",
+  "256": "AM",
+  "257": "TQ",
+  "258": "RL",
+  "259": "MI",
+  "260": "MI",
+  "261": "RL",
+  "262": "MI",
+  "263": "MI",
+  "264": "MI",
+  "265": "MI",
+  "266": "MI",
+  "267": "MI",
+  "268": "KL",
+  "269": "TQ",
+  "270": "MI",
+  "271": "TH",
+  "272": "MI",
+  "273": "TH"
+ },
+ "fam": [
+  [
+   "Masses at corners of an equilateral triangle: MI about a side or about an axis through a vertex parallel to a side",
+   [
+    1,
+    96,
+    204,
+    206
+   ]
+  ],
+  [
+   "Ratio of KE for equal angular momenta (or vice versa) of two bodies, I_A > I_B",
+   [
+    2,
+    268
+   ]
+  ],
+  [
+   "Rod pivoted at its end falls from vertical (unstable) position: angular velocity",
+   [
+    4,
+    30,
+    135
+   ]
+  ],
+  [
+   "Touching rings/spheres stacked along an axis (diameter of some, tangent to others): MI of the system",
+   [
+    5,
+    42,
+    86,
+    171,
+    184,
+    192
+   ]
+  ],
+  [
+   "Disc MI about centre vs a parallel axis at 2R/3: ratio I₁/I₂",
+   [
+    7,
+    141
+   ]
+  ],
+  [
+   "Square frame of 4 identical rods: MI about a side or the central axis",
+   [
+    8,
+    104
+   ]
+  ],
+  [
+   "Rod swinging about a horizontal axis with max angular speed ω: max rise of its CM",
+   [
+    9,
+    71,
+    101,
+    113,
+    222
+   ]
+  ],
+  [
+   "Projectile at 45°: angular momentum about the point of projection at max height",
+   [
+    10,
+    13
+   ]
+  ],
+  [
+   "Sphere/earth shrinks (radius 1/n or 1/3) with same mass: new ω or KE ratio",
+   [
+    11,
+    49
+   ]
+  ],
+  [
+   "Second disc/ring placed gently coaxially on a rotating one: new ω or energy lost",
+   [
+    12,
+    55,
+    81,
+    117,
+    142,
+    253,
+    256
+   ]
+  ],
+  [
+   "Wire of length L bent into a circular loop: MI about a tangent in its plane",
+   [
+    15,
+    62,
+    139,
+    251
+   ]
+  ],
+  [
+   "Rod bent into a ring: ratio of rod's MI to ring's MI about a diameter",
+   [
+    18,
+    69,
+    83,
+    228
+   ]
+  ],
+  [
+   "E₁ = 27E₂ with I₁ and I₂ in ratio 1:3: ratio of angular momenta",
+   [
+    19,
+    198
+   ]
+  ],
+  [
+   "Loops/rings made from the same uniform wire: I ∝ R³, find radius ratio or n",
+   [
+    21,
+    85,
+    98,
+    123,
+    126,
+    170,
+    180,
+    188,
+    203,
+    208,
+    229
+   ]
+  ],
+  [
+   "Which vector relations for rotational quantities are correct (v = ω×r, L = r×p, τ = r×F)",
+   [
+    23,
+    124
+   ]
+  ],
+  [
+   "Solid sphere and disc of given masses, same radius: ratio of MI about tangents",
+   [
+    25,
+    44
+   ]
+  ],
+  [
+   "K = x, L = y: find moment of inertia",
+   [
+    28,
+    82,
+    174
+   ]
+  ],
+  [
+   "Seven rings/discs in a hexagonal pattern: MI about the central axis",
+   [
+    32,
+    151
+   ]
+  ],
+  [
+   "Dancer/child stretches arms (I increases): new kinetic energy",
+   [
+    33,
+    187
+   ]
+  ],
+  [
+   "Solid sphere rolling: ratio of total KE to rotational KE",
+   [
+    34,
+    155
+   ]
+  ],
+  [
+   "Frequency and KE of a rotating body changed (×3 and ÷3 etc.): new angular momentum",
+   [
+    35,
+    59,
+    120,
+    191,
+    210,
+    230
+   ]
+  ],
+  [
+   "Solid cylinder and solid sphere roll down the same incline: ratio of accelerations",
+   [
+    36,
+    131
+   ]
+  ],
+  [
+   "Disc: ratio of radius of gyration about the perpendicular central axis and about a diameter",
+   [
+    38,
+    146
+   ]
+  ],
+  [
+   "Solid sphere MI about a parallel axis at R/3 or R/2 from centre",
+   [
+    39,
+    47,
+    161,
+    167
+   ]
+  ],
+  [
+   "Mass whirled on a string, string halved at the same ω: new angular momentum",
+   [
+    40,
+    175
+   ]
+  ],
+  [
+   "Equal rotational KE: ratio of angular momenta from moments of inertia",
+   [
+    43,
+    107,
+    143,
+    189,
+    234
+   ]
+  ],
+  [
+   "Disc: MI about diameter is MR²/4 (or I); find MI about a normal axis through the rim",
+   [
+    51,
+    263
+   ]
+  ],
+  [
+   "Body slides down with speed V; same body as a ring/disc/sphere rolls: speed at bottom",
+   [
+    53,
+    92,
+    99,
+    212
+   ]
+  ],
+  [
+   "Disc of 0.4 m, 1 kg with α = 10 rad/s²: tangential force at rim",
+   [
+    54,
+    195,
+    199
+   ]
+  ],
+  [
+   "Rod: ratio of radius of gyration about centre and about one end",
+   [
+    56,
+    227,
+    259
+   ]
+  ],
+  [
+   "Rod MI about a perpendicular axis at L/4 or L/3 from one end (or midway between centre and end)",
+   [
+    60,
+    176,
+    213,
+    254,
+    264,
+    266
+   ]
+  ],
+  [
+   "Solid sphere moving at given speed: max height or distance on a ramp / sphere speed from height",
+   [
+    65,
+    244
+   ]
+  ],
+  [
+   "Sphere recast into 27 small spheres (or drop into 8 droplets): MI of each",
+   [
+    68,
+    238,
+    267
+   ]
+  ],
+  [
+   "Four equal masses at the corners of a square: radius of gyration about the central perpendicular axis",
+   [
+    74,
+    94
+   ]
+  ],
+  [
+   "Sphere and cylinder/disc of same M, R with one spinning at twice the other's ω: ratio of rotational KE",
+   [
+    77,
+    78,
+    121,
+    168,
+    190,
+    233
+   ]
+  ],
+  [
+   "Disc stopped by a retarding torque in given time: tangential force on the rim",
+   [
+    84,
+    165,
+    231
+   ]
+  ],
+  [
+   "Disc or cylinder rolls down a height h: its rotational KE",
+   [
+    88,
+    118,
+    216
+   ]
+  ],
+  [
+   "Solid sphere rolling down a 30° incline: linear acceleration",
+   [
+    90,
+    106,
+    128
+   ]
+  ],
+  [
+   "Two spheres joined by a massless rod: MI about an axis through one sphere's centre",
+   [
+    91,
+    148
+   ]
+  ],
+  [
+   "Thin shell and solid sphere of equal mass have the same MI: ratio of radii",
+   [
+    97,
+    270
+   ]
+  ],
+  [
+   "Three rods along x, y, z axes from the origin: MI about one axis",
+   [
+    102,
+    112
+   ]
+  ],
+  [
+   "Ring and disc rolling with the same speed and mass: KE of disc from KE of ring",
+   [
+    109,
+    261
+   ]
+  ],
+  [
+   "Solid sphere recast into a disc with the same MI about its rim: disc radius",
+   [
+    110,
+    127,
+    197,
+    223
+   ]
+  ],
+  [
+   "Particle in circular motion: relation between centripetal force and angular momentum",
+   [
+    111,
+    152
+   ]
+  ],
+  [
+   "Disc of thickness R/6 recast into a sphere: MI of the sphere",
+   [
+    115,
+    153,
+    260
+   ]
+  ],
+  [
+   "Ring and disc: ratio of MI of disc about diameter to ring about a tangent (or reverse)",
+   [
+    119,
+    235
+   ]
+  ],
+  [
+   "Ratio of radius of gyration of a disc and a ring about their central axes",
+   [
+    125,
+    196
+   ]
+  ],
+  [
+   "Annular disc: MI about its central perpendicular axis",
+   [
+    129,
+    265
+   ]
+  ],
+  [
+   "Four touching spheres in a line: MI about axes through each centre",
+   [
+    130,
+    134
+   ]
+  ],
+  [
+   "Rolling cylinder/sphere compresses a spring: max compression",
+   [
+    138,
+    258
+   ]
+  ],
+  [
+   "Disc with a circular hole or smaller disc cut out: MI of the remaining part",
+   [
+    144,
+    219,
+    236
+   ]
+  ],
+  [
+   "Tangential force on a disc's rim to reach ω in time t",
+   [
+    147,
+    173,
+    255
+   ]
+  ],
+  [
+   "Square plate: MI about a corner from Ma²/6",
+   [
+    149,
+    200
+   ]
+  ],
+  [
+   "Rod cut into 4 equal parts: MI of each part",
+   [
+    160,
+    211
+   ]
+  ],
+  [
+   "Impulse at one end of a free rod/dumbbell on a smooth surface: ω or time to turn 90°",
+   [
+    162,
+    169,
+    217
+   ]
+  ],
+  [
+   "Ratio of radius of gyration of a ring and a disc about a tangential axis perpendicular to the plane",
+   [
+    163,
+    214
+   ]
+  ],
+  [
+   "Diatomic molecule (two masses at separation d) with rotational KE E: angular frequency",
+   [
+    177,
+    183,
+    218
+   ]
+  ],
+  [
+   "Body of mass m, radius of gyration K, angular momentum L: angular velocity",
+   [
+    178,
+    182
+   ]
+  ],
+  [
+   "Constant torque acting for a time: change in angular momentum (or torque from ΔL/Δt)",
+   [
+    209,
+    215,
+    220
+   ]
+  ],
+  [
+   "Ring with two masses attached at the ends of a diameter: new angular velocity",
+   [
+    224,
+    237
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "246 -> gravitation (three masses rotating under mutual gravity: T ∝ L^{3/2}). #113 (rod pivoted at its centre: 'max rise of CM') is physically flawed since the CM doesn't move; key D matches ½(ML²/12)ω² = Mgh. #256 asks 'energy lost by the initial rotating disc' but the key (D) is the energy lost by the whole system; no option gives the disc alone, so key kept. #273 is a multi-correct question (C and D are both wrong relations); key gives C only."
+}

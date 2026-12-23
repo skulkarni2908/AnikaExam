@@ -1,0 +1,817 @@
+{
+ "chapter": "chemistry__alcohol-phenols-and-ethers",
+ "range": [
+  1,
+  290
+ ],
+ "types": {
+  "N": {
+   "name": "Nomenclature, structure and classification",
+   "method": "Recall common/IUPAC/carbinol names (catechol 1,2-, resorcinol 1,3-, quinol 1,4-diol; pyrogallol, phloroglucinol triols); 1°/2°/3° by carbons on C-OH; allylic = OH on C next to C=C, benzylic = next to ring, vinylic = on C=C; count OH groups"
+  },
+  "PR": {
+   "name": "Physical properties: boiling/melting point, solubility, H-bonding, state",
+   "method": "More H-bonding and less branching = higher BP (1°>2°>3°); o-nitrophenol intramolecular H-bond = lower BP/MP/solubility; p-isomer symmetric = higher MP; small ethers (C2-C3) gases"
+  },
+  "AC": {
+   "name": "Acidity of alcohols and phenols",
+   "method": "Phenoxide resonance-stabilised: phenol > alcohols; EWG (NO2, Cl) increases, EDG (CH3, OCH3) decreases acidity; among alcohols CH3OH > 1° > 2° > 3°"
+  },
+  "PA": {
+   "name": "Preparation of alcohols",
+   "method": "Hydroboration-oxidation = anti-Markovnikov; acid hydration = Markovnikov; Grignard + HCHO -> 1°, RCHO -> 2°, ketone/ester -> 3°; LiAlH4 reduces C=O only, H2/Ni reduces C=C too"
+  },
+  "OX": {
+   "name": "Oxidation / dehydrogenation of alcohols; identify alcohol from oxidation",
+   "method": "Cu/573 K: 1° -> aldehyde, 2° -> ketone, 3° -> alkene; PCC stops at aldehyde; K2Cr2O7/H+ takes 1° to acid"
+  },
+  "DH": {
+   "name": "Dehydration of alcohols to alkenes or ethers",
+   "method": "Conc. H2SO4 443 K -> alkene (Saytzeff, carbocation rearrangement; ease 3°>2°>1°), 413 K excess alcohol -> ether (SN2)"
+  },
+  "RA": {
+   "name": "Reactions of the O-H / C-O bond of alcohols and phenols",
+   "method": "Na -> RONa + 1/2 H2; HX/Lucas (conc. HCl + ZnCl2): 3° turbid instantly, 3°>2°>1°; PCl3/PCl5/SOCl2 -> R-Cl; acid/RCOCl/pyridine -> ester; ROH + RMgX -> alkane"
+  },
+  "PP": {
+   "name": "Preparation of phenol",
+   "method": "Cumene + O2 (Co-naphthenate) -> hydroperoxide -> phenol + acetone; Dow: chlorobenzene + NaOH 623 K/150 atm; diazonium salt + H2O; benzenesulphonic acid + NaOH fusion"
+  },
+  "PH": {
+   "name": "Reactions of phenol and anisole (ring and named reactions)",
+   "method": "OH/OR is o,p-directing: Br2 water -> 2,4,6-tribromophenol (white ppt), Br2 in CS2/CH3COOH -> mono (p major); dil HNO3 -> o+p, conc HNO3/H2SO4 -> picric acid; Kolbe (NaOPh + CO2) -> salicylic acid; Reimer-Tiemann (CHCl3/NaOH) -> salicylaldehyde; Zn dust -> benzene; Na2Cr2O7/CrO3 -> p-benzoquinone; H2/Ni -> cyclohexanol; FeCl3 -> violet"
+  },
+  "WS": {
+   "name": "Preparation of ethers: Williamson synthesis",
+   "method": "RO-Na+ + R'X by SN2: halide must be 1° (methyl/primary); 3° halide or aryl halide fails (elimination / no SN2); gives simple and mixed ethers"
+  },
+  "EC": {
+   "name": "Ethers with acids: HI cleavage, hydrolysis, oxonium salts",
+   "method": "HI: SN2 -> I goes to smaller alkyl (cold); 3° alkyl gives 3° iodide (SN1); excess hot HI -> two iodides; Ar-O-R -> phenol + RI; cold conc. H2SO4 -> oxonium salt"
+  },
+  "CH": {
+   "name": "Multi-step reaction sequence: identify the product/substrate",
+   "method": "Apply each step in order (e.g. PCl3 -> R-Cl, alc. KOH -> alkene, H2SO4/H2O -> Markovnikov alcohol)"
+  },
+  "T": {
+   "name": "Theory: uses, natural sources, ether properties, miscellaneous facts",
+   "method": "Recall: ethylene glycol antifreeze, gallic acid from amla, natalite = ether + ethanol, ethers form peroxides, ethanol not dried by CaCl2"
+  }
+ },
+ "q": {
+  "1": "OX",
+  "2": "CH",
+  "3": "WS",
+  "4": "PR",
+  "5": "N",
+  "6": "PH",
+  "7": "PR",
+  "8": "DH",
+  "9": "OX",
+  "10": "DH",
+  "11": "WS",
+  "12": "PH",
+  "13": "PH",
+  "14": "RA",
+  "15": "PH",
+  "16": "EC",
+  "17": "EC",
+  "18": "PH",
+  "19": "AC",
+  "20": "T",
+  "21": "OX",
+  "22": "AC",
+  "23": "N",
+  "24": "N",
+  "25": "N",
+  "26": "PH",
+  "27": "EC",
+  "28": "EC",
+  "29": "PR",
+  "30": "PR",
+  "31": "N",
+  "32": "PH",
+  "33": "N",
+  "34": "CH",
+  "35": "PR",
+  "36": "N",
+  "37": "N",
+  "38": "N",
+  "39": "N",
+  "40": "PR",
+  "41": "N",
+  "42": "AC",
+  "43": "PR",
+  "44": "PR",
+  "45": "PA",
+  "46": "PR",
+  "47": "RA",
+  "48": "WS",
+  "49": "RA",
+  "50": "N",
+  "51": "WS",
+  "52": "OX",
+  "53": "EC",
+  "54": "N",
+  "55": "AC",
+  "56": "OX",
+  "57": "PH",
+  "58": "WS",
+  "59": "N",
+  "60": "PH",
+  "61": "AC",
+  "62": "RA",
+  "63": "PA",
+  "64": "N",
+  "65": "PH",
+  "66": "DH",
+  "67": "N",
+  "68": "PH",
+  "69": "WS",
+  "70": "PR",
+  "71": "N",
+  "72": "N",
+  "73": "CH",
+  "74": "N",
+  "75": "PR",
+  "76": "PR",
+  "77": "EC",
+  "79": "N",
+  "80": "PH",
+  "81": "PR",
+  "82": "PH",
+  "83": "EC",
+  "84": "PH",
+  "85": "DH",
+  "86": "PR",
+  "87": "N",
+  "88": "PR",
+  "89": "PH",
+  "90": "N",
+  "91": "PR",
+  "92": "PH",
+  "93": "N",
+  "94": "T",
+  "95": "PH",
+  "96": "RA",
+  "97": "PR",
+  "98": "T",
+  "99": "DH",
+  "100": "PH",
+  "101": "PR",
+  "102": "PH",
+  "103": "PP",
+  "104": "CH",
+  "105": "N",
+  "106": "PR",
+  "107": "N",
+  "108": "CH",
+  "109": "PR",
+  "110": "N",
+  "111": "N",
+  "112": "PH",
+  "113": "N",
+  "114": "PR",
+  "115": "N",
+  "116": "PH",
+  "117": "WS",
+  "118": "EC",
+  "119": "N",
+  "120": "PH",
+  "121": "PH",
+  "122": "PH",
+  "123": "RA",
+  "124": "PH",
+  "125": "PR",
+  "126": "CH",
+  "127": "N",
+  "128": "N",
+  "129": "PR",
+  "130": "N",
+  "131": "RA",
+  "132": "PR",
+  "133": "DH",
+  "134": "PR",
+  "135": "N",
+  "136": "WS",
+  "137": "RA",
+  "138": "CH",
+  "139": "N",
+  "140": "PH",
+  "141": "EC",
+  "142": "N",
+  "143": "PH",
+  "144": "PR",
+  "145": "N",
+  "146": "PA",
+  "147": "PH",
+  "148": "N",
+  "149": "N",
+  "150": "N",
+  "151": "N",
+  "152": "N",
+  "153": "N",
+  "154": "N",
+  "155": "CH",
+  "156": "N",
+  "157": "N",
+  "158": "WS",
+  "159": "EC",
+  "160": "EC",
+  "161": "PR",
+  "162": "N",
+  "163": "PH",
+  "164": "N",
+  "165": "N",
+  "166": "PH",
+  "167": "OX",
+  "168": "PR",
+  "169": "AC",
+  "170": "RA",
+  "171": "OX",
+  "172": "RA",
+  "173": "PH",
+  "174": "N",
+  "175": "PH",
+  "176": "PP",
+  "177": "N",
+  "178": "T",
+  "179": "PP",
+  "180": "OX",
+  "181": "N",
+  "182": "PP",
+  "183": "DH",
+  "184": "PR",
+  "185": "PA",
+  "186": "PA",
+  "187": "PR",
+  "188": "N",
+  "189": "N",
+  "190": "N",
+  "191": "RA",
+  "192": "N",
+  "193": "N",
+  "194": "PH",
+  "195": "N",
+  "196": "PH",
+  "197": "PH",
+  "198": "PH",
+  "199": "RA",
+  "200": "PP",
+  "201": "RA",
+  "202": "PR",
+  "203": "PR",
+  "204": "N",
+  "205": "PH",
+  "206": "PH",
+  "207": "N",
+  "208": "EC",
+  "209": "N",
+  "210": "PH",
+  "211": "EC",
+  "212": "CH",
+  "213": "PR",
+  "214": "N",
+  "215": "PR",
+  "216": "DH",
+  "217": "PR",
+  "218": "CH",
+  "219": "RA",
+  "220": "PH",
+  "221": "N",
+  "222": "PH",
+  "223": "PH",
+  "224": "N",
+  "225": "RA",
+  "226": "PR",
+  "227": "N",
+  "228": "RA",
+  "229": "EC",
+  "230": "PA",
+  "231": "PH",
+  "232": "PA",
+  "233": "PH",
+  "234": "PR",
+  "235": "PP",
+  "236": "CH",
+  "237": "N",
+  "238": "PR",
+  "239": "N",
+  "240": "N",
+  "241": "N",
+  "242": "N",
+  "243": "CH",
+  "244": "RA",
+  "245": "AC",
+  "246": "EC",
+  "247": "PH",
+  "248": "PH",
+  "249": "N",
+  "250": "PA",
+  "251": "N",
+  "252": "DH",
+  "253": "T",
+  "254": "DH",
+  "255": "RA",
+  "256": "N",
+  "257": "CH",
+  "258": "PA",
+  "259": "CH",
+  "260": "PH",
+  "261": "EC",
+  "262": "PH",
+  "263": "T",
+  "264": "T",
+  "265": "PA",
+  "266": "EC",
+  "267": "PH",
+  "268": "RA",
+  "269": "PR",
+  "270": "EC",
+  "271": "PP",
+  "272": "EC",
+  "273": "T",
+  "274": "PH",
+  "275": "AC",
+  "276": "PA",
+  "277": "WS",
+  "278": "RA",
+  "279": "CH",
+  "280": "PH",
+  "281": "DH",
+  "282": "RA",
+  "283": "PP",
+  "284": "DH",
+  "285": "PA",
+  "286": "RA",
+  "287": "PR",
+  "288": "AC",
+  "289": "WS",
+  "290": "N"
+ },
+ "fam": [
+  [
+   "Primary/secondary/tertiary alcohol vapour over hot Cu at 573 K",
+   [
+    1,
+    171,
+    180
+   ]
+  ],
+  [
+   "Dipropyl ether + excess hot HI: find X and Y",
+   [
+    16,
+    17
+   ]
+  ],
+  [
+   "Which ether is a gas at room temperature",
+   [
+    7,
+    40,
+    129
+   ]
+  ],
+  [
+   "Temperature for ether from ethanol + conc. H2SO4 (413 K)",
+   [
+    8,
+    183,
+    284
+   ]
+  ],
+  [
+   "Which alcohol gives 2-methylbut-2-ene with conc. H2SO4",
+   [
+    10,
+    85
+   ]
+  ],
+  [
+   "Which halide/ether cannot be used in or made by Williamson synthesis",
+   [
+    11,
+    48,
+    117,
+    158
+   ]
+  ],
+  [
+   "Phenol heated with zinc dust",
+   [
+    12,
+    116,
+    143,
+    173,
+    196,
+    231
+   ]
+  ],
+  [
+   "Oxidation of phenol (Na2Cr2O7/CrO3) to p-benzoquinone",
+   [
+    13,
+    32,
+    95,
+    122,
+    140,
+    262
+   ]
+  ],
+  [
+   "Methanol + Grignard reagent gives an alkane",
+   [
+    14,
+    131
+   ]
+  ],
+  [
+   "Phenol + neutral FeCl3: violet colour",
+   [
+    18,
+    280
+   ]
+  ],
+  [
+   "Why phenol is acidic: resonance-stabilised phenoxide",
+   [
+    19,
+    288
+   ]
+  ],
+  [
+   "Acidity order: methanol/ethanol, tert-butanol, phenol, p-nitrophenol",
+   [
+    22,
+    42,
+    169
+   ]
+  ],
+  [
+   "Carbinol-system name of a propyl/butyl alcohol",
+   [
+    23,
+    115,
+    135,
+    149,
+    153,
+    224
+   ]
+  ],
+  [
+   "Pick the dihydric phenol (or the one that is not dihydric)",
+   [
+    24,
+    107,
+    148,
+    152,
+    209,
+    227,
+    239,
+    242,
+    251
+   ]
+  ],
+  [
+   "Pick the trihydric phenol",
+   [
+    25,
+    50,
+    72
+   ]
+  ],
+  [
+   "Phenol + conc. HNO3/conc. H2SO4 -> picric acid",
+   [
+    26,
+    82,
+    112,
+    120,
+    175,
+    206,
+    260
+   ]
+  ],
+  [
+   "Anisole / aryl alkyl ether + HI -> phenol + alkyl iodide",
+   [
+    27,
+    77,
+    159,
+    208,
+    246,
+    266
+   ]
+  ],
+  [
+   "tert-Butyl or isopropyl methyl ether + cold HI",
+   [
+    270,
+    272
+   ]
+  ],
+  [
+   "Water solubility of phenol, p-cresol, o-/p-nitrophenol",
+   [
+    35,
+    86,
+    88,
+    144
+   ]
+  ],
+  [
+   "Which is NOT a phenol (benzyl alcohol among phenols)",
+   [
+    37,
+    87,
+    119
+   ]
+  ],
+  [
+   "Identify primary/secondary/tertiary allylic alcohol",
+   [
+    110,
+    113,
+    127,
+    142,
+    150,
+    151,
+    164,
+    165,
+    221,
+    241,
+    249
+   ]
+  ],
+  [
+   "Identify primary/secondary/tertiary benzylic alcohol",
+   [
+    33,
+    38,
+    145,
+    156,
+    174,
+    240
+   ]
+  ],
+  [
+   "Crotonyl alcohol is which type of alcohol",
+   [
+    71,
+    139,
+    157,
+    204
+   ]
+  ],
+  [
+   "Crotonyl alcohol: only one OH / not dihydric",
+   [
+    39,
+    128
+   ]
+  ],
+  [
+   "Lowest/highest boiling point among C4H9OH isomers",
+   [
+    43,
+    44,
+    76,
+    101,
+    125,
+    132,
+    203,
+    217,
+    269
+   ]
+  ],
+  [
+   "Highest melting point: phenol, p-cresol, o-/p-nitrophenol",
+   [
+    46,
+    114,
+    161,
+    187,
+    213
+   ]
+  ],
+  [
+   "Hydroboration-oxidation of an alkene (propene, isobutylene)",
+   [
+    45,
+    265
+   ]
+  ],
+  [
+   "Alcohol giving immediate turbidity with Lucas reagent",
+   [
+    47,
+    228,
+    268,
+    278,
+    286
+   ]
+  ],
+  [
+   "Lucas reagent: conc. HCl + anhydrous ZnCl2",
+   [
+    123,
+    191,
+    244
+   ]
+  ],
+  [
+   "Ar-OH + RCOCl in pyridine: identify the ester",
+   [
+    49,
+    96,
+    225
+   ]
+  ],
+  [
+   "Identify the alcohol: reacts with Na/PCl3 and PCC gives an aldehyde",
+   [
+    9,
+    167
+   ]
+  ],
+  [
+   "Phenol + CHCl3/NaOH: Reimer-Tiemann name, reagent, product",
+   [
+    57,
+    124,
+    198,
+    247,
+    267
+   ]
+  ],
+  [
+   "Phenol + bromine water: white ppt of 2,4,6-tribromophenol",
+   [
+    60,
+    92,
+    233,
+    274
+   ]
+  ],
+  [
+   "Moles/mass of H2 when an alcohol reacts with Na",
+   [
+    62,
+    282
+   ]
+  ],
+  [
+   "Bromination of anisole in acetic acid: p-bromoanisole major",
+   [
+    6,
+    102,
+    147,
+    210
+   ]
+  ],
+  [
+   "Nitration of anisole",
+   [
+    68,
+    220
+   ]
+  ],
+  [
+   "Chlorobenzene -> NaOH 623 K -> A -> bromine water -> B",
+   [
+    73,
+    108
+   ]
+  ],
+  [
+   "Common name of a benzenediol (catechol/resorcinol/quinol)",
+   [
+    74,
+    79,
+    90,
+    162,
+    214
+   ]
+  ],
+  [
+   "Phenol + dilute HNO3 at low temperature",
+   [
+    80,
+    163,
+    248
+   ]
+  ],
+  [
+   "Ethers in cold conc. H2SO4 form oxonium salts",
+   [
+    83,
+    118,
+    141,
+    211
+   ]
+  ],
+  [
+   "Kolbe reaction: sodium phenoxide + CO2 -> salicylic acid",
+   [
+    84,
+    100,
+    121,
+    194,
+    222
+   ]
+  ],
+  [
+   "Phenol vapour + H2 over Ni at 433 K",
+   [
+    89,
+    205
+   ]
+  ],
+  [
+   "2-Methylhexan-3-ol heated with conc. H2SO4",
+   [
+    99,
+    133,
+    216
+   ]
+  ],
+  [
+   "Ethanol -> SOCl2 -> Mg/dry ether -> NH3",
+   [
+    104,
+    138
+   ]
+  ],
+  [
+   "Water-solubility order: alcohols > amines > alkanes",
+   [
+    109,
+    168
+   ]
+  ],
+  [
+   "Propan-1-ol -> Al2O3 623 K -> conc. H2SO4 / H2O",
+   [
+    126,
+    212,
+    218
+   ]
+  ],
+  [
+   "Cumene process: cumene + O2 (Co-naphthenate) then dil. acid",
+   [
+    103,
+    176,
+    179,
+    182
+   ]
+  ],
+  [
+   "Which is not a property of alcohols",
+   [
+    184,
+    202
+   ]
+  ],
+  [
+   "Sulphonation of phenol with conc. H2SO4",
+   [
+    197,
+    223
+   ]
+  ],
+  [
+   "Methoxyethane heated with HI",
+   [
+    229,
+    261
+   ]
+  ],
+  [
+   "Alcohol -> PCl3 -> alc. KOH -> H2SO4/H2O",
+   [
+    243,
+    259
+   ]
+  ],
+  [
+   "Acid-catalysed hydration of alkenes: which alcohol forms / order",
+   [
+    63,
+    250,
+    258
+   ]
+  ],
+  [
+   "Reactivity of alcohols with halogen acids (3° > 2° > 1°)",
+   [
+    137,
+    170,
+    199
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Question #78 does not exist in the sheets (s013 jumps from #77 to #79), so 289 questions are labelled. No misfiled questions. #134 (ethylene glycol forces) keyed D 'intramolecular hydrogen bonding': intermolecular H-bonding is the main force, but that is not an option, so the key was left alone. #111 (C5H12O structure) could not be checked from the drawings. Q 106/109/168/215 compare amines/acids but fit PR."
+}
