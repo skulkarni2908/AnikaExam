@@ -124,6 +124,10 @@
    "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
   ],
   [
+   "chemistry__d-and-f-block-elements",
+   "#164 does not appear on the sheets (numbering jumps 163 -> 165). Unverified but not listed as doubtful: #19 (key Cr highest m.p.; V and Cr are nearly equal, V slightly higher by some tables) and #129 (key Sc +2,+3; Sc is usually +3 only). 'F' is broad recall; contraction-based questions are kept separate in 'LCT'."
+  ],
+  [
    "chemistry__electrochemistry",
    "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
   ],

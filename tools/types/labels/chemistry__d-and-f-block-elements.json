@@ -1,0 +1,643 @@
+{
+ "chapter": "chemistry__d-and-f-block-elements",
+ "range": [
+  1,
+  211
+ ],
+ "types": {
+  "MM": {
+   "name": "Unpaired electrons and spin-only magnetic moment of d-block ions",
+   "method": "Write the ion's 3d count (remove 4s first), count unpaired n, μ = √(n(n+2)) BM: n=1→1.73, 2→2.83, 3→3.87, 4→4.90, 5→5.92; d0/d10 → 0"
+  },
+  "CO": {
+   "name": "Colour of ions / d-d transitions: coloured vs colourless",
+   "method": "Colour needs partly filled d (or f) for d-d (f-f) transitions; d0 (Sc3+, Ti4+) and d10 (Zn2+, Cu+) are colourless"
+  },
+  "OS": {
+   "name": "Oxidation states of d-block elements",
+   "method": "Recall common/highest states (Mn +2…+7, Os/Ru +8, Zn only +2); compute OS in a species by charge balance; stability from d0/d5/d10"
+  },
+  "CL": {
+   "name": "d-block classification and electronic configuration",
+   "method": "(n−1)d¹⁻¹⁰ns¹⁻²; 3d/4d/5d/6d series of 10 each; Cr 3d⁵4s¹, Cu 3d¹⁰4s¹; Zn, Cd, Hg not transition (full d in atom and ions)"
+  },
+  "PP": {
+   "name": "Physical properties of transition metals: IE, melting point, density, atomisation, hardness, ferromagnetism",
+   "method": "Recall trends: many unpaired d electrons → strong metallic bonding (high m.p., atomisation); Zn/Cd/Hg soft, high IE; Fe, Co, Ni, CrO2 ferromagnetic"
+  },
+  "AP": {
+   "name": "Interstitial compounds, alloys, catalysts and uses",
+   "method": "Recall: small atoms in lattice voids (hard, high m.p., chemically similar); brass Cu-Zn, German silver Cu-Zn-Ni; Fischer-Tropsch Co-Th, Haber Fe/Mo; Er-doped fibre amplifiers"
+  },
+  "KD": {
+   "name": "Compounds: KMnO4, K2MnO4, K2Cr2O7, chromate and their reactions",
+   "method": "Chromite → Na2CrO4 → (H2SO4) Na2Cr2O7 → K2Cr2O7; MnO2 + KOH + KClO3 fused → K2MnO4 (green, paramagnetic, d1); MnO4⁻ tetrahedral, diamagnetic; acidified Cr2O7²⁻ oxidises KI/SO2 → Cr3+"
+  },
+  "F": {
+   "name": "Lanthanoids and actinoids: identification, configuration, oxidation states, properties, reactions",
+   "method": "Lanthanoids Ce–Lu (Z 58–71), actinoids Th–Lr; +3 common, Ce4+ (f0), Eu2+ (f7), Tb4+ (f7); count 4f/5f electrons; Ln + O2/N2/X2/S/C → Ln2O3, LnN, LnX3, Ln2S3, LnC2; Ln(OH)3"
+  },
+  "LCT": {
+   "name": "Lanthanoid / actinoid contraction and its consequences",
+   "method": "Poor shielding by 4f (5f) electrons → size falls La→Lu (Lu3+ smallest); basicity of Ln(OH)3 falls La→Lu; Zr-Hf, Nb-Ta, Mo-W twins"
+  }
+ },
+ "q": {
+  "1": "OS",
+  "2": "F",
+  "3": "LCT",
+  "4": "OS",
+  "5": "AP",
+  "6": "F",
+  "7": "MM",
+  "8": "MM",
+  "9": "MM",
+  "10": "MM",
+  "11": "MM",
+  "12": "CO",
+  "13": "F",
+  "14": "CL",
+  "15": "CO",
+  "16": "F",
+  "17": "CL",
+  "18": "CO",
+  "19": "PP",
+  "20": "AP",
+  "21": "F",
+  "22": "OS",
+  "23": "CL",
+  "24": "CL",
+  "25": "AP",
+  "26": "OS",
+  "27": "MM",
+  "28": "F",
+  "29": "LCT",
+  "30": "CL",
+  "31": "MM",
+  "32": "CL",
+  "33": "AP",
+  "34": "KD",
+  "35": "CL",
+  "36": "CL",
+  "37": "CO",
+  "38": "F",
+  "39": "CO",
+  "40": "F",
+  "41": "LCT",
+  "42": "MM",
+  "43": "MM",
+  "44": "CO",
+  "45": "CL",
+  "46": "AP",
+  "47": "F",
+  "48": "CL",
+  "49": "MM",
+  "50": "OS",
+  "51": "F",
+  "52": "LCT",
+  "53": "LCT",
+  "54": "CO",
+  "55": "F",
+  "56": "MM",
+  "57": "F",
+  "58": "MM",
+  "59": "MM",
+  "60": "LCT",
+  "61": "F",
+  "62": "MM",
+  "63": "F",
+  "64": "MM",
+  "65": "LCT",
+  "66": "F",
+  "67": "AP",
+  "68": "LCT",
+  "69": "CO",
+  "70": "F",
+  "71": "PP",
+  "72": "F",
+  "73": "F",
+  "74": "MM",
+  "75": "F",
+  "76": "MM",
+  "77": "CL",
+  "78": "CL",
+  "79": "CL",
+  "80": "MM",
+  "81": "MM",
+  "82": "F",
+  "83": "F",
+  "84": "F",
+  "85": "PP",
+  "86": "PP",
+  "87": "CL",
+  "88": "CL",
+  "89": "PP",
+  "90": "OS",
+  "91": "MM",
+  "92": "CL",
+  "93": "F",
+  "94": "F",
+  "95": "MM",
+  "96": "OS",
+  "97": "F",
+  "98": "MM",
+  "99": "F",
+  "100": "F",
+  "101": "PP",
+  "102": "CL",
+  "103": "LCT",
+  "104": "F",
+  "105": "CO",
+  "106": "MM",
+  "107": "F",
+  "108": "AP",
+  "109": "OS",
+  "110": "MM",
+  "111": "PP",
+  "112": "MM",
+  "113": "PP",
+  "114": "CO",
+  "115": "CL",
+  "116": "PP",
+  "117": "CL",
+  "118": "MM",
+  "119": "MM",
+  "120": "CO",
+  "121": "MM",
+  "122": "OS",
+  "123": "MM",
+  "124": "AP",
+  "125": "F",
+  "126": "OS",
+  "127": "CL",
+  "128": "MM",
+  "129": "OS",
+  "130": "MM",
+  "131": "F",
+  "132": "LCT",
+  "133": "F",
+  "134": "F",
+  "135": "LCT",
+  "136": "F",
+  "137": "MM",
+  "138": "F",
+  "139": "AP",
+  "140": "MM",
+  "141": "OS",
+  "142": "LCT",
+  "143": "F",
+  "144": "AP",
+  "145": "MM",
+  "146": "CL",
+  "147": "LCT",
+  "148": "F",
+  "149": "F",
+  "150": "F",
+  "151": "CO",
+  "152": "CO",
+  "153": "MM",
+  "154": "MM",
+  "155": "PP",
+  "156": "F",
+  "157": "OS",
+  "158": "CL",
+  "159": "PP",
+  "160": "AP",
+  "161": "MM",
+  "162": "F",
+  "163": "F",
+  "165": "AP",
+  "166": "F",
+  "167": "PP",
+  "168": "OS",
+  "169": "F",
+  "170": "F",
+  "171": "F",
+  "172": "PP",
+  "173": "F",
+  "174": "MM",
+  "175": "KD",
+  "176": "KD",
+  "177": "F",
+  "178": "KD",
+  "179": "LCT",
+  "180": "LCT",
+  "181": "LCT",
+  "182": "F",
+  "183": "CO",
+  "184": "F",
+  "185": "PP",
+  "186": "PP",
+  "187": "KD",
+  "188": "F",
+  "189": "KD",
+  "190": "KD",
+  "191": "LCT",
+  "192": "CO",
+  "193": "LCT",
+  "194": "KD",
+  "195": "CO",
+  "196": "KD",
+  "197": "F",
+  "198": "MM",
+  "199": "KD",
+  "200": "F",
+  "201": "OS",
+  "202": "AP",
+  "203": "F",
+  "204": "CO",
+  "205": "LCT",
+  "206": "LCT",
+  "207": "MM",
+  "208": "F",
+  "209": "CO",
+  "210": "CL",
+  "211": "F"
+ },
+ "fam": [
+  [
+   "Spin-only μ of a d5 ion (Mn2+, Fe3+, Z=25 divalent)",
+   [
+    7,
+    8,
+    62
+   ]
+  ],
+  [
+   "Spin-only μ of Cu2+",
+   [
+    42,
+    56,
+    118
+   ]
+  ],
+  [
+   "Cr3+: μ 3.87 BM / 3 unpaired electrons",
+   [
+    11,
+    174
+   ]
+  ],
+  [
+   "μ for one unpaired electron (1.73 BM)",
+   [
+    123,
+    161
+   ]
+  ],
+  [
+   "Pair of ions with the same unpaired electrons / same μ",
+   [
+    27,
+    31,
+    43,
+    81
+   ]
+  ],
+  [
+   "Which ion has the highest / lowest / zero magnetic moment",
+   [
+    10,
+    58,
+    59,
+    74,
+    80,
+    91,
+    95,
+    119,
+    140,
+    154,
+    198
+   ]
+  ],
+  [
+   "Which ion forms coloured / colourless compounds",
+   [
+    12,
+    39,
+    44,
+    54,
+    69,
+    105,
+    114,
+    120,
+    151,
+    152,
+    183,
+    195,
+    209
+   ]
+  ],
+  [
+   "Zn: only one oxidation state / fewest oxidation states",
+   [
+    4,
+    50,
+    109,
+    141
+   ]
+  ],
+  [
+   "Mn: highest oxidation state, +2 to +7, most oxidation states",
+   [
+    26,
+    90,
+    157,
+    201
+   ]
+  ],
+  [
+   "Highest oxidation state among transition elements (+8)",
+   [
+    96,
+    168
+   ]
+  ],
+  [
+   "Which element is NOT a transition element (Zn, Cd, Hg)",
+   [
+    17,
+    23,
+    79,
+    88
+   ]
+  ],
+  [
+   "General configuration of the 4d series",
+   [
+    24,
+    35
+   ]
+  ],
+  [
+   "Series of Co and Mo",
+   [
+    48,
+    78
+   ]
+  ],
+  [
+   "Half-filled d in observed configuration (Cr, Mn)",
+   [
+    102,
+    117
+   ]
+  ],
+  [
+   "False statement about transition series (5d from La to Hg)",
+   [
+    92,
+    127
+   ]
+  ],
+  [
+   "Ferromagnetic substance / element",
+   [
+    86,
+    101,
+    111,
+    116,
+    155,
+    159
+   ]
+  ],
+  [
+   "Highest / lowest IE1 among 3d metals",
+   [
+    89,
+    113
+   ]
+  ],
+  [
+   "Soft metal (Zn/Cd)",
+   [
+    71,
+    186
+   ]
+  ],
+  [
+   "Fischer-Tropsch catalyst Co-Th",
+   [
+    20,
+    67
+   ]
+  ],
+  [
+   "Er as dopant in optical fibre amplifiers",
+   [
+    46,
+    124
+   ]
+  ],
+  [
+   "Interstitial compounds: cause and properties",
+   [
+    5,
+    33,
+    160,
+    165
+   ]
+  ],
+  [
+   "Alloy used for a purpose (marine condenser, high-speed flight)",
+   [
+    139,
+    144
+   ]
+  ],
+  [
+   "Pick the lanthanoid / actinoid / inner transition element from a list",
+   [
+    6,
+    21,
+    51,
+    75,
+    82,
+    93,
+    97,
+    107,
+    125,
+    149,
+    171
+   ]
+  ],
+  [
+   "Lu: f14 in +3, unpaired f electrons in Lu3+, zero moment",
+   [
+    28,
+    55,
+    63,
+    104,
+    148
+   ]
+  ],
+  [
+   "Element with completely filled 4f orbital (Yb, Lu)",
+   [
+    38,
+    83,
+    94
+   ]
+  ],
+  [
+   "Lanthanoid with half-filled 4f orbital (Gd, Eu)",
+   [
+    100,
+    156
+   ]
+  ],
+  [
+   "Lanthanoid showing +4 (count, f0 Ce, f7 Tb)",
+   [
+    2,
+    57,
+    73,
+    203
+   ]
+  ],
+  [
+   "Common oxidation states of Ce",
+   [
+    200,
+    208
+   ]
+  ],
+  [
+   "Lanthanoid showing only +3 / other than +3",
+   [
+    173,
+    177
+   ]
+  ],
+  [
+   "Highest oxidation state of actinoids / Pu (+7)",
+   [
+    169,
+    188
+   ]
+  ],
+  [
+   "Lanthanoid with highest IE1 (Yb)",
+   [
+    61,
+    66
+   ]
+  ],
+  [
+   "Properties of lanthanoids: which is NOT true",
+   [
+    99,
+    131,
+    136,
+    163
+   ]
+  ],
+  [
+   "Radioactive lanthanoid (Pm)",
+   [
+    47,
+    134,
+    166
+   ]
+  ],
+  [
+   "Formula of lanthanoid hydroxide Ln(OH)3",
+   [
+    72,
+    84
+   ]
+  ],
+  [
+   "Products of lanthanoids with C, N2, halogen, S, O2/CO2",
+   [
+    70,
+    162,
+    182,
+    197
+   ]
+  ],
+  [
+   "Lanthanoids vs actinoids: similarity / difference",
+   [
+    13,
+    184,
+    211
+   ]
+  ],
+  [
+   "Smallest / largest ionic size of a lanthanoid in +3",
+   [
+    60,
+    65,
+    103,
+    132,
+    135
+   ]
+  ],
+  [
+   "Smallest / largest +3 ion among actinoids",
+   [
+    29,
+    52
+   ]
+  ],
+  [
+   "Order of atomic / ionic size across lanthanoids",
+   [
+    147,
+    179,
+    181
+   ]
+  ],
+  [
+   "Strongest / weakest base among Ln(OH)3",
+   [
+    53,
+    68,
+    142,
+    191,
+    205
+   ]
+  ],
+  [
+   "Cause of lanthanoid / actinoid contraction",
+   [
+    3,
+    41
+   ]
+  ],
+  [
+   "Chemical twins (Zr-Hf, Tc-Re)",
+   [
+    180,
+    193,
+    206
+   ]
+  ],
+  [
+   "Acidified K2Cr2O7 with KI / SO2 gives Cr3+",
+   [
+    34,
+    178
+   ]
+  ],
+  [
+   "Manufacture of K2Cr2O7 from chromite: sodium chromate step",
+   [
+    175,
+    196
+   ]
+  ],
+  [
+   "Charge, shape, colour and magnetic nature of manganate / permanganate / chromate",
+   [
+    176,
+    187,
+    190,
+    194
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#164 does not appear on the sheets (numbering jumps 163 -> 165). Unverified but not listed as doubtful: #19 (key Cr highest m.p.; V and Cr are nearly equal, V slightly higher by some tables) and #129 (key Sc +2,+3; Sc is usually +3 only). 'F' is broad recall; contraction-based questions are kept separate in 'LCT'."
+}

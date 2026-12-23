@@ -1,0 +1,789 @@
+{
+ "chapter": "chemistry__coordination-compounds",
+ "range": [
+  1,
+  234
+ ],
+ "types": {
+  "HYB": {
+   "name": "VBT: hybridisation, geometry, unpaired electrons and magnetic nature",
+   "method": "Find metal oxidation state and dⁿ count; strong-field ligand (CN⁻, NH₃ with Co³⁺, CO) pairs electrons → inner d²sp³/dsp²; weak field (F⁻, Cl⁻, H₂O) → outer sp³d²/sp³; CN 4 → sp³ tetrahedral or dsp² square planar, 6 → octahedral"
+  },
+  "EAN": {
+   "name": "Effective atomic number (EAN) and the EAN rule",
+   "method": "EAN = Z − oxidation state + 2 × coordination number; obeys rule if EAN equals next noble gas number (36, 54, 86)"
+  },
+  "OX": {
+   "name": "Oxidation state, coordination number, number of ligands",
+   "method": "Charge on complex = OS + Σ ligand charges; CN = number of donor atoms bonded (bidentate en, ox count 2 each)"
+  },
+  "SPH": {
+   "name": "Complex sphere type: cationic, anionic or neutral complex",
+   "method": "Add metal OS and ligand charges inside [ ]; name ending in -ate = anionic sphere; no counter-ion = neutral"
+  },
+  "LC": {
+   "name": "Ligand charge (neutral/anionic) and homoleptic vs heteroleptic",
+   "method": "Neutral: aqua, ammine, carbonyl, en; anionic: -o/-ato names (chloro, cyano, nitro, oxalato); homoleptic = only one kind of ligand"
+  },
+  "LD": {
+   "name": "Denticity, ambidentate ligands and counting donor atoms",
+   "method": "Mono: CN⁻, Cl⁻, H₂O, NH₃; bi: en, ox²⁻, DMG; tri: dien; tetra: trien; hexa: EDTA; ambidentate: NO₂⁻/ONO⁻, SCN⁻/NCS⁻; donor atoms = moles of ligand × denticity"
+  },
+  "SC": {
+   "name": "Spectrochemical series: ligand field strength order",
+   "method": "I⁻ < Br⁻ < S²⁻ < SCN⁻ < Cl⁻ < F⁻ < OH⁻ < C₂O₄²⁻ < H₂O < NCS⁻ < EDTA < NH₃ < en < CN⁻ < CO"
+  },
+  "CFT": {
+   "name": "Crystal field: Δo comparison, colour and complementary colour",
+   "method": "Δo rises with metal charge and ligand strength; observed colour = complementary of absorbed; [Co(H₂O)₆]²⁺ pink octahedral → [CoCl₄]²⁻ blue tetrahedral"
+  },
+  "ISO": {
+   "name": "Structural isomerism: ionisation, linkage, coordination, solvate",
+   "method": "Ionisation: ions swap in/out of sphere; linkage: ambidentate ligand bonds via different atom; coordination: ligands swap between cation and anion complexes; solvate: H₂O in/out of sphere"
+  },
+  "STE": {
+   "name": "Stereoisomerism: geometrical (cis/trans) and optical",
+   "method": "MA₂B₂ square planar and MA₄B₂, MA₄BC, M(AA)₂B₂ octahedral show cis/trans; M(AA)₃ and cis-M(AA)₂B₂ are optically active; MA₆, MA₅B none"
+  },
+  "NOM": {
+   "name": "IUPAC naming: name ↔ formula",
+   "method": "Ligands alphabetically then metal (−ate if anionic) with OS in Roman numerals; fix complex charge from OS + ligand charges"
+  },
+  "ST": {
+   "name": "Stability of complexes: order of metal ions",
+   "method": "Recall order for same ligand: Cu²⁺ > Ni²⁺ > Co²⁺ > Fe²⁺ > Mn²⁺ > Cd²⁺; higher charge, smaller ion, chelation → more stable"
+  },
+  "W": {
+   "name": "Werner theory: primary/secondary valence, ionisable ions and precipitates",
+   "method": "Primary = ionisable (OS), satisfied by ions outside [ ]; secondary = CN, decides geometry; moles AgCl/BaSO₄ = ions outside the sphere"
+  },
+  "T": {
+   "name": "Theory: definitions, Lewis acid, hydrates and applications",
+   "method": "Recall: central metal is Lewis acid; CN definition; Fe²⁺ in haemoglobin, Mg²⁺ in chlorophyll, cisplatin for cancer, EDTA for lead poisoning, Wilkinson (Ph₃P)₃RhCl"
+  }
+ },
+ "q": {
+  "1": "STE",
+  "2": "ISO",
+  "3": "HYB",
+  "4": "ISO",
+  "5": "EAN",
+  "6": "ISO",
+  "7": "ISO",
+  "8": "HYB",
+  "9": "HYB",
+  "10": "LC",
+  "11": "CFT",
+  "12": "HYB",
+  "13": "T",
+  "14": "EAN",
+  "15": "HYB",
+  "16": "CFT",
+  "17": "STE",
+  "18": "T",
+  "19": "EAN",
+  "20": "LD",
+  "21": "EAN",
+  "22": "HYB",
+  "23": "ISO",
+  "24": "OX",
+  "25": "SPH",
+  "26": "LC",
+  "27": "NOM",
+  "28": "OX",
+  "29": "LC",
+  "30": "STE",
+  "31": "HYB",
+  "32": "OX",
+  "33": "EAN",
+  "34": "SC",
+  "35": "SC",
+  "36": "EAN",
+  "37": "EAN",
+  "38": "SC",
+  "39": "EAN",
+  "40": "LD",
+  "41": "ISO",
+  "42": "T",
+  "43": "HYB",
+  "44": "OX",
+  "45": "T",
+  "46": "HYB",
+  "47": "SC",
+  "48": "OX",
+  "49": "T",
+  "50": "HYB",
+  "51": "CFT",
+  "52": "LC",
+  "53": "LD",
+  "54": "LD",
+  "55": "CFT",
+  "56": "HYB",
+  "57": "T",
+  "58": "LC",
+  "59": "EAN",
+  "60": "LD",
+  "61": "EAN",
+  "62": "SC",
+  "63": "SPH",
+  "64": "SC",
+  "65": "SPH",
+  "66": "EAN",
+  "67": "SC",
+  "68": "HYB",
+  "69": "LC",
+  "70": "EAN",
+  "71": "SC",
+  "72": "SC",
+  "73": "SC",
+  "74": "EAN",
+  "75": "OX",
+  "76": "LC",
+  "77": "HYB",
+  "78": "LC",
+  "79": "W",
+  "80": "ST",
+  "81": "ST",
+  "82": "OX",
+  "83": "SPH",
+  "84": "SC",
+  "85": "T",
+  "86": "ST",
+  "87": "LD",
+  "88": "ISO",
+  "89": "NOM",
+  "90": "STE",
+  "91": "LD",
+  "92": "LC",
+  "93": "EAN",
+  "94": "LD",
+  "95": "SPH",
+  "96": "HYB",
+  "97": "ST",
+  "98": "OX",
+  "99": "ST",
+  "100": "LD",
+  "101": "HYB",
+  "102": "HYB",
+  "103": "W",
+  "104": "LD",
+  "105": "ISO",
+  "106": "LC",
+  "107": "OX",
+  "108": "NOM",
+  "109": "LC",
+  "110": "HYB",
+  "111": "LD",
+  "112": "LD",
+  "113": "SPH",
+  "114": "LD",
+  "116": "SC",
+  "117": "NOM",
+  "118": "OX",
+  "119": "EAN",
+  "120": "LD",
+  "121": "LD",
+  "122": "LC",
+  "123": "SPH",
+  "124": "OX",
+  "125": "LC",
+  "126": "OX",
+  "127": "NOM",
+  "128": "LD",
+  "129": "LC",
+  "130": "SPH",
+  "131": "NOM",
+  "132": "LD",
+  "133": "LD",
+  "134": "LC",
+  "135": "LC",
+  "136": "NOM",
+  "137": "SPH",
+  "138": "LD",
+  "139": "SPH",
+  "140": "LD",
+  "141": "LC",
+  "142": "EAN",
+  "143": "LC",
+  "144": "LD",
+  "145": "LC",
+  "146": "LD",
+  "147": "LC",
+  "148": "HYB",
+  "149": "HYB",
+  "150": "SPH",
+  "151": "STE",
+  "152": "HYB",
+  "153": "HYB",
+  "154": "HYB",
+  "155": "OX",
+  "156": "HYB",
+  "157": "HYB",
+  "158": "HYB",
+  "159": "NOM",
+  "160": "ST",
+  "161": "CFT",
+  "162": "ISO",
+  "163": "HYB",
+  "164": "LD",
+  "165": "ISO",
+  "166": "NOM",
+  "167": "T",
+  "168": "T",
+  "169": "HYB",
+  "170": "ST",
+  "171": "SPH",
+  "172": "HYB",
+  "173": "EAN",
+  "174": "SC",
+  "175": "ST",
+  "176": "OX",
+  "177": "NOM",
+  "178": "EAN",
+  "179": "HYB",
+  "180": "HYB",
+  "181": "HYB",
+  "182": "LC",
+  "183": "LD",
+  "184": "HYB",
+  "185": "SPH",
+  "186": "EAN",
+  "187": "LC",
+  "188": "LC",
+  "189": "HYB",
+  "190": "SPH",
+  "191": "OX",
+  "192": "SC",
+  "193": "EAN",
+  "194": "LD",
+  "195": "OX",
+  "196": "LD",
+  "197": "LD",
+  "198": "LD",
+  "199": "SPH",
+  "200": "OX",
+  "201": "LD",
+  "202": "W",
+  "203": "EAN",
+  "204": "LD",
+  "205": "T",
+  "206": "T",
+  "207": "NOM",
+  "208": "HYB",
+  "209": "SC",
+  "210": "NOM",
+  "211": "EAN",
+  "212": "OX",
+  "213": "LC",
+  "214": "NOM",
+  "215": "LC",
+  "216": "W",
+  "217": "NOM",
+  "218": "HYB",
+  "219": "W",
+  "220": "EAN",
+  "221": "OX",
+  "222": "EAN",
+  "223": "NOM",
+  "224": "W",
+  "225": "SPH",
+  "226": "W",
+  "227": "T",
+  "228": "LD",
+  "229": "OX",
+  "230": "EAN",
+  "231": "OX",
+  "232": "T",
+  "233": "SPH",
+  "234": "HYB"
+ },
+ "fam": [
+  [
+   "EAN of Co in [Co(NH₃)₆]³⁺ (or its chloride)",
+   [
+    39,
+    70,
+    142,
+    186,
+    193
+   ]
+  ],
+  [
+   "EAN of Cu in [Cu(NH₃)₄]²⁺",
+   [
+    5,
+    37,
+    119
+   ]
+  ],
+  [
+   "EAN of Fe in [Fe(CN)₆]³⁻",
+   [
+    33,
+    61,
+    222
+   ]
+  ],
+  [
+   "EAN of Fe in [Fe(CN)₆]⁴⁻ / hexacyanoferrate(II)",
+   [
+    74,
+    220
+   ]
+  ],
+  [
+   "EAN of Zn in [Zn(NH₃)₄]²⁺",
+   [
+    66,
+    93,
+    203
+   ]
+  ],
+  [
+   "Which complex does NOT obey the EAN rule",
+   [
+    21,
+    59,
+    211,
+    230
+   ]
+  ],
+  [
+   "Hybridisation (and magnetic nature/geometry) of [CoF₆]³⁻",
+   [
+    8,
+    15,
+    189,
+    218
+   ]
+  ],
+  [
+   "Unpaired electrons (and geometry) of [CoF₆]³⁻ / Co³⁺ before hybridisation",
+   [
+    102,
+    156,
+    158
+   ]
+  ],
+  [
+   "Hybridisation of [Co(NH₃)₆]³⁺",
+   [
+    96,
+    148,
+    153,
+    163
+   ]
+  ],
+  [
+   "Unpaired electrons, geometry and spin of [Co(NH₃)₆]³⁺",
+   [
+    43,
+    68,
+    149,
+    152,
+    180,
+    110,
+    172
+   ]
+  ],
+  [
+   "Hybridisation of [Ni(CN)₄]²⁻",
+   [
+    77,
+    101
+   ]
+  ],
+  [
+   "Geometry/magnetic nature of [Ni(CN)₄]²⁻",
+   [
+    22,
+    154,
+    169,
+    181
+   ]
+  ],
+  [
+   "Hybridisation or geometry of [NiCl₄]²⁻",
+   [
+    3,
+    31,
+    157,
+    184
+   ]
+  ],
+  [
+   "Complex with most / four unpaired electrons from CoF₆³⁻, Co(NH₃)₆³⁺, NiCl₄²⁻, Ni(CN)₄²⁻",
+   [
+    12,
+    46,
+    179
+   ]
+  ],
+  [
+   "Cobalt chloride in water: pink octahedral [Co(H₂O)₆]²⁺ and colour change",
+   [
+    11,
+    16,
+    161
+   ]
+  ],
+  [
+   "Solvate (hydrate) isomers [Cr(H₂O)₆]Cl₃ and [Cr(H₂O)₅Cl]Cl₂·H₂O",
+   [
+    7,
+    88,
+    105,
+    165
+   ]
+  ],
+  [
+   "Coordination isomers [Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]",
+   [
+    6,
+    162
+   ]
+  ],
+  [
+   "Linkage isomerism: complex or ligand (NO₂/ONO)",
+   [
+    4,
+    23,
+    111
+   ]
+  ],
+  [
+   "Ionisation isomers ([Co(NH₃)₅SO₄]Br type)",
+   [
+    2,
+    41
+   ]
+  ],
+  [
+   "MA₄BC / MA₂BC type distereoisomers",
+   [
+    30,
+    90
+   ]
+  ],
+  [
+   "Which complex shows geometrical isomerism / does not",
+   [
+    17,
+    151
+   ]
+  ],
+  [
+   "Formula of bis(ethylenediamine)dithiocyanatoplatinum(IV)",
+   [
+    27,
+    159,
+    166
+   ]
+  ],
+  [
+   "Formula of potassium trioxalatoaluminate(III)",
+   [
+    136,
+    214
+   ]
+  ],
+  [
+   "Formula of sodium hexanitrocobaltate(III) / sodium hexafluoroaluminate(III)",
+   [
+    108,
+    127
+   ]
+  ],
+  [
+   "Formula or name of pentaammineaquacobalt(III) iodide",
+   [
+    177,
+    217
+   ]
+  ],
+  [
+   "Formula or name of barium tetrachlorocuprate(II)",
+   [
+    207,
+    223
+   ]
+  ],
+  [
+   "Increasing order of ligand field strength",
+   [
+    34,
+    67,
+    174
+   ]
+  ],
+  [
+   "Highest field strength ligand from a list",
+   [
+    35,
+    47,
+    73,
+    84,
+    116,
+    192,
+    209
+   ]
+  ],
+  [
+   "Lowest / weak field ligand from a list",
+   [
+    38,
+    62,
+    64,
+    71,
+    72
+   ]
+  ],
+  [
+   "Most / least stable complex among divalent metal ions (same ligand)",
+   [
+    80,
+    81,
+    86,
+    97,
+    160,
+    170,
+    175
+   ]
+  ],
+  [
+   "Identify heteroleptic complex",
+   [
+    26,
+    106,
+    109,
+    141,
+    143,
+    213
+   ]
+  ],
+  [
+   "Identify homoleptic complex",
+   [
+    10,
+    129,
+    182,
+    188,
+    215
+   ]
+  ],
+  [
+   "Complex containing a neutral ligand (pentacarbonyliron)",
+   [
+    29,
+    125
+   ]
+  ],
+  [
+   "Identify neutral ligand from names",
+   [
+    76,
+    78,
+    92,
+    134,
+    147,
+    187
+   ]
+  ],
+  [
+   "Identify anionic ligand",
+   [
+    52,
+    58,
+    69
+   ]
+  ],
+  [
+   "Complex with only neutral / only anionic / both kinds of ligands",
+   [
+    122,
+    135,
+    145
+   ]
+  ],
+  [
+   "Identify neutral complex",
+   [
+    25,
+    63,
+    113,
+    139,
+    190,
+    225,
+    233
+   ]
+  ],
+  [
+   "Identify anionic complex",
+   [
+    65,
+    123,
+    137,
+    171,
+    199
+   ]
+  ],
+  [
+   "Identify cationic complex",
+   [
+    95,
+    130,
+    150,
+    185,
+    83
+   ]
+  ],
+  [
+   "Ambidentate ligand / set without ambidentate ligand",
+   [
+    53,
+    54,
+    94,
+    114,
+    198
+   ]
+  ],
+  [
+   "Moles of donor atoms in a complex or ligand",
+   [
+    60,
+    87,
+    91,
+    120,
+    132,
+    138,
+    146
+   ]
+  ],
+  [
+   "Donor atoms / groups in EDTA, dien, DMG",
+   [
+    121,
+    183,
+    194,
+    197,
+    201,
+    228
+   ]
+  ],
+  [
+   "Denticity of a named ligand (oxalate, EDTA, en)",
+   [
+    20,
+    100,
+    133,
+    140,
+    204
+   ]
+  ],
+  [
+   "Identify monodentate ligand (or not)",
+   [
+    104,
+    128,
+    144,
+    164,
+    196
+   ]
+  ],
+  [
+   "How many complexes in a list have mono/bidentate ligands",
+   [
+    40,
+    112
+   ]
+  ],
+  [
+   "Coordination number of Pt in cisplatin",
+   [
+    24,
+    82
+   ]
+  ],
+  [
+   "Coordination number with bidentate ligands ([Fe(C₂O₄)₃]³⁻, [Co(en)₃]³⁺)",
+   [
+    28,
+    118,
+    126,
+    221
+   ]
+  ],
+  [
+   "Oxidation state of Co in [Co(NH₃)₆]³⁺ or its salts",
+   [
+    32,
+    155,
+    212
+   ]
+  ],
+  [
+   "Oxidation state and CN together",
+   [
+    48,
+    200,
+    231,
+    176
+   ]
+  ],
+  [
+   "Central metal ion acts as Lewis acid",
+   [
+    49,
+    57
+   ]
+  ],
+  [
+   "Definition of coordination number",
+   [
+    18,
+    42
+   ]
+  ],
+  [
+   "Moles of AgCl / BaSO₄ precipitated (ionisable ions)",
+   [
+    79,
+    103,
+    226
+   ]
+  ],
+  [
+   "Werner primary / secondary valence",
+   [
+    202,
+    216,
+    219,
+    224
+   ]
+  ],
+  [
+   "Biological complexes: haemoglobin Fe, chlorophyll Mg",
+   [
+    13,
+    45,
+    167
+   ]
+  ],
+  [
+   "Cisplatin: ligands / use in cancer",
+   [
+    85,
+    227
+   ]
+  ],
+  [
+   "Hydrated salts: interstitial / H-bonded water",
+   [
+    205,
+    206
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#115 not present in the sheets (no label). #67 options do not match the standard spectrochemical series (S²⁻ < Cl⁻); key B taken as intended, not flagged. #55: absorbing red gives blue-green; key B (blue) accepted. #188 option A labelled [Co(NH₃)₆]Cl₃ fine."
+}
