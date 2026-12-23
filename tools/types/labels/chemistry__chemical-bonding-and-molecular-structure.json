@@ -1,0 +1,645 @@
+{
+ "chapter": "chemistry__chemical-bonding-and-molecular-structure",
+ "range": [
+  1,
+  206
+ ],
+ "types": {
+  "VS": {
+   "name": "VSEPR: shape/geometry, lone and bond pairs on the central atom",
+   "method": "Count bond pairs + lone pairs = (V + monovalent atoms ∓ charge)/2; AB2E→bent, AB3E2→T, AB4E→see-saw, AB5E→square pyramidal, AB4E2→square planar; lp-lp > lp-bp > bp-bp"
+  },
+  "HY": {
+   "name": "Hybridisation and orbital overlap",
+   "method": "Steric number 2,3,4,5,6 → sp, sp², sp³, sp³d, sp³d²; s-character 50/33/25%; C–H in C2H2 is sp–s, O–H in H2O is sp³–s"
+  },
+  "MO": {
+   "name": "MO theory: bond order, bonding/antibonding electrons, magnetism",
+   "method": "Fill σ1s σ*1s σ2s σ*2s (π2p<σ2p up to N2; σ2p<π2p for O2,F2) ; BO = (Nb − Na)/2; unpaired e⁻ → paramagnetic; higher BO → stronger, shorter bond"
+  },
+  "DM": {
+   "name": "Dipole moment and polarity",
+   "method": "μ = Q×r; vector sum of bond dipoles: symmetric (CO2, BF3, CCl4, C6H6) = 0; NH3 > NF3 (lone-pair dipole adds in NH3, opposes in NF3)"
+  },
+  "IC": {
+   "name": "Ionic bond: formation, lattice energy, Fajans' rule (ionic vs covalent character)",
+   "method": "Ionic bond needs low IE of metal and high −ΔegH of non-metal; lattice energy ∝ charge product/size; covalent character rises with small, highly charged cation and large anion (MF most ionic, MI most covalent)"
+  },
+  "BP": {
+   "name": "Bond parameters: bond length, bond angle, bond enthalpy",
+   "method": "Recall standard values (CH4 109°28′, NH3 107°, H2O 104.5°, SO2 119.5°, O3 128 pm, C–C 154 pm); length ↑ with atom size, ↓ with multiplicity; X2 bond enthalpy Cl2 > Br2 > F2 > I2"
+  },
+  "FC": {
+   "name": "Lewis structures: formal charge, octet rule and its exceptions, resonance, coordinate bond",
+   "method": "FC = V − L − ½B; incomplete octet (BF3, BeF2, LiCl), expanded octet (PCl5, SF6, H2SO4), odd-electron (NO, NO2, ClO2)"
+  },
+  "OV": {
+   "name": "Covalent bond: σ and π bonds, overlap, counting σ/π",
+   "method": "First bond σ (head-on), extra bonds π (lateral); single = 1σ, double = 1σ+1π, triple = 1σ+2π; count every bond incl. C–H"
+  },
+  "HB": {
+   "name": "Hydrogen bonding and intermolecular forces",
+   "method": "H-bond needs H on F, O, N (intra- vs intermolecular); polar+nonpolar → dipole–induced dipole, ion+polar → ion–dipole; H-bonding raises b.p. and solubility"
+  },
+  "T": {
+   "name": "Theory: definitions and named concepts",
+   "method": "Recall: Lewis acid/base, valence bond theory postulates, heterolysis, bond energy definition"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "VS",
+  "2": "IC",
+  "3": "VS",
+  "4": "IC",
+  "5": "HB",
+  "6": "MO",
+  "7": "MO",
+  "8": "HY",
+  "9": "DM",
+  "10": "VS",
+  "11": "VS",
+  "12": "BP",
+  "13": "VS",
+  "14": "VS",
+  "15": "BP",
+  "16": "VS",
+  "17": "IC",
+  "18": "MO",
+  "19": "VS",
+  "20": "DM",
+  "21": "FC",
+  "22": "IC",
+  "23": "OV",
+  "24": "VS",
+  "25": "DM",
+  "26": "MO",
+  "27": "MO",
+  "28": "OV",
+  "29": "DM",
+  "30": "IC",
+  "31": "VS",
+  "32": "FC",
+  "33": "VS",
+  "34": "HB",
+  "35": "MO",
+  "36": "VS",
+  "37": "BP",
+  "38": "VS",
+  "39": "DM",
+  "40": "VS",
+  "41": "MO",
+  "42": "HY",
+  "43": "VS",
+  "44": "IC",
+  "45": "VS",
+  "46": "MO",
+  "47": "VS",
+  "48": "FC",
+  "49": "VS",
+  "50": "T",
+  "51": "VS",
+  "52": "MO",
+  "53": "VS",
+  "54": "VS",
+  "55": "VS",
+  "56": "VS",
+  "57": "IC",
+  "58": "HB",
+  "59": "MO",
+  "60": "BP",
+  "61": "MO",
+  "62": "FC",
+  "63": "BP",
+  "64": "HY",
+  "65": "DM",
+  "66": "FC",
+  "67": "HB",
+  "68": "FC",
+  "69": "VS",
+  "70": "MO",
+  "71": "HY",
+  "72": "VS",
+  "73": "BP",
+  "74": "IC",
+  "75": "HB",
+  "76": "VS",
+  "77": "MO",
+  "78": "VS",
+  "79": "DM",
+  "80": "VS",
+  "81": "HY",
+  "82": "VS",
+  "83": "VS",
+  "84": "VS",
+  "85": "MO",
+  "86": "FC",
+  "87": "VS",
+  "88": "MO",
+  "89": "FC",
+  "90": "MO",
+  "91": "VS",
+  "92": "FC",
+  "93": "IC",
+  "94": "IC",
+  "95": "FC",
+  "96": "MO",
+  "97": "HY",
+  "98": "T",
+  "99": "FC",
+  "100": "VS",
+  "101": "HB",
+  "102": "MO",
+  "103": "X",
+  "104": "HY",
+  "105": "BP",
+  "106": "OV",
+  "107": "MO",
+  "108": "HY",
+  "109": "HB",
+  "110": "HB",
+  "111": "VS",
+  "112": "BP",
+  "113": "MO",
+  "114": "HY",
+  "115": "MO",
+  "116": "VS",
+  "117": "VS",
+  "118": "HY",
+  "119": "BP",
+  "120": "FC",
+  "121": "BP",
+  "122": "VS",
+  "123": "DM",
+  "124": "BP",
+  "125": "BP",
+  "126": "DM",
+  "127": "FC",
+  "128": "T",
+  "129": "BP",
+  "130": "BP",
+  "131": "BP",
+  "132": "MO",
+  "133": "VS",
+  "134": "DM",
+  "135": "MO",
+  "136": "IC",
+  "137": "FC",
+  "138": "VS",
+  "139": "FC",
+  "140": "HB",
+  "141": "FC",
+  "142": "VS",
+  "143": "DM",
+  "144": "T",
+  "145": "T",
+  "146": "FC",
+  "147": "FC",
+  "148": "BP",
+  "149": "BP",
+  "150": "BP",
+  "151": "HB",
+  "152": "MO",
+  "153": "HY",
+  "154": "DM",
+  "155": "VS",
+  "156": "BP",
+  "157": "FC",
+  "158": "VS",
+  "159": "MO",
+  "160": "IC",
+  "161": "OV",
+  "162": "BP",
+  "163": "BP",
+  "164": "MO",
+  "165": "HY",
+  "166": "HB",
+  "167": "BP",
+  "168": "IC",
+  "169": "MO",
+  "170": "HY",
+  "171": "FC",
+  "172": "HY",
+  "173": "HY",
+  "174": "HY",
+  "175": "FC",
+  "176": "BP",
+  "177": "HB",
+  "178": "OV",
+  "179": "DM",
+  "180": "FC",
+  "181": "MO",
+  "182": "MO",
+  "183": "BP",
+  "184": "OV",
+  "185": "VS",
+  "186": "IC",
+  "187": "OV",
+  "188": "FC",
+  "189": "BP",
+  "190": "BP",
+  "191": "HY",
+  "192": "VS",
+  "193": "IC",
+  "194": "BP",
+  "195": "VS",
+  "196": "MO",
+  "197": "MO",
+  "198": "HY",
+  "199": "HB",
+  "200": "FC",
+  "201": "VS",
+  "202": "VS",
+  "203": "BP",
+  "204": "IC",
+  "205": "HB",
+  "206": "VS"
+ },
+ "fam": [
+  [
+   "Pair with equal lone pairs on the central atom (BrF5 and XeF6)",
+   [
+    1,
+    40
+   ]
+  ],
+  [
+   "Lone pairs and bond pairs on the central atom of BrF3",
+   [
+    24,
+    76
+   ]
+  ],
+  [
+   "Pick the molecule with a given / max / min number of lone pairs on the central atom",
+   [
+    45,
+    51,
+    55,
+    78,
+    83,
+    100,
+    122
+   ]
+  ],
+  [
+   "T-shaped molecule: ClF3 / 3 bond pairs + 2 lone pairs / interhalogen with +3 state",
+   [
+    3,
+    13,
+    43
+   ]
+  ],
+  [
+   "Square pyramidal species: BrF5, IF5, XeOF4 (ClF5-like)",
+   [
+    31,
+    33,
+    36,
+    53,
+    69,
+    185
+   ]
+  ],
+  [
+   "Structure of XeF4 (square planar)",
+   [
+    82,
+    133
+   ]
+  ],
+  [
+   "Geometry and lone pairs of a related pair (NH3/PCl3, CH4/SiCl4)",
+   [
+    10,
+    47
+   ]
+  ],
+  [
+   "Which molecule is linear (CO2, BeF2, BeBr2)",
+   [
+    16,
+    111,
+    155
+   ]
+  ],
+  [
+   "Which species is (not) tetrahedral",
+   [
+    49,
+    84
+   ]
+  ],
+  [
+   "Order of repulsion between electron pairs (lp-lp > lp-bp > bp-bp)",
+   [
+    19,
+    158
+   ]
+  ],
+  [
+   "Trigonal bipyramidal: PCl5 / SbF5 / SeF4",
+   [
+    87,
+    138,
+    142
+   ]
+  ],
+  [
+   "Paramagnetic molecule among O2, N2, F2, Li2",
+   [
+    18,
+    27
+   ]
+  ],
+  [
+   "Electrons in bonding / antibonding MOs of F2, N2 or O2",
+   [
+    26,
+    41,
+    46,
+    59,
+    61,
+    169
+   ]
+  ],
+  [
+   "Bond order of a given species (N2, N2+, NO+, CO, F2, O2)",
+   [
+    6,
+    35,
+    85,
+    88,
+    90,
+    102,
+    107,
+    113,
+    132,
+    159
+   ]
+  ],
+  [
+   "Bond order of B2 / Be2 / Li2",
+   [
+    77,
+    152,
+    164
+   ]
+  ],
+  [
+   "Pick the species with bond order 1 / 2 / greater than 1",
+   [
+    7,
+    70,
+    115
+   ]
+  ],
+  [
+   "Highest / lowest bond energy among O2 or N2 ions (via bond order)",
+   [
+    196,
+    197
+   ]
+  ],
+  [
+   "Zero dipole moment / non-polar molecule (CO2, BF3, C6H6, CCl4)",
+   [
+    9,
+    65,
+    126,
+    143,
+    154
+   ]
+  ],
+  [
+   "Dipole moment of NH3 vs NF3 (order and statements)",
+   [
+    20,
+    29,
+    123
+   ]
+  ],
+  [
+   "Highest dipole moment / most polar among NH3, H2O, CHCl3, NF3",
+   [
+    25,
+    39
+   ]
+  ],
+  [
+   "Ionic character of metal halides MF > MCl > MBr > MI",
+   [
+    2,
+    93,
+    94,
+    193
+   ]
+  ],
+  [
+   "Most covalent halide (SnCl2, SnCl4, PbCl4, SbCl3) / LiI",
+   [
+    22,
+    57,
+    74
+   ]
+  ],
+  [
+   "Lattice energy order (AlCl3, CaCl2, NaCl, BeF2)",
+   [
+    4,
+    44
+   ]
+  ],
+  [
+   "Which molecule obeys / does not obey the octet rule",
+   [
+    32,
+    66,
+    89,
+    95,
+    127,
+    157,
+    171
+   ]
+  ],
+  [
+   "Odd electron molecule (NO, NO2, ClO2)",
+   [
+    62,
+    120
+   ]
+  ],
+  [
+   "Formal charge on S in H2SO4",
+   [
+    21,
+    92
+   ]
+  ],
+  [
+   "Formal charge on an atom of a given Lewis structure (CO2, SCN−, NH4+, CO, CO3²−, O3, H2O)",
+   [
+    86,
+    137,
+    139,
+    141,
+    146,
+    147,
+    180,
+    188
+   ]
+  ],
+  [
+   "Lewis acid / Lewis base",
+   [
+    50,
+    98
+   ]
+  ],
+  [
+   "Concept not of valence bond theory",
+   [
+    128,
+    144
+   ]
+  ],
+  [
+   "Highest dipole–dipole interaction among HF, HCl, HBr, HI",
+   [
+    101,
+    109
+   ]
+  ],
+  [
+   "Type of intermolecular force between a given pair (NH3+C6H6, MgCl2+H2O, polar+nonpolar)",
+   [
+    67,
+    75,
+    151,
+    166
+   ]
+  ],
+  [
+   "Molecule that H-bonds with itself / intermolecular H-bond",
+   [
+    34,
+    58
+   ]
+  ],
+  [
+   "Intramolecular H-bond (term or example)",
+   [
+    5,
+    110
+   ]
+  ],
+  [
+   "High boiling point due to H-bonding (HF, butanol)",
+   [
+    177,
+    205
+   ]
+  ],
+  [
+   "Type of overlap forming C–H in acetylene / O–H in water",
+   [
+    42,
+    118,
+    174
+   ]
+  ],
+  [
+   "Which molecule is (not) sp3 hybridised",
+   [
+    97,
+    104,
+    108,
+    114
+   ]
+  ],
+  [
+   "Hybridisation that gives trigonal / tetrahedral geometry; sp example",
+   [
+    64,
+    81,
+    173
+   ]
+  ],
+  [
+   "Percent s / p character of carbon in hybrid orbitals",
+   [
+    153,
+    165
+   ]
+  ],
+  [
+   "Hybridisation of PCl5 / SF4 (sp3d)",
+   [
+    71,
+    170
+   ]
+  ],
+  [
+   "Count σ and π bonds in an organic molecule",
+   [
+    161,
+    178,
+    184,
+    187
+   ]
+  ],
+  [
+   "Bond angle of a given molecule (SO2, BF3, H2O, CH4, NH3, H2S)",
+   [
+    60,
+    73,
+    105,
+    121,
+    130,
+    148,
+    176,
+    190
+   ]
+  ],
+  [
+   "O–O bond length in ozone (128 pm)",
+   [
+    63,
+    150,
+    183
+   ]
+  ],
+  [
+   "C–X bond length (CH3Br, CH3F)",
+   [
+    112,
+    129
+   ]
+  ],
+  [
+   "Halogen X2 bond dissociation enthalpy (highest, lowest, order)",
+   [
+    119,
+    125,
+    131
+   ]
+  ],
+  [
+   "Highest bond enthalpy among bonds (C=C, N≡N...)",
+   [
+    12,
+    149
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   206,
+   "Marked multi-correct; 'pyramidal' (A) and 'trigonal pyramidal' (D) are both correct, key gives only A"
+  ]
+ ],
+ "notes": "103 -> chemistry__atomic-structure (hydrogen-like species). #197 options B and D are both printed as N2 (key A still right). #144: option B (shielding effect) is also not a VB concept, same as #128's key; D is the intended answer. #184 is a drawn skeletal structure; key not verified."
+}

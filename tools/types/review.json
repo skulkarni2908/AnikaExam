@@ -6,6 +6,11 @@
    "Multi-correct question: rayon is both artificial silk (B) and a regenerated fibre (C); key lists only B"
   ],
   [
+   "chemistry__chemical-bonding-and-molecular-structure",
+   206,
+   "Marked multi-correct; 'pyramidal' (A) and 'trigonal pyramidal' (D) are both correct, key gives only A"
+  ],
+  [
    "chemistry__ionic-equilibrum",
    242,
    "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
@@ -123,6 +128,10 @@
   [
    "chemistry__biomolecules",
    "No #65 in the source (sheet s011 jumps 64→66). Misfiled: 43 -> environmental-chemistry (green chemistry: Drath–Frost adipic acid; glucose is the answer, so could stay), 187 -> environmental-chemistry (same), 262 -> polymers (rayon). Vitamins (VH) and terpenes kept here as the source has them in this chapter. Chapter is almost all recall; NC is the only numerical type."
+  ],
+  [
+   "chemistry__chemical-bonding-and-molecular-structure",
+   "103 -> chemistry__atomic-structure (hydrogen-like species). #197 options B and D are both printed as N2 (key A still right). #144: option B (shielding effect) is also not a VB concept, same as #128's key; D is the intended answer. #184 is a drawn skeletal structure; key not verified."
   ],
   [
    "chemistry__chemical-kinetics",
