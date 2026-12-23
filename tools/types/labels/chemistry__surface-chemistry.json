@@ -1,0 +1,395 @@
+{
+ "chapter": "chemistry__surface-chemistry",
+ "range": [
+  1,
+  124
+ ],
+ "types": {
+  "AT": {
+   "name": "Adsorption theory: physisorption vs chemisorption, factors, sorption",
+   "method": "Recall: adsorption is surface, exothermic (ΔH<0, ΔS<0); physisorption = van der Waals, reversible, multilayer, falls with T; chemisorption = bonds, specific, unimolecular, 40–400 kJ/mol; higher critical T (easily liquefied gas) adsorbs more"
+  },
+  "FR": {
+   "name": "Freundlich adsorption isotherm",
+   "method": "x/m = k·P^(1/n) (n>1); log(x/m) = log k + (1/n)·log P → slope 1/n, intercept log k"
+  },
+  "CAT": {
+   "name": "Catalysis: catalysts for named processes, promoters, inhibitors, types",
+   "method": "Recall: Haber Fe (Mo/Al2O3 promoter), hydrogenation Ni, water-gas shift Fe–Cr, KClO3 MnO2, glycerol inhibitor; homogeneous = same phase; catalyst speeds both directions, doesn't shift equilibrium"
+  },
+  "CL": {
+   "name": "Classification of colloids: phase/medium, multi/macro/associated, lyophilic/lyophobic",
+   "method": "Identify dispersed phase + medium (fog = liquid in gas aerosol, milk = emulsion, cheese/butter = gel); S8, gold sol = multimolecular; proteins, nylon, starch = macromolecular; soap/detergent = associated; size 1–1000 nm"
+  },
+  "EM": {
+   "name": "Emulsions: oil-in-water vs water-in-oil",
+   "method": "O/W: milk, vanishing cream, paint (water continuous, conducts); W/O: butter, cold/hair cream; emulsifying agent stabilises"
+  },
+  "PR": {
+   "name": "Properties and processes of colloids: Tyndall, Brownian, electrophoresis, dialysis, peptization",
+   "method": "Recall definitions: Tyndall = light scattering, Brownian = random motion, electrophoresis = particles move in electric field (gives charge), dialysis = purification via membrane, peptization = precipitate → sol"
+  },
+  "CG": {
+   "name": "Charge on sols and coagulation (Hardy–Schulze rule)",
+   "method": "Positive sols: metal hydroxides/oxides (Fe2O3, Al2O3, TiO2), haemoglobin, basic dyes; negative: metal sulphides, metals, clay, starch, eosin; coagulating power rises with charge of opposite ion (Al³⁺>Ba²⁺>Na⁺, [Fe(CN)6]⁴⁻>PO4³⁻>SO4²⁻>Cl⁻)"
+  },
+  "NA": {
+   "name": "Nanomaterials: dimensions, synthesis, characterisation, uses",
+   "method": "Recall: 1–100 nm; 0-D nanoparticles/quantum dots/nanoshells, 1-D tubes/wires/fibres, 2-D thin films; sol-gel = hydrolysis then polycondensation; SEM surface, TEM, XRD, FTIR bonding; Ag-NPs kill bacteria, TiO2 photocatalysis"
+  }
+ },
+ "q": {
+  "1": "AT",
+  "2": "EM",
+  "3": "CG",
+  "4": "CG",
+  "5": "AT",
+  "6": "CL",
+  "7": "CAT",
+  "8": "CG",
+  "9": "CAT",
+  "10": "EM",
+  "11": "AT",
+  "12": "NA",
+  "13": "CL",
+  "14": "CAT",
+  "15": "NA",
+  "16": "CAT",
+  "17": "PR",
+  "18": "AT",
+  "19": "NA",
+  "20": "PR",
+  "21": "CL",
+  "22": "CG",
+  "23": "AT",
+  "24": "NA",
+  "25": "EM",
+  "26": "CAT",
+  "27": "PR",
+  "28": "NA",
+  "29": "CG",
+  "30": "PR",
+  "31": "EM",
+  "32": "NA",
+  "33": "AT",
+  "34": "CL",
+  "35": "AT",
+  "36": "AT",
+  "37": "AT",
+  "38": "NA",
+  "39": "CG",
+  "40": "CAT",
+  "41": "AT",
+  "42": "NA",
+  "43": "CL",
+  "44": "AT",
+  "45": "CL",
+  "46": "NA",
+  "47": "NA",
+  "48": "CL",
+  "49": "CG",
+  "50": "CG",
+  "51": "CAT",
+  "52": "FR",
+  "53": "NA",
+  "54": "PR",
+  "55": "AT",
+  "56": "CG",
+  "57": "AT",
+  "58": "PR",
+  "59": "CG",
+  "60": "FR",
+  "61": "CL",
+  "62": "EM",
+  "63": "AT",
+  "64": "CL",
+  "65": "NA",
+  "66": "CG",
+  "67": "CL",
+  "68": "CG",
+  "69": "CL",
+  "70": "CL",
+  "71": "CL",
+  "72": "CL",
+  "73": "CAT",
+  "74": "AT",
+  "75": "CG",
+  "76": "CAT",
+  "77": "AT",
+  "78": "NA",
+  "79": "NA",
+  "80": "AT",
+  "81": "CG",
+  "82": "AT",
+  "83": "CAT",
+  "84": "NA",
+  "85": "CL",
+  "86": "CL",
+  "87": "AT",
+  "88": "CL",
+  "89": "AT",
+  "90": "EM",
+  "91": "NA",
+  "92": "CAT",
+  "93": "AT",
+  "94": "CG",
+  "95": "AT",
+  "96": "AT",
+  "97": "CL",
+  "98": "CL",
+  "99": "CL",
+  "100": "CAT",
+  "101": "AT",
+  "102": "FR",
+  "103": "CG",
+  "104": "AT",
+  "105": "NA",
+  "106": "AT",
+  "107": "AT",
+  "108": "CG",
+  "109": "CL",
+  "110": "AT",
+  "111": "EM",
+  "112": "CG",
+  "113": "CL",
+  "114": "CG",
+  "115": "PR",
+  "116": "CL",
+  "117": "CL",
+  "118": "PR",
+  "119": "FR",
+  "120": "CG",
+  "121": "CAT",
+  "122": "PR",
+  "123": "PR",
+  "124": "FR"
+ },
+ "fam": [
+  [
+   "Which ion has maximum/minimum coagulating power for a negative sol (cation order Al³⁺ > Ba²⁺ > Na⁺)",
+   [
+    4,
+    8,
+    75,
+    103
+   ]
+  ],
+  [
+   "Which anion has maximum/minimum coagulating power for a positive sol ([Fe(CN)6]⁴⁻ > PO4³⁻ > SO4²⁻ > Cl⁻)",
+   [
+    22,
+    29,
+    49,
+    66,
+    68
+   ]
+  ],
+  [
+   "Mixed list of ions: highest/least precipitating power",
+   [
+    114,
+    120
+   ]
+  ],
+  [
+   "Identify the positively / negatively charged sol",
+   [
+    3,
+    39,
+    56,
+    59,
+    81,
+    94,
+    108
+   ]
+  ],
+  [
+   "Identify multimolecular / macromolecular colloid (S8, gold sol vs proteins, nylon, starch)",
+   [
+    21,
+    43,
+    48,
+    70,
+    71,
+    88,
+    99,
+    109,
+    113
+   ]
+  ],
+  [
+   "Type of colloid / dispersed phase and medium of fog, cloud, milk, cheese, soap lather",
+   [
+    6,
+    13,
+    45,
+    61,
+    64,
+    67,
+    72,
+    86
+   ]
+  ],
+  [
+   "Oil-in-water vs water-in-oil emulsion examples",
+   [
+    25,
+    31,
+    62,
+    111
+   ]
+  ],
+  [
+   "Statements about oil-in-water emulsion",
+   [
+    2,
+    90
+   ]
+  ],
+  [
+   "Which gas is adsorbed most/least (higher critical temperature)",
+   [
+    35,
+    41,
+    55,
+    74,
+    106
+   ]
+  ],
+  [
+   "Freundlich isotherm: equation, slope 1/n or intercept log k",
+   [
+    52,
+    60,
+    102,
+    119,
+    124
+   ]
+  ],
+  [
+   "Dimensionality of a nanostructure (thin film 2-D, nanoparticle 0-D, all three dimensions <100 nm)",
+   [
+    15,
+    24,
+    28,
+    32,
+    38,
+    78,
+    91,
+    105
+   ]
+  ],
+  [
+   "Silver nanoparticles as bacterial disinfectant in filters",
+   [
+    12,
+    46,
+    47
+   ]
+  ],
+  [
+   "Electrophoresis: movement of colloidal particles in an electric field / its use",
+   [
+    17,
+    20,
+    54,
+    118
+   ]
+  ],
+  [
+   "Tyndall effect: scattering of light by colloidal particles",
+   [
+    27,
+    115,
+    122
+   ]
+  ],
+  [
+   "Sorption: adsorption and absorption together, identify example",
+   [
+    11,
+    57,
+    96
+   ]
+  ],
+  [
+   "Phenomenon NOT exhibited by adsorption (bulk)",
+   [
+    87,
+    89
+   ]
+  ],
+  [
+   "True/false statement about adsorption in general",
+   [
+    1,
+    77,
+    101
+   ]
+  ],
+  [
+   "Which is NOT a characteristic of chemisorption (multimolecular layer)",
+   [
+    37,
+    95
+   ]
+  ],
+  [
+   "Statements about lyophilic colloids",
+   [
+    34,
+    69,
+    85
+   ]
+  ],
+  [
+   "Catalyst in Haber process / role of Al2O3",
+   [
+    7,
+    16
+   ]
+  ],
+  [
+   "Catalyst for hydrogenation of vegetable oil",
+   [
+    9,
+    14
+   ]
+  ],
+  [
+   "Catalyst for CO + H2O → CO2 + H2 (Fe–Cr)",
+   [
+    51,
+    83
+   ]
+  ],
+  [
+   "Role of glycerol in decomposition of H2O2 (inhibitor)",
+   [
+    26,
+    40
+   ]
+  ],
+  [
+   "Sol-gel / wet chemical synthesis steps",
+   [
+    53,
+    84
+   ]
+  ],
+  [
+   "Instrument for characterising nanomaterials (SEM, FTIR)",
+   [
+    42,
+    65
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   124,
+   "Section is 'more than one correct answer': option B x = m·k·p^(1/n) is the same equation as A, so A and B are both correct; key gives only A"
+  ]
+ ],
+ "notes": "Theory-heavy chapter; only FR is formula-based. #23 (fluorescein adsorption indicator) put in AT. #46 and #47 are identical duplicates. #116, #117 (hydrophobic sol, starch forms sol) put in CL; #123 peptization in PR."
+}

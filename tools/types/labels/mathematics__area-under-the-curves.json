@@ -1,0 +1,394 @@
+{
+ "chapter": "mathematics__area-under-the-curves",
+ "range": [
+  1,
+  126
+ ],
+ "types": {
+  "XA": {
+   "name": "Curve and the x-axis (polynomial, between roots or ordinates)",
+   "method": "Area = ∫|y|dx; find the roots, split where the curve crosses the x-axis and add absolute values"
+  },
+  "LN": {
+   "name": "Region bounded by straight lines only",
+   "method": "Integrate the line (taking |y|) or use triangle/trapezium/rectangle areas; split at the axis crossing"
+  },
+  "YA": {
+   "name": "Curve and the y-axis between horizontal lines",
+   "method": "Write x = f(y) and integrate ∫x dy between y = c and y = d"
+  },
+  "PL": {
+   "name": "Between a curve (parabola) and a straight line",
+   "method": "Solve for the intersection points, Area = ∫(upper − lower)dx (or right − left in y); y² = 4ax with y = mx gives 8a²/3m³, with x = k gives (8/3)√a·k^{3/2}"
+  },
+  "PP": {
+   "name": "Between two parabolas / two curves",
+   "method": "Find intersections, integrate the difference; y² = 4ax and x² = 4by give 16ab/3"
+  },
+  "CI": {
+   "name": "Circle, ellipse or hyperbola regions",
+   "method": "∫√(a²−x²)dx = (x/2)√(a²−x²) + (a²/2)sin⁻¹(x/a); ellipse area πab; ∫√(x²−a²)dx for a hyperbola; use symmetry"
+  },
+  "MOD": {
+   "name": "Modulus curves (|x|, |x − a|)",
+   "method": "Sketch the V-shapes; the region is a triangle/square, or split the integral at the corner"
+  },
+  "TR": {
+   "name": "Trigonometric, exponential and log curves",
+   "method": "Integrate sin, cos, eˣ, log x over the interval, splitting where the curve changes sign"
+  },
+  "PAR": {
+   "name": "Find a parameter from a given area",
+   "method": "Write the area in terms of the unknown (k, a, b, α), set it equal to the given value and solve"
+  },
+  "REG": {
+   "name": "Region given by inequalities {(x, y): ...}",
+   "method": "Sketch every boundary, find corner points, split the region and integrate each piece"
+  },
+  "VOL": {
+   "name": "Volume of revolution",
+   "method": "V = π∫y²dx about the x-axis"
+  }
+ },
+ "q": {
+  "1": "MOD",
+  "2": "XA",
+  "3": "PL",
+  "4": "XA",
+  "5": "LN",
+  "6": "PL",
+  "7": "PP",
+  "8": "MOD",
+  "9": "PP",
+  "10": "PL",
+  "11": "LN",
+  "12": "PP",
+  "13": "CI",
+  "14": "YA",
+  "15": "MOD",
+  "16": "XA",
+  "17": "CI",
+  "18": "PAR",
+  "19": "REG",
+  "20": "PAR",
+  "21": "LN",
+  "22": "TR",
+  "23": "LN",
+  "24": "PL",
+  "25": "LN",
+  "26": "PP",
+  "27": "MOD",
+  "28": "CI",
+  "29": "PAR",
+  "30": "PAR",
+  "31": "YA",
+  "32": "CI",
+  "33": "TR",
+  "34": "PAR",
+  "35": "TR",
+  "36": "CI",
+  "37": "PL",
+  "38": "MOD",
+  "39": "PAR",
+  "40": "CI",
+  "41": "XA",
+  "42": "PP",
+  "43": "PL",
+  "44": "PL",
+  "45": "PAR",
+  "46": "YA",
+  "47": "MOD",
+  "48": "PL",
+  "49": "CI",
+  "50": "PL",
+  "51": "TR",
+  "52": "PP",
+  "53": "REG",
+  "54": "PL",
+  "55": "LN",
+  "56": "PL",
+  "57": "YA",
+  "58": "REG",
+  "59": "CI",
+  "60": "PL",
+  "61": "PP",
+  "62": "PL",
+  "63": "PAR",
+  "64": "PL",
+  "65": "PL",
+  "66": "PL",
+  "67": "CI",
+  "68": "MOD",
+  "69": "PP",
+  "70": "PAR",
+  "71": "LN",
+  "72": "CI",
+  "73": "TR",
+  "74": "XA",
+  "75": "MOD",
+  "76": "XA",
+  "77": "CI",
+  "78": "XA",
+  "79": "REG",
+  "80": "REG",
+  "81": "PAR",
+  "82": "PL",
+  "83": "PL",
+  "84": "PL",
+  "85": "XA",
+  "86": "PL",
+  "87": "TR",
+  "88": "REG",
+  "89": "PL",
+  "90": "LN",
+  "91": "XA",
+  "92": "LN",
+  "93": "PP",
+  "94": "PL",
+  "95": "PL",
+  "96": "PL",
+  "97": "YA",
+  "98": "PL",
+  "99": "PL",
+  "100": "PL",
+  "101": "TR",
+  "102": "PL",
+  "103": "TR",
+  "104": "YA",
+  "105": "PP",
+  "106": "XA",
+  "107": "XA",
+  "108": "PL",
+  "109": "CI",
+  "110": "TR",
+  "111": "XA",
+  "113": "XA",
+  "114": "PL",
+  "115": "TR",
+  "116": "LN",
+  "117": "PL",
+  "118": "YA",
+  "119": "LN",
+  "120": "XA",
+  "121": "PL",
+  "122": "CI",
+  "123": "YA",
+  "124": "VOL",
+  "125": "PL",
+  "126": "LN"
+ },
+ "fam": [
+  [
+   "y = 2x − x² or y = 4x − x² and the x-axis",
+   [
+    2,
+    4,
+    16,
+    41,
+    91,
+    111,
+    120
+   ]
+  ],
+  [
+   "y = x² + k, a line y = x (+c), x = 0 and x = a",
+   [
+    3,
+    43,
+    60,
+    62,
+    64,
+    84,
+    86
+   ]
+  ],
+  [
+   "Square from modulus lines: y = 1 − |x| and y = |x| − 1 (or |x| and 4 − |x|)",
+   [
+    1,
+    8,
+    15
+   ]
+  ],
+  [
+   "y = |x − a| between x = a − 1 and x = a + 1 and the x-axis",
+   [
+    27,
+    38,
+    47,
+    68
+   ]
+  ],
+  [
+   "y² = 4ax and its latus rectum or a double ordinate x = k",
+   [
+    6,
+    18,
+    37,
+    48,
+    94,
+    108,
+    114
+   ]
+  ],
+  [
+   "Two parabolas y² = 4ax and x² = 4by (16ab/3)",
+   [
+    7,
+    26,
+    63,
+    93,
+    105
+   ]
+  ],
+  [
+   "Parabola (y² = 4ax or y = x²) and a line y = mx through the origin",
+   [
+    34,
+    50,
+    89,
+    96,
+    98,
+    99,
+    100,
+    121,
+    125
+   ]
+  ],
+  [
+   "Parabola x² = ky (or y = kx²) with the y-axis between y = c and y = d",
+   [
+    14,
+    29,
+    57,
+    104,
+    118
+   ]
+  ],
+  [
+   "y² = x, the line y = 4 and the y-axis",
+   [
+    97,
+    123
+   ]
+  ],
+  [
+   "Smaller part of a circle cut off by a vertical line x = c",
+   [
+    28,
+    40,
+    72
+   ]
+  ],
+  [
+   "Circle in the first quadrant (quarter circle)",
+   [
+    13,
+    36,
+    59
+   ]
+  ],
+  [
+   "Semicircle or semi-ellipse y = k√(a² − x²) and the x-axis",
+   [
+    32,
+    77
+   ]
+  ],
+  [
+   "Circle x² + y² = r² and parabola y² = kx: common region",
+   [
+    17,
+    122
+   ]
+  ],
+  [
+   "x² + y² ≤ 1 and y² ≤ 1 − x",
+   [
+    80,
+    88
+   ]
+  ],
+  [
+   "y = sin x, y = cos x from x = 0 to π/4",
+   [
+    22,
+    87
+   ]
+  ],
+  [
+   "Parabola and a line meeting where x² = x + 2 (x = −1, 2)",
+   [
+    44,
+    56,
+    65
+   ]
+  ],
+  [
+   "y = (x + 1)², y = (x − 1)² and y = 1/4",
+   [
+    61,
+    69
+   ]
+  ],
+  [
+   "y = a√x + bx through (1, 2), area 8 with x = 4",
+   [
+    45,
+    70
+   ]
+  ],
+  [
+   "y = √x, 2y − x + 3 = 0 and the x-axis in the first quadrant",
+   [
+    66,
+    82
+   ]
+  ],
+  [
+   "y² = x and x + y = 2 in the first quadrant",
+   [
+    95,
+    102
+   ]
+  ],
+  [
+   "Two lines y = mx + 1, y = nx + 1 and x = k",
+   [
+    55,
+    71,
+    119
+   ]
+  ],
+  [
+   "y = x, the x-axis and x = −a, x = b",
+   [
+    21,
+    92,
+    126
+   ]
+  ],
+  [
+   "Two parabolas y = kx², y = x²/m and a horizontal line y = c",
+   [
+    42,
+    52
+   ]
+  ],
+  [
+   "A line ax + by = c, the x-axis and two ordinates x = p, x = q",
+   [
+    5,
+    11,
+    90
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   67,
+   "area of x² − y² = 9 and its latus rectum = 2∫ from 3 to 3√2 of √(x² − 9)dx = 9[√2 − log(√2 + 1)]; key D gives 18[...]; correct is A"
+  ]
+ ],
+ "notes": "#51: |cos 2x| changes sign on [π/4, π/3]; key C (2:1) uses the signed integral, the true area ratio 2√3 : (4 − √3) is not an option. #124 is a volume of revolution (type VOL, one question). #23 (line with y-axis) is in LN. No questions #112 on the sheets."
+}

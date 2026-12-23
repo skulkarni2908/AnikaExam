@@ -36,9 +36,19 @@
    "Same mass at constant T and volume: pressure ∝ 1/M, so H₂ (A) is highest, not Cl₂ (D); cf. #37 keyed A"
   ],
   [
+   "chemistry__surface-chemistry",
+   124,
+   "Section is 'more than one correct answer': option B x = m·k·p^(1/n) is the same equation as A, so A and B are both correct; key gives only A"
+  ],
+  [
    "chemistry__thermodynamics",
    225,
    "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
+  ],
+  [
+   "mathematics__area-under-the-curves",
+   67,
+   "area of x² − y² = 9 and its latus rectum = 2∫ from 3 to 3√2 of √(x² − 9)dx = 9[√2 − log(√2 + 1)]; key D gives 18[...]; correct is A"
   ],
   [
    "mathematics__circle",
@@ -240,8 +250,16 @@
    "225 -> nanochemistry (MH Std 12 Green Chemistry and Nanochemistry; no such chapter in data, nearest is chemistry__environmental-chemistry): 2-D nanostructure question. Exact duplicates: 211=216, 212=217. Keys spot-checked by calculation for most numericals; none found wrong. #325 (NaCl/KCl 'not isomorphous') follows the Maharashtra textbook convention, consistent with #249."
   ],
   [
+   "chemistry__some-basic-concepts-of-chemistry",
+   "Misfiled: 84 -> chemistry__aldehyde-and-ketone; 89 -> chemistry__chemical-kinetics; 91 -> chemistry__solid-state (options all ~10^23 cm³, none matches the computed 2.39×10⁻²³ cm³; key not verifiable); 94 -> chemistry__atomic-structure (question text truncated); 96 -> chemistry__thermodynamics (options in J do not match kJ/mol ask); 99 -> chemistry__thermodynamics; 102 -> chemistry__chemical-kinetics (initial concentration not given, key not verifiable). 117 (inert gas in chromatography, key Ar) kept under L; textbooks usually cite He as GC carrier gas, so key is questionable but not listed. 35 uses volume strength of H₂O₂ (67.2 vol → 6 M → 20.4%), labelled C. All other keys checked by calculation and look right."
+  ],
+  [
    "chemistry__states-of-matter",
    "#41 is absent from the sheets (numbering jumps 40 -> 42), so 100 questions; #100 (actual volume of molecules in 20 cm³ water, key 10 cm³) looks odd but was not flagged. #88 key 48.1 °C (CO₂ obeys Boyle's law above it) accepted."
+  ],
+  [
+   "chemistry__surface-chemistry",
+   "Theory-heavy chapter; only FR is formula-based. #23 (fluorescein adsorption indicator) put in AT. #46 and #47 are identical duplicates. #116, #117 (hydrophobic sol, starch forms sol) put in CL; #123 peptization in PR."
   ],
   [
    "chemistry__thermodynamics",
@@ -254,6 +272,10 @@
   [
    "mathematics__application-of-derivatives",
    "#271 does not exist in the sheets (numbering jumps 270 -> 272). Misfiled: 247, 273 -> differential equations / integrals (integrate dP/dx); 275 -> differentiation (chain rule); 328 -> differential equations (Newton's law of cooling); 352 -> differentiation (implicit); 416 -> numerical methods (Newton-Raphson, old syllabus). Family 'Normal to x = θ + sin θ, y = 1 + cos θ at θ = π/2' also includes part-1 #207 (not in a part-1 family). 'Max/min of 2x³-15x²+36x-48' family reused for the 3x³-18x²+27x-40 on {x²+30 ≤ 11x} variant (same set-up, new numbers). Key caveats, not listed as wrong: #308/#386 key 56 is the position s(3); the distance actually moved from t=0 is 54 (not an option). #337 key D needs S(4) = 16 (literal 'distance 16 from start' gives -2). #328 key B has the right form but the constant 0.0301 is log₁₀2/10, should be ln2/10 = 0.0693; no option is exactly right. #353 key B assumes a > 1. #351 point (2,5) is not on y = sin(πx/4) (typo in source)."
+  ],
+  [
+   "mathematics__area-under-the-curves",
+   "#51: |cos 2x| changes sign on [π/4, π/3]; key C (2:1) uses the signed integral, the true area ratio 2√3 : (4 − √3) is not an option. #124 is a volume of revolution (type VOL, one question). #23 (line with y-axis) is in LN. No questions #112 on the sheets."
   ],
   [
    "mathematics__circle",
