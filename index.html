@@ -40,6 +40,22 @@ input[type=number],select{font:inherit;padding:7px 9px;border:1px solid var(--li
 .opt.right{background:var(--ok);border-color:var(--ok);color:#fff}.opt.wrong{background:var(--bad);border-color:var(--bad);color:#fff}.opt:disabled{opacity:1;cursor:default}
 .opt.sel{background:var(--pri);border-color:var(--pri);color:#fff}
 .pal{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.st{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 4px;font-weight:700;font-size:13px;color:#fff;position:relative;border:1px solid transparent;box-sizing:border-box}
+.st.nv{background:#eef0f3;color:#333;border-color:#c9ced6;border-radius:4px}
+.st.na{background:#e5533d;border-radius:4px 4px 14px 14px}
+.st.a{background:#2e9e4f;border-radius:14px 14px 4px 4px}
+.st.m{background:#7b4bb7;border-radius:50%;min-width:30px}
+.st.am{background:#7b4bb7;border-radius:50%;min-width:30px}
+.st.am::after{content:"✓";position:absolute;right:-4px;bottom:-4px;background:#2e9e4f;color:#fff;border-radius:50%;width:15px;height:15px;font-size:10px;line-height:15px;text-align:center;border:1px solid #fff}
+.st.g{background:#f2b705;color:#222;border-radius:4px}
+.st.cur{outline:3px solid #1a56db;outline-offset:1px}
+.pal button.st{width:100%;height:32px;padding:0;cursor:pointer}
+.sumgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:8px 0 14px}
+.sumtile{border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;align-items:center;gap:10px}
+.sumtile b{font-size:22px;display:block;line-height:1}
+.sumtile span.l{font-size:12px;color:var(--mut)}
+.sumpal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:8px;margin:6px 0 4px}
+.sumpal .st{cursor:pointer}
 .pal button{padding:6px 0;font-size:13px}
 .pal button.ans{background:var(--okbg);border-color:var(--ok)}
 .pal button.mk{background:var(--warnbg);border-color:var(--warn)}
@@ -472,29 +488,40 @@ function qStatus(i){ const a=!!T.ans[i], m=!!T.mark[i], v=!!(T.visited&&T.visite
   return a&&m?"am":a?"a":m?"m":v?"na":"nv" }
 function statusCounts(from,to){ const c={a:0,na:0,nv:0,m:0,am:0,g:0,n:to-from};
   for(let i=from;i<to;i++){ c[qStatus(i)]++; if(T.guess[i]&&T.ans[i]) c.g++ } return c }
+const STL={a:"Answered",na:"Not answered",nv:"Not visited",m:"Marked for review",am:"Answered & marked for review",g:"Guessed (answered)"};
+function legend(c,small){ return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin-top:12px;font-size:${small?12:13}px">${["a","na","nv","m","am"].map(k=>`<div style="display:flex;align-items:center;gap:8px"><span class="st ${k}" style="min-width:${small?30:34}px;height:${small?26:30}px">${c[k]}</span><span>${STL[k]}</span></div>`).join("")}</div>` }
 function showSubmitSummary(SC,onYes){
   account(); const secs=T.sections?T.sections.map((c,k)=>({name:c.name,a:c.a,b:c.b,cur:k===T.sec,done:k<T.sec})):[{name:"All questions",a:0,b:T.qs.length,cur:true}];
-  const cols=[["n","Total"],["a","Answered"],["na","Not answered"],["nv","Not visited"],["m","Marked for review"],["am","Answered & marked"],["g","Guessed"]];
-  const rows=secs.map(sc=>{const c=statusCounts(sc.a,sc.b);return `<tr${sc.cur?' style="font-weight:600"':""}><td>${esc(sc.name)}${sc.done?' <span class="muted">(submitted)</span>':""}</td>${cols.map(([k])=>`<td class="num">${c[k]}</td>`).join("")}</tr>`}).join("");
   const last=!T.sections||T.sec===T.sections.length-1;
-  const msg=T.sections&&!last?"Once you submit this section you cannot come back to it.":"Once you submit, the test ends and is graded.";
+  const cur=secs.find(x=>x.cur), c=statusCounts(cur.a,cur.b), left=c.na+c.nv+c.m;
+  const tile=(k,label,n)=>`<div class="sumtile"><span class="st ${k}">${n}</span><div><b>${n}</b><span class="l">${label}</span></div></div>`;
+  const table=T.sections?`<div style="overflow-x:auto"><table style="margin-top:6px"><tr><th>Section</th><th class="num">Questions</th>${["a","na","nv","m","am"].map(k=>`<th class="num"><span class="st ${k}" style="min-width:26px;height:22px;font-size:11px">&nbsp;</span><div style="font-size:11px;font-weight:400">${STL[k]}</div></th>`).join("")}</tr>`+secs.map(sc=>{const q=statusCounts(sc.a,sc.b);return `<tr${sc.cur?' style="font-weight:700;background:var(--pri2)"':""}><td>${esc(sc.name)}${sc.done?' <span class="muted">· submitted</span>':sc.cur?' <span class="muted">· now</span>':' <span class="muted">· next</span>'}</td><td class="num">${q.n}</td>${["a","na","nv","m","am"].map(k=>`<td class="num">${sc.done||sc.cur?q[k]:"—"}</td>`).join("")}</tr>`}).join("")+`</table></div>`:"";
+  const grid=`<div class="sumpal">${T.qs.map((x,i)=>i<cur.a||i>=cur.b?"":`<span class="st ${qStatus(i)}" data-jump="${i}" title="Q${i+1}: ${STL[qStatus(i)]}${T.guess[i]?" · guessed":""}">${i+1}</span>`).join("")}</div>`;
+  const warn = left ? `<div style="background:#fdecea;border:1px solid #f3b8b0;color:#8a1c12;border-radius:8px;padding:10px 12px;margin:8px 0"><b>${left} question${left>1?"s":""} without an answer</b> (${c.na} not answered, ${c.nv} not visited${c.m?", "+c.m+" marked but not answered":""}). Tap a number below to go to it.</div>`
+                     : `<div style="background:#e7f6ec;border:1px solid #a8dcb9;color:#1d6b35;border-radius:8px;padding:10px 12px;margin:8px 0"><b>All ${c.n} questions answered.</b></div>`;
   const d=document.createElement("div"); d.id="subsum";
-  d.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:flex;align-items:center;justify-content:center;padding:12px";
-  d.innerHTML=`<div class="card" style="max-width:860px;width:100%;max-height:90vh;overflow:auto;margin:0"><h2>${T.sections&&!last?"Submit section "+(T.sec+1)+"?":"Submit the test?"}</h2>
-    <div style="overflow-x:auto"><table><tr><th>Section</th>${cols.map(([,l])=>`<th class="num">${l}</th>`).join("")}</tr>${rows}</table></div>
-    <p class="muted" style="margin:10px 0">${msg} "Marked for review" questions without an answer score nothing; "Answered & marked" ones are graded.</p>
-    <div class="row"><button id="subno">Go back to the test</button><span class="sp"></span><button class="pri" id="subyes">${T.sections&&!last?"Submit section":"Submit test"}</button></div></div>`;
+  d.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40;display:flex;align-items:center;justify-content:center;padding:10px";
+  d.innerHTML=`<div class="card" style="max-width:900px;width:100%;max-height:92vh;overflow:auto;margin:0">
+    <h2 style="margin-bottom:2px">${T.sections&&!last?"Submit section "+(T.sec+1)+": "+esc(cur.name)+"?":"Exam summary"}</h2>
+    <div class="muted" style="font-size:13px">${esc(cur.name)} · ${c.n} questions${T.sections?" · section "+(T.sec+1)+" of "+T.sections.length:""}</div>
+    ${warn}
+    <div class="sumgrid">${tile("a","Answered",c.a)}${tile("na","Not answered",c.na)}${tile("nv","Not visited",c.nv)}${tile("m","Marked for review",c.m)}${tile("am","Answered & marked",c.am)}${tile("g","Guessed",c.g)}</div>
+    ${grid}
+    ${table}
+    <p class="muted" style="font-size:12px;margin:10px 0">"Answered & marked for review" questions <b>are</b> graded. "Marked for review" without an answer scores nothing. ${T.sections&&!last?"<b>You cannot return to this section after submitting it.</b>":"Submitting ends the test."}</p>
+    <div class="row"><button id="subno">← Back to the test</button><span class="sp"></span><button class="pri" id="subyes" style="background:${left?"#c2410c":""}">${T.sections&&!last?"Yes, submit section "+(T.sec+1):"Yes, submit the test"}</button></div></div>`;
   document.body.appendChild(d);
   $("#subno").onclick=()=>d.remove(); $("#subyes").onclick=()=>{ d.remove(); onYes() };
+  d.querySelectorAll("[data-jump]").forEach(e=>e.onclick=()=>{ d.remove(); go(+e.dataset.jump) });
 }
 function renderTest(){
-  (T.visited=T.visited||[])[T.i]=1;
   view="test"; document.body.classList.add("testing");
   $("#hdrhome").classList.remove("hide");
   const SC=T.sections?T.sections[T.sec]:null, lo=SC?SC.a:0, hi=SC?SC.b:T.qs.length;
   $("#hdrinfo").textContent = SC ? "Mock paper · Section "+(T.sec+1)+" of "+T.sections.length+": "+SC.name : T.qs.length+" questions";
   const q=T.qs[T.i];
-  const pal = T.qs.map((x,i)=>i<lo||i>=hi?"":`<button data-go="${i}" class="${T.ans[i]?"ans":""} ${T.mark[i]?"mk":""} ${i===T.i?"cur":""}">${i+1}</button>`).join("");
+  (T.visited=T.visited||[])[T.i]=1;
+  const pal = T.qs.map((x,i)=>i<lo||i>=hi?"":`<button data-go="${i}" class="st ${qStatus(i)} ${i===T.i?"cur":""}" title="${STL[qStatus(i)]}${T.guess[i]?" · guessed":""}">${i+1}</button>`).join("");
   const answered=T.ans.filter((a,i)=>a&&i>=lo&&i<hi).length;
   app.innerHTML = `<div class="testwrap"><div class="card">
     <div class="row" style="justify-content:space-between"><div><span class="tag">${SUBJ[q.subj]}</span><span class="muted">${esc(CH[q.ch].name)}</span></div><div><span id="qtimer" class="qt muted"></span> &nbsp; <b>Question ${T.i+1}</b> <span class="muted">of ${T.qs.length}</span></div></div>
@@ -506,7 +533,7 @@ function renderTest(){
     <p class="muted" style="margin:10px 0 0;font-size:13px">Keys: A–D to answer, G to tick guessing, ← → to move, M to mark${T.instant?", F to flag the key as doubtful":""}.</p>
   </div>
   <div><div class="card"><h2>${SC?esc(SC.name):"Questions"}</h2><div class="pal">${pal}</div>
-    <p class="muted" style="margin:10px 0 0;font-size:13px"><span style="color:var(--ok)">■</span> answered (${answered}) &nbsp; <span style="color:var(--warn)">■</span> marked (${T.mark.filter((m,i)=>m&&i>=lo&&i<hi).length})</p>
+    ${legend(statusCounts(lo,hi),true)}
     <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">${SC?(T.sec<T.sections.length-1?"Submit section "+(T.sec+1)+" and go on":"Submit paper"):"Submit test"}</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
   const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()};
@@ -626,7 +653,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.23-1910"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.23-1930"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
