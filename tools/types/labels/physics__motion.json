@@ -1,0 +1,273 @@
+{
+ "chapter": "physics__motion",
+ "range": [
+  1,
+  77
+ ],
+ "types": {
+  "KE": {
+   "name": "Equations of uniformly accelerated motion (nth second, stopping distance, mid-point speed)",
+   "method": "v = u + at, s = ut + ½at², v² = u² + 2as, sₙ = u + a(n − ½); stopping distance ∝ v²; check whether the body stops before the time asked"
+  },
+  "FF": {
+   "name": "Vertical motion under gravity: free fall and thrown up",
+   "method": "Same equations with a = −g; h = ½gt², v² = 2gh, time up = u/g, H = u²/2g; bounce: speed ratio = √(h₂/h₁)"
+  },
+  "AV": {
+   "name": "Average speed / velocity; distance vs displacement",
+   "method": "Average speed = total distance / total time (equal halves: 2uv/(u+v)); displacement = straight-line chord"
+  },
+  "GR": {
+   "name": "Motion graphs (x–t, v–t, a–t)",
+   "method": "Slope of x–t = velocity, slope of v–t = acceleration, area under v–t = displacement (|area| = distance), area under a–t = change in velocity"
+  },
+  "CAL": {
+   "name": "Position given as a function of time: differentiate",
+   "method": "v = dx/dt, a = d²x/dt²; speed = √(vₓ² + v_y²); equate velocities or set a = 0; a = F/m for a constant force vector"
+  },
+  "RV": {
+   "name": "Relative motion and two bodies meeting (chase, crossing trains, river, aircraft)",
+   "method": "Use velocity of one relative to the other; perpendicular chase: (Vt)² = a² + (V₁t)²; boat straight across: V_B sinθ = V_W"
+  },
+  "PJ": {
+   "name": "Projectile: maximum height, range, time of flight and their ratios",
+   "method": "H = u²sin²θ/2g, R = u²sin2θ/g, T = 2u sinθ/g; R/H = 4/tanθ; T = 2√(2H/g); complementary angles give equal range"
+  },
+  "PV": {
+   "name": "Projectile: velocity, momentum or speed at a point of the path",
+   "method": "Horizontal component u cosθ stays constant; speed at top = u cosθ; vertical component reverses so Δp = 2mu sinθ"
+  },
+  "HP": {
+   "name": "Horizontal projection from a height",
+   "method": "t = √(2h/g), horizontal distance = u·t"
+  },
+  "TH": {
+   "name": "Concepts: velocity, speed, acceleration statements",
+   "method": "Recall definitions: zero velocity can have acceleration, constant velocity means constant speed, s ∝ t² means constant acceleration"
+  }
+ },
+ "q": {
+  "1": "KE",
+  "2": "AV",
+  "3": "FF",
+  "4": "AV",
+  "5": "AV",
+  "6": "PJ",
+  "7": "PJ",
+  "8": "PJ",
+  "9": "PV",
+  "10": "RV",
+  "11": "PJ",
+  "12": "RV",
+  "13": "PJ",
+  "14": "PJ",
+  "15": "PJ",
+  "16": "PJ",
+  "17": "PJ",
+  "18": "FF",
+  "19": "RV",
+  "20": "PV",
+  "21": "FF",
+  "22": "GR",
+  "23": "KE",
+  "24": "FF",
+  "25": "KE",
+  "26": "FF",
+  "27": "RV",
+  "28": "RV",
+  "29": "PJ",
+  "30": "GR",
+  "31": "CAL",
+  "32": "KE",
+  "33": "GR",
+  "34": "RV",
+  "35": "CAL",
+  "36": "KE",
+  "37": "CAL",
+  "38": "FF",
+  "39": "CAL",
+  "40": "KE",
+  "41": "GR",
+  "42": "AV",
+  "43": "GR",
+  "44": "GR",
+  "45": "PJ",
+  "46": "KE",
+  "47": "TH",
+  "48": "CAL",
+  "49": "RV",
+  "50": "FF",
+  "51": "PJ",
+  "52": "TH",
+  "53": "FF",
+  "54": "CAL",
+  "55": "KE",
+  "56": "RV",
+  "57": "FF",
+  "58": "PJ",
+  "59": "PJ",
+  "60": "AV",
+  "61": "PJ",
+  "62": "HP",
+  "63": "PV",
+  "64": "PJ",
+  "65": "FF",
+  "66": "KE",
+  "67": "FF",
+  "68": "HP",
+  "69": "PJ",
+  "70": "RV",
+  "71": "TH",
+  "72": "KE",
+  "73": "FF",
+  "74": "TH",
+  "75": "PV",
+  "76": "FF",
+  "77": "FF"
+ },
+ "fam": [
+  [
+   "Time of flight of a projectile from its maximum height H",
+   [
+    7,
+    29
+   ]
+  ],
+  [
+   "Two projectiles reach the same maximum height: ratio of initial velocities",
+   [
+    8,
+    11,
+    16
+   ]
+  ],
+  [
+   "Range is n (or k) times the maximum height: find the angle",
+   [
+    14,
+    45,
+    64
+   ]
+  ],
+  [
+   "PE at highest point: ball thrown vertically vs at 60° to the vertical",
+   [
+    15,
+    58
+   ]
+  ],
+  [
+   "Speed at maximum height is half the initial speed: find H",
+   [
+    9,
+    63
+   ]
+  ],
+  [
+   "Shell fired at 30° with 196 m/s: time of flight",
+   [
+    59,
+    61
+   ]
+  ],
+  [
+   "Ball dropped from h bouncing elastically: frequency of the motion",
+   [
+    18,
+    73
+   ]
+  ],
+  [
+   "Balls thrown up, next one thrown when previous is at the top: height",
+   [
+    3,
+    65
+   ]
+  ],
+  [
+   "Boy at B runs perpendicular to AB, boy at A catches him: find t",
+   [
+    19,
+    27,
+    28
+   ]
+  ],
+  [
+   "v–t graph: ratio of displacement to distance",
+   [
+    22,
+    33
+   ]
+  ],
+  [
+   "x = at², y = bt² (or αt³, βt³): speed of the particle",
+   [
+    31,
+    37
+   ]
+  ],
+  [
+   "Two cars with x₁(t), x₂(t): time when velocities are equal",
+   [
+    39,
+    54
+   ]
+  ],
+  [
+   "Bullet slows from V to V/2 in 30 cm: further penetration",
+   [
+    40,
+    55
+   ]
+  ],
+  [
+   "Brakes applied 400 m before a red signal at 15 m/s, 0.3 m/s²: position after 1 minute",
+   [
+    46,
+    66
+   ]
+  ],
+  [
+   "A with uniform acceleration, B with uniform velocity start together: meeting time",
+   [
+    49,
+    70
+   ]
+  ],
+  [
+   "Body released from a tower of height H takes T: height after a fraction of T",
+   [
+    38,
+    57
+   ]
+  ],
+  [
+   "Half the distance at one speed, half at another: average speed",
+   [
+    42,
+    60
+   ]
+  ],
+  [
+   "Body dropped from a horizontally flying aeroplane: horizontal distance",
+   [
+    62,
+    68
+   ]
+  ],
+  [
+   "Braking: deceleration or stopping distance when the speed is scaled",
+   [
+    25,
+    72
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   66,
+   "Vehicle stops after 50 s at 375 m, i.e. 25 m from the light (same set-up as #46, key D 25 m); 40 m (key C) matches nothing. Correct is A"
+  ]
+ ],
+ "notes": "#50 (steel ball in glycerine): my working gives ≈3.9 m, not matching any option cleanly; key C left as is. #35 (constant force vector on a mass) put under CAL as vector kinematics."
+}

@@ -156,6 +156,11 @@
    "The couple MB sinθ halves when θ goes from 90° to 30°, so the magnet must be rotated through 60° = sin⁻¹(0.866), option A; key D (sin⁻¹0.5 = 30°) is the final angle with the field, not the angle of rotation"
   ],
   [
+   "physics__motion",
+   66,
+   "Vehicle stops after 50 s at 375 m, i.e. 25 m from the light (same set-up as #46, key D 25 m); 40 m (key C) matches nothing. Correct is A"
+  ],
+  [
    "physics__ray-optics",
    69,
    "Objective of a compound microscope has short focal length and small aperture (as #204 keys D); key C 'small and large' looks wrong; correct is D"
@@ -210,6 +215,10 @@
   [
    "chemistry__chemical-kinetics",
    "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
+  ],
+  [
+   "chemistry__chemistry-in-everyday-life",
+   "Questions 5 (ZnO/TiO2 sunscreen), 12, 16, 19, 21 are nanochemistry (MHT CET 'Green chemistry and nanochemistry'); there is no such chapter in the app, so they are kept here under type NA rather than X. #84 key D (preservative and antioxidant) accepted as the source's view."
   ],
   [
    "chemistry__compounds-containing-nitrogen",
@@ -380,6 +389,10 @@
    "No #91 in the source (109 questions). #42: every option includes 3π/2, where tan and sec are undefined; the correct set is {π/6, 5π/6}, so key C is only the closest option (question flawed). #110 question text is cut off ('where $\\pi'); key C fits π < x < 2π. #61 calls nπ + α a 'principal' solution (source wording). All other keys checked and agree."
   ],
   [
+   "mathematics__trigonometric-ratios-and-identities",
+   "All keys worked out and agree. #43 is not in the data (no sheet entry), so 124 labelled. #94 (polar coordinates of (−2,−2)) kept in chapter under AS (quadrant of the angle). #24 (tan of multiples of π/3) put under AS."
+  ],
+  [
    "mathematics__vector-algebra",
    "Numbers 143, 185, 223 do not exist in this range. All keys in range were checked by working and look right. #99 key B (cos = −π/4) only works numerically with π = 22/7 (−11/14), as the question intends. #30 is loosely posed (several options fit) but key A is acceptable. Outside range, seen on last sheet: #261 states a = (4i−3j+k)/√10 which is not a unit vector (typo for the unit-vector version); its key C (−5) matches the intended problem."
   ],
@@ -446,6 +459,10 @@
   [
    "physics__magnetism-and-matter",
    "64 -> physics__electromagnetic-induction (Lenz's law, induced current in a coil). #44: with 30 oscillations/min (T = 2 s) and B doubled, T = √2 s, which is not among the options; key A (2/√3 s) reads 'increased by two times' as B becoming 3B, so the key is left as given."
+  ],
+  [
+   "physics__motion",
+   "#50 (steel ball in glycerine): my working gives ≈3.9 m, not matching any option cleanly; key C left as is. #35 (constant force vector on a mass) put under CAL as vector kinematics."
   ],
   [
    "physics__moving-charges-and-magnetism",

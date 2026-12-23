@@ -1,0 +1,343 @@
+{
+ "chapter": "mathematics__trigonometric-ratios-and-identities",
+ "range": [
+  1,
+  125
+ ],
+ "types": {
+  "AS": {
+   "name": "Allied angles, quadrant signs and value of a ratio in a given quadrant",
+   "method": "Reduce by multiples of 90°/360° (ASTC rule for signs); find other ratios from one ratio with the quadrant sign"
+  },
+  "CA": {
+   "name": "Compound angle formulas: sin/cos/tan(A ± B), tan-sum conditions",
+   "method": "sin(A±B), cos(A±B), tan(A±B) = (tanA ± tanB)/(1 ∓ tanA tanB); tanα, tanβ as roots → use sum & product"
+  },
+  "MA": {
+   "name": "Multiple and sub-multiple angles (double, triple, half angle)",
+   "method": "sin2θ = 2t/(1+t²), cos2θ = (1−t²)/(1+t²), cos3θ = 4c³−3c, tan3θ, half-angle: cos²(θ/2) = (1+cosθ)/2 with quadrant sign"
+  },
+  "TS": {
+   "name": "Sum ↔ product transformations (incl. componendo-dividendo)",
+   "method": "sinC ± sinD, cosC ± cosD = 2·…; 2cosAcosB = cos(A+B)+cos(A−B); cos(A+B)cos(A−B) = cos²A − sin²B; componendo on ratio equations"
+  },
+  "SP": {
+   "name": "Telescoping products and sums of trig values",
+   "method": "cosx·cos2x·…·cos2ⁿ⁻¹x = sin2ⁿx/(2ⁿ sinx); cotA − tanA = 2cot2A; pair complementary angles (sin²θ + cos²θ, tanθ·cotθ)"
+  },
+  "SV": {
+   "name": "Values of 18°, 36° (π/10, π/5)",
+   "method": "sin18° = (√5−1)/4, cos36° = (√5+1)/4"
+  },
+  "TRI": {
+   "name": "Conditional identities: A + B + C = π (triangle, cyclic quadrilateral, supplementary)",
+   "method": "Use C = π − (A+B): ΣtanA = ΠtanA, Σtan(A/2)tan(B/2) = 1, ΣcotAcotB = 1; opposite angles of cyclic quad sum to π"
+  },
+  "PG": {
+   "name": "Trig ratios in AP / GP / HP",
+   "method": "Write the progression condition (2b = a+c, b² = ac, 2/b = 1/a + 1/c), then transform with sum-product / compound angles"
+  },
+  "MM": {
+   "name": "Maximum / minimum of trig expressions",
+   "method": "a sinx + b cosx ∈ [−√(a²+b²), √(a²+b²)]; product → half of a cos sum, cos ≤ 1"
+  },
+  "AL": {
+   "name": "Algebraic identities and elimination",
+   "method": "sec²−tan²=1 so sec−tan = 1/(sec+tan) (same for cosec, cot); (x+1/x)² = x²+1/x²+2; square and add to eliminate θ"
+  }
+ },
+ "q": {
+  "1": "MA",
+  "2": "TS",
+  "3": "SP",
+  "4": "TS",
+  "5": "MA",
+  "6": "MA",
+  "7": "MA",
+  "8": "AS",
+  "9": "CA",
+  "10": "CA",
+  "11": "SV",
+  "12": "AL",
+  "13": "CA",
+  "14": "CA",
+  "15": "MA",
+  "16": "MA",
+  "17": "SP",
+  "18": "CA",
+  "19": "AL",
+  "20": "CA",
+  "21": "TS",
+  "22": "AS",
+  "23": "CA",
+  "24": "AS",
+  "25": "SP",
+  "26": "AL",
+  "27": "MM",
+  "28": "MA",
+  "29": "TS",
+  "30": "CA",
+  "31": "SP",
+  "32": "MA",
+  "33": "TS",
+  "34": "MA",
+  "35": "TS",
+  "36": "MM",
+  "37": "CA",
+  "38": "CA",
+  "39": "TS",
+  "40": "TS",
+  "41": "MM",
+  "42": "CA",
+  "44": "MA",
+  "45": "SP",
+  "46": "CA",
+  "47": "CA",
+  "48": "CA",
+  "49": "PG",
+  "50": "CA",
+  "51": "MA",
+  "52": "TRI",
+  "53": "MA",
+  "54": "PG",
+  "55": "TS",
+  "56": "TS",
+  "57": "CA",
+  "58": "MA",
+  "59": "MA",
+  "60": "PG",
+  "61": "TS",
+  "62": "CA",
+  "63": "CA",
+  "64": "CA",
+  "65": "AS",
+  "66": "TS",
+  "67": "TS",
+  "68": "MA",
+  "69": "CA",
+  "70": "CA",
+  "71": "MA",
+  "72": "TS",
+  "73": "CA",
+  "74": "SP",
+  "75": "MA",
+  "76": "PG",
+  "77": "MA",
+  "78": "CA",
+  "79": "TS",
+  "80": "MA",
+  "81": "SV",
+  "82": "AL",
+  "83": "MA",
+  "84": "TS",
+  "85": "AL",
+  "86": "TRI",
+  "87": "TS",
+  "88": "MA",
+  "89": "TRI",
+  "90": "MA",
+  "91": "TS",
+  "92": "MM",
+  "93": "AS",
+  "94": "AS",
+  "95": "AL",
+  "96": "CA",
+  "97": "TRI",
+  "98": "TRI",
+  "99": "PG",
+  "100": "MA",
+  "101": "AL",
+  "102": "TS",
+  "103": "AL",
+  "104": "AS",
+  "105": "CA",
+  "106": "AL",
+  "107": "AS",
+  "108": "TS",
+  "109": "AL",
+  "110": "TS",
+  "111": "AS",
+  "112": "AS",
+  "113": "MA",
+  "114": "TS",
+  "115": "CA",
+  "116": "MA",
+  "117": "SP",
+  "118": "MM",
+  "119": "TS",
+  "120": "AL",
+  "121": "TS",
+  "122": "SV",
+  "123": "AS",
+  "124": "TRI",
+  "125": "SP"
+ },
+ "fam": [
+  [
+   "cos²A + cos²B − cosA·cosB with A + B = 60° (e.g. 10°, 50°)",
+   [
+    4,
+    21,
+    72
+   ]
+  ],
+  [
+   "sec 2θ − tan 2θ in terms of tan θ (= tan(π/4 − θ))",
+   [
+    1,
+    116
+   ]
+  ],
+  [
+   "tan 160°, tan 110° with p = tan 20°: (tan160° − tan110°)/(1 + tan160° tan110°)",
+   [
+    18,
+    64
+   ]
+  ],
+  [
+   "sin 18° value",
+   [
+    81,
+    122
+   ]
+  ],
+  [
+   "cos²48° − sin²12° using sin 18°",
+   [
+    56,
+    61,
+    66
+   ]
+  ],
+  [
+   "tan(π/8) value",
+   [
+    58,
+    59
+   ]
+  ],
+  [
+   "sin(θ−α), sinθ, sin(θ+α) in HP: find cos²θ or cos2θ",
+   [
+    49,
+    54
+   ]
+  ],
+  [
+   "sin(y+z−x), sin(z+x−y), sin(x+y−z) in AP: relation between tan x, tan y, tan z",
+   [
+    76,
+    99
+   ]
+  ],
+  [
+   "cot(A + B) = 0: find sin(A + 2B)",
+   [
+    62,
+    70
+   ]
+  ],
+  [
+   "tan θ = a/b (a sinθ = b cosθ): value of b cos2θ + a sin2θ or a cos2θ + b sin2θ",
+   [
+    71,
+    75
+   ]
+  ],
+  [
+   "sec x + tan x = k or cosec θ + cot θ = k: find sin or half-angle value",
+   [
+    26,
+    109,
+    120
+   ]
+  ],
+  [
+   "x + 1/x = k type: sin⁴x + cosec⁴x, tan⁴θ + cot⁴θ",
+   [
+    82,
+    85
+   ]
+  ],
+  [
+   "sin θ or 2cos θ = x + 1/x: value of sin 3θ / 2cos 3θ",
+   [
+    28,
+    77
+   ]
+  ],
+  [
+   "cos(a − A)cos(a + A) ± cos(b − A)cos(b + A)",
+   [
+    55,
+    91
+   ]
+  ],
+  [
+   "Componendo on cos(A+B)/cos(A−B) = sin(C+D)/sin(C−D) type equations",
+   [
+    79,
+    119
+   ]
+  ],
+  [
+   "Maximum of a sin x + b cos x (incl. in an exponent)",
+   [
+    27,
+    118
+   ]
+  ],
+  [
+   "A + B = π/2: maximum of cosA·cosB or sin x·sin y",
+   [
+    36,
+    92
+   ]
+  ],
+  [
+   "Sign of sin x + cos x at given angles",
+   [
+    8,
+    93
+   ]
+  ],
+  [
+   "tan A, tan B given (or roots of a quadratic): find A + B",
+   [
+    13,
+    115
+   ]
+  ],
+  [
+   "Product of tan or cos of 1°, 2°, … up to 89° / 179°",
+   [
+    117,
+    125
+   ]
+  ],
+  [
+   "cos x·cos 2x·cos 4x… product with a sin-doubling trick (π/24…, 33θ = π)",
+   [
+    3,
+    17
+   ]
+  ],
+  [
+   "Triangle: Σ tan(A/2)tan(B/2) or Σ cotA cotB = 1",
+   [
+    98,
+    124
+   ]
+  ],
+  [
+   "Eliminate θ: x² + y² (+ z²) from given trig expressions",
+   [
+    95,
+    103
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "All keys worked out and agree. #43 is not in the data (no sheet entry), so 124 labelled. #94 (polar coordinates of (−2,−2)) kept in chapter under AS (quadrant of the angle). #24 (tan of multiples of π/3) put under AS."
+}

@@ -1,0 +1,283 @@
+{
+ "chapter": "chemistry__chemistry-in-everyday-life",
+ "range": [
+  1,
+  89
+ ],
+ "types": {
+  "AS": {
+   "name": "Antiseptics and disinfectants",
+   "method": "Recall: dettol (chloroxylenol + terpineol), bithional (in soap), iodoform, boric acid, H2O2, tincture iodine; disinfectant: phenol (1%), SO2, chloramine-T"
+  },
+  "AB": {
+   "name": "Antibiotics and antimicrobials",
+   "method": "Recall: salvarsan (As, N, O; no P), sulpha drugs; bactericidal (penicillin, ofloxacin) vs bacteriostatic (tetracycline, chloramphenicol); broad vs narrow spectrum"
+  },
+  "AN": {
+   "name": "Analgesics and antipyretics; aspirin",
+   "method": "Recall: aspirin = acetylsalicylic acid (salicylic acid + acetic anhydride), ester, non-narcotic; paracetamol has amide; codeine/morphine narcotic; antipyretic = lowers fever"
+  },
+  "DR": {
+   "name": "Other drug classes: tranquilizers, antidepressants, antihistamines, antacids, antifertility",
+   "method": "Recall names: veronal, equanil, meprobamate, valium; phenelzine, iproniazid; cimetidine, ranitidine; Al(OH)3, Mg(OH)2, NaHCO3; novestrol, norethindrone"
+  },
+  "NP": {
+   "name": "Medicinal plants and natural compounds",
+   "method": "Recall: clove → eugenol/caryophyllene (analgesic, antimicrobial); wintergreen → methyl salicylate; cinnamon → cinnamaldehyde (antimicrobial); turmeric → curcumin (antiseptic); willow → salicylic acid"
+  },
+  "FD": {
+   "name": "Food chemistry: antioxidants, preservatives, sweeteners, flavours, rancidity",
+   "method": "Recall: BHA C11H16O2, BHT (7 CH3), tocopherol natural antioxidant; sucralose has Cl; saccharin C,H,N,O,S; rancidity = free radical; baking powder = NaHCO3 + tartrate + starch"
+  },
+  "SD": {
+   "name": "Soaps and detergents",
+   "method": "Soap = Na/K salt of fatty acids (K = soft soap), scum in hard water; cationic = quaternary ammonium (germicide, conditioner); anionic = SLS (toothpaste)"
+  },
+  "CW": {
+   "name": "Chemicals in agriculture and warfare",
+   "method": "Recall: DDT insecticide, gammexane = BHC isomer, 2,4-D weed killer, mustard gas ClCH2CH2SCH2CH2Cl"
+  },
+  "NA": {
+   "name": "Nanomaterials: dimensions, size scale, applications",
+   "method": "Recall: 0-D quantum dots, 1-D nanotubes/wires, 2-D thin films; size order antibody < virus < bacteria < cell"
+  }
+ },
+ "q": {
+  "1": "AB",
+  "2": "SD",
+  "3": "AB",
+  "4": "AS",
+  "5": "NA",
+  "6": "FD",
+  "7": "NP",
+  "8": "CW",
+  "9": "AS",
+  "10": "FD",
+  "11": "AN",
+  "12": "NA",
+  "13": "AN",
+  "14": "NP",
+  "15": "NP",
+  "16": "NA",
+  "17": "NP",
+  "18": "FD",
+  "19": "NA",
+  "20": "SD",
+  "21": "NA",
+  "22": "SD",
+  "23": "AN",
+  "24": "AN",
+  "25": "SD",
+  "26": "AN",
+  "27": "FD",
+  "28": "NP",
+  "29": "AN",
+  "30": "NP",
+  "31": "NP",
+  "32": "NP",
+  "33": "NP",
+  "34": "CW",
+  "35": "AS",
+  "36": "AN",
+  "37": "SD",
+  "38": "CW",
+  "39": "SD",
+  "40": "SD",
+  "41": "AN",
+  "42": "DR",
+  "43": "FD",
+  "44": "AN",
+  "45": "DR",
+  "46": "AS",
+  "47": "FD",
+  "48": "AS",
+  "49": "DR",
+  "50": "DR",
+  "51": "FD",
+  "52": "FD",
+  "53": "DR",
+  "54": "AB",
+  "55": "NP",
+  "56": "AN",
+  "57": "DR",
+  "58": "FD",
+  "59": "FD",
+  "60": "AS",
+  "61": "DR",
+  "62": "AB",
+  "63": "AN",
+  "64": "SD",
+  "65": "AS",
+  "66": "SD",
+  "67": "DR",
+  "68": "DR",
+  "69": "DR",
+  "70": "FD",
+  "71": "NP",
+  "72": "DR",
+  "73": "AB",
+  "74": "FD",
+  "75": "CW",
+  "76": "AB",
+  "77": "AS",
+  "78": "DR",
+  "79": "AS",
+  "80": "FD",
+  "81": "FD",
+  "82": "AN",
+  "83": "AB",
+  "84": "FD",
+  "85": "AN",
+  "86": "FD",
+  "87": "DR",
+  "88": "AN",
+  "89": "AS"
+ },
+ "fam": [
+  [
+   "Element NOT present in salvarsan",
+   [
+    3,
+    54
+   ]
+  ],
+  [
+   "Soap molecule = potassium salt of higher fatty acids",
+   [
+    39,
+    40
+   ]
+  ],
+  [
+   "Cationic detergents: quaternary ammonium salts, germicide, hair conditioner",
+   [
+    2,
+    20,
+    22
+   ]
+  ],
+  [
+   "Use of antipyretics: reduce fever",
+   [
+    24,
+    85
+   ]
+  ],
+  [
+   "Aspirin = acetylsalicylic acid (acetylation of salicylic acid)",
+   [
+    13,
+    41,
+    56,
+    88
+   ]
+  ],
+  [
+   "False statement about aspirin",
+   [
+    36,
+    63
+   ]
+  ],
+  [
+   "Which is an analgesic (paracetamol)",
+   [
+    11,
+    82
+   ]
+  ],
+  [
+   "Which is (or is NOT) a tranquilizer",
+   [
+    42,
+    45,
+    72,
+    78
+   ]
+  ],
+  [
+   "Identify the antiseptic",
+   [
+    35,
+    60,
+    79
+   ]
+  ],
+  [
+   "Which is NOT an antiseptic",
+   [
+    46,
+    77
+   ]
+  ],
+  [
+   "Which is a disinfectant (phenol, SO2)",
+   [
+    48,
+    65
+   ]
+  ],
+  [
+   "BHA / BHT is a synthetic antioxidant",
+   [
+    10,
+    52,
+    81
+   ]
+  ],
+  [
+   "BHA / BHT structure: formula, number of methyl groups",
+   [
+    43,
+    47
+   ]
+  ],
+  [
+   "Method NOT used to preserve food (adding water / hydration)",
+   [
+    59,
+    80
+   ]
+  ],
+  [
+   "Clove: eugenol, caryophyllene, analgesic and antimicrobial",
+   [
+    30,
+    31,
+    32,
+    55
+   ]
+  ],
+  [
+   "Wintergreen: methyl salicylate, analgesic",
+   [
+    15,
+    17,
+    71
+   ]
+  ],
+  [
+   "Cinnamon / cinnamaldehyde: antimicrobial",
+   [
+    7,
+    14
+   ]
+  ],
+  [
+   "Bactericidal vs bacteriostatic antibiotic",
+   [
+    76,
+    83
+   ]
+  ],
+  [
+   "Nanostructure dimensions (thin films 2-D, nanotubes 1-D)",
+   [
+    12,
+    21
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Questions 5 (ZnO/TiO2 sunscreen), 12, 16, 19, 21 are nanochemistry (MHT CET 'Green chemistry and nanochemistry'); there is no such chapter in the app, so they are kept here under type NA rather than X. #84 key D (preservative and antioxidant) accepted as the source's view."
+}

@@ -1,0 +1,157 @@
+{
+ "chapter": "mathematics__parabola",
+ "range": [
+  1,
+  43
+ ],
+ "types": {
+  "BP": {
+   "name": "Basic features: focus, directrix, latus rectum, vertex-LR triangle",
+   "method": "Reduce to (y−k)² = ±4a(x−h) or (x−h)² = ±4a(y−k); LR = 4a, directrix at distance a from vertex; focus-to-directrix distance = 2a; vertex–LR triangle area = 2a²"
+  },
+  "PF": {
+   "name": "Parametric point, focal distance, focal chord",
+   "method": "Point (at², 2at); focal distance = x + a (y² = 4ax) or y + a (x² = 4ay); focal-chord segments b, k: 1/b + 1/k = 1/a"
+  },
+  "TG": {
+   "name": "Tangent: slope form, point form, tangency condition",
+   "method": "y = mx + a/m is tangent to y² = 4ax (c = a/m, or ln = am²); tangent at (x₁,y₁): yy₁ = 2a(x + x₁); slope from dy/dx"
+  },
+  "CT": {
+   "name": "Common tangent of a parabola with another parabola or circle",
+   "method": "Write tangent y = mx + a/m of one curve, impose the tangency condition of the other (c = −am² for x² = 4ay, distance from centre = r for a circle), solve for m"
+  },
+  "AN": {
+   "name": "Angle between tangents or between two curves",
+   "method": "Find the two slopes (from the quadratic in m or by differentiating at the common point), tanθ = |m₁ − m₂|/(1 + m₁m₂)"
+  },
+  "NM": {
+   "name": "Normals and pole/polar",
+   "method": "Normal to y² = 4ax: y = mx − 2am − am³; polar of (x₁,y₁): yy₁ = 2a(x + x₁), compare coefficients"
+  }
+ },
+ "q": {
+  "1": "CT",
+  "2": "BP",
+  "3": "TG",
+  "4": "BP",
+  "5": "TG",
+  "6": "TG",
+  "7": "TG",
+  "8": "BP",
+  "9": "TG",
+  "10": "CT",
+  "11": "BP",
+  "12": "BP",
+  "13": "CT",
+  "14": "BP",
+  "15": "BP",
+  "16": "AN",
+  "17": "TG",
+  "18": "AN",
+  "19": "CT",
+  "20": "BP",
+  "21": "TG",
+  "22": "BP",
+  "23": "BP",
+  "24": "BP",
+  "25": "PF",
+  "26": "PF",
+  "27": "BP",
+  "28": "PF",
+  "29": "NM",
+  "30": "NM",
+  "32": "PF",
+  "33": "TG",
+  "34": "NM",
+  "35": "CT",
+  "36": "NM",
+  "37": "BP",
+  "38": "CT",
+  "39": "PF",
+  "41": "CT",
+  "42": "PF",
+  "43": "CT"
+ },
+ "fam": [
+  [
+   "Area of triangle formed by vertex and ends of latus rectum of x² = ±4ay",
+   [
+    2,
+    8,
+    12,
+    20,
+    22
+   ]
+  ],
+  [
+   "Common tangent to the circle (x−3)² + y² = 9 and y² = 4x above the x-axis",
+   [
+    10,
+    13,
+    35
+   ]
+  ],
+  [
+   "Common tangent to y² = 4ax and x² = ±4by (two parabolas)",
+   [
+    1,
+    19,
+    43
+   ]
+  ],
+  [
+   "Common tangent to the circle x² + y² = 2 and y² = 8x",
+   [
+    38,
+    41
+   ]
+  ],
+  [
+   "Given line is normal to y² = 4ax: find the constant",
+   [
+    29,
+    36
+   ]
+  ],
+  [
+   "Directrix of a parabola given by its equation (complete the square)",
+   [
+    4,
+    15,
+    23
+   ]
+  ],
+  [
+   "Latus rectum of parabola from focus and a slanted directrix line",
+   [
+    14,
+    27
+   ]
+  ],
+  [
+   "Cartesian coordinates of the point with given parameter t",
+   [
+    25,
+    28
+   ]
+  ],
+  [
+   "Focal distance of a point on the parabola given its ordinate or a condition",
+   [
+    26,
+    39,
+    42
+   ]
+  ],
+  [
+   "Tangent to y² = 4ax with given inclination or parallel to a line",
+   [
+    3,
+    21
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Questions #31 and #40 are absent from the sheets (41 questions). All keys checked by working; none look wrong. #32 wording ('intercepts of the latus rectum') means segments of a focal chord."
+}

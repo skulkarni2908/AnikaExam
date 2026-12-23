@@ -1,0 +1,144 @@
+{
+ "chapter": "physics__work-energy-and-power",
+ "range": [
+  1,
+  49
+ ],
+ "types": {
+  "WD": {
+   "name": "Work done by a constant force",
+   "method": "W = F·d = Fd cosθ (dot product of vectors; d = final − initial position); force ⊥ displacement (normal reaction) does zero work"
+  },
+  "SP": {
+   "name": "Spring force and spring potential energy",
+   "method": "F = kx, U = ½kx² (U ∝ x², extra stretch W₂ = ½k(2x)² − ½kx²); energy balance ½kx² = mgh or = ½mv² or = mg(s+h)"
+  },
+  "KP": {
+   "name": "Kinetic energy–momentum relation and scaling",
+   "method": "p = √(2mE), KE = p²/2m; equal KE → heavier body has more momentum, p ∝ √m; % change in KE from (1+Δp)² − 1; KE ∝ v²"
+  },
+  "PW": {
+   "name": "Power: instantaneous, average, constant-power motion",
+   "method": "P = F·v = dW/dt = ΔKE/t; time-varying force: integrate a to get v, then P = F·v; constant P → v ∝ t^½, s ∝ t^(3/2); rotation P = τω = Iαω"
+  },
+  "WE": {
+   "name": "Work–energy theorem and impulse",
+   "method": "W_net = ΔKE = ½m(v² − u²); impulse = area under F–t graph = Δp; stopping distance from ½mv² = μmg·s; constant F from rest: KE = Fd = F²t²/2m"
+  },
+  "EC": {
+   "name": "Conservation of mechanical energy: pendulum, projectile, vertical circle, PE changes",
+   "method": "KE + PE constant (minus losses); v² = 2gh at the bottom (T = 3mg after 90° release); projectile top KE = E cos²θ, H = u²cos²(angle from vertical)/2g; extended body ΔPE = Mg·Δh of the centre of mass; lost energy → heat (msΔT·J)"
+  }
+ },
+ "q": {
+  "1": "KP",
+  "2": "KP",
+  "3": "PW",
+  "4": "EC",
+  "5": "KP",
+  "6": "PW",
+  "7": "SP",
+  "8": "WD",
+  "9": "SP",
+  "10": "PW",
+  "11": "SP",
+  "12": "PW",
+  "13": "WD",
+  "14": "WD",
+  "15": "PW",
+  "16": "EC",
+  "17": "PW",
+  "18": "PW",
+  "19": "EC",
+  "20": "KP",
+  "21": "EC",
+  "22": "SP",
+  "23": "EC",
+  "24": "EC",
+  "25": "WE",
+  "26": "SP",
+  "27": "KP",
+  "28": "SP",
+  "29": "WD",
+  "30": "WE",
+  "31": "KP",
+  "32": "KP",
+  "33": "EC",
+  "34": "PW",
+  "35": "EC",
+  "36": "KP",
+  "37": "SP",
+  "38": "KP",
+  "39": "WE",
+  "40": "WD",
+  "42": "WE",
+  "43": "WE",
+  "44": "WD",
+  "45": "EC",
+  "46": "KP",
+  "47": "WD",
+  "48": "SP",
+  "49": "SP"
+ },
+ "fam": [
+  [
+   "Light and heavy body have the same KE: which has greater momentum",
+   [
+    1,
+    27,
+    32,
+    36,
+    38
+   ]
+  ],
+  [
+   "Two masses with equal KE: ratio of momenta (p ∝ √m)",
+   [
+    5,
+    31
+   ]
+  ],
+  [
+   "Spring stretched by x has PE U: PE (or extra work) for a larger stretch",
+   [
+    9,
+    22,
+    28,
+    49
+   ]
+  ],
+  [
+   "Sphere on a vertical spring compressed by force F: height reached",
+   [
+    7,
+    37
+   ]
+  ],
+  [
+   "Time-dependent force F = t î + c t² ĵ on 1 kg: power at time t",
+   [
+    10,
+    15
+   ]
+  ],
+  [
+   "Work done by a constant force vector over a displacement or between two positions",
+   [
+    8,
+    13,
+    14,
+    40,
+    47
+   ]
+  ],
+  [
+   "Ball thrown vertically vs ball at an angle with the same speed: ratio of PE at the highest point",
+   [
+    24,
+    33
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#41 is not in the data (range has 48 questions). All numeric keys checked and correct. #23 (carpet unrolled, ΔPE of centre of mass) and #21 (bullet KE → heat) placed in EC; #46 (radius and frequency doubled, KE ×16) in KP."
+}
