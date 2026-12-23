@@ -1,0 +1,12 @@
+{
+ "physics__electrostatics_137.jpg": "Literal ratio +Q/(-q) = -2*sqrt2 (option D; site solution agrees); key B=+2*sqrt2 is only the magnitude ratio Q/q.",
+ "chemistry__iupac-nomenclature_26.jpg": "Ring C-OH with ethyl and methyl on the two adjacent carbons: locants {2,4} either way, ethyl first alphabetically -> 2-ethyl-4-methylcyclobutanol (C); key D gives ethyl the higher locant",
+ "chemistry__alcohol-phenols-and-ethers_144.jpg": "tert-Butyl alcohol (B) is miscible with water in all proportions; phenol (key A) is only ~8 g/100 g water. Site solution also gives B.",
+ "chemistry__carboxylic-acids-and-its-derivatives_104.jpg": "Image shows only the options; the reaction scheme for A and B is missing, so the question cannot be solved from the image.",
+ "chemistry__chemical-bonding-and-molecular-structure_128.jpg": "Ambiguous: key B (shielding) but D (lone/bond pairs decide shape) is VSEPR, not VBT; sibling item _144 treats shielding as a VBT idea.",
+ "chemistry__ionic-equilibrum_242.jpg": "Ka = a^2 c = (0.2)^2 x 0.01 = 4x10^-4 (5x10^-4 with 1-a); key D=4x10^-6 is off by 100; site candidate has the arithmetic slip",
+ "chemistry__liquid-solution_313.jpg": "Ethyl alcohol + water (D) is the homogeneous mixture; phenol + water (key A) is only partially miscible at room temperature",
+ "chemistry__p-block-elements_27.jpg": "BrF is least stable (disproportionates, never isolated pure); key A=IBr would need a weakest-bond-only argument",
+ "chemistry__polymers_110.jpg": "Textbook lists Perspex (PMMA) for LCD screens; key C=polycarbonate (key looks swapped with polymers_161)",
+ "chemistry__polymers_161.jpg": "Polycarbonate is used for electrical and telecommunication hardware; key D=polyacrylamide does not fit"
+}

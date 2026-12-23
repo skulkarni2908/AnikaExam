@@ -20,3 +20,8 @@ To continue in a new session:
   (change their chapter index) and re-run that chapter's labels.
 
 ## HARD TO-DO: 1,377 questions still have no solution (see tools/solutions); fill them later (generate + check against key).
+
+## Solutions job (23 Dec 2026, 21:10)
+- Worklist: /home/claude/solgen/work/all.json (2,370 current-syllabus questions without a solution). Brief: /home/claude/solgen/BRIEF.md. Outputs: out/*.jsonl. Merge: `python3 -I merge.py` (adds site_ok + generated to mocktest/sol, writes fails.json), then copy to anikaexam and push.
+- Done: 550 processed, 540 live. Left: 1,820 (1,115 with a site candidate, 705 to write fresh). Next batches: b3_*, built from all.json minus everything in out/.
+- Cost: ~4% of a session per 100 questions. Fails get a key fix (clear cases) or a note in data.js `notes`; broken questions go in `exclude`.
