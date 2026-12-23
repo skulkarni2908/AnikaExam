@@ -1,0 +1,668 @@
+{
+ "chapter": "mathematics__mathematical-reasoning",
+ "range": [
+  1,
+  273
+ ],
+ "types": {
+  "TT": {
+   "name": "Tautology, contradiction or contingency",
+   "method": "Simplify with the laws (or a quick truth table) and see if it is always T, always F or mixed"
+  },
+  "EQ": {
+   "name": "Simplify or find an equivalent statement pattern",
+   "method": "p→q ≡ ~p∨q, De Morgan, distributive and absorption laws: p∧(p∨q) ≡ p, p∨(~p∧q) ≡ p∨q"
+  },
+  "NEG": {
+   "name": "Negation of a statement (symbolic or verbal)",
+   "method": "~(p→q) ≡ p∧~q, ~(p↔q) ≡ (p∧~q)∨(q∧~p), De Morgan swaps ∧/∨, negate each part"
+  },
+  "CIC": {
+   "name": "Converse, inverse, contrapositive (and their negation)",
+   "method": "For p→q: converse q→p, inverse ~p→~q, contrapositive ~q→~p (≡ original); then negate if asked"
+  },
+  "TV": {
+   "name": "Truth values from given or deduced truth values",
+   "method": "Substitute T/F; if p→q is F then p = T and q = F (work backwards), then evaluate the asked patterns"
+  },
+  "CN": {
+   "name": "Find the missing connective or statement",
+   "method": "Try each option's connective/statement in the given truth condition (e.g. so that the pattern is a tautology)"
+  },
+  "DU": {
+   "name": "Dual of a statement",
+   "method": "Rewrite → and ↔ using ∧/∨ first, then swap ∧↔∨ and t↔c (Boolean: + ↔ ·, 0 ↔ 1); keep ~ as it is"
+  },
+  "SW": {
+   "name": "Switching circuits",
+   "method": "Series = ∧, parallel = ∨, S′ = ~p; write the expression, then simplify with the laws"
+  },
+  "QU": {
+   "name": "Quantifiers and open sentences",
+   "method": "∀ is false if one counter-example exists, ∃ true if one example exists; ~(∀x P) ≡ ∃x ~P and ~(∃x P) ≡ ∀x ~P"
+  },
+  "MS": {
+   "name": "Truth value of mathematical/verbal statements",
+   "method": "Decide each simple statement from the maths fact, then evaluate the compound (if-then with a false 'if' part is true)"
+  },
+  "VS": {
+   "name": "Translate between words and symbols",
+   "method": "'neither p nor q' = ~p∧~q, 'but' = ∧, 'p only if q' = p→q, 'q is necessary for p' = p→q"
+  },
+  "BA": {
+   "name": "Boolean algebra",
+   "method": "Apply x+x′ = 1, x·(x+y) = x, De Morgan; in D_n, + = LCM, · = GCD, x′ = n/x"
+  }
+ },
+ "q": {
+  "1": "TT",
+  "2": "TV",
+  "3": "EQ",
+  "4": "CIC",
+  "5": "NEG",
+  "6": "EQ",
+  "7": "CIC",
+  "8": "EQ",
+  "9": "QU",
+  "10": "TV",
+  "11": "SW",
+  "12": "TV",
+  "13": "EQ",
+  "14": "EQ",
+  "15": "TV",
+  "16": "CIC",
+  "17": "EQ",
+  "18": "CN",
+  "19": "TV",
+  "20": "EQ",
+  "21": "CIC",
+  "22": "DU",
+  "23": "DU",
+  "24": "TV",
+  "25": "EQ",
+  "26": "SW",
+  "27": "NEG",
+  "28": "CIC",
+  "29": "SW",
+  "30": "DU",
+  "31": "TV",
+  "32": "MS",
+  "33": "TV",
+  "34": "CIC",
+  "35": "MS",
+  "36": "MS",
+  "37": "CIC",
+  "38": "TV",
+  "39": "TV",
+  "40": "TV",
+  "41": "SW",
+  "42": "EQ",
+  "43": "TT",
+  "44": "SW",
+  "45": "TV",
+  "46": "SW",
+  "47": "EQ",
+  "48": "CIC",
+  "49": "CIC",
+  "50": "QU",
+  "51": "NEG",
+  "52": "TT",
+  "53": "CIC",
+  "54": "TV",
+  "55": "TV",
+  "56": "CIC",
+  "57": "SW",
+  "58": "DU",
+  "59": "NEG",
+  "60": "DU",
+  "61": "DU",
+  "62": "TV",
+  "63": "EQ",
+  "64": "TT",
+  "65": "TV",
+  "66": "QU",
+  "67": "TV",
+  "68": "QU",
+  "69": "TV",
+  "70": "EQ",
+  "71": "TT",
+  "72": "SW",
+  "73": "SW",
+  "74": "MS",
+  "75": "TT",
+  "76": "MS",
+  "77": "TV",
+  "78": "SW",
+  "79": "MS",
+  "80": "SW",
+  "81": "DU",
+  "82": "NEG",
+  "83": "MS",
+  "84": "SW",
+  "85": "QU",
+  "86": "CIC",
+  "87": "CIC",
+  "88": "SW",
+  "89": "TV",
+  "90": "MS",
+  "91": "TV",
+  "92": "SW",
+  "93": "EQ",
+  "94": "TV",
+  "95": "TT",
+  "96": "CIC",
+  "97": "TV",
+  "98": "EQ",
+  "99": "TT",
+  "100": "SW",
+  "101": "CN",
+  "102": "MS",
+  "103": "TV",
+  "104": "EQ",
+  "105": "EQ",
+  "106": "QU",
+  "107": "CIC",
+  "108": "MS",
+  "109": "CIC",
+  "110": "TV",
+  "111": "CIC",
+  "112": "TT",
+  "113": "EQ",
+  "114": "CIC",
+  "115": "EQ",
+  "116": "CIC",
+  "117": "TV",
+  "118": "NEG",
+  "119": "CIC",
+  "120": "TV",
+  "121": "NEG",
+  "122": "MS",
+  "123": "TV",
+  "124": "CIC",
+  "125": "TV",
+  "126": "EQ",
+  "127": "TV",
+  "128": "SW",
+  "129": "NEG",
+  "130": "TT",
+  "131": "SW",
+  "132": "CIC",
+  "133": "SW",
+  "134": "TV",
+  "135": "EQ",
+  "136": "TV",
+  "137": "EQ",
+  "138": "NEG",
+  "139": "CN",
+  "140": "TV",
+  "141": "CIC",
+  "142": "EQ",
+  "143": "CIC",
+  "144": "CIC",
+  "145": "SW",
+  "146": "CIC",
+  "147": "CIC",
+  "148": "EQ",
+  "149": "TV",
+  "150": "EQ",
+  "151": "TV",
+  "152": "NEG",
+  "153": "EQ",
+  "154": "SW",
+  "155": "NEG",
+  "156": "TT",
+  "157": "TV",
+  "158": "NEG",
+  "159": "QU",
+  "160": "NEG",
+  "161": "NEG",
+  "162": "CIC",
+  "163": "TT",
+  "164": "TV",
+  "165": "CIC",
+  "166": "NEG",
+  "167": "TT",
+  "168": "TV",
+  "169": "NEG",
+  "170": "EQ",
+  "171": "MS",
+  "172": "TV",
+  "173": "VS",
+  "174": "EQ",
+  "175": "CIC",
+  "176": "TT",
+  "177": "EQ",
+  "178": "NEG",
+  "179": "QU",
+  "180": "NEG",
+  "181": "CIC",
+  "182": "TT",
+  "183": "EQ",
+  "184": "TV",
+  "185": "QU",
+  "186": "EQ",
+  "187": "EQ",
+  "188": "QU",
+  "189": "NEG",
+  "190": "NEG",
+  "191": "VS",
+  "192": "CIC",
+  "193": "CIC",
+  "194": "EQ",
+  "195": "NEG",
+  "196": "EQ",
+  "197": "EQ",
+  "198": "TV",
+  "199": "TV",
+  "200": "EQ",
+  "201": "EQ",
+  "202": "TV",
+  "203": "QU",
+  "204": "TV",
+  "205": "VS",
+  "206": "NEG",
+  "207": "NEG",
+  "208": "EQ",
+  "209": "QU",
+  "210": "EQ",
+  "211": "NEG",
+  "212": "EQ",
+  "213": "NEG",
+  "214": "EQ",
+  "215": "NEG",
+  "216": "DU",
+  "217": "NEG",
+  "218": "TV",
+  "219": "TV",
+  "220": "SW",
+  "221": "TT",
+  "222": "TT",
+  "223": "VS",
+  "224": "EQ",
+  "225": "SW",
+  "226": "TV",
+  "227": "CIC",
+  "228": "EQ",
+  "229": "EQ",
+  "230": "SW",
+  "231": "TT",
+  "232": "DU",
+  "233": "TT",
+  "234": "QU",
+  "235": "TT",
+  "236": "TT",
+  "237": "TV",
+  "238": "CIC",
+  "239": "TT",
+  "240": "TV",
+  "241": "QU",
+  "242": "TT",
+  "243": "EQ",
+  "244": "VS",
+  "245": "EQ",
+  "246": "NEG",
+  "247": "TT",
+  "248": "CIC",
+  "249": "DU",
+  "250": "TT",
+  "251": "EQ",
+  "252": "SW",
+  "253": "QU",
+  "254": "MS",
+  "255": "BA",
+  "256": "CIC",
+  "257": "TT",
+  "258": "SW",
+  "259": "EQ",
+  "260": "SW",
+  "261": "BA",
+  "262": "DU",
+  "263": "TV",
+  "264": "BA",
+  "265": "BA",
+  "266": "NEG",
+  "267": "EQ",
+  "268": "SW",
+  "269": "NEG",
+  "270": "SW",
+  "271": "DU",
+  "272": "DU",
+  "273": "MS"
+ },
+ "fam": [
+  [
+   "[p∧(q∨r)]∨[~r∧~q∧p] ≡ p",
+   [
+    3,
+    126,
+    137,
+    228
+   ]
+  ],
+  [
+   "(p∧~q)∨(~p∧q)∨(~p∧~q) ≡ ~p∨~q",
+   [
+    8,
+    98
+   ]
+  ],
+  [
+   "[(p∨q)∧(q→r)∧~r]→(p∧q) is false: find truth values",
+   [
+    38,
+    62,
+    69,
+    77
+   ]
+  ],
+  [
+   "(p∧q)→(r∨~s) (or (~q∨r)) is false: find truth values of p, q, r, s",
+   [
+    65,
+    94,
+    123
+   ]
+  ],
+  [
+   "Negation of (p∧~q)→(p∨~q): a contradiction",
+   [
+    71,
+    95
+   ]
+  ],
+  [
+   "'If 3+2=7 then 4+3=8 ...' three statements: which are true",
+   [
+    79,
+    83,
+    122
+   ]
+  ],
+  [
+   "Contrapositive of 'If two numbers are (not) equal, then their squares are (not) equal'",
+   [
+    109,
+    111
+   ]
+  ],
+  [
+   "Negation of 'A if and only if B' in words (payment/work, horses/crows, odd/divisible by 3)",
+   [
+    118,
+    121,
+    138,
+    155,
+    161,
+    180
+   ]
+  ],
+  [
+   "~(p↔q) or ~(p↔~q): equivalent biconditional",
+   [
+    63,
+    104,
+    170
+   ]
+  ],
+  [
+   "Negation of the inverse of ~p→q (or a similar pattern)",
+   [
+    7,
+    37,
+    143,
+    193
+   ]
+  ],
+  [
+   "Negation of (p∨~q)→(p∧~q) or of its contrapositive",
+   [
+    56,
+    141,
+    211
+   ]
+  ],
+  [
+   "p→(~p∨q) or p→(~p∨~q) is false: find p, q",
+   [
+    12,
+    120,
+    168,
+    202,
+    219
+   ]
+  ],
+  [
+   "p→(q∨r) or p→(q∨~r) is false: find truth values",
+   [
+    54,
+    110
+   ]
+  ],
+  [
+   "{(p∧~q)∧(p∧r)}→~p∨q is false: find p, q, r",
+   [
+    91,
+    127
+   ]
+  ],
+  [
+   "(p∧~r)→(~p∨q) is false: find p, q, r",
+   [
+    117,
+    172
+   ]
+  ],
+  [
+   "Circuit: S1 in series with (S2 || S3), in parallel with an S1-S2-S3 branch: simplify",
+   [
+    41,
+    80,
+    84,
+    88,
+    128
+   ]
+  ],
+  [
+   "Circuit of parallel two-switch branches of S1, S2 and their complements: simplify",
+   [
+    11,
+    29,
+    46,
+    57,
+    145
+   ]
+  ],
+  [
+   "Quantified statements over a small set A = {1,...,n}: which is (not) true",
+   [
+    9,
+    66,
+    68,
+    209
+   ]
+  ],
+  [
+   "q is false and (p∧q)↔r is true: which is true / a tautology",
+   [
+    97,
+    140
+   ]
+  ],
+  [
+   "[(p→q)∧~q]→r is a tautology when r ≡ ?",
+   [
+    101,
+    139
+   ]
+  ],
+  [
+   "Contrapositive of the inverse of 'If two triangles are congruent, their areas are equal'",
+   [
+    192,
+    238
+   ]
+  ],
+  [
+   "'If a quadrilateral is a square, all sides are equal' vs its converse",
+   [
+    144,
+    165
+   ]
+  ],
+  [
+   "Negation of p∨(q→~r) or ~p∨(q→~r)",
+   [
+    160,
+    178,
+    213
+   ]
+  ],
+  [
+   "Negation of (p∧q)→(~p∨r)",
+   [
+    158,
+    206
+   ]
+  ],
+  [
+   "p→(q→p) ≡ p→(p∨q)",
+   [
+    6,
+    183
+   ]
+  ],
+  [
+   "(p→q)→((~p→q)→q) is a tautology",
+   [
+    112,
+    182
+   ]
+  ],
+  [
+   "(p∧~q)∨q∨(~p∧q) ≡ p∨q",
+   [
+    142,
+    186,
+    200
+   ]
+  ],
+  [
+   "~(p∨q)∨(~p∧q) ≡ ~p",
+   [
+    187,
+    229
+   ]
+  ],
+  [
+   "[~(~p∨q)∨(p∧r)]∧(~q∧r) ≡ (p∧r)∧~q",
+   [
+    93,
+    148,
+    153
+   ]
+  ],
+  [
+   "p, q true and r, s false: truth values of patterns like ~(p∧~r)∨(~q∨s) and (p∨s)↔(q∧r)",
+   [
+    157,
+    198,
+    199,
+    237,
+    240
+   ]
+  ],
+  [
+   "p, q true and r false: which of (p→r)→q, (p↔q)→r ... is correct",
+   [
+    204,
+    218
+   ]
+  ],
+  [
+   "'Neither ... nor' in symbolic form",
+   [
+    173,
+    191,
+    223
+   ]
+  ],
+  [
+   "'If A then B' is equivalent to 'not A or B' (in words)",
+   [
+    135,
+    194,
+    196,
+    212,
+    224
+   ]
+  ],
+  [
+   "Negation of ~s∨(~r∧s) or ~s∨(~r∨s)",
+   [
+    152,
+    169
+   ]
+  ],
+  [
+   "Dual of ~p∧(q∨t) or ~p∧(q∨c)",
+   [
+    232,
+    249
+   ]
+  ],
+  [
+   "(q→p)∨(~p↔q) is a tautology",
+   [
+    235,
+    250
+   ]
+  ],
+  [
+   "Circuit (~p∧q)∨(p∧~q), i.e. ~(p↔q)",
+   [
+    252,
+    258,
+    270
+   ]
+  ],
+  [
+   "∀n: n²+n even, n²−n odd: truth values of p∧q, p∨q, p→q",
+   [
+    159,
+    179
+   ]
+  ],
+  [
+   "Truth value of a statement and its dual for given p, q, r",
+   [
+    61,
+    81
+   ]
+  ],
+  [
+   "Negation of 'If A then B' in words: A and not B",
+   [
+    27,
+    59,
+    215,
+    269
+   ]
+  ],
+  [
+   "Negation of a ∀/∃ statement",
+   [
+    188,
+    203,
+    234,
+    241
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   49,
+   "p∨q ≡ ~p→q, converse q→~p, its negation is p∧q (option B); key D ~p∧~q is the negation of p∨q itself"
+  ]
+ ],
+ "notes": "#179 has a typo in the question (asks p∧q twice; meant p∨q); key consistent with #159. #255, #261, #262, #264, #265, #271 are Boolean algebra (older syllabus) but kept in this chapter as type BA/DU. Circuit-only checks for #78, #100, #131, #133, #230 not verified (small diagrams)."
+}

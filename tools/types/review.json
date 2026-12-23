@@ -31,6 +31,11 @@
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
   ],
   [
+   "mathematics__mathematical-reasoning",
+   49,
+   "p∨q ≡ ~p→q, converse q→~p, its negation is p∧q (option B); key D ~p∧~q is the negation of p∨q itself"
+  ],
+  [
    "physics__electromagnetic-induction",
    101,
    "e vs dI/dt for an inductor is a straight line through the origin with negative slope (e = −L dI/dt), which is figure B = option (A); key B points to figure A (constant line). #62 and #73, the same question, are keyed to the straight-line figure"
@@ -132,6 +137,10 @@
   [
    "mathematics__indefinite-integration",
    "#253 does not exist on the sheets (210 questions). Definite integrals misfiled here: 306, 376, 379, 381, 398, 416 -> mathematics__definite-integration. #305 question text is garbled on the sheet (only options visible); labelled from options as ∫tan⁻¹(sec x − tan x)dx = πx/4 − x²/4 (key D consistent), key not verifiable. All other keys checked by working. Same rule as part 1: substitution then parts -> SUB. Repeats: 222=260, 223=329, 224=268, 233=280, 237=274=278, 248=327, 262=292, 263=293, 264=294, 265=291, 266=349=361, 296=315=377, 307=406, 311=421, 322=417, 324=394, 330=413, 336=422, 370=403, 312=385, 326=418, 215=271, 247=254 (and part-1 #209)."
+  ],
+  [
+   "mathematics__mathematical-reasoning",
+   "#179 has a typo in the question (asks p∧q twice; meant p∨q); key consistent with #159. #255, #261, #262, #264, #265, #271 are Boolean algebra (older syllabus) but kept in this chapter as type BA/DU. Circuit-only checks for #78, #100, #131, #133, #230 not verified (small diagrams)."
   ],
   [
    "mathematics__probability",
