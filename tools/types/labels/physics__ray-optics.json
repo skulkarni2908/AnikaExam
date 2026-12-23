@@ -1,0 +1,658 @@
+{
+ "chapter": "physics__ray-optics",
+ "range": [
+  1,
+  214
+ ],
+ "types": {
+  "SN": {
+   "name": "Refraction: Snell's law, refractive index from speed, wavelength or optical path",
+   "method": "n₁ sin i = n₂ sin r; μ = c/v = λ₀/λ (frequency unchanged); optical path μt; time = μt/c; ₁μ₂·₂μ₃·₃μ₁ = 1"
+  },
+  "RD": {
+   "name": "Real and apparent depth, slab shift",
+   "method": "Apparent depth = real/μ (sum of tᵢ/μᵢ for layers); slab shift = t(1 − 1/μ)"
+  },
+  "TIR": {
+   "name": "Critical angle and total internal reflection",
+   "method": "sin C = 1/μ = n_rarer/n_denser = v_denser/v_rarer; TIR needs denser→rarer and i > C; patch radius h/√(μ²−1)"
+  },
+  "PR": {
+   "name": "Prism: deviation, minimum deviation, thin prism",
+   "method": "r₁ + r₂ = A, δ = i + e − A; μ = sin((A+δm)/2)/sin(A/2); thin prism δ = (μ−1)A (in liquid use μg/μl); retrace: r₁ = A"
+  },
+  "DS": {
+   "name": "Dispersion, dispersive power, achromatism, aberrations",
+   "method": "ω = (δv − δr)/δ; achromatic ω₁/f₁ + ω₂/f₂ = 0; no deviation (μ₁−1)A₁ = (μ₂−1)A₂; violet bends most, red least"
+  },
+  "LM": {
+   "name": "Lens maker's formula: shape, cutting, lens in a liquid",
+   "method": "1/f = (μ/μₘ − 1)(1/R₁ − 1/R₂); plane face R = ∞ doubles f; f_liquid/f_air = (μ−1)/(μ/μₗ − 1)"
+  },
+  "LF": {
+   "name": "Thin lens formula, magnification and lens combinations",
+   "method": "1/v − 1/u = 1/f, m = v/u; real image n times: u = f(1+1/n), v = f(n+1); P = P₁ + P₂ − dP₁P₂"
+  },
+  "MR": {
+   "name": "Mirrors: plane and spherical",
+   "method": "1/v + 1/u = 1/f, f = R/2, m = −v/u; images between plane mirrors n = 360/θ − 1"
+  },
+  "SR": {
+   "name": "Refraction at a single spherical surface",
+   "method": "μ₂/v − μ₁/u = (μ₂ − μ₁)/R"
+  },
+  "OI": {
+   "name": "Optical instruments: microscopes and telescopes",
+   "method": "Simple M = 1 + D/f; compound M = (v₀/u₀)(D/fₑ); telescope M = f₀/fₑ, L = f₀ + fₑ; resolving power ∝ D/λ, NA = μ sin α"
+  }
+ },
+ "q": {
+  "5": "SN",
+  "8": "SN",
+  "186": "SN",
+  "25": "SN",
+  "31": "SN",
+  "46": "SN",
+  "54": "SN",
+  "56": "SN",
+  "57": "SN",
+  "67": "SN",
+  "70": "SN",
+  "75": "SN",
+  "81": "SN",
+  "104": "SN",
+  "121": "SN",
+  "124": "SN",
+  "127": "SN",
+  "139": "SN",
+  "140": "SN",
+  "146": "SN",
+  "163": "SN",
+  "164": "SN",
+  "169": "SN",
+  "172": "SN",
+  "178": "SN",
+  "180": "SN",
+  "184": "SN",
+  "191": "SN",
+  "197": "SN",
+  "198": "SN",
+  "205": "SN",
+  "207": "SN",
+  "209": "SN",
+  "210": "SN",
+  "212": "SN",
+  "213": "SN",
+  "13": "RD",
+  "14": "RD",
+  "20": "RD",
+  "36": "RD",
+  "55": "RD",
+  "58": "RD",
+  "64": "RD",
+  "65": "RD",
+  "74": "RD",
+  "78": "RD",
+  "101": "RD",
+  "113": "RD",
+  "117": "RD",
+  "136": "RD",
+  "154": "RD",
+  "2": "TIR",
+  "3": "TIR",
+  "6": "TIR",
+  "19": "TIR",
+  "48": "TIR",
+  "62": "TIR",
+  "63": "TIR",
+  "66": "TIR",
+  "83": "TIR",
+  "103": "TIR",
+  "112": "TIR",
+  "115": "TIR",
+  "119": "TIR",
+  "120": "TIR",
+  "122": "TIR",
+  "123": "TIR",
+  "128": "TIR",
+  "142": "TIR",
+  "148": "TIR",
+  "150": "TIR",
+  "151": "TIR",
+  "158": "TIR",
+  "161": "TIR",
+  "173": "TIR",
+  "188": "TIR",
+  "189": "TIR",
+  "195": "TIR",
+  "200": "TIR",
+  "11": "PR",
+  "17": "PR",
+  "18": "PR",
+  "23": "PR",
+  "28": "PR",
+  "34": "PR",
+  "39": "PR",
+  "43": "PR",
+  "52": "PR",
+  "60": "PR",
+  "61": "PR",
+  "79": "PR",
+  "86": "PR",
+  "93": "PR",
+  "95": "PR",
+  "96": "PR",
+  "99": "PR",
+  "107": "PR",
+  "114": "PR",
+  "133": "PR",
+  "134": "PR",
+  "138": "PR",
+  "153": "PR",
+  "165": "PR",
+  "168": "PR",
+  "174": "PR",
+  "176": "PR",
+  "182": "PR",
+  "202": "PR",
+  "10": "DS",
+  "29": "DS",
+  "32": "DS",
+  "49": "DS",
+  "59": "DS",
+  "100": "DS",
+  "110": "DS",
+  "143": "DS",
+  "192": "DS",
+  "193": "DS",
+  "1": "LM",
+  "7": "LM",
+  "9": "LM",
+  "16": "LM",
+  "21": "LM",
+  "24": "LM",
+  "26": "LM",
+  "30": "LM",
+  "38": "LM",
+  "42": "LM",
+  "44": "LM",
+  "47": "LM",
+  "77": "LM",
+  "92": "LM",
+  "97": "LM",
+  "105": "LM",
+  "111": "LM",
+  "125": "LM",
+  "129": "LM",
+  "131": "LM",
+  "141": "LM",
+  "144": "LM",
+  "149": "LM",
+  "152": "LM",
+  "157": "LM",
+  "162": "LM",
+  "177": "LM",
+  "190": "LM",
+  "203": "LM",
+  "12": "LF",
+  "15": "LF",
+  "37": "LF",
+  "45": "LF",
+  "51": "LF",
+  "53": "LF",
+  "68": "LF",
+  "72": "LF",
+  "84": "LF",
+  "85": "LF",
+  "88": "LF",
+  "89": "LF",
+  "94": "LF",
+  "102": "LF",
+  "106": "LF",
+  "109": "LF",
+  "116": "LF",
+  "118": "LF",
+  "137": "LF",
+  "147": "LF",
+  "155": "LF",
+  "156": "LF",
+  "159": "LF",
+  "170": "LF",
+  "181": "LF",
+  "199": "LF",
+  "33": "MR",
+  "41": "MR",
+  "87": "MR",
+  "90": "MR",
+  "108": "MR",
+  "185": "MR",
+  "206": "MR",
+  "214": "MR",
+  "76": "SR",
+  "98": "SR",
+  "4": "OI",
+  "22": "OI",
+  "27": "OI",
+  "35": "OI",
+  "50": "OI",
+  "69": "OI",
+  "71": "OI",
+  "73": "OI",
+  "80": "OI",
+  "82": "OI",
+  "91": "OI",
+  "126": "OI",
+  "130": "OI",
+  "132": "OI",
+  "135": "OI",
+  "145": "OI",
+  "160": "OI",
+  "166": "OI",
+  "167": "OI",
+  "171": "OI",
+  "175": "OI",
+  "179": "OI",
+  "183": "OI",
+  "187": "OI",
+  "194": "OI",
+  "196": "OI",
+  "201": "OI",
+  "204": "OI",
+  "208": "OI",
+  "211": "OI"
+ },
+ "fam": [
+  [
+   "Thin prism immersed in water or a liquid: new deviation",
+   [
+    28,
+    34,
+    52,
+    60,
+    95
+   ]
+  ],
+  [
+   "Liquid layers stacked in a vessel (3/2, 4/3, 6/5 at 3, 4, 6 cm): apparent depth",
+   [
+    14,
+    36,
+    74,
+    64
+   ]
+  ],
+  [
+   "Glass lens μ = 1.5 put in liquid μ = 1.25: ratio of powers",
+   [
+    21,
+    38,
+    92
+   ]
+  ],
+  [
+   "Achromatic doublet of +2 D with convex lens +5 D: ratio of dispersive powers",
+   [
+    10,
+    49
+   ]
+  ],
+  [
+   "Equilateral prism μ = √2, emergent ray grazes the face: angle of incidence",
+   [
+    23,
+    43,
+    138
+   ]
+  ],
+  [
+   "Equiconvex lens with one face ground plane: new focal length and power",
+   [
+    7,
+    97,
+    141
+   ]
+  ],
+  [
+   "Equiconvex lens cut into two halves perpendicular to the axis: focal length of each",
+   [
+    30,
+    105,
+    162,
+    203
+   ]
+  ],
+  [
+   "Convex lens forms real image n times (or twice) the object: object distance",
+   [
+    37,
+    51,
+    84,
+    85,
+    156
+   ]
+  ],
+  [
+   "Convex lens forms real image n times the object: image distance",
+   [
+    15,
+    106,
+    159,
+    181
+   ]
+  ],
+  [
+   "Simple microscope used first in blue then red light: magnifying power",
+   [
+    27,
+    71,
+    187
+   ]
+  ],
+  [
+   "Angle of incidence is twice the angle of refraction: find i",
+   [
+    25,
+    57,
+    213
+   ]
+  ],
+  [
+   "Ink dot under a glass slab: how much it appears raised",
+   [
+    20,
+    58
+   ]
+  ],
+  [
+   "Ink mark appears raised by x: thickness of slab",
+   [
+    65,
+    101
+   ]
+  ],
+  [
+   "Convex lens 40 cm in contact with concave lens 25 cm: power",
+   [
+    53,
+    68
+   ]
+  ],
+  [
+   "Velocity reduced by 20% / 25% on entering slab at small angle i: deviation",
+   [
+    46,
+    54,
+    209
+   ]
+  ],
+  [
+   "Same number of waves in a glass slab and a water column: find refractive index",
+   [
+    67,
+    121,
+    140,
+    207,
+    210
+   ]
+  ],
+  [
+   "Container to appear half-filled with water: height of water",
+   [
+    13,
+    78
+   ]
+  ],
+  [
+   "Small-angle prism, ray emerges normally: angle of incidence = μA",
+   [
+    99,
+    153,
+    165,
+    174,
+    182
+   ]
+  ],
+  [
+   "Prism with second face silvered, ray retraces its path: find μ or i",
+   [
+    18,
+    107,
+    114,
+    168
+   ]
+  ],
+  [
+   "Two prisms deviate red and violet/blue rays: ratio of dispersive powers",
+   [
+    59,
+    100
+   ]
+  ],
+  [
+   "Glass slab 5 cm, μ 1.6: source distance with equal travel time",
+   [
+    81,
+    124,
+    205
+   ]
+  ],
+  [
+   "Air bubble in a glass cube/slab seen from both faces",
+   [
+    113,
+    117,
+    154
+   ]
+  ],
+  [
+   "Speeds of light in two media given: critical angle",
+   [
+    115,
+    119,
+    188
+   ]
+  ],
+  [
+   "Minimum distance between object and real image for a convex lens",
+   [
+    116,
+    118
+   ]
+  ],
+  [
+   "Critical angle θ from medium P to Q: speed of light in Q",
+   [
+    128,
+    148,
+    150,
+    200
+   ]
+  ],
+  [
+   "Air → water → glass → air: relation between relative refractive indices",
+   [
+    31,
+    146,
+    186,
+    127,
+    169
+   ]
+  ],
+  [
+   "Two lenses in contact, then separated by d: individual powers",
+   [
+    89,
+    94,
+    137
+   ]
+  ],
+  [
+   "Plano-convex lens fitted into plano-concave lens: focal length",
+   [
+    47,
+    144
+   ]
+  ],
+  [
+   "Reflected and refracted rays perpendicular (denser to rarer): critical angle relation",
+   [
+    112,
+    158
+   ]
+  ],
+  [
+   "Critical angle from glass (3/2) to water (4/3)",
+   [
+    151,
+    189
+   ]
+  ],
+  [
+   "Medium pair with minimum critical angle",
+   [
+    62,
+    161
+   ]
+  ],
+  [
+   "Conditions for total internal reflection",
+   [
+    66,
+    103,
+    120,
+    123
+   ]
+  ],
+  [
+   "Biconvex lens has same focal length as a concave mirror: radius of mirror",
+   [
+    149,
+    190
+   ]
+  ],
+  [
+   "Object P and image Q with PO = OQ across a glass surface/sphere: find PO",
+   [
+    76,
+    98
+   ]
+  ],
+  [
+   "Equilateral prism with i = e = (3/4)A: angle of deviation",
+   [
+    96,
+    176
+   ]
+  ],
+  [
+   "Glass lens μ = 1.55, equal radii, f = 20 cm: radius of curvature",
+   [
+    131,
+    177
+   ]
+  ],
+  [
+   "Telescope eyepiece focal length doubled: new magnifying power",
+   [
+    145,
+    183
+   ]
+  ],
+  [
+   "Compound microscope objective: focal length and aperture",
+   [
+    69,
+    204
+   ]
+  ],
+  [
+   "Wavelength of light entering glass from vacuum",
+   [
+    184,
+    198
+   ]
+  ],
+  [
+   "Convex lens dipped in liquid of the same refractive index",
+   [
+    125,
+    152
+   ]
+  ],
+  [
+   "Critical angle θ glass-air, ray from air at incidence θ: angle of refraction",
+   [
+    142,
+    195
+   ]
+  ],
+  [
+   "Time taken by light through thickness of a medium",
+   [
+    164,
+    212
+   ]
+  ],
+  [
+   "Convex lens μ 1.5 of known power placed in liquid μ 2: new power",
+   [
+    42,
+    77
+   ]
+  ],
+  [
+   "Telescope objective aperture and resolving power",
+   [
+    73,
+    91,
+    167,
+    201,
+    211
+   ]
+  ],
+  [
+   "Telescope with high magnifying power: focal lengths of objective and eyepiece",
+   [
+    35,
+    175
+   ]
+  ],
+  [
+   "Telescope of given length and magnifying power: focal lengths",
+   [
+    171,
+    196
+   ]
+  ],
+  [
+   "Simple microscope with image at distance of distinct vision: magnifying power",
+   [
+    126,
+    194
+   ]
+  ],
+  [
+   "Two lenses of given powers in contact: focal length",
+   [
+    88,
+    109
+   ]
+  ],
+  [
+   "Lens immersed in a liquid: new focal length",
+   [
+    1,
+    24,
+    26,
+    157
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   69,
+   "Objective of a compound microscope has short focal length and small aperture (as #204 keys D); key C 'small and large' looks wrong; correct is D"
+  ]
+ ],
+ "notes": "No question #40 in the source. #78: with the physically correct reading (apparent water depth = air gap, as #13 uses), h = 17.1 cm, not an option; key C (20 cm) assumes apparent depth = half the container height, inconsistent with #13. #42: true new power is −1.5 D; key C gives magnitude 1.5 D. #172: key B (μ ∝ 1/λ) treats λ as wavelength in the medium; Cauchy would give 1/λ². No misfiled questions."
+}

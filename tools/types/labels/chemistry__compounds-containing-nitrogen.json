@@ -1,0 +1,708 @@
+{
+ "chapter": "chemistry__compounds-containing-nitrogen",
+ "range": [
+  1,
+  221
+ ],
+ "types": {
+  "CL": {
+   "name": "Classification, naming and isomers of amines",
+   "method": "Count H on N replaced by C: 1° RNH2, 2° R2NH, 3° R3N; simple vs mixed, aliphatic vs aromatic (N on ring); write CnH2n+3N isomers"
+  },
+  "PH": {
+   "name": "Physical properties: boiling point, solubility, H-bonding",
+   "method": "Intermolecular H-bonding 1° > 2° > 3° (3° none); among isomers bp 1° > 2° > 3°; amines lie between alcohols and alkanes"
+  },
+  "BAS": {
+   "name": "Basic strength and pKb order",
+   "method": "Aqueous: (CH3)2NH > CH3NH2 > (CH3)3N > NH3 > aniline (ethyl: 2° > 3° > 1°); stronger base = lower pKb; +R/+I groups raise, −NO2/−CN/−C6H5 lower aniline basicity"
+  },
+  "P": {
+   "name": "Preparation of amines: named methods and reagents",
+   "method": "Hofmann bromamide RCONH2 + Br2/KOH → RNH2 (one C less); Gabriel phthalimide → only 1° aliphatic; Mendius RCN + Na/C2H5OH → RCH2NH2; LiAlH4 on amides/nitriles; Sn/HCl on nitro; ammonolysis of RX"
+  },
+  "N": {
+   "name": "Counting: moles of H atoms in a reduction, mass lost",
+   "method": "RNO2 → RNH2 needs 6[H]; RCN → RCH2NH2 4[H]; RCONH2 → RCH2NH2 4[H]; Hofmann degradation loses CO (28 g/mol)"
+  },
+  "QA": {
+   "name": "Exhaustive alkylation and Hofmann elimination (quaternary salts)",
+   "method": "RNH2 + excess R'X → R4N+X− (count RX = H on N + 1 for 3°→4°); R4N+OH− (moist Ag2O) + heat → least-substituted alkene + 3° amine"
+  },
+  "T": {
+   "name": "Distinguishing tests: carbylamine, Hinsberg, nitrous acid",
+   "method": "Carbylamine (CHCl3 + alc KOH, foul isocyanide) only 1°; Hinsberg C6H5SO2Cl: 1° soluble in alkali, 2° insoluble, 3° no reaction; HNO2: 1° aliphatic N2 + alcohol, 2° yellow oily nitrosamine"
+  },
+  "RX": {
+   "name": "Reactions of amines: acylation, sulphonation, ring substitution of aniline",
+   "method": "Only 1°/2° (N–H) acylate; aniline + H2SO4 → sulphanilic acid; protect as acetanilide, then nitrate/brominate para, hydrolyse"
+  },
+  "DZ": {
+   "name": "Diazonium salts: preparation, replacement and coupling",
+   "method": "ArNH2 + NaNO2/HCl, 273 K → ArN2+Cl−; replace: CuCl/HCl (Sandmeyer), Cu/HX (Gattermann), HBF4 (Balz-Schiemann), KI, H2O/warm → phenol, H3PO2 or C2H5OH → benzene; coupling with phenol/aniline (mild alkaline, electrophilic substitution) keeps N=N"
+  },
+  "CN": {
+   "name": "Nitriles and nitro compounds: preparation and reactions",
+   "method": "RCN + SnCl2/HCl (Stephen) → RCHO, + DIBAL-H → aldehyde, + RMgX → ketone; nitroalkanes from aldoxime + CF3CO3H or α-halo acid salt + NaNO2; 3° nitroalkane has no α-H"
+  },
+  "SEQ": {
+   "name": "Multi-step conversion: identify A, B, C",
+   "method": "Apply each step in turn: KCN adds one C (then Na/EtOH → amine); HNO2 on 1° aliphatic → alcohol; PCl5 → RCl; NH3 → amine; AgNO2 → nitroalkane"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "PH",
+  "2": "RX",
+  "3": "RX",
+  "4": "DZ",
+  "5": "PH",
+  "6": "T",
+  "7": "DZ",
+  "8": "T",
+  "9": "BAS",
+  "10": "CL",
+  "11": "DZ",
+  "12": "QA",
+  "13": "CL",
+  "14": "DZ",
+  "15": "DZ",
+  "16": "DZ",
+  "17": "CL",
+  "18": "P",
+  "19": "P",
+  "20": "P",
+  "21": "P",
+  "22": "P",
+  "23": "P",
+  "24": "SEQ",
+  "25": "T",
+  "26": "QA",
+  "27": "SEQ",
+  "28": "P",
+  "29": "P",
+  "30": "P",
+  "31": "N",
+  "32": "T",
+  "33": "T",
+  "34": "QA",
+  "35": "T",
+  "36": "P",
+  "37": "QA",
+  "38": "BAS",
+  "39": "DZ",
+  "40": "PH",
+  "41": "DZ",
+  "42": "CL",
+  "43": "CL",
+  "44": "SEQ",
+  "45": "T",
+  "46": "P",
+  "47": "CL",
+  "48": "P",
+  "49": "T",
+  "50": "QA",
+  "51": "T",
+  "52": "P",
+  "53": "P",
+  "54": "QA",
+  "55": "CL",
+  "56": "CL",
+  "57": "N",
+  "58": "T",
+  "59": "DZ",
+  "60": "BAS",
+  "61": "BAS",
+  "62": "CL",
+  "63": "N",
+  "64": "DZ",
+  "65": "BAS",
+  "66": "DZ",
+  "67": "BAS",
+  "68": "DZ",
+  "69": "P",
+  "70": "DZ",
+  "71": "CL",
+  "72": "N",
+  "73": "BAS",
+  "74": "SEQ",
+  "75": "QA",
+  "76": "CL",
+  "77": "CN",
+  "78": "SEQ",
+  "79": "DZ",
+  "80": "CL",
+  "81": "P",
+  "82": "P",
+  "83": "P",
+  "84": "BAS",
+  "85": "CN",
+  "86": "P",
+  "87": "BAS",
+  "88": "RX",
+  "89": "RX",
+  "90": "T",
+  "91": "X",
+  "92": "CL",
+  "93": "CL",
+  "94": "QA",
+  "95": "CN",
+  "96": "T",
+  "97": "PH",
+  "98": "BAS",
+  "99": "CL",
+  "100": "QA",
+  "101": "PH",
+  "102": "CL",
+  "103": "T",
+  "104": "SEQ",
+  "105": "PH",
+  "106": "QA",
+  "107": "BAS",
+  "108": "DZ",
+  "109": "PH",
+  "110": "QA",
+  "111": "SEQ",
+  "112": "DZ",
+  "113": "SEQ",
+  "114": "T",
+  "115": "BAS",
+  "116": "CN",
+  "117": "P",
+  "118": "RX",
+  "119": "DZ",
+  "120": "CL",
+  "121": "CL",
+  "122": "RX",
+  "123": "T",
+  "124": "T",
+  "125": "QA",
+  "126": "DZ",
+  "127": "T",
+  "128": "DZ",
+  "129": "BAS",
+  "130": "P",
+  "131": "BAS",
+  "132": "QA",
+  "133": "CL",
+  "134": "P",
+  "135": "CL",
+  "136": "QA",
+  "137": "T",
+  "138": "T",
+  "139": "CL",
+  "140": "DZ",
+  "141": "DZ",
+  "142": "DZ",
+  "143": "QA",
+  "144": "P",
+  "145": "CL",
+  "146": "BAS",
+  "147": "CL",
+  "148": "CL",
+  "149": "CL",
+  "150": "DZ",
+  "151": "BAS",
+  "152": "PH",
+  "153": "BAS",
+  "154": "BAS",
+  "155": "BAS",
+  "156": "CL",
+  "157": "QA",
+  "158": "N",
+  "159": "P",
+  "160": "CL",
+  "161": "P",
+  "162": "T",
+  "163": "CN",
+  "164": "DZ",
+  "165": "P",
+  "166": "CN",
+  "167": "SEQ",
+  "168": "BAS",
+  "169": "BAS",
+  "170": "DZ",
+  "171": "DZ",
+  "172": "SEQ",
+  "173": "RX",
+  "174": "P",
+  "175": "P",
+  "176": "CN",
+  "177": "T",
+  "178": "P",
+  "179": "QA",
+  "180": "DZ",
+  "181": "DZ",
+  "182": "P",
+  "183": "CN",
+  "184": "DZ",
+  "185": "CN",
+  "186": "PH",
+  "187": "DZ",
+  "188": "SEQ",
+  "189": "BAS",
+  "190": "RX",
+  "191": "DZ",
+  "192": "PH",
+  "193": "QA",
+  "194": "CN",
+  "195": "P",
+  "196": "P",
+  "197": "CN",
+  "198": "T",
+  "199": "QA",
+  "200": "SEQ",
+  "201": "DZ",
+  "202": "RX",
+  "203": "T",
+  "204": "P",
+  "205": "BAS",
+  "206": "CN",
+  "207": "T",
+  "208": "T",
+  "209": "BAS",
+  "210": "CL",
+  "211": "T",
+  "212": "SEQ",
+  "213": "CL",
+  "214": "T",
+  "215": "SEQ",
+  "216": "BAS",
+  "217": "T",
+  "218": "P",
+  "219": "T",
+  "220": "RX",
+  "221": "DZ"
+ },
+ "fam": [
+  [
+   "Which class of amine gives the carbylamine test / reaction only of 1° amines",
+   [
+    8,
+    49,
+    51
+   ]
+  ],
+  [
+   "Which amine does / does not give carbylamine test (foul-smelling isocyanide)",
+   [
+    32,
+    33,
+    35,
+    58,
+    103,
+    177
+   ]
+  ],
+  [
+   "Carbylamine reaction: product (isocyanide) or the reaction equation",
+   [
+    6,
+    90,
+    127,
+    217,
+    219
+   ]
+  ],
+  [
+   "Gabriel phthalimide: which amine is / is not obtained",
+   [
+    23,
+    30,
+    46,
+    161,
+    182
+   ]
+  ],
+  [
+   "Gabriel phthalimide: stages, intermediates and statements",
+   [
+    81,
+    82,
+    159
+   ]
+  ],
+  [
+   "Mendius reduction: RCN + Na/C2H5OH (name, reagent, product, statements)",
+   [
+    18,
+    21,
+    48,
+    52,
+    83,
+    165,
+    174
+   ]
+  ],
+  [
+   "Amide + Br2/KOH (Hofmann bromamide degradation): name, product or statements",
+   [
+    20,
+    22,
+    28,
+    29,
+    36,
+    69,
+    175,
+    204,
+    218
+   ]
+  ],
+  [
+   "Acetamide + LiAlH4 → ethylamine",
+   [
+    19,
+    117
+   ]
+  ],
+  [
+   "Moles of H atoms needed to reduce an amide, nitrile or nitro compound",
+   [
+    31,
+    57,
+    63,
+    158
+   ]
+  ],
+  [
+   "Pick the named reaction from four equations (Hofmann alkylation/elimination/degradation, Mendius, Gabriel)",
+   [
+    54,
+    75,
+    86,
+    130,
+    144
+   ]
+  ],
+  [
+   "CH3Br/CH3I + KCN, then Na/C2H5OH: product",
+   [
+    27,
+    44,
+    74,
+    78,
+    104
+   ]
+  ],
+  [
+   "Hofmann elimination of a quaternary ammonium hydroxide: product, substrate, moles of alkene",
+   [
+    12,
+    26,
+    94,
+    110,
+    125,
+    193,
+    199
+   ]
+  ],
+  [
+   "Reagent used in Hofmann elimination (moist Ag2O, heat)",
+   [
+    143,
+    179
+   ]
+  ],
+  [
+   "Amine + excess CH3I: product or substrate",
+   [
+    37,
+    106
+   ]
+  ],
+  [
+   "Moles of alkyl halide needed in exhaustive alkylation",
+   [
+    100,
+    132,
+    157
+   ]
+  ],
+  [
+   "Hofmann exhaustive alkylation: statements and end product",
+   [
+    34,
+    136
+   ]
+  ],
+  [
+   "Hinsberg's reagent: name or formula",
+   [
+    25,
+    45,
+    96,
+    114,
+    124,
+    198
+   ]
+  ],
+  [
+   "Hinsberg test: which amine dissolves in alkali / product",
+   [
+    137,
+    138,
+    162,
+    203
+   ]
+  ],
+  [
+   "Which amines undergo diazotization (1° aromatic)",
+   [
+    11,
+    15
+   ]
+  ],
+  [
+   "Aniline + NaNO2/HCl at 273 K, then warm with water: diazonium salt and phenol",
+   [
+    4,
+    64,
+    79,
+    108,
+    112,
+    119,
+    128,
+    140,
+    142
+   ]
+  ],
+  [
+   "Benzenediazonium chloride + reagent (CuCl, KI, H3PO2, C2H5OH): replacement product or reagent",
+   [
+    7,
+    14,
+    39,
+    70,
+    126,
+    170,
+    221
+   ]
+  ],
+  [
+   "Named diazonium reactions: Sandmeyer, Gattermann, Balz-Schiemann",
+   [
+    41,
+    150,
+    164,
+    187,
+    191,
+    201
+   ]
+  ],
+  [
+   "Azo coupling: benzenediazonium + phenol/aniline (medium, type, product)",
+   [
+    16,
+    59,
+    66,
+    68,
+    180,
+    181
+   ]
+  ],
+  [
+   "Diazonium reaction that retains / does not replace the N2 group",
+   [
+    171,
+    184
+   ]
+  ],
+  [
+   "1° aliphatic amine + HNO2: alcohol and N2 / which does not give alcohol",
+   [
+    123,
+    141,
+    207
+   ]
+  ],
+  [
+   "Which amine gives a yellow oily nitrosamine with HNO2 (2° amine)",
+   [
+    208,
+    211,
+    214
+   ]
+  ],
+  [
+   "Reduce, then HNO2: product is an alcohol",
+   [
+    172,
+    200
+   ]
+  ],
+  [
+   "C2H5NH2 + HNO2 → A, PCl5 → B, NH3 → C",
+   [
+    167,
+    215
+   ]
+  ],
+  [
+   "Identify the 1°, 2° or 3° amine from a list of names",
+   [
+    13,
+    55,
+    56,
+    62,
+    71,
+    80,
+    92,
+    145,
+    148,
+    149,
+    156
+   ]
+  ],
+  [
+   "Isopropylamine is which type of amine",
+   [
+    47,
+    213
+   ]
+  ],
+  [
+   "Simple/mixed, aliphatic/aromatic tertiary amine",
+   [
+    76,
+    99,
+    121,
+    147
+   ]
+  ],
+  [
+   "Isomers / formula of amines C4H11N, C3H9N",
+   [
+    17,
+    43,
+    135
+   ]
+  ],
+  [
+   "Molecular formula of cyclohexylamine",
+   [
+    93,
+    102
+   ]
+  ],
+  [
+   "Highest boiling point among isomeric butylamines",
+   [
+    101,
+    105,
+    186,
+    192
+   ]
+  ],
+  [
+   "Which amine has no intermolecular H-bonding",
+   [
+    97,
+    109
+   ]
+  ],
+  [
+   "Decreasing order of basic strength of NH3, methylamines, aniline",
+   [
+    38,
+    61,
+    107,
+    189
+   ]
+  ],
+  [
+   "Strongest / weakest base from a list",
+   [
+    67,
+    98,
+    146,
+    151,
+    155,
+    168,
+    209,
+    216
+   ]
+  ],
+  [
+   "Highest / lowest pKb among given amines",
+   [
+    9,
+    60,
+    65,
+    73,
+    84,
+    115,
+    129,
+    153
+   ]
+  ],
+  [
+   "Order of pKb of NH3, RNH2, R2NH, R3N",
+   [
+    87,
+    131
+   ]
+  ],
+  [
+   "Substituent effect on basicity of substituted aniline",
+   [
+    169,
+    205
+   ]
+  ],
+  [
+   "Which amine undergoes acylation / does not react with acetyl chloride",
+   [
+    88,
+    89,
+    122
+   ]
+  ],
+  [
+   "Aniline + H2SO4: sulphanilic acid",
+   [
+    3,
+    118
+   ]
+  ],
+  [
+   "Acetanilide route: nitration/bromination then hydrolysis to para product",
+   [
+    190,
+    202
+   ]
+  ],
+  [
+   "Sn/HCl reduces nitro compounds to amines",
+   [
+    53,
+    134
+   ]
+  ],
+  [
+   "Stephen reduction: nitrile + SnCl2/HCl → aldehyde",
+   [
+    85,
+    116
+   ]
+  ],
+  [
+   "Aldoxime + trifluoroperoxyacetic acid → 1° nitroalkane",
+   [
+    163,
+    206
+   ]
+  ],
+  [
+   "Sodium salt of α-halo acid + NaNO2 → nitroalkane",
+   [
+    183,
+    194
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "91 -> chemistry__aldehyde-and-ketone (formulas of hydrazine/semicarbazide/hydroxylamine, ammonia derivatives used with carbonyls). 160 (pyridine is not carbocyclic) is general organic classification, kept as CL. 221 is from a 'more than one correct' section: H3PO2 (B) and C2H5OH (D) both give benzene; key gives only B. 95 (benzonitrile + PhMgBr -> benzophenone) and 176 (mandelonitrile) kept in CN though they overlap aldehydes/ketones. Several questions are verbatim duplicates (e.g. 38/107, 89/122, 93/102, 97/109, 26/110, 19/117)."
+}

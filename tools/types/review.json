@@ -81,6 +81,11 @@
    "Mean free path λ = 1/(√2πd²n); at constant volume n is unchanged, so λ stays 1500 d (A), not (373/273)×1500 d (B, which would be the constant-pressure answer)"
   ],
   [
+   "physics__ray-optics",
+   69,
+   "Objective of a compound microscope has short focal length and small aperture (as #204 keys D); key C 'small and large' looks wrong; correct is D"
+  ],
+  [
    "physics__wave-optics",
    158,
    "Denser to rarer: r > i so refracted wavefront width (∝ cos r) decreases; correct is C, not A (cf. #289 width ratio cos i/cos r)"
@@ -122,6 +127,10 @@
   [
    "chemistry__chemical-kinetics",
    "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
+  ],
+  [
+   "chemistry__compounds-containing-nitrogen",
+   "91 -> chemistry__aldehyde-and-ketone (formulas of hydrazine/semicarbazide/hydroxylamine, ammonia derivatives used with carbonyls). 160 (pyridine is not carbocyclic) is general organic classification, kept as CL. 221 is from a 'more than one correct' section: H3PO2 (B) and C2H5OH (D) both give benzene; key gives only B. 95 (benzonitrile + PhMgBr -> benzophenone) and 176 (mandelonitrile) kept in CN though they overlap aldehydes/ketones. Several questions are verbatim duplicates (e.g. 38/107, 89/122, 93/102, 97/109, 26/110, 19/117)."
   ],
   [
    "chemistry__coordination-compounds",
@@ -254,6 +263,10 @@
   [
    "physics__moving-charges-and-magnetism",
    "86 -> electromagnetic induction (magnetic flux through a square); 152 -> electromagnetic induction (terminal speed of a sliding rod). Ambiguous but not marked wrong: #61 key C (700 Ω) assumes the 2000 Ω replaces the 200 Ω (if added, G = 800 Ω, which is not an option); #220 key B (0.6 mT) assumes B = μ0nI with n per unit length fixed (if N fixed, B = 1.8 mT, not listed); #240 options are garbled in the scan and A2 printed as 1.8×10⁻² (NCERT value 1.8×10⁻³ gives 1.4:1 and 1:1, matching key D)."
+  ],
+  [
+   "physics__ray-optics",
+   "No question #40 in the source. #78: with the physically correct reading (apparent water depth = air gap, as #13 uses), h = 17.1 cm, not an option; key C (20 cm) assumes apparent depth = half the container height, inconsistent with #13. #42: true new power is −1.5 D; key C gives magnitude 1.5 D. #172: key B (μ ∝ 1/λ) treats λ as wavelength in the medium; Cauchy would give 1/λ². No misfiled questions."
   ],
   [
    "physics__rotational-motion",
