@@ -1,0 +1,773 @@
+{
+ "chapter": "physics__dual-nature-of-radiation",
+ "range": [
+  1,
+  231
+ ],
+ "types": {
+  "PQ": {
+   "name": "Photoelectric laws: effect of intensity, frequency, distance, work function",
+   "method": "Recall: current/number ∝ intensity; KE and V0 depend on ν only (KE = hν − φ), no emission below ν0; point source I ∝ 1/r²"
+  },
+  "PG": {
+   "name": "Photoelectric graphs: KE–ν, V0–ν, KE–I, I–V curves",
+   "method": "KE = hν − φ: straight line, slope h (h/e for V0), x-intercept ν0, y-intercept −φ; KE flat vs I; I–V: saturation ∝ I, stopping potential ∝ ν"
+  },
+  "E1": {
+   "name": "Einstein equation, single case: KE, V0, φ, λ0, velocity",
+   "method": "hc/λ = φ + ½mv² = φ + eV0; φ = hc/λ0 = hν0; λ(nm)·E(eV) = 1240"
+  },
+  "E2": {
+   "name": "Einstein equation, two illuminations: ratios / eliminate φ",
+   "method": "Write hc/λ = φ + eV (or KE) for both cases, subtract or divide to get φ, λ0, ν0 or the velocity/KE ratio"
+  },
+  "PH": {
+   "name": "Photon energy, momentum, number of photons, radiation force",
+   "method": "E = hν = hc/λ, p = h/λ = E/c, n = Pλt/hc; force = (a + 2r)P/c for absorbed fraction a, reflected r"
+  },
+  "DB": {
+   "name": "de Broglie wavelength from momentum, KE or accelerating potential",
+   "method": "λ = h/p = h/√(2mK) = h/√(2mqV); λ ∝ 1/√K, 1/√V, 1/√(mq)"
+  },
+  "DT": {
+   "name": "de Broglie wavelength of thermal particles",
+   "method": "λ = h/√(3mkT); λ ∝ 1/√(mT)"
+  },
+  "DF": {
+   "name": "de Broglie wavelength in a field or Bohr orbit",
+   "method": "E field: p = eEt so λ = h/(eEt); B field: speed constant so λ constant; Bohr: 2πr = nλ, λ ∝ n"
+  },
+  "PD": {
+   "name": "Photon vs matter wave: link photon λ/energy to particle λ",
+   "method": "Photon λ = hc/E; particle λ = h/√(2mE); photoelectron KE = hc/λ − φ then λe = h/√(2m·KE); X-ray cut-off hc/λ0 = KE"
+  },
+  "T": {
+   "name": "Theory: dual nature and photon properties",
+   "method": "Recall: photoelectric effect shows particle nature, diffraction/interference wave nature; photon has no charge, energy unchanged on refraction"
+  }
+ },
+ "q": {
+  "1": "PQ",
+  "2": "PD",
+  "3": "E2",
+  "4": "E2",
+  "5": "PG",
+  "6": "E2",
+  "7": "PH",
+  "8": "DF",
+  "9": "E2",
+  "10": "E2",
+  "11": "E2",
+  "12": "DB",
+  "13": "DB",
+  "14": "PD",
+  "15": "PQ",
+  "16": "PH",
+  "17": "E2",
+  "18": "DT",
+  "19": "PD",
+  "20": "DF",
+  "21": "E1",
+  "22": "DF",
+  "23": "DB",
+  "24": "DB",
+  "25": "E2",
+  "26": "E2",
+  "27": "E2",
+  "28": "PG",
+  "29": "E2",
+  "30": "DB",
+  "31": "E1",
+  "32": "DB",
+  "33": "PQ",
+  "34": "E2",
+  "35": "DB",
+  "36": "E2",
+  "37": "PD",
+  "38": "E1",
+  "39": "PG",
+  "40": "E2",
+  "41": "PQ",
+  "42": "PQ",
+  "43": "E2",
+  "44": "DB",
+  "45": "E2",
+  "46": "PG",
+  "47": "E2",
+  "48": "PD",
+  "49": "E2",
+  "50": "PD",
+  "51": "E2",
+  "52": "E2",
+  "53": "PD",
+  "54": "E1",
+  "55": "PD",
+  "56": "PG",
+  "57": "PQ",
+  "58": "PD",
+  "59": "E2",
+  "60": "DF",
+  "61": "E1",
+  "62": "E2",
+  "63": "E1",
+  "64": "PG",
+  "65": "DB",
+  "66": "PG",
+  "67": "DB",
+  "68": "DF",
+  "69": "E1",
+  "70": "DT",
+  "71": "E2",
+  "72": "PQ",
+  "73": "E2",
+  "75": "DB",
+  "76": "E2",
+  "77": "E2",
+  "78": "PD",
+  "79": "E1",
+  "80": "PH",
+  "81": "DB",
+  "82": "E1",
+  "83": "E2",
+  "84": "PQ",
+  "85": "PD",
+  "86": "PQ",
+  "87": "PG",
+  "88": "E2",
+  "89": "PG",
+  "90": "E2",
+  "91": "DB",
+  "92": "PG",
+  "93": "E2",
+  "94": "PQ",
+  "95": "DB",
+  "96": "E2",
+  "97": "E2",
+  "98": "PQ",
+  "99": "DB",
+  "100": "PG",
+  "101": "PG",
+  "102": "E2",
+  "103": "DB",
+  "104": "E2",
+  "105": "E2",
+  "106": "E1",
+  "107": "PG",
+  "108": "E2",
+  "109": "DF",
+  "110": "PD",
+  "111": "E2",
+  "112": "PQ",
+  "113": "E1",
+  "114": "E2",
+  "115": "E2",
+  "116": "E2",
+  "117": "DB",
+  "118": "T",
+  "119": "E2",
+  "120": "E1",
+  "121": "PQ",
+  "122": "DB",
+  "123": "DB",
+  "124": "E2",
+  "125": "E2",
+  "126": "E2",
+  "127": "E1",
+  "128": "E2",
+  "129": "DB",
+  "130": "PQ",
+  "131": "DB",
+  "132": "E2",
+  "133": "E2",
+  "134": "E2",
+  "135": "E2",
+  "136": "DB",
+  "137": "DB",
+  "138": "PQ",
+  "139": "DB",
+  "140": "E1",
+  "141": "DB",
+  "142": "E1",
+  "143": "E1",
+  "144": "DB",
+  "145": "E2",
+  "146": "PD",
+  "147": "DB",
+  "148": "PH",
+  "149": "E1",
+  "150": "PD",
+  "151": "E2",
+  "152": "DF",
+  "153": "E2",
+  "154": "E1",
+  "155": "E2",
+  "156": "PG",
+  "157": "E2",
+  "158": "PQ",
+  "159": "PG",
+  "160": "PH",
+  "161": "PQ",
+  "162": "DB",
+  "163": "PQ",
+  "164": "DB",
+  "165": "E2",
+  "166": "PD",
+  "167": "T",
+  "168": "E1",
+  "169": "E1",
+  "170": "E2",
+  "171": "PD",
+  "172": "E2",
+  "173": "DB",
+  "174": "PQ",
+  "175": "PQ",
+  "176": "DB",
+  "177": "E1",
+  "178": "PH",
+  "179": "E2",
+  "180": "E2",
+  "181": "E1",
+  "182": "PG",
+  "183": "E1",
+  "184": "PG",
+  "185": "E1",
+  "186": "E1",
+  "187": "PG",
+  "188": "E1",
+  "189": "PG",
+  "190": "E1",
+  "191": "E2",
+  "192": "PQ",
+  "193": "E2",
+  "194": "DB",
+  "195": "E2",
+  "196": "PQ",
+  "197": "PG",
+  "198": "PH",
+  "199": "DB",
+  "200": "PG",
+  "201": "PQ",
+  "202": "PD",
+  "203": "DB",
+  "204": "DB",
+  "205": "E1",
+  "206": "PD",
+  "207": "E2",
+  "208": "PQ",
+  "209": "E1",
+  "210": "PQ",
+  "211": "E2",
+  "212": "PQ",
+  "213": "E2",
+  "214": "E1",
+  "215": "DB",
+  "216": "PG",
+  "217": "PQ",
+  "218": "DB",
+  "219": "PD",
+  "220": "E2",
+  "221": "E2",
+  "222": "PQ",
+  "223": "DB",
+  "224": "DB",
+  "225": "DB",
+  "226": "PQ",
+  "227": "T",
+  "228": "T",
+  "229": "PH",
+  "230": "PQ",
+  "231": "PQ"
+ },
+ "fam": [
+  [
+   "Stopping potential V at λ (or ν), V/k at another λ (or ν): find threshold",
+   [
+    3,
+    6,
+    26,
+    40,
+    71,
+    88,
+    114,
+    116,
+    119,
+    125,
+    126,
+    134,
+    151,
+    211,
+    221
+   ]
+  ],
+  [
+   "Stopping potential V at λ: stopping potential at 2λ or λ/2 in terms of V, φ",
+   [
+    145,
+    153,
+    195
+   ]
+  ],
+  [
+   "Light λ and λ/n with KE ratio given: find work function",
+   [
+    27,
+    93,
+    96,
+    132,
+    157
+   ]
+  ],
+  [
+   "λ1 and λ2 with given KE or velocity relation: work function in terms of λ1, λ2",
+   [
+    62,
+    165
+   ]
+  ],
+  [
+   "λ1, λ2 give KEs E1, E2: work function",
+   [
+    97,
+    179,
+    193
+   ]
+  ],
+  [
+   "Two photon energies (multiples of φ) on same metal: ratio of maximum velocities",
+   [
+    11,
+    45,
+    52,
+    73,
+    90,
+    124,
+    133,
+    155,
+    180,
+    191
+   ]
+  ],
+  [
+   "Photon energy 3φ gives velocity v: velocity at a higher multiple of φ",
+   [
+    51,
+    104
+   ]
+  ],
+  [
+   "Threshold f0; light 2f0 then 5f0: ratio v1:v2",
+   [
+    43,
+    105
+   ]
+  ],
+  [
+   "Cut-off frequency ν, incident kν: maximum velocity of photoelectron",
+   [
+    31,
+    69,
+    143,
+    154
+   ]
+  ],
+  [
+   "Two frequencies ν1 > ν2 with KE ratio k: find threshold frequency",
+   [
+    34,
+    49,
+    76,
+    135,
+    172
+   ]
+  ],
+  [
+   "Frequency of incident light doubled: new KE or stopping potential",
+   [
+    10,
+    17,
+    59,
+    108,
+    111,
+    207,
+    213
+   ]
+  ],
+  [
+   "Wavelength changed to 3λ/4 or 2λ/3: speed of fastest photoelectron",
+   [
+    4,
+    36,
+    170
+   ]
+  ],
+  [
+   "Electrons ejected with energy E at λ; to double E, new wavelength λ1",
+   [
+    9,
+    83
+   ]
+  ],
+  [
+   "λ1 = nλ2: compare K1 and K2",
+   [
+    29,
+    47,
+    128
+   ]
+  ],
+  [
+   "Two identical photocathodes with frequencies n1, n2: relation of V1, V2",
+   [
+    25,
+    102
+   ]
+  ],
+  [
+   "Frequency raised by x%: KE rises from a to b eV, find work function",
+   [
+    77,
+    220
+   ]
+  ],
+  [
+   "Frequency made a fraction (below threshold), intensity raised: photocurrent",
+   [
+    1,
+    57,
+    121,
+    174,
+    192
+   ]
+  ],
+  [
+   "Point source moved farther from the photocell",
+   [
+    15,
+    86,
+    230
+   ]
+  ],
+  [
+   "Intensity increased at fixed frequency: photocurrent and KE",
+   [
+    33,
+    161,
+    231
+   ]
+  ],
+  [
+   "Intensity changed: effect on stopping potential",
+   [
+    175,
+    196,
+    208
+   ]
+  ],
+  [
+   "Intensity changed: effect on maximum KE",
+   [
+    212,
+    226
+   ]
+  ],
+  [
+   "Photocurrent depends on intensity, not frequency",
+   [
+    98,
+    163
+   ]
+  ],
+  [
+   "Maximum KE depends on frequency, not intensity",
+   [
+    130,
+    138
+   ]
+  ],
+  [
+   "Frequency increased above threshold: stopping potential",
+   [
+    41,
+    94,
+    217
+   ]
+  ],
+  [
+   "Wavelength decreased further below threshold: stopping potential",
+   [
+    42,
+    222
+   ]
+  ],
+  [
+   "Graph of maximum KE vs intensity: pick the correct line",
+   [
+    46,
+    182,
+    197
+   ]
+  ],
+  [
+   "Pick the correct KE–ν or stopping potential–ν graph",
+   [
+    39,
+    100,
+    156,
+    200,
+    216
+   ]
+  ],
+  [
+   "Slope of KE–ν or V0–ν graph: what it equals or depends on",
+   [
+    28,
+    66,
+    92
+   ]
+  ],
+  [
+   "Intercepts of KE–ν or V0–ν graph: work function, Planck's constant",
+   [
+    5,
+    159,
+    189
+   ]
+  ],
+  [
+   "Two or more metals' V0–ν graphs: compare work functions",
+   [
+    89,
+    107,
+    184,
+    187
+   ]
+  ],
+  [
+   "Photocurrent vs anode potential curves for different radiations",
+   [
+    56,
+    87,
+    101
+   ]
+  ],
+  [
+   "Work function W0 and stopping potential V: wavelength of incident light",
+   [
+    38,
+    106
+   ]
+  ],
+  [
+   "Stopping potential from maximum velocity and e/m",
+   [
+    82,
+    142,
+    190,
+    209,
+    214
+   ]
+  ],
+  [
+   "Which metals emit photoelectrons for given radiation",
+   [
+    54,
+    149
+   ]
+  ],
+  [
+   "Threshold 15×10¹⁴ Hz, 6000 Å light: are photoelectrons emitted?",
+   [
+    140,
+    205
+   ]
+  ],
+  [
+   "Work function ratio vs threshold wavelength ratio of two metals",
+   [
+    63,
+    120,
+    181,
+    186
+   ]
+  ],
+  [
+   "Maximum velocity of photoelectron for wavelength λ and work function φ",
+   [
+    168,
+    188
+   ]
+  ],
+  [
+   "Number of photons emitted by a source of power P",
+   [
+    7,
+    178,
+    198
+   ]
+  ],
+  [
+   "Beam partly absorbed, partly reflected: force on the surface",
+   [
+    16,
+    80
+   ]
+  ],
+  [
+   "Photon wavelength equals electron de Broglie wavelength: ratio of electron KE to photon energy",
+   [
+    2,
+    58
+   ]
+  ],
+  [
+   "Photon and electron (or proton) with same energy: ratio of wavelengths",
+   [
+    14,
+    48,
+    50,
+    85,
+    110,
+    150,
+    166,
+    171,
+    219
+   ]
+  ],
+  [
+   "Negligible work function: relation between light λ and photoelectron de Broglie λ",
+   [
+    19,
+    78,
+    202,
+    206
+   ]
+  ],
+  [
+   "Photon λ twice electron λ, electron speed c/100: energy ratio",
+   [
+    53,
+    55
+   ]
+  ],
+  [
+   "Electron accelerated from rest by field E: rate of change of de Broglie λ",
+   [
+    8,
+    60
+   ]
+  ],
+  [
+   "Electron moving in a magnetic field: de Broglie λ with time",
+   [
+    20,
+    22
+   ]
+  ],
+  [
+   "de Broglie wavelength of electron in nth Bohr orbit",
+   [
+    68,
+    109,
+    152
+   ]
+  ],
+  [
+   "Thermal de Broglie wavelength at different temperatures",
+   [
+    18,
+    70
+   ]
+  ],
+  [
+   "α-particle and proton through same potential: de Broglie ratio or potential ratio",
+   [
+    23,
+    24,
+    32,
+    173
+   ]
+  ],
+  [
+   "Electron at V, proton at 9V: de Broglie wavelength of proton",
+   [
+    144,
+    164,
+    223
+   ]
+  ],
+  [
+   "Accelerating potential changed: new de Broglie λ (or V1/V2)",
+   [
+    44,
+    65,
+    81,
+    91,
+    95,
+    99,
+    123,
+    129,
+    131,
+    147,
+    162,
+    203
+   ]
+  ],
+  [
+   "KE increased n times: change in de Broglie λ",
+   [
+    30,
+    35,
+    103,
+    136,
+    139,
+    141,
+    204
+   ]
+  ],
+  [
+   "Energy to add to halve the de Broglie λ",
+   [
+    67,
+    176,
+    194
+   ]
+  ],
+  [
+   "λ vs 1/√V graph for particles of different mass",
+   [
+    122,
+    137
+   ]
+  ],
+  [
+   "de Broglie λ inversely proportional to momentum (impulse)",
+   [
+    13,
+    75
+   ]
+  ],
+  [
+   "Two particles (electron, proton or masses m1 > m2) with same de Broglie λ: compare",
+   [
+    12,
+    218
+   ]
+  ],
+  [
+   "Phenomenon showing dual or particle nature of light",
+   [
+    118,
+    228
+   ]
+  ],
+  [
+   "Photon momentum (and energy) from wavelength or energy",
+   [
+    160,
+    229
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No #74 in the sheets (230 questions, #1-#231 except #74). All keys checked by working; none found wrong. Loose wordings kept with source key: #198 asks photons 'in t second' but options lack t (key B = per second); #210 'directly proportional to frequency' (really linear); #103 'increased by 2 times' read as tripled (key 1/√3); #120/#181 treat the given wavelengths as threshold wavelengths; #222 'same velocity' likely means 'some velocity'; #199 says 'electron and photon' but means proton. #56 key A not verified (graph hard to read)."
+}
