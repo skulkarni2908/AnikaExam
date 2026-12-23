@@ -18,3 +18,5 @@ To continue in a new session:
   where no option is correct, add the image name to QDATA.exclude (the app leaves those out). Done so far: 7 fixed, 3 excluded.
 - Misfiled questions (type "X", agent notes say "n -> chapter"): move them to the right chapter in data.js
   (change their chapter index) and re-run that chapter's labels.
+
+## HARD TO-DO: 1,377 questions still have no solution (see tools/solutions); fill them later (generate + check against key).

@@ -1,0 +1,776 @@
+{
+ "chapter": "chemistry__biomolecules",
+ "range": [
+  1,
+  262
+ ],
+ "types": {
+  "CS": {
+   "name": "Carbohydrates: classification, composition, glycosidic linkages, reducing sugars",
+   "method": "Recall: mono/di/tri/tetra (sucrose, maltose, lactose; raffinose = glc+fru+gal; stachyose = 2 gal+glc+fru); maltose α-1,4, lactose β-1,4, sucrose α1–β2, cellulose β-1,4, amylose α-1,4, amylopectin/glycogen α-1,4 + α-1,6; sucrose is non-reducing"
+  },
+  "GR": {
+   "name": "Glucose and fructose: structure proofs, reactions and configuration",
+   "method": "HI→n-hexane (straight chain), NH₂OH→oxime (C=O), Br₂ water→gluconic acid (CHO), Ac₂O→pentaacetate (5 OH), dil. HNO₃→saccharic acid (1° OH); ring C1–O–C5 (glucopyranose), C2–C5 (fructofuranose); D = configuration; [α] glucose +52.7°, fructose −92.4°"
+  },
+  "AA": {
+   "name": "Amino acids: side chains, acidic/basic/neutral, essential, zwitterion, chirality",
+   "method": "Recall R groups (Gly H, Ala CH₃, Ser CH₂OH, Leu CH₂CHMe₂, Asn CH₂CONH₂); acidic Asp, Glu; basic Lys, Arg, His; 10 essential (Phe, Trp, Val, His…); zwitterion H₃N⁺–CH₂–COO⁻; glycine achiral"
+  },
+  "PR": {
+   "name": "Proteins: levels of structure, fibrous vs globular, peptide bonds, named proteins",
+   "method": "Primary = amino-acid sequence (survives denaturation), secondary = α-helix (3.6 residues/turn)/β-sheet via H-bonds; fibrous: keratin, myosin; globular: insulin, albumin, legumelin; n residues ↔ n−1 peptide bonds; N-terminal written first"
+  },
+  "TS": {
+   "name": "Colour tests for proteins",
+   "method": "Ninhydrin → blue-violet (amino acids/proteins), biuret → violet, Millon's → white ppt turning red, xanthoproteic → yellow; Benedict's/Fehling's only for reducing sugars"
+  },
+  "NA": {
+   "name": "Nucleic acids: bases, sugars, nucleosides/nucleotides, DNA structure",
+   "method": "Purines A, G (double ring, N1,3,7,9; N9–C1′); pyrimidines C, T, U (N1,3; N1–C1′); DNA: 2-deoxyribose (no O at C2′), A=T, G≡C, T not U; RNA: ribose, U not T; phosphate at C5′; backbone sugar–phosphate"
+  },
+  "EN": {
+   "name": "Enzymes: names, functions, properties",
+   "method": "Recall: invertase (sucrose), maltase, amylase (starch, saliva), pepsin/trypsin (proteins), glucose isomerase (glucose→fructose), catalase (H₂O₂), carbonic anhydrase (CO₂+H₂O); enzymes are specific, lower Ea, not consumed"
+  },
+  "LP": {
+   "name": "Lipids: fats and oils, fatty acids, terpenes",
+   "method": "Fats = triesters of glycerol + 3 fatty acids; saturated CₙH₂ₙ₊₁COOH (C₁₇H₃₅COOH), linolenic 3 C=C; omega-3 raises HDL; hardening = hydrogenation; terpenes = isoprene (C₅) units, β-carotene tetraterpene"
+  },
+  "VH": {
+   "name": "Vitamins: sources and aliphatic/aromatic class",
+   "method": "Recall: vitamin C (ascorbic acid) from citrus fruits, aliphatic; vitamin K aromatic"
+  },
+  "NC": {
+   "name": "Stoichiometry of hydrolysis/derivatisation (mass or moles)",
+   "method": "Write the balanced equation: C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆ (342 g → 360 g); triglyceride + 3 H₂O → glycerol + 3 acids; each acetylated OH adds 42 u; charring sucrose removes 11 H₂O"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "PR",
+  "2": "CS",
+  "3": "NA",
+  "4": "GR",
+  "5": "LP",
+  "6": "GR",
+  "7": "CS",
+  "8": "LP",
+  "9": "CS",
+  "10": "NA",
+  "11": "PR",
+  "12": "NA",
+  "13": "CS",
+  "14": "NA",
+  "15": "CS",
+  "16": "GR",
+  "17": "AA",
+  "18": "AA",
+  "19": "PR",
+  "20": "PR",
+  "21": "NA",
+  "22": "CS",
+  "23": "CS",
+  "24": "PR",
+  "25": "AA",
+  "26": "GR",
+  "27": "PR",
+  "28": "AA",
+  "29": "VH",
+  "30": "CS",
+  "31": "CS",
+  "32": "AA",
+  "33": "LP",
+  "34": "CS",
+  "35": "CS",
+  "36": "CS",
+  "37": "PR",
+  "38": "PR",
+  "39": "NC",
+  "40": "VH",
+  "41": "PR",
+  "42": "EN",
+  "43": "X",
+  "44": "NA",
+  "45": "AA",
+  "46": "LP",
+  "47": "AA",
+  "48": "GR",
+  "49": "LP",
+  "50": "NA",
+  "51": "AA",
+  "52": "PR",
+  "53": "VH",
+  "54": "NA",
+  "55": "GR",
+  "56": "NA",
+  "57": "CS",
+  "58": "GR",
+  "59": "PR",
+  "60": "CS",
+  "61": "EN",
+  "62": "GR",
+  "63": "PR",
+  "64": "AA",
+  "66": "NC",
+  "67": "NA",
+  "68": "CS",
+  "69": "NA",
+  "70": "AA",
+  "71": "AA",
+  "72": "NA",
+  "73": "CS",
+  "74": "NA",
+  "75": "PR",
+  "76": "CS",
+  "77": "AA",
+  "78": "NC",
+  "79": "NA",
+  "80": "CS",
+  "81": "AA",
+  "82": "CS",
+  "83": "NA",
+  "84": "AA",
+  "85": "AA",
+  "86": "CS",
+  "87": "AA",
+  "88": "GR",
+  "89": "NA",
+  "90": "AA",
+  "91": "GR",
+  "92": "AA",
+  "93": "LP",
+  "94": "CS",
+  "95": "CS",
+  "96": "AA",
+  "97": "NC",
+  "98": "CS",
+  "99": "CS",
+  "100": "NA",
+  "101": "NA",
+  "102": "AA",
+  "103": "GR",
+  "104": "AA",
+  "105": "PR",
+  "106": "PR",
+  "107": "EN",
+  "108": "GR",
+  "109": "PR",
+  "110": "AA",
+  "111": "NA",
+  "112": "NA",
+  "113": "CS",
+  "114": "PR",
+  "115": "PR",
+  "116": "CS",
+  "117": "NA",
+  "118": "AA",
+  "119": "GR",
+  "120": "AA",
+  "121": "NA",
+  "122": "NA",
+  "123": "AA",
+  "124": "GR",
+  "125": "NA",
+  "126": "CS",
+  "127": "CS",
+  "128": "CS",
+  "129": "PR",
+  "130": "AA",
+  "131": "CS",
+  "132": "NC",
+  "133": "CS",
+  "134": "CS",
+  "135": "PR",
+  "136": "GR",
+  "137": "PR",
+  "138": "CS",
+  "139": "CS",
+  "140": "GR",
+  "141": "EN",
+  "142": "GR",
+  "143": "GR",
+  "144": "GR",
+  "145": "CS",
+  "146": "AA",
+  "147": "CS",
+  "148": "AA",
+  "149": "CS",
+  "150": "CS",
+  "151": "CS",
+  "152": "GR",
+  "153": "GR",
+  "154": "NA",
+  "155": "NA",
+  "156": "NA",
+  "157": "AA",
+  "158": "NA",
+  "159": "NA",
+  "160": "NA",
+  "161": "NA",
+  "162": "AA",
+  "163": "EN",
+  "164": "GR",
+  "165": "AA",
+  "166": "NA",
+  "167": "CS",
+  "168": "GR",
+  "169": "GR",
+  "170": "AA",
+  "171": "GR",
+  "172": "GR",
+  "173": "CS",
+  "174": "NC",
+  "175": "NC",
+  "176": "EN",
+  "177": "GR",
+  "178": "AA",
+  "179": "CS",
+  "180": "NA",
+  "181": "CS",
+  "182": "NA",
+  "183": "AA",
+  "184": "GR",
+  "185": "CS",
+  "186": "PR",
+  "187": "X",
+  "188": "CS",
+  "189": "GR",
+  "190": "NA",
+  "191": "GR",
+  "192": "PR",
+  "193": "PR",
+  "194": "EN",
+  "195": "GR",
+  "196": "CS",
+  "197": "NA",
+  "198": "GR",
+  "199": "CS",
+  "200": "CS",
+  "201": "CS",
+  "202": "CS",
+  "203": "AA",
+  "204": "CS",
+  "205": "CS",
+  "206": "EN",
+  "207": "GR",
+  "208": "CS",
+  "209": "AA",
+  "210": "LP",
+  "211": "GR",
+  "212": "GR",
+  "213": "LP",
+  "214": "EN",
+  "215": "AA",
+  "216": "CS",
+  "217": "VH",
+  "218": "PR",
+  "219": "NC",
+  "220": "GR",
+  "221": "NC",
+  "222": "AA",
+  "223": "GR",
+  "224": "CS",
+  "225": "GR",
+  "226": "CS",
+  "227": "VH",
+  "228": "AA",
+  "229": "CS",
+  "230": "GR",
+  "231": "LP",
+  "232": "VH",
+  "233": "NA",
+  "234": "AA",
+  "235": "EN",
+  "236": "LP",
+  "237": "PR",
+  "238": "CS",
+  "239": "NA",
+  "240": "CS",
+  "241": "AA",
+  "242": "NA",
+  "243": "LP",
+  "244": "AA",
+  "245": "GR",
+  "246": "PR",
+  "247": "GR",
+  "248": "GR",
+  "249": "CS",
+  "250": "LP",
+  "251": "LP",
+  "252": "LP",
+  "253": "TS",
+  "254": "CS",
+  "255": "TS",
+  "256": "GR",
+  "257": "GR",
+  "258": "TS",
+  "259": "LP",
+  "260": "AA",
+  "261": "CS",
+  "262": "X"
+ },
+ "fam": [
+  [
+   "Sucrose on hydrolysis gives (glucose + fructose)",
+   [
+    9,
+    202,
+    261
+   ]
+  ],
+  [
+   "Identify the non-reducing sugar (sucrose)",
+   [
+    13,
+    131,
+    204
+   ]
+  ],
+  [
+   "Which nitrogen base is absent in RNA / not present in DNA",
+   [
+    3,
+    233
+   ]
+  ],
+  [
+   "Glycosidic linkage in lactose",
+   [
+    23,
+    36,
+    145,
+    149,
+    200
+   ]
+  ],
+  [
+   "Glycosidic linkage in maltose",
+   [
+    30,
+    76,
+    116,
+    133
+   ]
+  ],
+  [
+   "Glycosidic linkage in cellulose",
+   [
+    80,
+    139,
+    216
+   ]
+  ],
+  [
+   "Carbon atoms of glucose and fructose linked in sucrose (α1–β2)",
+   [
+    82,
+    113,
+    150,
+    188,
+    208
+   ]
+  ],
+  [
+   "Glycosidic linkages in amylose / amylopectin / glycogen",
+   [
+    73,
+    99,
+    128
+   ]
+  ],
+  [
+   "Which is an essential amino acid / NOT synthesised in our body",
+   [
+    18,
+    28,
+    87,
+    92,
+    123,
+    157,
+    178
+   ]
+  ],
+  [
+   "Identify the acidic amino acid (three-letter symbols)",
+   [
+    70,
+    77,
+    102,
+    110
+   ]
+  ],
+  [
+   "Identify the neutral amino acid (three-letter symbols)",
+   [
+    71,
+    90
+   ]
+  ],
+  [
+   "Identify the basic amino acid (or the one that is NOT basic)",
+   [
+    118,
+    130,
+    183,
+    203,
+    228,
+    241,
+    244
+   ]
+  ],
+  [
+   "Which molecule forms a zwitterion (glycine) / its zwitterion structure",
+   [
+    25,
+    47,
+    104,
+    234,
+    260
+   ]
+  ],
+  [
+   "Which α-amino acid has no chiral carbon (glycine)",
+   [
+    45,
+    148
+   ]
+  ],
+  [
+   "Amino acid with the lowest molar mass",
+   [
+    209,
+    215
+   ]
+  ],
+  [
+   "Side chain R group of an amino acid, or amino acid from its R group",
+   [
+    17,
+    64,
+    81,
+    96,
+    222
+   ]
+  ],
+  [
+   "Amino acid with sulfur in its side chain",
+   [
+    85,
+    170
+   ]
+  ],
+  [
+   "Pick the globular / fibrous protein (or NOT globular)",
+   [
+    24,
+    27,
+    38,
+    59,
+    75,
+    109,
+    114,
+    115,
+    135,
+    137,
+    218
+   ]
+  ],
+  [
+   "Protein present in nails (keratin)",
+   [
+    37,
+    186
+   ]
+  ],
+  [
+   "Glucose + bromine water: product, reagent or carbon oxidised",
+   [
+    26,
+    171,
+    212,
+    225,
+    247
+   ]
+  ],
+  [
+   "Which reaction confirms the aldehyde group of glucose (Br₂ water)",
+   [
+    91,
+    207,
+    245
+   ]
+  ],
+  [
+   "Reaction with hydroxylamine (oxime) confirms the carbonyl group",
+   [
+    4,
+    55,
+    223
+   ]
+  ],
+  [
+   "Reaction with acetic anhydride confirms five –OH groups",
+   [
+    62,
+    144
+   ]
+  ],
+  [
+   "Glucose + HI on heating → n-hexane (straight chain)",
+   [
+    108,
+    184,
+    191
+   ]
+  ],
+  [
+   "Glucose + dil. HNO₃ → saccharic acid: product, reagent, what it shows",
+   [
+    136,
+    172,
+    189,
+    195,
+    198,
+    230
+   ]
+  ],
+  [
+   "Specific rotation of glucose / fructose",
+   [
+    140,
+    153
+   ]
+  ],
+  [
+   "Laevulose (fructose)",
+   [
+    124,
+    169
+   ]
+  ],
+  [
+   "Carbon atoms forming the glucose ring / hemiacetal (C1 and C5)",
+   [
+    58,
+    152
+   ]
+  ],
+  [
+   "Primary and secondary –OH groups in glucose",
+   [
+    164,
+    168
+   ]
+  ],
+  [
+   "Carbon of deoxyribose lacking the oxygen (C2′)",
+   [
+    44,
+    69,
+    239
+   ]
+  ],
+  [
+   "Nitrogen base derived from purine / with a double ring",
+   [
+    67,
+    100,
+    161,
+    180,
+    190
+   ]
+  ],
+  [
+   "Positions of N atoms in purine / pyrimidine ring",
+   [
+    72,
+    89
+   ]
+  ],
+  [
+   "Atom of the base or sugar forming the nucleoside bond (N9/N1, C1′)",
+   [
+    125,
+    154,
+    156,
+    158,
+    197
+   ]
+  ],
+  [
+   "Base with the highest number of N atoms (guanine)",
+   [
+    155,
+    159
+   ]
+  ],
+  [
+   "Number of N and O atoms in a nitrogen base",
+   [
+    101,
+    117,
+    121
+   ]
+  ],
+  [
+   "Sugar present in RNA / DNA nucleotide",
+   [
+    166,
+    242
+   ]
+  ],
+  [
+   "Which is a trisaccharide / NOT a disaccharide (raffinose)",
+   [
+    7,
+    134,
+    151,
+    199,
+    249
+   ]
+  ],
+  [
+   "Stachyose is a tetrasaccharide",
+   [
+    147,
+    254
+   ]
+  ],
+  [
+   "Sucrose / maltose: what type of saccharide",
+   [
+    34,
+    60
+   ]
+  ],
+  [
+   "Raffinose: monosaccharide units on hydrolysis",
+   [
+    185,
+    226
+   ]
+  ],
+  [
+   "Pair of carbohydrates both containing galactose",
+   [
+    31,
+    98
+   ]
+  ],
+  [
+   "Which sugar is an aldohexose (glucose)",
+   [
+    35,
+    181
+   ]
+  ],
+  [
+   "Glucose yield per mole on hydrolysis compared",
+   [
+    94,
+    95
+   ]
+  ],
+  [
+   "Carbohydrate giving most galactose on hydrolysis (stachyose)",
+   [
+    126,
+    167
+   ]
+  ],
+  [
+   "n mol triglyceride hydrolysed: moles of glycerol or water",
+   [
+    66,
+    78,
+    97
+   ]
+  ],
+  [
+   "Oil / fat that is mainly saturated",
+   [
+    33,
+    46
+   ]
+  ],
+  [
+   "Natural source of ascorbic acid / vitamin from citrus fruits",
+   [
+    29,
+    40,
+    53
+   ]
+  ],
+  [
+   "Vitamin belonging to aliphatic / aromatic series",
+   [
+    217,
+    227,
+    232
+   ]
+  ],
+  [
+   "Enzyme converting glucose to fructose (glucose isomerase)",
+   [
+    163,
+    194
+   ]
+  ],
+  [
+   "Mass of products / water / glucose from hydrolysis of sucrose",
+   [
+    39,
+    174,
+    219
+   ]
+  ],
+  [
+   "Charring sucrose with conc. H₂SO₄",
+   [
+    175,
+    179
+   ]
+  ],
+  [
+   "Adipic acid from glucose (Drath and Frost)",
+   [
+    43,
+    187
+   ]
+  ],
+  [
+   "Fats are esters of glycerol (triesters)",
+   [
+    8,
+    251,
+    259
+   ]
+  ],
+  [
+   "Glycylalanine / peptide: type, N- and C-terminal",
+   [
+    129,
+    192,
+    193
+   ]
+  ],
+  [
+   "Amylase: starch-hydrolysing enzyme in saliva",
+   [
+    141,
+    176
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   262,
+   "Multi-correct question: rayon is both artificial silk (B) and a regenerated fibre (C); key lists only B"
+  ]
+ ],
+ "notes": "No #65 in the source (sheet s011 jumps 64→66). Misfiled: 43 -> environmental-chemistry (green chemistry: Drath–Frost adipic acid; glucose is the answer, so could stay), 187 -> environmental-chemistry (same), 262 -> polymers (rayon). Vitamins (VH) and terpenes kept here as the source has them in this chapter. Chapter is almost all recall; NC is the only numerical type."
+}

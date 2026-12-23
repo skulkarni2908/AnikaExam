@@ -1,6 +1,16 @@
 {
  "doubtful_keys": [
   [
+   "chemistry__biomolecules",
+   262,
+   "Multi-correct question: rayon is both artificial silk (B) and a regenerated fibre (C); key lists only B"
+  ],
+  [
+   "chemistry__ionic-equilibrum",
+   242,
+   "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
+  ],
+  [
    "chemistry__thermodynamics",
    225,
    "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
@@ -19,6 +29,16 @@
    "mathematics__indefinite-integration",
    404,
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
+  ],
+  [
+   "physics__electromagnetic-induction",
+   101,
+   "e vs dI/dt for an inductor is a straight line through the origin with negative slope (e = −L dI/dt), which is figure B = option (A); key B points to figure A (constant line). #62 and #73, the same question, are keyed to the straight-line figure"
+  ],
+  [
+   "physics__electromagnetic-induction",
+   168,
+   "emf induced per turn = (MI/t)/N = MI/(Nt), option D; key A (MI/t) is the total emf, not per turn"
   ],
   [
    "physics__heat-and-thermodynamics",
@@ -58,12 +78,20 @@
  ],
  "notes": [
   [
+   "chemistry__biomolecules",
+   "No #65 in the source (sheet s011 jumps 64→66). Misfiled: 43 -> environmental-chemistry (green chemistry: Drath–Frost adipic acid; glucose is the answer, so could stay), 187 -> environmental-chemistry (same), 262 -> polymers (rayon). Vitamins (VH) and terpenes kept here as the source has them in this chapter. Chapter is almost all recall; NC is the only numerical type."
+  ],
+  [
    "chemistry__chemical-kinetics",
    "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
   ],
   [
    "chemistry__electrochemistry",
    "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
+  ],
+  [
+   "chemistry__ionic-equilibrum",
+   "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
   ],
   [
    "chemistry__liquid-solution",
@@ -124,6 +152,10 @@
   [
    "mathematics__vector-algebra",
    "Numbers 297, 312, 417, 422 do not exist in this range. All keys in range were checked by working; none look wrong. #395 as printed, a·[(b×c)×(a+b+c)], is not 0 in general (e.g. a=b=i, c=j gives −1); it is a misprint of #276/#476 a·[(b+c)×(a+b+c)] = 0, and key D (0) matches the intended problem. #261 and #294/#473 are the same (2a−b)·[(a×b)×(a+2b)] problem; #261's a is not a unit vector as printed (typo), key C (−5) matches the intended version. #508 is #487 with options in a, b, c: the meeting point −4c is not offered, so key D (None of these) is right. The part-1 family 'Vectors with a, b, c ... coplanar' now also holds the c = GM of a and b questions (#376, #446, #457). Some families were broadened: median family (#263, #404, #466), plane-projection family (#333, #349, #381, #384, #514)."
+  ],
+  [
+   "physics__electromagnetic-induction",
+   "130 -> physics__alternating-current (LC oscillation after a capacitor is charged). Numbers 204, 216, 260 do not appear on the sheets. Transformer questions (119, 153) kept in this chapter as type TR, since the MHT CET (Maharashtra) syllabus teaches transformers under electromagnetic induction. #131 (square loop moving wholly inside a uniform field) should physically give zero heat, but no option is zero; the key B assumes the loop is leaving the field, so it is left unflagged. #35 (iron core inserted into a steady-current solenoid) is keyed 'current decreases', i.e. the momentary back emf during insertion."
   ],
   [
    "physics__fluid-mechanics",

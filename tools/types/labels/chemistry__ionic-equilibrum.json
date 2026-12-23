@@ -1,0 +1,887 @@
+{
+ "chapter": "chemistry__ionic-equilibrum",
+ "range": [
+  1,
+  299
+ ],
+ "types": {
+  "PH": {
+   "name": "pH scale: pH/pOH, [H+]/[OH-] of strong acids and bases, Kw",
+   "method": "pH = −log[H+], pOH = 14 − pH, [H+][OH−] = 10⁻¹⁴; strong acid [H+] = n×C; very dilute acid add 10⁻⁷ from water; dilution divides [H+]"
+  },
+  "WA": {
+   "name": "Weak acid/base: Ostwald dilution, Ka/Kb, α, [H+] and pH",
+   "method": "Ka = α²C, α = √(Ka/C), C = Ka/α², [H+] = Cα = √(KaC) (same with Kb, [OH−]); pKa + pKb = 14"
+  },
+  "BUF": {
+   "name": "Buffer pH: Henderson equation",
+   "method": "pH = pKa + log([salt]/[acid]); basic buffer pOH = pKb + log([salt]/[base]); use mmol when mixing volumes"
+  },
+  "BT": {
+   "name": "Buffers: composition, types and uses (recall)",
+   "method": "Acidic buffer = weak acid + its salt with strong base, basic = weak base + its salt; blood: H₂CO₃/HCO₃⁻, pH 7.36–7.42"
+  },
+  "HYD": {
+   "name": "Salt hydrolysis: nature of the salt solution",
+   "method": "Classify the parent acid and base: SA+WB → acidic (cationic hydrolysis), WA+SB → basic (anionic), SA+SB → neutral, no hydrolysis; WA+WB → compare Ka and Kb"
+  },
+  "KSP": {
+   "name": "Solubility product: Ksp ↔ solubility",
+   "method": "AxBy: Ksp = xˣyʸ·s^(x+y) (AB: s², AB₂: 4s³, AB₃: 27s⁴, A₃B₂: 108s⁵); g/L = s × molar mass"
+  },
+  "KC": {
+   "name": "Common ion effect and precipitation condition",
+   "method": "Ionic product > Ksp → precipitates; in a common-ion solution s = Ksp/[common ion]; [OH−] = √(Ksp/[M²⁺]) gives the pH of precipitation"
+  },
+  "AB": {
+   "name": "Acid–base theories: conjugate pairs, Brønsted, Lewis, amphoteric",
+   "method": "Conjugate base = acid − H⁺, conjugate acid = base + H⁺; Lewis acid accepts an electron pair; amphoteric species can both give and take H⁺"
+  },
+  "T": {
+   "name": "Theory: strong and weak electrolytes",
+   "method": "Salts, strong acids and strong bases are strong electrolytes (α ≈ 1); weak acids/bases (CH₃COOH, NH₄OH, NH₃, H₂CO₃) are weak"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "WA",
+  "2": "PH",
+  "3": "BT",
+  "4": "BUF",
+  "5": "KSP",
+  "6": "AB",
+  "7": "WA",
+  "8": "WA",
+  "9": "HYD",
+  "10": "KC",
+  "11": "KSP",
+  "12": "AB",
+  "13": "WA",
+  "14": "BUF",
+  "15": "WA",
+  "16": "WA",
+  "17": "WA",
+  "18": "HYD",
+  "19": "PH",
+  "20": "KSP",
+  "21": "PH",
+  "22": "BUF",
+  "23": "PH",
+  "24": "AB",
+  "25": "WA",
+  "26": "KSP",
+  "27": "AB",
+  "28": "KSP",
+  "29": "WA",
+  "30": "AB",
+  "31": "PH",
+  "32": "PH",
+  "33": "T",
+  "34": "PH",
+  "35": "BUF",
+  "36": "PH",
+  "37": "BT",
+  "38": "PH",
+  "39": "WA",
+  "40": "PH",
+  "41": "PH",
+  "42": "WA",
+  "43": "WA",
+  "44": "PH",
+  "45": "KSP",
+  "46": "WA",
+  "47": "HYD",
+  "48": "AB",
+  "49": "KSP",
+  "50": "PH",
+  "51": "AB",
+  "52": "KSP",
+  "53": "PH",
+  "54": "KSP",
+  "55": "KSP",
+  "56": "HYD",
+  "57": "KC",
+  "58": "HYD",
+  "59": "HYD",
+  "60": "KSP",
+  "61": "KC",
+  "62": "T",
+  "63": "KSP",
+  "64": "PH",
+  "65": "AB",
+  "66": "WA",
+  "67": "KSP",
+  "68": "AB",
+  "69": "BT",
+  "70": "BUF",
+  "71": "PH",
+  "72": "WA",
+  "73": "WA",
+  "74": "PH",
+  "75": "PH",
+  "76": "KSP",
+  "77": "BT",
+  "78": "HYD",
+  "79": "HYD",
+  "80": "HYD",
+  "81": "AB",
+  "82": "BUF",
+  "83": "WA",
+  "84": "T",
+  "85": "PH",
+  "86": "KSP",
+  "87": "KSP",
+  "88": "HYD",
+  "89": "WA",
+  "90": "KSP",
+  "91": "WA",
+  "92": "HYD",
+  "93": "HYD",
+  "94": "WA",
+  "95": "WA",
+  "96": "HYD",
+  "97": "KSP",
+  "98": "WA",
+  "99": "WA",
+  "100": "HYD",
+  "101": "KC",
+  "102": "HYD",
+  "103": "WA",
+  "104": "KSP",
+  "105": "AB",
+  "106": "WA",
+  "107": "KSP",
+  "108": "AB",
+  "109": "KSP",
+  "110": "WA",
+  "111": "WA",
+  "112": "WA",
+  "113": "KSP",
+  "114": "KSP",
+  "115": "WA",
+  "116": "HYD",
+  "117": "PH",
+  "118": "KSP",
+  "119": "KSP",
+  "120": "KSP",
+  "121": "BUF",
+  "122": "KSP",
+  "123": "BUF",
+  "124": "PH",
+  "125": "PH",
+  "126": "KSP",
+  "127": "HYD",
+  "128": "AB",
+  "129": "WA",
+  "130": "KSP",
+  "131": "PH",
+  "132": "BT",
+  "133": "KSP",
+  "134": "PH",
+  "135": "BT",
+  "136": "WA",
+  "137": "AB",
+  "138": "BUF",
+  "139": "WA",
+  "140": "KSP",
+  "141": "AB",
+  "142": "PH",
+  "143": "BUF",
+  "144": "WA",
+  "145": "HYD",
+  "146": "WA",
+  "147": "BUF",
+  "148": "KSP",
+  "149": "KSP",
+  "150": "PH",
+  "151": "BT",
+  "152": "KSP",
+  "153": "BUF",
+  "154": "PH",
+  "155": "AB",
+  "156": "WA",
+  "157": "HYD",
+  "158": "KSP",
+  "159": "PH",
+  "160": "BT",
+  "161": "BUF",
+  "162": "WA",
+  "163": "AB",
+  "164": "PH",
+  "165": "WA",
+  "166": "WA",
+  "167": "KSP",
+  "168": "BUF",
+  "169": "WA",
+  "170": "KSP",
+  "171": "AB",
+  "172": "BUF",
+  "173": "BUF",
+  "174": "HYD",
+  "175": "KSP",
+  "176": "AB",
+  "177": "WA",
+  "178": "AB",
+  "179": "PH",
+  "180": "WA",
+  "181": "PH",
+  "182": "HYD",
+  "183": "WA",
+  "184": "BUF",
+  "185": "KSP",
+  "186": "KSP",
+  "187": "KSP",
+  "188": "BUF",
+  "189": "HYD",
+  "190": "WA",
+  "191": "KSP",
+  "192": "BUF",
+  "193": "HYD",
+  "194": "WA",
+  "195": "PH",
+  "196": "HYD",
+  "197": "PH",
+  "198": "PH",
+  "199": "KSP",
+  "200": "WA",
+  "201": "BUF",
+  "202": "PH",
+  "203": "WA",
+  "204": "KSP",
+  "205": "PH",
+  "206": "WA",
+  "207": "BUF",
+  "208": "HYD",
+  "209": "KSP",
+  "210": "AB",
+  "211": "HYD",
+  "212": "WA",
+  "213": "PH",
+  "214": "AB",
+  "215": "WA",
+  "216": "HYD",
+  "217": "AB",
+  "218": "WA",
+  "219": "AB",
+  "220": "PH",
+  "221": "WA",
+  "222": "WA",
+  "223": "HYD",
+  "224": "BUF",
+  "225": "WA",
+  "226": "PH",
+  "227": "HYD",
+  "228": "X",
+  "229": "WA",
+  "230": "PH",
+  "231": "HYD",
+  "232": "WA",
+  "233": "HYD",
+  "234": "PH",
+  "235": "WA",
+  "236": "PH",
+  "237": "HYD",
+  "238": "WA",
+  "239": "KC",
+  "240": "AB",
+  "241": "PH",
+  "242": "WA",
+  "243": "AB",
+  "244": "AB",
+  "245": "PH",
+  "246": "WA",
+  "247": "KSP",
+  "248": "PH",
+  "249": "KSP",
+  "250": "WA",
+  "251": "WA",
+  "252": "AB",
+  "253": "HYD",
+  "254": "WA",
+  "255": "PH",
+  "256": "HYD",
+  "257": "KSP",
+  "258": "WA",
+  "259": "KSP",
+  "260": "WA",
+  "261": "WA",
+  "262": "WA",
+  "263": "KSP",
+  "264": "HYD",
+  "265": "PH",
+  "266": "HYD",
+  "267": "PH",
+  "268": "HYD",
+  "269": "PH",
+  "270": "WA",
+  "271": "KSP",
+  "272": "AB",
+  "273": "KSP",
+  "274": "AB",
+  "275": "WA",
+  "276": "X",
+  "277": "X",
+  "278": "WA",
+  "279": "PH",
+  "280": "AB",
+  "281": "PH",
+  "282": "KSP",
+  "283": "HYD",
+  "284": "HYD",
+  "285": "KC",
+  "286": "AB",
+  "287": "HYD",
+  "288": "WA",
+  "289": "PH",
+  "290": "T",
+  "291": "WA",
+  "293": "WA",
+  "294": "KSP",
+  "295": "AB",
+  "296": "HYD",
+  "297": "KC",
+  "298": "KC",
+  "299": "PH"
+ },
+ "fam": [
+  [
+   "Ka of a weak monobasic acid from % dissociation and concentration (Ka = α²C)",
+   [
+    16,
+    29,
+    95,
+    98,
+    112,
+    144,
+    146,
+    203,
+    221,
+    222,
+    225,
+    232,
+    235,
+    238,
+    242,
+    254,
+    258
+   ]
+  ],
+  [
+   "Kb of a weak monoacidic base from % dissociation and concentration",
+   [
+    103,
+    106,
+    110,
+    180,
+    194,
+    229
+   ]
+  ],
+  [
+   "Degree / % dissociation from Ka (or Kb) and concentration (α = √(K/C))",
+   [
+    15,
+    46,
+    66,
+    91,
+    139,
+    165,
+    177,
+    200,
+    215,
+    270,
+    278
+   ]
+  ],
+  [
+   "Concentration (or amount) of weak acid/base from Ka and α (C = K/α²)",
+   [
+    17,
+    42,
+    43,
+    156,
+    162,
+    183,
+    262
+   ]
+  ],
+  [
+   "Ostwald dilution: α at one concentration, find α or C at another",
+   [
+    25,
+    39,
+    261
+   ]
+  ],
+  [
+   "Ostwald dilution law: formula / how α varies with concentration",
+   [
+    73,
+    111,
+    260
+   ]
+  ],
+  [
+   "[H⁺] of a weak acid from Ka and C ([H⁺] = √(KaC))",
+   [
+    13,
+    166
+   ]
+  ],
+  [
+   "pH, pOH, [H⁺] or [OH⁻] of a weak acid from α and C ([H⁺] = Cα)",
+   [
+    1,
+    72,
+    129,
+    169,
+    206,
+    288,
+    291
+   ]
+  ],
+  [
+   "pH or [OH⁻] of a weak monoacidic base (or NaOH) from α and C",
+   [
+    94,
+    115,
+    190,
+    212,
+    218
+   ]
+  ],
+  [
+   "pH of a dibasic/tribasic acid from % dissociation",
+   [
+    8,
+    89
+   ]
+  ],
+  [
+   "Degree of dissociation from the pH and concentration",
+   [
+    99,
+    251,
+    275
+   ]
+  ],
+  [
+   "Convert degree of dissociation into percent dissociation",
+   [
+    136,
+    246,
+    250
+   ]
+  ],
+  [
+   "pH or pOH of a strong monobasic acid or monoacidic base of given molarity",
+   [
+    19,
+    36,
+    38,
+    64,
+    134,
+    164,
+    195,
+    236,
+    269
+   ]
+  ],
+  [
+   "pH of H₂SO₄ / strong dibasic acid or Ca(OH)₂ (n×C), or molarity from pH",
+   [
+    50,
+    131,
+    142,
+    154,
+    179,
+    248
+   ]
+  ],
+  [
+   "pH of KOH/NaOH from grams dissolved in a volume",
+   [
+    75,
+    117
+   ]
+  ],
+  [
+   "pH from a given [H⁺] (pH = −log[H⁺])",
+   [
+    44,
+    181,
+    198,
+    205,
+    213,
+    220,
+    226,
+    245,
+    279
+   ]
+  ],
+  [
+   "[H⁺] or [OH⁻] from a given pH or pOH (antilog)",
+   [
+    2,
+    40,
+    85,
+    125,
+    159,
+    255,
+    267
+   ]
+  ],
+  [
+   "pOH from [H₃O⁺], or [H⁺] from [OH⁻]/pOH, using Kw",
+   [
+    32,
+    41,
+    71,
+    197,
+    202,
+    230,
+    234,
+    265
+   ]
+  ],
+  [
+   "pH of 10⁻⁸ M HCl (or similar very dilute acid): add water's 10⁻⁷",
+   [
+    31,
+    150,
+    241,
+    299
+   ]
+  ],
+  [
+   "Change in pH when [H⁺] changes by a factor",
+   [
+    34,
+    124
+   ]
+  ],
+  [
+   "Diluting an acid solution: new pH or [H⁺]",
+   [
+    281,
+    289
+   ]
+  ],
+  [
+   "Solubility (mol/L) of an AB salt from Ksp (s = √Ksp)",
+   [
+    26,
+    55,
+    86,
+    90,
+    107,
+    126,
+    133,
+    149,
+    152,
+    187,
+    199,
+    259
+   ]
+  ],
+  [
+   "Solubility in g/L of a salt from Ksp and molar mass",
+   [
+    5,
+    11,
+    60,
+    76
+   ]
+  ],
+  [
+   "Ksp of an AB salt from its solubility (Ksp = s²)",
+   [
+    28,
+    63,
+    104,
+    113,
+    120,
+    130,
+    140,
+    158,
+    170,
+    271,
+    273
+   ]
+  ],
+  [
+   "Ksp of an AB₂ / A₂B salt from solubility (Ksp = 4s³)",
+   [
+    45,
+    49,
+    52,
+    109,
+    118,
+    247,
+    257
+   ]
+  ],
+  [
+   "Solubility of an AB₂ / A₂B salt from Ksp (s = ∛(Ksp/4))",
+   [
+    87,
+    97,
+    114,
+    175,
+    185,
+    204,
+    263,
+    282
+   ]
+  ],
+  [
+   "Ksp expression or s–Ksp formula for a given salt formula",
+   [
+    20,
+    54,
+    119,
+    148,
+    167,
+    186,
+    191,
+    249,
+    294
+   ]
+  ],
+  [
+   "Solubility of AgCl in NaCl solution (common ion)",
+   [
+    61,
+    298
+   ]
+  ],
+  [
+   "pH at which Mg(OH)₂ starts to precipitate from 0.1 M Mg²⁺",
+   [
+    10,
+    239
+   ]
+  ],
+  [
+   "Concentration of one ion from Ksp and the other ion's concentration",
+   [
+    57,
+    101
+   ]
+  ],
+  [
+   "pH of an acidic buffer from pKa (or Ka) and salt/acid concentrations",
+   [
+    4,
+    14,
+    35,
+    70,
+    121,
+    123,
+    143,
+    147,
+    153,
+    161,
+    168,
+    184,
+    188,
+    192,
+    201,
+    207,
+    224
+   ]
+  ],
+  [
+   "pH or pOH of an NH₄OH + NH₄Cl basic buffer",
+   [
+    22,
+    138,
+    173
+   ]
+  ],
+  [
+   "Salt concentration or salt/acid ratio needed for a buffer of given pH",
+   [
+    82,
+    172
+   ]
+  ],
+  [
+   "Blood pH and the buffer that maintains it",
+   [
+    37,
+    69,
+    77,
+    151
+   ]
+  ],
+  [
+   "Which mixture is a (acidic/basic) buffer",
+   [
+    132,
+    135,
+    160
+   ]
+  ],
+  [
+   "Which salt does (not) undergo hydrolysis",
+   [
+    9,
+    56,
+    127,
+    253,
+    283
+   ]
+  ],
+  [
+   "Which salt turns red litmus blue / gives a basic solution",
+   [
+    88,
+    93,
+    100,
+    102,
+    116,
+    145,
+    174,
+    196,
+    266
+   ]
+  ],
+  [
+   "Which salt turns blue litmus red / has pH < 7",
+   [
+    78,
+    92,
+    96,
+    182,
+    193,
+    208,
+    256,
+    264,
+    268
+   ]
+  ],
+  [
+   "Highest or lowest pH, or increasing pH order, among salt solutions",
+   [
+    47,
+    211,
+    216,
+    231
+   ]
+  ],
+  [
+   "Classify a salt by its parent acid and base (SA+WB, WA+SB, WA+WB)",
+   [
+    18,
+    59,
+    157,
+    189,
+    227,
+    233,
+    237
+   ]
+  ],
+  [
+   "Cationic vs anionic hydrolysis of a given salt (CuSO₄, Na₂CO₃, NH₄Cl)",
+   [
+    58,
+    79,
+    80,
+    223,
+    284,
+    296
+   ]
+  ],
+  [
+   "Conjugate base of a given species",
+   [
+    12,
+    27,
+    51,
+    65,
+    141
+   ]
+  ],
+  [
+   "Conjugate acid of a given species (or both acid and base)",
+   [
+    30,
+    81,
+    137,
+    280
+   ]
+  ],
+  [
+   "Identify the conjugate acid–base pair, acids or base₁/base₂ in a given reaction",
+   [
+    105,
+    108,
+    155,
+    171,
+    176,
+    219,
+    240,
+    243,
+    252
+   ]
+  ],
+  [
+   "Lewis acid but not Brønsted acid",
+   [
+    210,
+    217
+   ]
+  ],
+  [
+   "Lewis acid / Lewis base identification",
+   [
+    48,
+    178,
+    214
+   ]
+  ],
+  [
+   "Amphoteric species (acts as both acid and base)",
+   [
+    24,
+    163,
+    244,
+    295
+   ]
+  ],
+  [
+   "Species that accepts a proton from water (acts as a base)",
+   [
+    128,
+    274
+   ]
+  ],
+  [
+   "Strong vs weak electrolyte identification",
+   [
+    33,
+    62,
+    84,
+    290
+   ]
+  ],
+  [
+   "Solubility of salts with temperature (KNO₃ vs NaBr)",
+   [
+    228,
+    277
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   242,
+   "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
+  ]
+ ],
+ "notes": "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
+}

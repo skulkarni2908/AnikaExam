@@ -1,0 +1,801 @@
+{
+"chapter": "physics__electromagnetic-induction",
+"range": [
+1,
+261
+],
+"types": {
+"F": {
+"name": "Faraday's law: flux and induced emf from changing B, A or a flux function",
+"method": "Φ = BA cosθ (= B·A vector); e = −N dΦ/dt, average e = NΔΦ/Δt (B cut to a fraction: ΔB = (1−f)B; rotated 180°: ΔΦ = 2NBA); Φ(t) given: differentiate; I = e/R"
+},
+"Q": {
+"name": "Induced charge and current through a coil (with extra resistance)",
+"method": "q = NΔΦ/R_total (independent of time taken), I = NΔΦ/(R_total·Δt); add galvanometer/series resistance to R"
+},
+"H": {
+"name": "Heat, work and power from induced currents",
+"method": "P = e²/R; pulling a loop out in time t: W = (BA/t)²·t/R; rod at speed v: P = B²l²v²/R"
+},
+"MO": {
+"name": "Motional emf: rod, wire, wing or loop moving through a field",
+"method": "e = Blv (v ⊥ B ⊥ l); force to keep v constant F = B²l²v/R; terminal velocity v = mgR/B²l²; falling wire v = √(2gh); B = μ0H if H given"
+},
+"RR": {
+"name": "Rotating rod, wheel or disc: emf between ends / rim and centre",
+"method": "e = ½Bωl² = Bπfl²; pivot inside the rod: e = ½Bω(l1² − l2²); spokes in parallel don't add"
+},
+"AG": {
+"name": "AC generator, DC motor back emf, Fleming's rules",
+"method": "e = NBAω sinωt (flux max when emf zero, phase π/2); average power N²B²A²ω²/2R; back emf max at full speed; left-hand = motor, right-hand = generator"
+},
+"LZ": {
+"name": "Lenz's law, direction of induced current, eddy currents (qualitative)",
+"method": "Induced current opposes the change in flux (conservation of energy); magnet through pipe/closed ring: a < g, cut ring: a = g; no relative motion: no emf; eddy currents need changing flux"
+},
+"L": {
+"name": "Self-inductance: L of solenoid/coil/toroid, scaling, L = NΦ/I, e = L dI/dt",
+"method": "L = μ0μr N²A/l = μ0n²Al (L ∝ N²), toroid μ0N²A/2πR, circular coil μ0N²πR/2; NΦ = LI (slope of Φ–I graph); e = −L dI/dt; wire length = √(4πlL/μ0)"
+},
+"LV": {
+"name": "Potential difference across an R–L branch with changing current; RL switching",
+"method": "V_A − V_B = iR + L di/dt (± cell emf, sign of di/dt matters); bulbs in an RL circuit fade together when switched off"
+},
+"U": {
+"name": "Energy stored in an inductor",
+"method": "U = ½LI² = ½NΦI; halving I quarters U; steady current I = E/R; equal power at equal dI/dt: L1i1 = L2i2"
+},
+"LC": {
+"name": "Combinations of inductors (series, parallel, networks)",
+"method": "Series L1 + L2 (± 2M if coupled), parallel 1/L = Σ1/Li, current divides as I ∝ 1/L; opposite windings cancel; reduce networks with shorted branches"
+},
+"M": {
+"name": "Mutual inductance: M, emf in the other coil, coupling, concentric loops",
+"method": "NΦ2 = M I1, e2 = M dI1/dt (I = I0 sinωt: e_max = MI0ω); M12 = M21; M = k√(L1L2) (k = 1 fully linked); concentric coplanar loops M = μ0πr²/2R (small r, big R carries current)"
+},
+"TR": {
+"name": "Transformer",
+"method": "Vs/Vp = Ns/Np, emf per turn is the same in both coils; works by changing magnetic flux"
+},
+"X": {
+"name": "Not this chapter (misfiled by the source)",
+"method": "—"
+}
+},
+"q": {
+"1": "F",
+"2": "L",
+"3": "MO",
+"4": "LZ",
+"5": "M",
+"6": "M",
+"7": "LC",
+"8": "Q",
+"9": "F",
+"10": "M",
+"11": "H",
+"12": "L",
+"13": "RR",
+"14": "LZ",
+"15": "U",
+"16": "F",
+"17": "RR",
+"18": "M",
+"19": "L",
+"20": "F",
+"21": "L",
+"22": "L",
+"23": "Q",
+"24": "Q",
+"25": "Q",
+"26": "F",
+"27": "LC",
+"28": "M",
+"29": "RR",
+"30": "LC",
+"31": "F",
+"32": "MO",
+"33": "L",
+"34": "F",
+"35": "LZ",
+"36": "U",
+"37": "U",
+"38": "M",
+"39": "F",
+"40": "L",
+"41": "U",
+"42": "LC",
+"43": "LV",
+"44": "M",
+"45": "U",
+"46": "M",
+"47": "M",
+"48": "MO",
+"49": "LC",
+"50": "U",
+"51": "M",
+"52": "L",
+"53": "LV",
+"54": "MO",
+"55": "M",
+"56": "L",
+"57": "Q",
+"58": "M",
+"59": "LZ",
+"60": "LZ",
+"61": "F",
+"62": "L",
+"63": "M",
+"64": "Q",
+"65": "M",
+"66": "H",
+"67": "MO",
+"68": "LV",
+"69": "U",
+"70": "F",
+"71": "Q",
+"72": "LZ",
+"73": "L",
+"74": "L",
+"75": "MO",
+"76": "M",
+"77": "M",
+"78": "U",
+"79": "F",
+"80": "LZ",
+"81": "L",
+"82": "Q",
+"83": "LC",
+"84": "Q",
+"85": "Q",
+"86": "LC",
+"87": "L",
+"88": "LZ",
+"89": "L",
+"90": "Q",
+"91": "LZ",
+"92": "F",
+"93": "L",
+"94": "LZ",
+"95": "AG",
+"96": "M",
+"97": "L",
+"98": "MO",
+"99": "MO",
+"100": "LC",
+"101": "L",
+"102": "M",
+"103": "M",
+"104": "LZ",
+"105": "F",
+"106": "U",
+"107": "U",
+"108": "M",
+"109": "AG",
+"110": "L",
+"111": "L",
+"112": "M",
+"113": "F",
+"114": "RR",
+"115": "L",
+"116": "L",
+"117": "L",
+"118": "L",
+"119": "TR",
+"120": "L",
+"121": "L",
+"122": "MO",
+"123": "M",
+"124": "U",
+"125": "M",
+"126": "LC",
+"127": "M",
+"128": "U",
+"129": "M",
+"130": "X",
+"131": "H",
+"132": "U",
+"133": "RR",
+"134": "M",
+"135": "Q",
+"136": "M",
+"137": "F",
+"138": "L",
+"139": "H",
+"140": "L",
+"141": "AG",
+"142": "M",
+"143": "RR",
+"144": "AG",
+"145": "L",
+"146": "LZ",
+"147": "U",
+"148": "RR",
+"149": "L",
+"150": "F",
+"151": "L",
+"152": "F",
+"153": "TR",
+"154": "RR",
+"155": "MO",
+"156": "LC",
+"157": "LZ",
+"158": "L",
+"159": "MO",
+"160": "L",
+"161": "U",
+"162": "M",
+"163": "Q",
+"164": "L",
+"165": "F",
+"166": "M",
+"167": "L",
+"168": "M",
+"169": "L",
+"170": "LZ",
+"171": "M",
+"172": "L",
+"173": "H",
+"174": "M",
+"175": "H",
+"176": "M",
+"177": "M",
+"178": "F",
+"179": "MO",
+"180": "L",
+"181": "Q",
+"182": "L",
+"183": "L",
+"184": "MO",
+"185": "L",
+"186": "L",
+"187": "L",
+"188": "Q",
+"189": "L",
+"190": "F",
+"191": "LV",
+"192": "L",
+"193": "U",
+"194": "F",
+"195": "LC",
+"196": "M",
+"197": "F",
+"198": "U",
+"199": "RR",
+"200": "M",
+"201": "L",
+"202": "M",
+"203": "M",
+"205": "L",
+"206": "Q",
+"207": "L",
+"208": "M",
+"209": "RR",
+"210": "L",
+"211": "M",
+"212": "MO",
+"213": "F",
+"214": "U",
+"215": "Q",
+"217": "U",
+"218": "LZ",
+"219": "F",
+"220": "F",
+"221": "F",
+"222": "L",
+"223": "H",
+"224": "U",
+"225": "U",
+"226": "MO",
+"227": "M",
+"228": "RR",
+"229": "MO",
+"230": "LZ",
+"231": "MO",
+"232": "F",
+"233": "L",
+"234": "LZ",
+"235": "MO",
+"236": "L",
+"237": "Q",
+"238": "M",
+"239": "M",
+"240": "M",
+"241": "L",
+"242": "L",
+"243": "L",
+"244": "L",
+"245": "M",
+"246": "M",
+"247": "MO",
+"248": "F",
+"249": "M",
+"250": "LZ",
+"251": "L",
+"252": "M",
+"253": "U",
+"254": "L",
+"255": "U",
+"256": "AG",
+"257": "L",
+"258": "RR",
+"259": "L",
+"261": "AG"
+},
+"fam": [
+[
+"Field reduced to a fraction (or by a percentage) of its value in time t: emf in the coil",
+[
+1,
+34,
+70,
+150,
+165,
+197
+]
+],
+[
+"Inductor with current increasing at a constant rate: graph of induced emf (vs t or vs dI/dt)",
+[
+2,
+62,
+73,
+101
+]
+],
+[
+"Rod of length L on rails pulled at constant speed v: force needed B²L²v/R",
+[
+3,
+54,
+235
+]
+],
+[
+"Bar magnet falling through a metal pipe: acceleration",
+[
+4,
+59,
+170
+]
+],
+[
+"Two coils fully linked: M = √(L1L2)",
+[
+5,
+129,
+252
+]
+],
+[
+"Two concentric coplanar loops (one radius much larger): mutual inductance",
+[
+6,
+28,
+46,
+51,
+55,
+103,
+108,
+125,
+136,
+166,
+171,
+174,
+227,
+239,
+240,
+245
+]
+],
+[
+"Two inductors in parallel: ratio of currents I2/I1",
+[
+7,
+27
+]
+],
+[
+"Flux changes by Δφ in Δt through resistance R: induced current and charge",
+[
+8,
+135,
+163,
+181,
+188
+]
+],
+[
+"Emf when a magnet moves toward a coil: what it depends on / is independent of",
+[
+9,
+190
+]
+],
+[
+"Coils P and Q: flux in one from current in the other (M12 = M21)",
+[
+10,
+76,
+96,
+142
+]
+],
+[
+"Two coaxial loops with currents moving apart or approaching: change in currents",
+[
+14,
+72
+]
+],
+[
+"Conductor 1 m rotating at 5 rad/s in Earth's horizontal field 0.2×10⁻⁴ T",
+[
+17,
+228
+]
+],
+[
+"Current I0 sin ωt in one coil: peak emf induced in the other coil",
+[
+18,
+44,
+63,
+65,
+127,
+134,
+162,
+176,
+208,
+211,
+238,
+246,
+249
+]
+],
+[
+"Flux given as a function of time Φ(t): emf or current at an instant",
+[
+20,
+39,
+92,
+113,
+178,
+194,
+219,
+221
+]
+],
+[
+"L ∝ N²: self-inductance when the number of turns changes",
+[
+21,
+81,
+116,
+118,
+121,
+207,
+242
+]
+],
+[
+"Air-core 0.1 H coil: iron core μr = 1000 inserted and turns cut to 1/10",
+[
+22,
+115,
+145
+]
+],
+[
+"Coil rotated through 90° or 180° in time t: average emf",
+[
+26,
+213
+]
+],
+[
+"Inductor network: equivalent inductance between A and B",
+[
+42,
+83
+]
+],
+[
+"Three coils 2 H, 3 H, 6 H: arrangement that gives a stated equivalent inductance",
+[
+49,
+156
+]
+],
+[
+"Two inductors at the same dI/dt with equal power: ratio of stored energies",
+[
+37,
+50
+]
+],
+[
+"Aircraft wing span: emf between the wing tips",
+[
+32,
+159
+]
+],
+[
+"Energy and current from flux 3×10⁻³ Wb with 400 turns at 4 A",
+[
+41,
+124
+]
+],
+[
+"V_AB across an R–L(–cell) branch when current changes at a given rate",
+[
+43,
+53,
+191
+]
+],
+[
+"Energy stored at a given current: find the inductance",
+[
+45,
+132,
+225
+]
+],
+[
+"Coefficient of coupling k = M/√(L1L2)",
+[
+47,
+112,
+177
+]
+],
+[
+"Conductor 0.4 m moving at 7 m/s perpendicular to a field: emf",
+[
+48,
+247
+]
+],
+[
+"Φ–I graph for several inductors: slope gives largest/smallest L",
+[
+52,
+74,
+89,
+111,
+140,
+172,
+183,
+187,
+241,
+244
+]
+],
+[
+"Two solenoids, equal turns, lengths and radii in ratio 1:3: ratio of L",
+[
+56,
+117
+]
+],
+[
+"Coil with series resistance or galvanometer, flux φ1 → φ2 in time t: induced current",
+[
+57,
+64,
+71,
+82,
+85,
+237
+]
+],
+[
+"Primary current reduced, M and secondary emf given: time for the change",
+[
+58,
+102,
+123
+]
+],
+[
+"Square loop 25 cm², 10 Ω, 40 T pulled out in 1 s: work done",
+[
+66,
+139,
+173
+]
+],
+[
+"Loop partly in a field falling at constant velocity: v = mgR/B²l²",
+[
+67,
+75,
+184
+]
+],
+[
+"Two equal inductors in parallel carrying a total current: stored energy",
+[
+69,
+161
+]
+],
+[
+"Magnet and coil moving together or apart: induced emf",
+[
+146,
+157
+]
+],
+[
+"Field 2–4×10⁻² T on a 100 cm², 50-turn coil removed in time t: find t",
+[
+79,
+137,
+152
+]
+],
+[
+"Bar magnet dropped through a ring (closed or cut): acceleration",
+[
+80,
+91
+]
+],
+[
+"Current reversed from +I to −I in time t: find L from average emf",
+[
+87,
+192
+]
+],
+[
+"Total induced charge depends on the change in flux",
+[
+90,
+215
+]
+],
+[
+"Core linear dimensions scaled, turns per length same: factor by which L increases",
+[
+93,
+110
+]
+],
+[
+"Wire length needed to make a solenoid of length l and inductance L",
+[
+97,
+169
+]
+],
+[
+"Lenz's law and conservation of energy",
+[
+104,
+250
+]
+],
+[
+"Flux 4×10⁻⁴ Wb reduces to a percentage of its value in t s: find t",
+[
+105,
+248
+]
+],
+[
+"Rotating coil of N turns: average power dissipated over a cycle",
+[
+109,
+141
+]
+],
+[
+"Metal disc rotating in a perpendicular field: emf between rim and axis",
+[
+114,
+154,
+209
+]
+],
+[
+"Current halved: energy stored in the coil",
+[
+128,
+193,
+198,
+224
+]
+],
+[
+"Rod rotating about one end with emf e: revolutions per second",
+[
+133,
+199
+]
+],
+[
+"Rod rotating about one end: emf ½Bωl²",
+[
+143,
+258
+]
+],
+[
+"Coil turns, current and flux per turn given: find L = NΦ/I",
+[
+138,
+149,
+167,
+257,
+259
+]
+],
+[
+"Inductance per unit length of a long solenoid of diameter d",
+[
+160,
+205
+]
+],
+[
+"Self-inductance of a solenoid cannot be increased by",
+[
+182,
+186
+]
+],
+[
+"L of a solenoid with fixed N increases as l decreases and A increases",
+[
+164,
+201
+]
+],
+[
+"Wire falling freely in Earth's horizontal field: induced current",
+[
+179,
+226,
+229
+]
+],
+[
+"Self-inductance of a toroid",
+[
+189,
+233,
+243
+]
+],
+[
+"Rate of heat produced in a loop/rod pulled at constant speed",
+[
+131,
+175
+]
+],
+[
+"Transformer: what induces the secondary emf / emf per turn",
+[
+119,
+153
+]
+]
+],
+"doubtful_keys": [
+[
+101,
+"e vs dI/dt for an inductor is a straight line through the origin with negative slope (e = −L dI/dt), which is figure B = option (A); key B points to figure A (constant line). #62 and #73, the same question, are keyed to the straight-line figure"
+],
+[
+168,
+"emf induced per turn = (MI/t)/N = MI/(Nt), option D; key A (MI/t) is the total emf, not per turn"
+]
+],
+"notes": "130 -> physics__alternating-current (LC oscillation after a capacitor is charged). Numbers 204, 216, 260 do not appear on the sheets. Transformer questions (119, 153) kept in this chapter as type TR, since the MHT CET (Maharashtra) syllabus teaches transformers under electromagnetic induction. #131 (square loop moving wholly inside a uniform field) should physically give zero heat, but no option is zero; the key B assumes the loop is leaving the field, so it is left unflagged. #35 (iron core inserted into a steady-current solenoid) is keyed 'current decreases', i.e. the momentary back emf during insertion."
+}
