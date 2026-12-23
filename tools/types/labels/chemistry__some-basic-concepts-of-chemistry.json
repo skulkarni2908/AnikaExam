@@ -1,0 +1,493 @@
+{
+ "chapter": "chemistry__some-basic-concepts-of-chemistry",
+ "range": [
+  1,
+  159
+ ],
+ "types": {
+  "MOL": {
+   "name": "Mole concept: mass, moles and number of molecules/atoms/ions/electrons",
+   "method": "n = m/M; particles = n×N_A (×atoms or electrons per molecule); compare samples by moles of the asked particle"
+  },
+  "GV": {
+   "name": "Gases at STP: molar volume and vapour density",
+   "method": "n = V/22.4 L (or 22.71 L if given); M = 2×VD; then ×N_A or ×M"
+  },
+  "AMU": {
+   "name": "Atomic mass unit: mass of an atom or molecule in u and grams",
+   "method": "1 u = 1.66056×10⁻²⁴ g; mass in g = (mass in u)×1.66×10⁻²⁴"
+  },
+  "AAM": {
+   "name": "Average atomic mass from isotopic abundance",
+   "method": "A_avg = Σ(mass × fraction); reverse: solve x·35 + (1−x)·37 = 35.5"
+  },
+  "PC": {
+   "name": "Percentage composition, mass of an element in a compound, atom economy",
+   "method": "% element = (atoms × at. mass / M)×100; atom economy = (product FW / Σ reactant FW)×100"
+  },
+  "EF": {
+   "name": "Empirical and molecular formula",
+   "method": "% ÷ at. mass → simplest ratio; n = M / EF mass; MF = (EF)ₙ"
+  },
+  "ST": {
+   "name": "Stoichiometry from a balanced equation (incl. limiting reagent, gas volumes)",
+   "method": "Balance the equation, convert given to moles, use mole ratio (volume ratio for gases); smaller ratio = limiting reagent"
+  },
+  "C": {
+   "name": "Concentration numericals: molarity, molality, mole fraction, % by mass",
+   "method": "M = n/V(L); m = n/kg solvent; x = n₁/(n₁+n₂); % w/w = solute/solution ×100; mixing: total moles / total volume"
+  },
+  "N": {
+   "name": "Normality, gram-equivalents and dilution",
+   "method": "N = M × n-factor (H₂SO₄: 2); gram-eq = N×V(L); N₁V₁ = N₂V₂"
+  },
+  "CT": {
+   "name": "Theory: concentration terms (definitions, temperature dependence, formulae)",
+   "method": "Recall: molarity is volume-based so changes with T; molality, mole fraction, % w/w do not; m = 1000·W₂/(M₂·W₁)"
+  },
+  "L": {
+   "name": "Theory: laws of chemical combination and Dalton's atomic theory",
+   "method": "Recall: conservation of mass, definite proportions, multiple proportions (same two elements, two compounds), Gay-Lussac, Dalton symbols"
+  },
+  "U": {
+   "name": "SI units and unit conversions",
+   "method": "Recall SI base/derived units (candela, kg m⁻³, kg m⁻¹ s⁻²); g cm⁻³ = kg dm⁻³; 1 nm = 10³ pm; amu → u (unified)"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "MOL",
+  "2": "GV",
+  "3": "MOL",
+  "4": "AMU",
+  "5": "AAM",
+  "6": "MOL",
+  "7": "MOL",
+  "8": "MOL",
+  "9": "MOL",
+  "10": "MOL",
+  "11": "C",
+  "12": "MOL",
+  "13": "AAM",
+  "14": "U",
+  "15": "AAM",
+  "16": "MOL",
+  "17": "MOL",
+  "18": "ST",
+  "19": "ST",
+  "20": "GV",
+  "21": "MOL",
+  "22": "PC",
+  "23": "C",
+  "24": "ST",
+  "25": "ST",
+  "26": "MOL",
+  "27": "MOL",
+  "28": "GV",
+  "29": "AMU",
+  "30": "MOL",
+  "31": "MOL",
+  "32": "C",
+  "33": "MOL",
+  "34": "MOL",
+  "35": "C",
+  "36": "GV",
+  "37": "GV",
+  "38": "MOL",
+  "39": "MOL",
+  "40": "MOL",
+  "41": "GV",
+  "42": "MOL",
+  "43": "GV",
+  "44": "MOL",
+  "45": "GV",
+  "46": "MOL",
+  "47": "MOL",
+  "48": "ST",
+  "49": "MOL",
+  "50": "GV",
+  "51": "MOL",
+  "52": "MOL",
+  "53": "PC",
+  "54": "PC",
+  "55": "ST",
+  "56": "L",
+  "57": "L",
+  "58": "ST",
+  "59": "AAM",
+  "60": "AAM",
+  "61": "GV",
+  "62": "MOL",
+  "63": "MOL",
+  "64": "MOL",
+  "65": "L",
+  "66": "L",
+  "67": "MOL",
+  "68": "MOL",
+  "69": "MOL",
+  "70": "L",
+  "71": "GV",
+  "72": "ST",
+  "73": "ST",
+  "74": "MOL",
+  "75": "MOL",
+  "76": "U",
+  "77": "ST",
+  "78": "CT",
+  "79": "AMU",
+  "80": "GV",
+  "81": "ST",
+  "82": "MOL",
+  "83": "CT",
+  "84": "X",
+  "85": "ST",
+  "86": "ST",
+  "87": "GV",
+  "88": "GV",
+  "89": "X",
+  "90": "MOL",
+  "91": "X",
+  "92": "GV",
+  "93": "ST",
+  "94": "X",
+  "95": "ST",
+  "96": "X",
+  "97": "AMU",
+  "98": "ST",
+  "99": "X",
+  "100": "ST",
+  "101": "U",
+  "102": "X",
+  "103": "MOL",
+  "104": "GV",
+  "105": "GV",
+  "106": "U",
+  "107": "MOL",
+  "108": "ST",
+  "109": "GV",
+  "110": "L",
+  "111": "ST",
+  "112": "PC",
+  "113": "L",
+  "114": "ST",
+  "115": "C",
+  "116": "C",
+  "117": "L",
+  "118": "L",
+  "119": "EF",
+  "120": "PC",
+  "121": "C",
+  "122": "C",
+  "123": "EF",
+  "124": "MOL",
+  "125": "ST",
+  "126": "U",
+  "127": "ST",
+  "128": "C",
+  "129": "EF",
+  "130": "C",
+  "131": "PC",
+  "132": "GV",
+  "133": "C",
+  "134": "CT",
+  "135": "U",
+  "136": "C",
+  "137": "MOL",
+  "138": "C",
+  "139": "U",
+  "140": "ST",
+  "141": "L",
+  "142": "PC",
+  "143": "U",
+  "144": "CT",
+  "145": "U",
+  "146": "C",
+  "147": "ST",
+  "148": "C",
+  "149": "C",
+  "150": "C",
+  "151": "AMU",
+  "152": "N",
+  "153": "C",
+  "154": "N",
+  "155": "N",
+  "156": "C",
+  "157": "C",
+  "158": "N",
+  "159": "CT"
+ },
+ "fam": [
+  [
+   "Compare samples: which has the maximum number of molecules/atoms (or 1 mol atoms, highest mass)",
+   [
+    1,
+    6,
+    9,
+    10,
+    27,
+    74,
+    90,
+    124,
+    137
+   ]
+  ],
+  [
+   "Chlorine ³⁵Cl/³⁷Cl: average atomic mass or abundance ratio",
+   [
+    13,
+    15,
+    59,
+    60
+   ]
+  ],
+  [
+   "Heating KClO₃: moles/mass of KClO₃ or KCl vs volume of O₂ at STP",
+   [
+    18,
+    19,
+    48,
+    73,
+    108,
+    125,
+    140
+   ]
+  ],
+  [
+   "Urea (5.4 g / 6 g): moles, molecules or H atoms",
+   [
+    30,
+    33,
+    82,
+    107
+   ]
+  ],
+  [
+   "Total electrons in a given mass of methane",
+   [
+    34,
+    38
+   ]
+  ],
+  [
+   "Number of Ca²⁺ or Cl⁻ ions in 222 g CaCl₂",
+   [
+    42,
+    44
+   ]
+  ],
+  [
+   "Mass in grams of 0.25 mol water",
+   [
+    16,
+    47,
+    103
+   ]
+  ],
+  [
+   "Mass in kg of n moles of a substance",
+   [
+    31,
+    51,
+    69
+   ]
+  ],
+  [
+   "Moles in a mass given in kg",
+   [
+    52,
+    64,
+    68
+   ]
+  ],
+  [
+   "Volume at STP occupied by a given mass of gas",
+   [
+    2,
+    28,
+    36,
+    87,
+    88,
+    109
+   ]
+  ],
+  [
+   "Vapour density of a gas (M = 2 × VD)",
+   [
+    37,
+    43
+   ]
+  ],
+  [
+   "Molecules or atoms in a given volume of gas at STP",
+   [
+    20,
+    41,
+    71,
+    80,
+    104,
+    105,
+    132
+   ]
+  ],
+  [
+   "Moles in a given volume of gas at STP",
+   [
+    45,
+    92
+   ]
+  ],
+  [
+   "N₂ + 3H₂ → 2NH₃: amount of H₂ or NH₃",
+   [
+    24,
+    77,
+    85,
+    114
+   ]
+  ],
+  [
+   "Charring of cane sugar with conc. H₂SO₄: carbon or water formed",
+   [
+    81,
+    86,
+    100
+   ]
+  ],
+  [
+   "Combustion of methane/benzene: O₂ needed or water formed",
+   [
+    58,
+    93,
+    98
+   ]
+  ],
+  [
+   "Percent atom economy from formula weights",
+   [
+    54,
+    112
+   ]
+  ],
+  [
+   "Percentage by mass of an element in a compound (C in urea, O in NaOH)",
+   [
+    53,
+    131,
+    142
+   ]
+  ],
+  [
+   "Which pair does/does not show the law of multiple proportions",
+   [
+    56,
+    66,
+    70
+   ]
+  ],
+  [
+   "H₂O and H₂O₂ illustrate which law",
+   [
+    57,
+    141
+   ]
+  ],
+  [
+   "Statement of a law: name the law",
+   [
+    65,
+    110
+   ]
+  ],
+  [
+   "SI unit of density",
+   [
+    106,
+    143
+   ]
+  ],
+  [
+   "Candela: SI unit of luminous intensity",
+   [
+    14,
+    76
+   ]
+  ],
+  [
+   "amu replaced by u (unified mass)",
+   [
+    139,
+    145
+   ]
+  ],
+  [
+   "Mass of oxygen molecule(s) in amu and grams",
+   [
+    29,
+    97
+   ]
+  ],
+  [
+   "Mass of one atom / 1 amu in grams",
+   [
+    79,
+    151
+   ]
+  ],
+  [
+   "Which concentration term depends on temperature (molarity)",
+   [
+    78,
+    134,
+    159
+   ]
+  ],
+  [
+   "Molarity of NaOH dissolved in water",
+   [
+    115,
+    122,
+    138,
+    149
+   ]
+  ],
+  [
+   "Mole fraction of solute from masses of solute and water",
+   [
+    11,
+    32,
+    116
+   ]
+  ],
+  [
+   "Molality of a urea/glucose/sugar/acetic acid solution",
+   [
+    121,
+    128,
+    136,
+    148,
+    153,
+    156
+   ]
+  ],
+  [
+   "Dilution of H₂SO₄ solution: N₁V₁ = N₂V₂",
+   [
+    152,
+    155,
+    158
+   ]
+  ],
+  [
+   "Empirical/molecular formula from percentage composition",
+   [
+    119,
+    123
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Misfiled: 84 -> chemistry__aldehyde-and-ketone; 89 -> chemistry__chemical-kinetics; 91 -> chemistry__solid-state (options all ~10^23 cm³, none matches the computed 2.39×10⁻²³ cm³; key not verifiable); 94 -> chemistry__atomic-structure (question text truncated); 96 -> chemistry__thermodynamics (options in J do not match kJ/mol ask); 99 -> chemistry__thermodynamics; 102 -> chemistry__chemical-kinetics (initial concentration not given, key not verifiable). 117 (inert gas in chromatography, key Ar) kept under L; textbooks usually cite He as GC carrier gas, so key is questionable but not listed. 35 uses volume strength of H₂O₂ (67.2 vol → 6 M → 20.4%), labelled C. All other keys checked by calculation and look right."
+}
