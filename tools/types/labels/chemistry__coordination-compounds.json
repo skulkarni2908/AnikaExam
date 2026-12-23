@@ -633,8 +633,7 @@
     95,
     130,
     150,
-    185,
-    83
+    185
    ]
   ],
   [
@@ -785,5 +784,5 @@
   ]
  ],
  "doubtful_keys": [],
- "notes": "#115 not present in the sheets (no label). #67 options do not match the standard spectrochemical series (S²⁻ < Cl⁻); key B taken as intended, not flagged. #55: absorbing red gives blue-green; key B (blue) accepted. #188 option A labelled [Co(NH₃)₆]Cl₃ fine."
+ "notes": "#115 not present in the sheets (no label). #67 options do not match the standard spectrochemical series (S²⁻ < Cl⁻); key B taken as intended, not flagged. #55: absorbing red gives blue-green; key B (blue) accepted."
 }

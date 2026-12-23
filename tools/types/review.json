@@ -124,6 +124,10 @@
    "No question #168 on the sheets (numbering jumps 167→169). #269 key B: d[NO]/dt = d[NOCl]/dt is right only in magnitude (sign missing; correct is −d[NO]/dt = d[NOCl]/dt, no option exact). #155 key A is the magnitude of d[S₂O₈²⁻]/dt (true value negative). #157 (zero order, k = 1 mol dm⁻³ s⁻¹, 90 s, 10% left) only works if [A]₀ = 100 mol dm⁻³, which is not given. #228 options print units mol dm⁻³ s⁻¹ for a first-order k (value 2×10⁻⁴ is right). No misfiled questions."
   ],
   [
+   "chemistry__coordination-compounds",
+   "#115 not present in the sheets (no label). #67 options do not match the standard spectrochemical series (S²⁻ < Cl⁻); key B taken as intended, not flagged. #55: absorbing red gives blue-green; key B (blue) accepted."
+  ],
+  [
    "chemistry__d-and-f-block-elements",
    "#164 does not appear on the sheets (numbering jumps 163 -> 165). Unverified but not listed as doubtful: #19 (key Cr highest m.p.; V and Cr are nearly equal, V slightly higher by some tables) and #129 (key Sc +2,+3; Sc is usually +3 only). 'F' is broad recall; contraction-based questions are kept separate in 'LCT'."
   ],
