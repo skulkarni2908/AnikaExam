@@ -101,6 +101,16 @@
    "tan θ + sec θ = 2 cos θ in (0, 2π) has only π/6 and 5π/6 (3π/2 makes tan, sec undefined), so the count is 2 = option C, not D (3); #47, #73, #95 give 2 for the same equation"
   ],
   [
+   "physics__alternating-current",
+   200,
+   "Current leads by 45° means capacitive: X_C − X_L = R, i.e. X_L = X_C − R (option A); key B (X_L = X_C + R) is the voltage-leads case"
+  ],
+  [
+   "physics__alternating-current",
+   204,
+   "Resistive lamps: I_rms = P/V_rms = 1000/(200/√2) = 5√2 A (option B); key D 10√2 A is wrong"
+  ],
+  [
    "physics__atoms-and-nuclei",
    179,
    "Same set-up as #40/#91: E in 2nd orbit of H is E, so He (Z=2) 3rd orbit = 4/9 × 4E = 16E/9, option C, not A (4E/9)"
@@ -190,6 +200,10 @@
    "No #65 in the source (sheet s011 jumps 64→66). Misfiled: 43 -> environmental-chemistry (green chemistry: Drath–Frost adipic acid; glucose is the answer, so could stay), 187 -> environmental-chemistry (same), 262 -> polymers (rayon). Vitamins (VH) and terpenes kept here as the source has them in this chapter. Chapter is almost all recall; NC is the only numerical type."
   ],
   [
+   "chemistry__carboxylic-acids-and-its-derivatives",
+   "#104 is incomplete on the sheet (the reaction scheme for A and B is missing); key C (ethanenitrile → ethanoic acid) is plausible, labelled HY. #84 'carbon atoms in n mole of citric acid' key 6n means 6n mol of C atoms. #119 (formic acid cannot be made from CH3MgBr) put in GR; #120 (ester + excess CH3MgBr, ozonolysis) in GR. #103 (nitration of benzoic acid, meta) and #111 (esterification reactivity, steric) put in RX."
+  ],
+  [
    "chemistry__chemical-bonding-and-molecular-structure",
    "103 -> chemistry__atomic-structure (hydrogen-like species). #197 options B and D are both printed as N2 (key A still right). #144: option B (shielding effect) is also not a VB concept, same as #128's key; D is the intended answer. #184 is a drawn skeletal structure; key not verified."
   ],
@@ -214,6 +228,10 @@
    "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
   ],
   [
+   "chemistry__environmental-chemistry",
+   "Chapter is green chemistry + nanochemistry (Maharashtra Std XII). #53 (NO as homogeneous catalyst in ozone conversion) could also sit in chemical kinetics; kept here."
+  ],
+  [
    "chemistry__haloalkanes-and-haloarenes",
    "No misfiled questions. #234 (relative SN1 rate of (CH3)2CH-Br, key D = 1.0) depends on the textbook's rate table; not verified, left as is. #244 says 'sodium and dry acetone' (should be NaI in dry acetone), key B Finkelstein is fine. Multi-step questions are typed by their key step: #71/#233 PR, #231 MT, #203 NU, #236 PR."
   ],
@@ -224,6 +242,10 @@
   [
    "chemistry__ionic-equilibrum",
    "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
+  ],
+  [
+   "chemistry__isomerism",
+   "#38 not present in source. #51 options C and D are identical ((CH3)2-CHCl) but key A is correct. No misfiled questions."
   ],
   [
    "chemistry__iupac-nomenclature",
@@ -244,6 +266,14 @@
   [
    "chemistry__practical-organic-chemistry",
    "#6 prints sulphate as SO₄³⁻ (source typo for SO₄²⁻). Keys all agree."
+  ],
+  [
+   "chemistry__redox-reactions",
+   "#73 key C ('gain of electron and addition') is the odd-worded option but is the only correct one. #85 key B (BaO₂ + O₃ → BaO + 2O₂) is the textbook answer for ozone acting as reductant."
+  ],
+  [
+   "chemistry__s-block-elements",
+   "#73 key A (Li does not form amide) follows the textbook source; Li does form LiNH₂ in practice, but left as is. Families for 'does not react with water' merge group-2 wording variants."
   ],
   [
    "chemistry__solid-state",
@@ -358,6 +388,14 @@
    "Numbers 297, 312, 417, 422 do not exist in this range. All keys in range were checked by working; none look wrong. #395 as printed, a·[(b×c)×(a+b+c)], is not 0 in general (e.g. a=b=i, c=j gives −1); it is a misprint of #276/#476 a·[(b+c)×(a+b+c)] = 0, and key D (0) matches the intended problem. #261 and #294/#473 are the same (2a−b)·[(a×b)×(a+2b)] problem; #261's a is not a unit vector as printed (typo), key C (−5) matches the intended version. #508 is #487 with options in a, b, c: the meeting point −4c is not offered, so key D (None of these) is right. The part-1 family 'Vectors with a, b, c ... coplanar' now also holds the c = GM of a and b questions (#376, #446, #457). Some families were broadened: median family (#263, #404, #466), plane-projection family (#333, #349, #381, #384, #514)."
   ],
   [
+   "physics__alternating-current",
+   "No misfiled questions in 1-183. #77 asks for 'ratio of quality factor and band width' but the key A expression equals Q itself (√(L/C)/R); no option equals Q/bandwidth, so the question wording is likely garbled. #76/#150 say reactance '3 H'/'H' (source typos for inductance). All other keys checked numerically and agree."
+  ],
+  [
+   "physics__alternating-current",
+   "Misfiled: 186, 301 (combination of inductances), 215, 282 (Kirchhoff with L dI/dt), 311 (inductor coil at d.c. steady state), 232 (a.c. generator power), 335 (law of EM induction -> generator) -> physics__electromagnetic-induction; 238 (full-wave rectifier output) -> physics__semiconductor-devices-and-logic-gates. New type PR (parallel LC resonance) added for 225, 230, 272, 278, 284, 325, 332, 334. #232 asks for 'maximum power': e₀ = NBAω = 120 V gives peak power e₀²/R = 24 W, key C (12 W) is the average power; wording ambiguous, not listed as doubtful. #227 (Q/bandwidth = 10 s) is the same set-up as part1 #77 (whose wording looked garbled); not grouped since #77 is in no part1 family. #221 statements on phase relations grouped with 288, 299 under PH."
+  ],
+  [
    "physics__atoms-and-nuclei",
    "192 -> dual nature of radiation and matter (de Broglie wavelength in a potential step). #93 and #246 (binding energy of O-17): every option has M_O first, so the keyed option is the right formula with its sign reversed; key accepted. #198: Brackett listed as both 'infrared' and 'near infrared'; key D accepted. #163 says 'mass of photon' (typo for atom). Bohr-model questions are split by method: BR (kinematics), BE (energies), BQ (L = nh/2π uses), MM (magnetic moment/field). Most keys checked by working; none others found wrong."
   ],
@@ -400,6 +438,10 @@
   [
    "physics__heat-and-thermodynamics",
    "No misfiled questions. Added one type HM (modes of heat transfer: #365, #607). #326: with v = 61 m/s, M = 3RT/v² ≈ 2 kg/mol, so key '2' only works with M read in kg/mol (probably v was 1.93 km/s in the original). #313 prints no emissivity ratio (key implies 81:1); grouped with the emissivity-ratio family. #560 key D says 'molecules in one mole'; PV/kT is really the number of molecules in the sample. #393/#510: exact rise is 406%, key '400%' approx. #351: exact 4.76%, key 4.70%."
+  ],
+  [
+   "physics__laws-of-motion",
+   "#29 (door torque) and #56 (inertia jerk) kept in chapter: Maharashtra Std XI Laws of Motion covers moments and inertia. #48 key 0.46 only works if '5 in 12' means sinθ = 5/12."
   ],
   [
    "physics__magnetism-and-matter",

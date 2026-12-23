@@ -1,0 +1,396 @@
+{
+ "chapter": "chemistry__carboxylic-acids-and-its-derivatives",
+ "range": [
+  1,
+  124
+ ],
+ "types": {
+  "NM": {
+   "name": "Nomenclature, common names, classification and structure of acids",
+   "method": "Recall common names (formic C1, acetic C2, propionic, butyric, valeric C5, caproic C6; oxalic, malonic, succinic, glutaric, adipic = di-; citric = tri-, 1 OH; phthalic = di-, salicylic = OH + COOH) and IUPAC rules; count groups/atoms from the structure"
+  },
+  "AC": {
+   "name": "Acidic strength: order, Ka/pKa, substituent effects",
+   "method": "Electron-withdrawing groups (F > Cl > Br > I, more halogens, nearer to COOH, -NO2, -CN, p-Br) raise acidity; donors (alkyl, -OCH3, -NH2) lower it; stronger acid = higher Ka, lower pKa"
+  },
+  "PP": {
+   "name": "Physical properties: boiling points and hydrogen bonding",
+   "method": "Intermolecular H-bonding (dimers) → acids > alcohols > amines > ketones/aldehydes > alkanes at similar mass; within acids b.p. rises with chain length"
+  },
+  "GR": {
+   "name": "Preparation via Grignard reagent (RMgX + CO2/dry ice, esters)",
+   "method": "RMgX + CO2 → RCOOMgX → (H3O⁺) RCOOH, one carbon more than R; ester + 2 RMgX → tertiary alcohol"
+  },
+  "HY": {
+   "name": "Hydrolysis to the acid: nitriles, acid chlorides, anhydrides, esters, amides; saponification",
+   "method": "RCN → RCONH2 → RCOOH; RCOCl/(RCO)2O/RCONH2 + H2O → RCOOH; ester + NaOH → RCOONa (saponification) → HCl → RCOOH + R'OH"
+  },
+  "OX": {
+   "name": "Preparation by oxidation (alkylbenzenes, alkenes)",
+   "method": "Any alkyl/alkenyl side chain on benzene with benzylic H + KMnO4 (or chromic acid, dil. HNO3) → C6H5COOH; cyclohexene + KMnO4/H⁺ → adipic acid"
+  },
+  "RX": {
+   "name": "Reactions of the -COOH group",
+   "method": "PCl5 → RCOCl + POCl3 + HCl; SOCl2 → RCOCl; P2O5/heat → anhydride; NH3 → amide; R'OH/H⁺ → ester (less hindered acid reacts faster); LiAlH4 or B2H6 → RCH2OH; HVZ (Cl2/red P) → α-halo acid; malonic acid → CH3COOH + CO2; -COOH is meta-directing"
+  },
+  "DR": {
+   "name": "Preparation and reactions of acid derivatives (esters, acid chlorides, amides)",
+   "method": "RCOOAg + R'X → ester; RCOCl + (CH3)2Cd → ketone; salicylic acid + acetic anhydride → aspirin; ester + H2/Ni or LiAlH4 → RCH2OH + R'OH; anhydride + alcohol → ester"
+  },
+  "TST": {
+   "name": "Tests for carboxylic acids",
+   "method": "NaHCO3 → brisk effervescence of CO2 for -COOH; formic acid is a reducing agent (reduces HgCl2, Tollens) unlike acetic acid"
+  }
+ },
+ "q": {
+  "1": "GR",
+  "2": "TST",
+  "3": "RX",
+  "4": "HY",
+  "5": "RX",
+  "6": "RX",
+  "7": "AC",
+  "8": "AC",
+  "9": "PP",
+  "10": "NM",
+  "11": "RX",
+  "12": "RX",
+  "13": "NM",
+  "14": "GR",
+  "15": "HY",
+  "16": "NM",
+  "17": "DR",
+  "18": "NM",
+  "19": "PP",
+  "20": "AC",
+  "21": "TST",
+  "22": "NM",
+  "23": "NM",
+  "24": "AC",
+  "25": "AC",
+  "26": "NM",
+  "27": "HY",
+  "28": "RX",
+  "29": "PP",
+  "30": "HY",
+  "31": "OX",
+  "32": "NM",
+  "33": "DR",
+  "34": "HY",
+  "35": "DR",
+  "36": "GR",
+  "37": "RX",
+  "38": "GR",
+  "39": "HY",
+  "40": "PP",
+  "41": "RX",
+  "42": "NM",
+  "43": "HY",
+  "44": "OX",
+  "45": "OX",
+  "46": "HY",
+  "47": "NM",
+  "48": "GR",
+  "49": "PP",
+  "50": "PP",
+  "51": "OX",
+  "52": "OX",
+  "53": "NM",
+  "54": "NM",
+  "55": "NM",
+  "56": "NM",
+  "57": "OX",
+  "58": "HY",
+  "59": "NM",
+  "60": "DR",
+  "61": "RX",
+  "62": "NM",
+  "63": "PP",
+  "64": "NM",
+  "65": "PP",
+  "66": "HY",
+  "67": "HY",
+  "68": "HY",
+  "69": "NM",
+  "70": "OX",
+  "71": "DR",
+  "72": "PP",
+  "73": "GR",
+  "74": "GR",
+  "75": "NM",
+  "76": "NM",
+  "77": "NM",
+  "78": "NM",
+  "79": "RX",
+  "80": "OX",
+  "81": "NM",
+  "82": "RX",
+  "83": "DR",
+  "84": "NM",
+  "85": "RX",
+  "86": "NM",
+  "87": "HY",
+  "88": "NM",
+  "89": "DR",
+  "90": "PP",
+  "91": "HY",
+  "92": "OX",
+  "93": "OX",
+  "94": "NM",
+  "95": "HY",
+  "96": "RX",
+  "97": "AC",
+  "98": "NM",
+  "99": "RX",
+  "100": "PP",
+  "101": "NM",
+  "102": "HY",
+  "103": "RX",
+  "104": "HY",
+  "105": "NM",
+  "106": "AC",
+  "107": "NM",
+  "108": "NM",
+  "109": "HY",
+  "110": "NM",
+  "111": "RX",
+  "112": "NM",
+  "113": "NM",
+  "114": "HY",
+  "115": "NM",
+  "116": "RX",
+  "117": "DR",
+  "118": "DR",
+  "119": "GR",
+  "120": "GR",
+  "121": "RX",
+  "122": "RX",
+  "123": "TST",
+  "124": "NM"
+ },
+ "fam": [
+  [
+   "Grignard reagent + CO2 (dry ice) then hydrolysis: identify the acid or reagent",
+   [
+    1,
+    14,
+    36,
+    38,
+    48,
+    73,
+    74
+   ]
+  ],
+  [
+   "Benzoic/acetic acid + PCl5 → acid chloride + POCl3 + HCl: identify reagent or product",
+   [
+    5,
+    11,
+    37,
+    61,
+    96
+   ]
+  ],
+  [
+   "Preparing acid anhydride: carboxylic acid heated with P2O5",
+   [
+    3,
+    82,
+    85
+   ]
+  ],
+  [
+   "Reduction of carboxylic acid to alcohol with LiAlH4",
+   [
+    6,
+    12,
+    79
+   ]
+  ],
+  [
+   "Strongest/weakest acid among substituted acetic acids",
+   [
+    7,
+    24,
+    25,
+    97
+   ]
+  ],
+  [
+   "Substituent that increases/decreases acidity of benzoic acid",
+   [
+    8,
+    106
+   ]
+  ],
+  [
+   "Order of boiling points: acids > alcohols > amines / carbonyl compounds",
+   [
+    19,
+    40,
+    49,
+    65
+   ]
+  ],
+  [
+   "Highest/lowest boiling point among given compounds",
+   [
+    29,
+    50,
+    63,
+    72,
+    90,
+    100
+   ]
+  ],
+  [
+   "NaHCO3 effervescence test for -COOH",
+   [
+    2,
+    21
+   ]
+  ],
+  [
+   "Second higher/lower homologue of an acid",
+   [
+    16,
+    18
+   ]
+  ],
+  [
+   "Identify a mono- or dicarboxylic acid (or pair) from common names",
+   [
+    13,
+    26,
+    32,
+    42,
+    47,
+    53,
+    54,
+    55,
+    59,
+    62,
+    64,
+    77,
+    94,
+    101
+   ]
+  ],
+  [
+   "Which is a tricarboxylic acid (citric acid)",
+   [
+    56,
+    69,
+    98,
+    110,
+    113
+   ]
+  ],
+  [
+   "Citric acid structure: number of -OH, -COOH groups or carbon atoms",
+   [
+    81,
+    84
+   ]
+  ],
+  [
+   "Natural source of acids: citric acid in lemon, lactic acid in curd",
+   [
+    76,
+    88,
+    124
+   ]
+  ],
+  [
+   "Hydrolysis of acetyl/benzoyl chloride gives the carboxylic acid",
+   [
+    27,
+    34,
+    46,
+    58,
+    68,
+    87,
+    95
+   ]
+  ],
+  [
+   "Hydrolysis of acetic anhydride gives acetic acid",
+   [
+    30,
+    67
+   ]
+  ],
+  [
+   "Methyl propanoate + dil. NaOH, then conc. HCl: product",
+   [
+    39,
+    43,
+    66
+   ]
+  ],
+  [
+   "Hydrolysis of nitrile (ethyl/methyl cyanide) to acid",
+   [
+    15,
+    104,
+    109
+   ]
+  ],
+  [
+   "Saponification: alkaline hydrolysis of ester gives RCOONa",
+   [
+    4,
+    114
+   ]
+  ],
+  [
+   "KMnO4 oxidation of alkylbenzene (ethylbenzene, cumene, styrene) gives benzoic acid",
+   [
+    31,
+    45,
+    51,
+    52,
+    70,
+    92
+   ]
+  ],
+  [
+   "Cyclohexene + KMnO4/dil. H2SO4 gives adipic acid",
+   [
+    44,
+    57,
+    93
+   ]
+  ],
+  [
+   "Salicylic acid + acetic anhydride → aspirin: identify A",
+   [
+    33,
+    60
+   ]
+  ],
+  [
+   "Acid + alcohol → ester, then H2/Ni (hydrogenolysis) → two alcohols",
+   [
+    17,
+    89
+   ]
+  ],
+  [
+   "Silver salt of acid + alkyl halide → ester",
+   [
+    71,
+    118
+   ]
+  ],
+  [
+   "Hell–Volhard–Zelinsky α-halogenation",
+   [
+    99,
+    121
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#104 is incomplete on the sheet (the reaction scheme for A and B is missing); key C (ethanenitrile → ethanoic acid) is plausible, labelled HY. #84 'carbon atoms in n mole of citric acid' key 6n means 6n mol of C atoms. #119 (formic acid cannot be made from CH3MgBr) put in GR; #120 (ester + excess CH3MgBr, ozonolysis) in GR. #103 (nitration of benzoic acid, meta) and #111 (esterification reactivity, steric) put in RX."
+}

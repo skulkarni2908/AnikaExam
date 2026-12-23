@@ -1,0 +1,233 @@
+{
+ "chapter": "chemistry__s-block-elements",
+ "range": [
+  1,
+  78
+ ],
+ "types": {
+  "GP": {
+   "name": "Group membership, electronic configuration, oxidation state, general formula",
+   "method": "Group 1 = Li Na K Rb Cs Fr (ns¹, +1, MX); group 2 = Be Mg Ca Sr Ba Ra (ns², +2); place element by period/group"
+  },
+  "PT": {
+   "name": "Periodic trends: size, ionisation enthalpy, electropositivity, reducing power, reactivity order",
+   "method": "Down the group: size ↑, IE ↓, electropositive and reducing character ↑, reactivity with water ↑; F⁻ halides most ionic"
+  },
+  "ST": {
+   "name": "Statements: general properties of group 1 / group 2 (true or false)",
+   "method": "Recall: silvery soft, low density, diamagnetic colourless compounds, inert-gas ions, MP ↓ down group 1, group 1 more electropositive than group 2"
+  },
+  "RX": {
+   "name": "Reactions of the metals with O₂/air, H₂, water, liquid NH₃, N₂",
+   "method": "Li→Li₂O, Na→Na₂O₂, K/Rb/Cs→MO₂; Be does not react with water; Mg burns to MgO + Mg₃N₂; metals in liquid NH₃ give deep blue solution; with H₂ give MH / MH₂"
+  },
+  "DR": {
+   "name": "Diagonal relationship and anomalous behaviour of Li and Be",
+   "method": "Li ~ Mg, Be ~ Al because of similar ionic size and charge/radius ratio; Be is anomalous in group 2"
+  },
+  "OX": {
+   "name": "Oxides and hydroxides: basic vs amphoteric",
+   "method": "Group 1/2 oxides are basic; BeO, Be(OH)₂ amphoteric (BeO + HCl → BeCl₂, + NaOH → Na₂BeO₂)"
+  },
+  "TS": {
+   "name": "Thermal decomposition of carbonates and nitrates",
+   "method": "Stability ↑ down the group; MgCO₃ decomposes most easily; Li₂CO₃ → Li₂O + CO₂, CaCO₃ → CaO; LiNO₃ gives NO₂ (others give nitrite + O₂)"
+  },
+  "SH": {
+   "name": "Halides: hydration (water of crystallisation), hydrolysis",
+   "method": "Small, highly polarising cations (Li⁺, Be²⁺, Mg²⁺) form hydrates such as LiCl·2H₂O; hydrolysis ↓ down group (BaCl₂ least)"
+  },
+  "CP": {
+   "name": "Important compounds: preparation and reactions (Solvay, NaOH, bleaching powder, lime water, hydrides)",
+   "method": "Solvay: NaCl + NH₃ + CO₂ (Ca(OH)₂ regenerates NH₃, by-product CaCl₂); Cl₂ + dry Ca(OH)₂ → CaOCl₂; Cl₂ + hot conc NaOH → NaClO₃ + NaCl; CO₂ + lime water → CaCO₃; molten hydride electrolysis gives H₂ at anode"
+  },
+  "US": {
+   "name": "Uses and biological importance",
+   "method": "Recall: Cs photoelectric cells, BaSO₄ barium meal, KO₂ breathing apparatus, Be moderator, liquid Na coolant, NaHCO₃ fire extinguisher, Mg²⁺ in chlorophyll"
+  },
+  "MN": {
+   "name": "Minerals and common names of compounds",
+   "method": "Recall formulas: apatite (Ca, P, O), baryte BaSO₄, gypsum CaSO₄·2H₂O, hydrolith CaH₂"
+  }
+ },
+ "q": {
+  "1": "DR",
+  "2": "OX",
+  "3": "TS",
+  "4": "GP",
+  "5": "RX",
+  "6": "US",
+  "7": "CP",
+  "8": "RX",
+  "9": "GP",
+  "10": "SH",
+  "11": "GP",
+  "12": "CP",
+  "13": "PT",
+  "14": "PT",
+  "15": "US",
+  "16": "TS",
+  "17": "RX",
+  "18": "RX",
+  "19": "RX",
+  "20": "GP",
+  "21": "RX",
+  "22": "RX",
+  "23": "TS",
+  "24": "MN",
+  "25": "TS",
+  "26": "OX",
+  "27": "OX",
+  "28": "DR",
+  "29": "CP",
+  "30": "PT",
+  "31": "US",
+  "32": "RX",
+  "33": "RX",
+  "34": "RX",
+  "35": "US",
+  "36": "US",
+  "37": "RX",
+  "38": "GP",
+  "39": "GP",
+  "40": "ST",
+  "41": "DR",
+  "42": "GP",
+  "43": "ST",
+  "44": "CP",
+  "45": "ST",
+  "46": "DR",
+  "47": "MN",
+  "48": "ST",
+  "49": "CP",
+  "50": "RX",
+  "51": "US",
+  "52": "RX",
+  "53": "PT",
+  "54": "US",
+  "55": "US",
+  "56": "GP",
+  "57": "GP",
+  "58": "RX",
+  "59": "ST",
+  "60": "PT",
+  "61": "ST",
+  "62": "SH",
+  "63": "US",
+  "64": "RX",
+  "65": "MN",
+  "66": "US",
+  "67": "PT",
+  "68": "US",
+  "69": "US",
+  "70": "SH",
+  "71": "CP",
+  "72": "DR",
+  "73": "RX",
+  "74": "CP",
+  "75": "CP",
+  "76": "DR",
+  "77": "MN",
+  "78": "SH"
+ },
+ "fam": [
+  [
+   "Barium meal for intestinal X-ray (BaSO₄)",
+   [
+    6,
+    35
+   ]
+  ],
+  [
+   "Element used in photoelectric cells (Cs)",
+   [
+    31,
+    36,
+    51,
+    69
+   ]
+  ],
+  [
+   "Group 2 element that does not react with water (Be)",
+   [
+    5,
+    32,
+    34,
+    50,
+    52,
+    58
+   ]
+  ],
+  [
+   "Element forming superoxide with oxygen/air (K)",
+   [
+    8,
+    21
+   ]
+  ],
+  [
+   "Element showing diagonal relationship with Be (Al)",
+   [
+    28,
+    46
+   ]
+  ],
+  [
+   "Element showing diagonal relationship with Li / Mg (Mg / Li)",
+   [
+    1,
+    41
+   ]
+  ],
+  [
+   "Colour of alkali / alkaline earth metal solution in liquid NH₃ (deep blue)",
+   [
+    18,
+    33
+   ]
+  ],
+  [
+   "Identify the alkali (or alkaline earth) metal from a list",
+   [
+    20,
+    39,
+    56,
+    57
+   ]
+  ],
+  [
+   "Superoxide KO₂ in breathing apparatus (mountaineers / submarines)",
+   [
+    54,
+    68
+   ]
+  ],
+  [
+   "Solvay process: raw materials, gas bubbled, by-product",
+   [
+    29,
+    71,
+    74
+   ]
+  ],
+  [
+   "Which statement about alkali metals is NOT true (paramagnetic compounds, density, MP trend)",
+   [
+    43,
+    45,
+    48,
+    61
+   ]
+  ],
+  [
+   "Alkali/group-2 chloride that is hydrated or not (LiCl·2H₂O)",
+   [
+    10,
+    62,
+    70
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#73 key A (Li does not form amide) follows the textbook source; Li does form LiNH₂ in practice, but left as is. Families for 'does not react with water' merge group-2 wording variants."
+}

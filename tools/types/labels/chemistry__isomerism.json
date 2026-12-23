@@ -1,0 +1,291 @@
+{
+ "chapter": "chemistry__isomerism",
+ "range": [
+  1,
+  93
+ ],
+ "types": {
+  "CC": {
+   "name": "Counting chiral carbons and number of optical isomers",
+   "method": "Mark C with 4 different groups; optical isomers = 2^n (fewer if meso, e.g. butane-2,3-diol)"
+  },
+  "CH": {
+   "name": "Spot the chiral / optically active (or inactive) compound",
+   "method": "Look for a carbon with 4 different groups; C bearing two identical groups (two CH3, two C2H5) is not chiral"
+  },
+  "SI": {
+   "name": "Type of structural isomerism (chain, position, functional, metamerism, tautomerism)",
+   "method": "Same chain? same group? Different alkyl groups on either side of O/NH = metamerism; alcohol vs ether = functional; keto-enol = tautomerism"
+  },
+  "NI": {
+   "name": "Counting structural isomers for a molecular formula",
+   "method": "Draw all skeletons: C4H10 2, C5H12 3, C6H14 5; C5H10 alkenes 5; C4H9X 4; C4H10O 7 (4 alcohols + 3 ethers); C4H11N 4°/3°/1° = 4/3/1"
+  },
+  "GI": {
+   "name": "Geometrical (cis-trans) isomerism",
+   "method": "Needs C=C with two different groups on EACH carbon; =CH2 or =CR2 end gives none"
+  },
+  "EN": {
+   "name": "Enantiomers and racemic mixtures: properties",
+   "method": "Enantiomers = non-superimposable mirror images; same physical/chemical properties except sign of rotation; racemic mixture inactive"
+  },
+  "RS": {
+   "name": "R/S configuration: CIP priority rules, phantom atoms",
+   "method": "Higher atomic number of first atom wins; tie → next atoms; double bond duplicated with phantom atoms"
+  },
+  "PF": {
+   "name": "Representation formulas (Fischer, Newman, sawhorse, wedge)",
+   "method": "Recall: Fischer = cross; Newman = point for front C, circle for rear C"
+  }
+ },
+ "q": {
+  "1": "CC",
+  "2": "CH",
+  "3": "SI",
+  "4": "EN",
+  "5": "SI",
+  "6": "SI",
+  "7": "CH",
+  "8": "SI",
+  "9": "CH",
+  "10": "SI",
+  "11": "CH",
+  "12": "NI",
+  "13": "CC",
+  "14": "CC",
+  "15": "CC",
+  "16": "SI",
+  "17": "CH",
+  "18": "CH",
+  "19": "CC",
+  "20": "SI",
+  "21": "GI",
+  "22": "NI",
+  "23": "CC",
+  "24": "PF",
+  "25": "CH",
+  "26": "CH",
+  "27": "GI",
+  "28": "CC",
+  "29": "CH",
+  "30": "CC",
+  "31": "EN",
+  "32": "SI",
+  "33": "SI",
+  "34": "GI",
+  "35": "CH",
+  "36": "NI",
+  "37": "EN",
+  "39": "NI",
+  "40": "EN",
+  "41": "NI",
+  "42": "PF",
+  "43": "NI",
+  "44": "CH",
+  "45": "NI",
+  "46": "NI",
+  "47": "CH",
+  "48": "SI",
+  "49": "GI",
+  "50": "SI",
+  "51": "CH",
+  "52": "CH",
+  "53": "CH",
+  "54": "SI",
+  "55": "CH",
+  "56": "CH",
+  "57": "CH",
+  "58": "SI",
+  "59": "CH",
+  "60": "CH",
+  "61": "SI",
+  "62": "SI",
+  "63": "CC",
+  "64": "CC",
+  "65": "CC",
+  "66": "SI",
+  "67": "NI",
+  "68": "CH",
+  "69": "RS",
+  "70": "CC",
+  "71": "RS",
+  "72": "CC",
+  "73": "NI",
+  "74": "CH",
+  "75": "NI",
+  "76": "NI",
+  "77": "NI",
+  "78": "RS",
+  "79": "RS",
+  "80": "EN",
+  "81": "CC",
+  "82": "RS",
+  "83": "NI",
+  "84": "NI",
+  "85": "NI",
+  "86": "NI",
+  "87": "CC",
+  "88": "NI",
+  "89": "NI",
+  "90": "CH",
+  "91": "SI",
+  "92": "NI",
+  "93": "CH"
+ },
+ "fam": [
+  [
+   "Chiral carbons in 2-halo-3,4,5-trimethylhexane (Br, Cl, I)",
+   [
+    14,
+    15,
+    19,
+    63
+   ]
+  ],
+  [
+   "Number of optical isomers for n asymmetric carbons (2^n)",
+   [
+    64,
+    70,
+    72,
+    81
+   ]
+  ],
+  [
+   "Chiral one among 2-halopropane, 2-halo-2-methylbutane, 2-halo-3-methylbutane, 3-halopentane",
+   [
+    25,
+    35,
+    44,
+    47,
+    55
+   ]
+  ],
+  [
+   "Optically inactive one among 3-halohexane, 2-halopentane, 2-halo-2-methylbutane, 2-halo-3-methylbutane",
+   [
+    17,
+    18,
+    59,
+    60
+   ]
+  ],
+  [
+   "Chiral one among condensed formulas like CH3CH(X)CH2CH3, (CH3)2CHX",
+   [
+    51,
+    52,
+    53
+   ]
+  ],
+  [
+   "Not chiral among chloropentanes / chloro-methylpentanes",
+   [
+    68,
+    93
+   ]
+  ],
+  [
+   "Alkene that does NOT show cis-trans: but-1-ene vs but-2-ene, pent-2-ene",
+   [
+    21,
+    27,
+    34
+   ]
+  ],
+  [
+   "NOT a true statement about enantiomers (superimposable mirror images)",
+   [
+    31,
+    40
+   ]
+  ],
+  [
+   "Property that differs for enantiomers: sign of optical rotation",
+   [
+    37,
+    80
+   ]
+  ],
+  [
+   "Ethoxyethane and methoxypropane: metamerism",
+   [
+    10,
+    33,
+    48,
+    50,
+    58
+   ]
+  ],
+  [
+   "Alcohol vs ether: functional isomers (pick the pair / the isomer)",
+   [
+    6,
+    8,
+    20,
+    32,
+    62,
+    66,
+    91
+   ]
+  ],
+  [
+   "But-1-ene and but-2-ene: position isomers",
+   [
+    54,
+    61
+   ]
+  ],
+  [
+   "Alkane with k structural isomers: formula or moles of C in n mol",
+   [
+    39,
+    41,
+    43,
+    46
+   ]
+  ],
+  [
+   "Number of isomers of pentane / hexane",
+   [
+    12,
+    76
+   ]
+  ],
+  [
+   "Number of 1°/2°/3° amines or metamers of C4H11N",
+   [
+    36,
+    45,
+    67,
+    86
+   ]
+  ],
+  [
+   "Isomeric ethers / metamers / total isomers of C4H10O",
+   [
+    77,
+    83,
+    88,
+    92
+   ]
+  ],
+  [
+   "Highest-priority group in R/S (CIP) assignment",
+   [
+    78,
+    79,
+    82
+   ]
+  ],
+  [
+   "Which compound has (or lacks) a phantom atom",
+   [
+    69,
+    71
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#38 not present in source. #51 options C and D are identical ((CH3)2-CHCl) but key A is correct. No misfiled questions."
+}

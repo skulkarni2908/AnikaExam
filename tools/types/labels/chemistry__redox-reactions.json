@@ -1,0 +1,375 @@
+{
+ "chapter": "chemistry__redox-reactions",
+ "range": [
+  1,
+  121
+ ],
+ "types": {
+  "ON": {
+   "name": "Oxidation number of an element in a compound or ion",
+   "method": "Sum of O.N. = charge; H +1, O −2 (peroxide −1, superoxide −½, OF₂ +2), alkali +1, F −1; solve for the unknown"
+  },
+  "ONS": {
+   "name": "Oxidation number from structure: peroxy acids, fractional/average and mixed O.N.",
+   "method": "Draw the structure: peroxide O is −1 (H₂SO₅, H₂S₂O₈ give S +6); identical atoms in different bonding (S₄O₆²⁻, NH₄NO₃) have different O.N.; formula average can be fractional"
+  },
+  "EL": {
+   "name": "Change in oxidation number / electrons transferred",
+   "method": "Electrons per atom = |O.N.(final) − O.N.(initial)|; × atoms per formula × moles (e.g. MnO₄⁻→Mn²⁺ = 5e⁻, Al³⁺→Al = 3e⁻ per mol)"
+  },
+  "OA": {
+   "name": "Identify what is oxidised/reduced and the oxidising/reducing agent",
+   "method": "Assign O.N. on both sides: O.N. increases → oxidised (it is the reducing agent); decreases → reduced (oxidising agent); same element both ways = disproportionation"
+  },
+  "RI": {
+   "name": "Is it a redox reaction / conversion? (spot the non-redox one)",
+   "method": "Check whether any O.N. changes; acid–base, precipitation, double displacement and CrO₄²⁻⇌Cr₂O₇²⁻ have no change"
+  },
+  "BAL": {
+   "name": "Balancing redox equations (find coefficients or electrons)",
+   "method": "Equate electrons lost and gained (O.N. or ion-electron method), then balance O with H₂O and H with H⁺; check charge"
+  },
+  "SR": {
+   "name": "Oxidising/reducing ability: strength and possible O.N. range",
+   "method": "F₂ strongest oxidant, F⁻ weakest reductant, Li strongest reductant; non-metals tend to be reduced; max O.N. = valence electrons; intermediate O.N. (SO₂) can act both ways"
+  },
+  "ST": {
+   "name": "Stock notation",
+   "method": "Write the metal's O.N. in Roman numerals after it: MnO₂ = Mn(IV)O₂, AuCl = Au(I)Cl, Hg₂Cl₂ = Hg₂(I)Cl₂"
+  },
+  "T": {
+   "name": "Theory: definitions of oxidation, reduction and agents; facts",
+   "method": "Recall: oxidation = loss of e⁻ / addition of O or electronegative element / O.N. increase; reducing agent is itself oxidised; H shows +1 and −1"
+  }
+ },
+ "q": {
+  "1": "ON",
+  "2": "ON",
+  "3": "ON",
+  "4": "ON",
+  "5": "ST",
+  "6": "ON",
+  "7": "EL",
+  "8": "ON",
+  "9": "ON",
+  "10": "ONS",
+  "11": "ONS",
+  "12": "EL",
+  "13": "T",
+  "14": "ON",
+  "15": "ON",
+  "16": "ON",
+  "17": "EL",
+  "18": "EL",
+  "19": "OA",
+  "20": "ON",
+  "21": "ON",
+  "22": "RI",
+  "23": "ON",
+  "24": "T",
+  "25": "ON",
+  "26": "OA",
+  "27": "ON",
+  "28": "RI",
+  "29": "ON",
+  "30": "ON",
+  "31": "ON",
+  "32": "BAL",
+  "33": "ON",
+  "34": "SR",
+  "35": "ON",
+  "36": "OA",
+  "37": "OA",
+  "38": "ON",
+  "39": "SR",
+  "40": "EL",
+  "41": "OA",
+  "42": "EL",
+  "43": "ST",
+  "44": "ON",
+  "45": "ONS",
+  "46": "RI",
+  "47": "ONS",
+  "48": "ON",
+  "49": "ON",
+  "50": "EL",
+  "51": "ON",
+  "52": "OA",
+  "53": "ON",
+  "54": "EL",
+  "55": "ON",
+  "56": "ON",
+  "57": "EL",
+  "58": "BAL",
+  "59": "ON",
+  "60": "ON",
+  "61": "ON",
+  "62": "OA",
+  "63": "ON",
+  "64": "EL",
+  "65": "SR",
+  "66": "EL",
+  "67": "EL",
+  "68": "ONS",
+  "69": "OA",
+  "70": "BAL",
+  "71": "ON",
+  "72": "RI",
+  "73": "T",
+  "74": "RI",
+  "75": "T",
+  "76": "OA",
+  "77": "ON",
+  "78": "ON",
+  "79": "ONS",
+  "80": "ON",
+  "81": "ON",
+  "82": "ON",
+  "83": "EL",
+  "84": "OA",
+  "85": "OA",
+  "86": "RI",
+  "87": "EL",
+  "88": "ON",
+  "89": "OA",
+  "90": "OA",
+  "91": "ON",
+  "92": "BAL",
+  "93": "OA",
+  "94": "ON",
+  "95": "ON",
+  "96": "ON",
+  "97": "OA",
+  "98": "ON",
+  "99": "ON",
+  "100": "T",
+  "101": "ON",
+  "102": "ON",
+  "103": "ON",
+  "104": "ON",
+  "105": "ON",
+  "106": "ON",
+  "107": "ON",
+  "108": "ON",
+  "109": "SR",
+  "110": "ON",
+  "111": "ON",
+  "112": "SR",
+  "113": "ON",
+  "114": "ON",
+  "115": "ON",
+  "116": "ON",
+  "117": "T",
+  "118": "EL",
+  "119": "ON",
+  "120": "ON",
+  "121": "ON"
+ },
+ "fam": [
+  [
+   "O.N. of oxygen in a superoxide (KO₂)",
+   [
+    2,
+    25,
+    77
+   ]
+  ],
+  [
+   "O.N. of oxygen in a peroxide (H₂O₂, O₂²⁻)",
+   [
+    1,
+    80
+   ]
+  ],
+  [
+   "O.N. of oxygen in OF₂",
+   [
+    27,
+    82
+   ]
+  ],
+  [
+   "O.N. of P in a phosphate or phosphorus oxyacid",
+   [
+    8,
+    9,
+    35,
+    49,
+    119
+   ]
+  ],
+  [
+   "O.N. of S in an oxide, oxyanion or oxyacid (SO₂, SO₃, SO₃²⁻, SO₄²⁻, H₂SO₄, H₂S₂O₇)",
+   [
+    6,
+    21,
+    33,
+    53,
+    59,
+    98,
+    116
+   ]
+  ],
+  [
+   "O.N. of S in a peroxy acid (Marshall's acid H₂S₂O₈, Caro's acid H₂SO₅)",
+   [
+    10,
+    68
+   ]
+  ],
+  [
+   "O.N. of Cl in a chlorine oxyacid (hypochlorous, chlorous, chloric)",
+   [
+    16,
+    23,
+    99,
+    103
+   ]
+  ],
+  [
+   "O.N. of Cr in chromate / potassium dichromate",
+   [
+    51,
+    91,
+    102,
+    121
+   ]
+  ],
+  [
+   "O.N. of Mn in permanganate / manganate",
+   [
+    48,
+    81,
+    96
+   ]
+  ],
+  [
+   "O.N. of C in oxalic acid / oxalate (K₂C₂O₄)",
+   [
+    20,
+    55,
+    94
+   ]
+  ],
+  [
+   "Which compound has carbon in the highest/lowest O.N.?",
+   [
+    3,
+    30,
+    95
+   ]
+  ],
+  [
+   "O.N. of carbon in an organic compound (methanal, glucose, CH₂Cl₂)",
+   [
+    31,
+    111,
+    120
+   ]
+  ],
+  [
+   "Which compound has the halogen in the highest O.N.? (KIO₄, HClO₄)",
+   [
+    60,
+    61
+   ]
+  ],
+  [
+   "O.N. of As in H₃AsO₃ / H₃AsO₄",
+   [
+    101,
+    108
+   ]
+  ],
+  [
+   "O.N. of N in nitric oxide / its oxides and HNO₃",
+   [
+    113,
+    114
+   ]
+  ],
+  [
+   "O.N. of the central metal in a coordination compound",
+   [
+    104,
+    105,
+    107
+   ]
+  ],
+  [
+   "Sum of oxidation numbers of all atoms in an ion",
+   [
+    106,
+    110
+   ]
+  ],
+  [
+   "Formula of a compound of X, Y, Z from their given oxidation numbers",
+   [
+    44,
+    88
+   ]
+  ],
+  [
+   "Moles of electrons to reduce n mol of a metal ion to the metal",
+   [
+    7,
+    12,
+    83
+   ]
+  ],
+  [
+   "3H₃AsO₃ + BrO₃⁻ → Br⁻ + 3H₃AsO₄: what is oxidised/reduced",
+   [
+    19,
+    69
+   ]
+  ],
+  [
+   "H₂O₂ + ClO₄⁻ → ClO₂⁻ + O₂: reducing agent / balancing",
+   [
+    89,
+    92
+   ]
+  ],
+  [
+   "Which of the following is (not) a redox reaction?",
+   [
+    22,
+    28,
+    46,
+    86
+   ]
+  ],
+  [
+   "Which conversion involves neither oxidation nor reduction? (CrO₄²⁻ → Cr₂O₇²⁻)",
+   [
+    72,
+    74
+   ]
+  ],
+  [
+   "Strongest oxidising / weakest reducing agent among Li, Li⁺, F₂, F⁻",
+   [
+    34,
+    39
+   ]
+  ],
+  [
+   "Which process represents oxidation / reduction (definitions)?",
+   [
+    24,
+    73
+   ]
+  ],
+  [
+   "Stock notation (MnO₂, AuCl, Hg₂Cl₂)",
+   [
+    5,
+    43
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#73 key C ('gain of electron and addition') is the odd-worded option but is the only correct one. #85 key B (BaO₂ + O₃ → BaO + 2O₂) is the textbook answer for ozone acting as reductant."
+}

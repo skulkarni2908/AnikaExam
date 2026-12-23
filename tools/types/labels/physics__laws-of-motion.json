@@ -1,0 +1,185 @@
+{
+ "chapter": "physics__laws-of-motion",
+ "range": [
+  1,
+  57
+ ],
+ "types": {
+  "IM": {
+   "name": "Impulse and change of momentum (incl. F-t graph)",
+   "method": "J = Δp = m(v−u) = ∫F dt = area under F–t graph; v = J/m"
+  },
+  "MG": {
+   "name": "Force from rate of momentum transfer (machine gun, balls hitting a wall)",
+   "method": "F = n·Δp per second: bullets/s = F/(mv); reflected balls F = N·2mv/t"
+  },
+  "LF": {
+   "name": "Lift: apparent weight, cable tension",
+   "method": "Up: N = m(g+a), down: N = m(g−a); real weight = average of the two readings"
+  },
+  "CB": {
+   "name": "Connected bodies: strings, pulleys, blocks in contact",
+   "method": "a = net force / total mass (Atwood: a = (m₂−m₁)g/(m₁+m₂)); tension/contact force = mass behind × a"
+  },
+  "N2": {
+   "name": "Newton's second law with a net or resultant force",
+   "method": "Find net force (vector resultant, F = m d²x/dt², etc.) then a = F/m and use kinematics"
+  },
+  "FR": {
+   "name": "Friction on a horizontal surface",
+   "method": "f = μN (static up to μsN); retardation μg, stopping distance v²/2μg; net surface force = mg√(1+μ²)"
+  },
+  "IN": {
+   "name": "Rough inclined plane",
+   "method": "a = g(sinθ ∓ μcosθ); just slides: μ = tanθ; compare times via s = ½at²"
+  },
+  "EQ": {
+   "name": "Equilibrium of forces, pseudo force and moments",
+   "method": "Resolve forces: ΣFx = ΣFy = 0 (T cosθ = Mg, T sinθ = F); pseudo force ma gives tanθ = a/g; moment F·r constant"
+  },
+  "SP": {
+   "name": "Springs: cutting, series and stored energy",
+   "method": "k ∝ 1/length; series extension f(1/k₁+1/k₂); U = F²/2k for same force"
+  },
+  "TH": {
+   "name": "Theory: inertial frames, Newton's laws, inertia, force types",
+   "method": "Recall: constant velocity = inertial; first law/inertia; contact vs non-contact forces"
+  }
+ },
+ "q": {
+  "1": "IM",
+  "2": "IM",
+  "3": "FR",
+  "4": "CB",
+  "5": "LF",
+  "6": "TH",
+  "7": "CB",
+  "8": "CB",
+  "9": "MG",
+  "10": "MG",
+  "11": "CB",
+  "12": "EQ",
+  "13": "MG",
+  "14": "LF",
+  "15": "N2",
+  "16": "LF",
+  "17": "TH",
+  "18": "IM",
+  "19": "SP",
+  "20": "EQ",
+  "21": "TH",
+  "22": "LF",
+  "23": "TH",
+  "24": "CB",
+  "25": "LF",
+  "26": "CB",
+  "27": "MG",
+  "28": "LF",
+  "29": "EQ",
+  "30": "SP",
+  "31": "SP",
+  "32": "N2",
+  "33": "LF",
+  "34": "LF",
+  "35": "N2",
+  "36": "FR",
+  "37": "LF",
+  "38": "FR",
+  "39": "N2",
+  "40": "FR",
+  "41": "N2",
+  "42": "SP",
+  "43": "FR",
+  "44": "CB",
+  "45": "TH",
+  "46": "TH",
+  "47": "N2",
+  "48": "IN",
+  "49": "LF",
+  "50": "N2",
+  "51": "IN",
+  "52": "IN",
+  "53": "IN",
+  "54": "EQ",
+  "55": "CB",
+  "56": "TH",
+  "57": "FR"
+ },
+ "fam": [
+  [
+   "Machine gun: maximum bullets fired per second for a given holding force",
+   [
+    9,
+    13,
+    27
+   ]
+  ],
+  [
+   "Which person is in an inertial frame of reference (bus at constant velocity)",
+   [
+    6,
+    17,
+    23
+   ]
+  ],
+  [
+   "Lift up and down with same acceleration: two readings given, find real weight",
+   [
+    5,
+    34
+   ]
+  ],
+  [
+   "Weight ratio in stationary vs downward-accelerating lift: find a",
+   [
+    14,
+    22
+   ]
+  ],
+  [
+   "Spring balance reads 49 N; lift moves down at 5 m/s²: new reading",
+   [
+    28,
+    33
+   ]
+  ],
+  [
+   "Spring cut into two parts with l₁ = n·l₂: force constant of one part",
+   [
+    19,
+    31
+   ]
+  ],
+  [
+   "Two 1 N forces at 60° act on a mass: find acceleration",
+   [
+    35,
+    39
+   ]
+  ],
+  [
+   "Lift (or passenger) accelerating upward: tension / floor force = m(g+a)",
+   [
+    25,
+    37,
+    49
+   ]
+  ],
+  [
+   "Body on rough horizontal surface: distance moved before stopping",
+   [
+    36,
+    38
+   ]
+  ],
+  [
+   "Block pulled by a rope that has mass: acceleration or tension in rope",
+   [
+    8,
+    44
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#29 (door torque) and #56 (inertia jerk) kept in chapter: Maharashtra Std XI Laws of Motion covers moments and inertia. #48 key 0.46 only works if '5 in 12' means sinθ = 5/12."
+}

@@ -1,0 +1,171 @@
+{
+ "chapter": "chemistry__environmental-chemistry",
+ "range": [
+  1,
+  53
+ ],
+ "types": {
+  "AE": {
+   "name": "Percent atom economy",
+   "method": "% AE = (formula weight of desired product / sum of formula weights of all reactants) × 100; addition reactions give 100%"
+  },
+  "GP": {
+   "name": "Principles of green chemistry: name the principle or spot the false statement",
+   "method": "Recall the 12 principles (prevent waste, atom economy, reduce derivatives, renewable feedstock, energy efficiency, catalysis, design for degradation) and match"
+  },
+  "GS": {
+   "name": "Green alternatives: solvents, pesticides, feedstocks",
+   "method": "Recall: water / supercritical CO₂ as solvents; BHC for DDT; glucose → adipic acid; 2,4-D as weed killer"
+  },
+  "OZ": {
+   "name": "Ozone layer and its depletion",
+   "method": "Recall: ozone is in the stratosphere; NO and CFCs (freons) deplete it; NO acts as a homogeneous catalyst"
+  },
+  "ND": {
+   "name": "Dimensionality of nanostructures (0-D, 1-D, 2-D)",
+   "method": "Count dimensions above 100 nm: 0-D quantum dots/nanoparticles/nanoshells, 1-D nanowires/tubes, 2-D thin films"
+  },
+  "NC": {
+   "name": "Characterisation techniques for nanomaterials",
+   "method": "Recall: UV-vis = preliminary confirmation, TEM = particle size, SEM = surface structure, FTIR = functional groups, XRD = crystal structure"
+  },
+  "NP": {
+   "name": "Properties and applications of nanomaterials",
+   "method": "Recall: surface area rises and melting point falls as size drops; Ag kills E. coli, TiO₂ in sunscreens, nano clusters harder"
+  }
+ },
+ "q": {
+  "1": "OZ",
+  "2": "GP",
+  "3": "GP",
+  "4": "GP",
+  "5": "GS",
+  "6": "AE",
+  "7": "ND",
+  "8": "GS",
+  "9": "OZ",
+  "10": "GP",
+  "11": "NC",
+  "12": "AE",
+  "13": "GP",
+  "14": "GS",
+  "15": "GS",
+  "16": "GP",
+  "17": "OZ",
+  "18": "NP",
+  "19": "AE",
+  "20": "GS",
+  "21": "AE",
+  "22": "ND",
+  "23": "ND",
+  "24": "ND",
+  "25": "AE",
+  "26": "AE",
+  "27": "GS",
+  "28": "ND",
+  "29": "GS",
+  "30": "NC",
+  "31": "GP",
+  "32": "ND",
+  "33": "NC",
+  "34": "ND",
+  "35": "AE",
+  "36": "NP",
+  "37": "ND",
+  "38": "AE",
+  "39": "GP",
+  "40": "NP",
+  "41": "NC",
+  "42": "GP",
+  "43": "AE",
+  "44": "AE",
+  "45": "AE",
+  "46": "GP",
+  "47": "GP",
+  "48": "AE",
+  "49": "AE",
+  "50": "OZ",
+  "51": "NP",
+  "52": "GS",
+  "53": "OZ"
+ },
+ "fam": [
+  [
+   "Atom economy from given product and reactant formula weights",
+   [
+    6,
+    25,
+    35,
+    38,
+    43,
+    44,
+    48
+   ]
+  ],
+  [
+   "Atom economy given: find formula weight of product or reactant",
+   [
+    21,
+    45
+   ]
+  ],
+  [
+   "Avoid protection/deprotection of groups → 'Reduce derivatives' principle",
+   [
+    10,
+    13,
+    31,
+    47
+   ]
+  ],
+  [
+   "Identify the green solvent / dry-cleaning alternative (supercritical CO₂)",
+   [
+    5,
+    8,
+    15
+   ]
+  ],
+  [
+   "Which solvent reduces pollution or waste (water)",
+   [
+    20,
+    27
+   ]
+  ],
+  [
+   "Which gas depletes the ozone layer (NO)",
+   [
+    9,
+    17
+   ]
+  ],
+  [
+   "Identify a one-dimensional nanostructure (nanowires, nanotubes)",
+   [
+    23,
+    24,
+    32
+   ]
+  ],
+  [
+   "Identify a zero-dimensional nanostructure (all three dimensions < 100 nm)",
+   [
+    7,
+    28,
+    37
+   ]
+  ],
+  [
+   "Which instrument / what information: UV-vis, TEM, SEM, FTIR",
+   [
+    11,
+    30,
+    33,
+    41
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "Chapter is green chemistry + nanochemistry (Maharashtra Std XII). #53 (NO as homogeneous catalyst in ozone conversion) could also sit in chemical kinetics; kept here."
+}
