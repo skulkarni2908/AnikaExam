@@ -36,6 +36,11 @@
    "p∨q ≡ ~p→q, converse q→~p, its negation is p∧q (option B); key D ~p∧~q is the negation of p∨q itself"
   ],
   [
+   "mathematics__straight-lines-and-pair-of-straight-lines",
+   246,
+   "As printed, -2y+8=0 and 3x-y+4=0 meet at (0,4), so the line through the origin is x=0, which is not an option; key B (5x-4y=0) suggests a typo in the question"
+  ],
+  [
    "physics__electromagnetic-induction",
    101,
    "e vs dI/dt for an inductor is a straight line through the origin with negative slope (e = −L dI/dt), which is figure B = option (A); key B points to figure A (constant line). #62 and #73, the same question, are keyed to the straight-line figure"
@@ -149,6 +154,10 @@
   [
    "mathematics__probability",
    "#372 does not appear on the sheets (s062 jumps from 371 to 373). Repeats of part-1 families with only one member in this part (not listed in fam because of the 2+ rule; please merge): 238 -> 'Three coins tossed: paid for all heads or all tails, pays otherwise: expected gain'; 264 -> 'Binomial with mean 2 and variance 1: P(X≤1), P(X>1) or P(X≥1)'; 277 -> 'Larger of two numbers drawn without replacement from 1..n: E(X)' (asks Var); 304 -> 'Two dice thrown 4 times, a doublet is a success'; 327 -> 'Table 0, k, 2k, 2k, 3k, k², 2k², 7k²+k (or similar p, p² table): find k or P(X≥6)'; 333 -> 'Table X=1,2,3 with probabilities 1/5, 2/5, 2/5: mean and variance' (values 0,1,2, same variance); 343 -> 'Given c.d.f. table 0.1, 0.3, 0.5, 0.65, ...: ratio of probabilities'; 362 -> 'Table k, 2k, 4k, 2k, k on X=0..4'; 387 repeats part-1 #213 exactly (f(x)=3(1−2x²), P(1/4<X<1/3)); no part-1 family exists, suggest pairing 213+387. Truncated in source, keys not checked: 401 (asked probability cut off after 'P(3'), 406 (cut off after 'P(2'). 275 asks 'P(X³2)', read as P(X≥2) (key A fits). 378 shows 5/2⁵, read as ⁵Cₓ/2⁵. No misfiled questions; no new types needed. All other keys checked by working; none found wrong."
+  ],
+  [
+   "mathematics__straight-lines-and-pair-of-straight-lines",
+   "Question numbers 79, 121 and 295 do not appear on any sheet. Misfiled (3D geometry / vectors): 160, 181, 189, 242, 245, 282 -> mathematics__three-dimensional-geometry. Several questions are exact duplicates across papers (e.g. 50=198, 122=126, 137=238, 118=281); keys are consistent within each family."
   ],
   [
    "mathematics__three-dimensional-geometry",

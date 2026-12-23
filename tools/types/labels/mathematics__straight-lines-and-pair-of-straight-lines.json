@@ -1,0 +1,875 @@
+{
+ "chapter": "mathematics__straight-lines-and-pair-of-straight-lines",
+ "range": [
+  1,
+  298
+ ],
+ "types": {
+  "LE": {
+   "name": "Equation of a line from given conditions",
+   "method": "Point-slope, two-point, intercept form x/a+y/b=1, slopes m1m2=-1 / equal; line through intersection L1+kL2=0; rotation, section of intercepts, min/given area with axes"
+  },
+  "PD": {
+   "name": "Normal form and perpendicular distance",
+   "method": "p = |ax1+by1+c|/sqrt(a^2+b^2); parallel lines |c1-c2|/sqrt(a^2+b^2); normal form x cos a + y sin a = p; product of perpendiculars to a pair = |ax1^2+2hx1y1+by1^2|/sqrt((a-b)^2+4h^2)"
+  },
+  "AN": {
+   "name": "Angle between two lines; lines at a given angle to a line",
+   "method": "tan t = |(m1-m2)/(1+m1m2)|; slopes at angle a to slope m: (m+-tan a)/(1-+m tan a); internal bisector by direction"
+  },
+  "REF": {
+   "name": "Foot of perpendicular from a point to a line",
+   "method": "(x-x1)/a = (y-y1)/b = -(ax1+by1+c)/(a^2+b^2)"
+  },
+  "SF": {
+   "name": "Coordinates: section formula, collinearity, polar coordinates, locus",
+   "method": "Section formula ((mx2+nx1)/(m+n), ...); collinear if area 0 / equal slopes; x = r cos t, y = r sin t, r = sqrt(x^2+y^2); locus via midpoint and substitution"
+  },
+  "TA": {
+   "name": "Triangle and quadrilateral geometry",
+   "method": "Area 1/2|x1(y2-y3)+...|; centroid, incentre (ax1+bx2+cx3)/(a+b+c), orthocentre (right angle vertex if two sides perpendicular), circumcentre (midpoint of hypotenuse); square/rhombus diagonals perpendicular bisectors; side^2 = area from distance between parallel sides"
+  },
+  "CON": {
+   "name": "Concurrency and family of lines through a fixed point",
+   "method": "Three lines concurrent: determinant of coefficients = 0; L1 + kL2 = 0 passes through L1=L2=0; use linear condition on a,b,c to find the fixed point"
+  },
+  "JE": {
+   "name": "Joint (combined) equation of a pair of lines",
+   "method": "Multiply the two line equations; from slopes m1,m2: y^2-(m1+m2)xy+m1m2x^2=0; perpendicular pair to ax^2+2hxy+by^2: bx^2-2hxy+ay^2; at angle a to slope m: (y-mx)^2 = tan^2 a (x+my)^2; shift (x-x0),(y-y0) for a point"
+  },
+  "HS": {
+   "name": "Homogeneous pair: relations between slopes",
+   "method": "m1+m2 = -2h/b, m1m2 = a/b; ratio m1:m2 = n gives 4nh^2 = (1+n)^2 ab; |m1-m2| = 2sqrt(h^2-ab)/|b|; tan(a+b) = 2h/(a-b); a given line y=mx satisfies a+2hm+bm^2=0"
+  },
+  "HA": {
+   "name": "Homogeneous pair: angle between the lines, perpendicular, coincident, distinct",
+   "method": "tan t = 2sqrt(h^2-ab)/|a+b|; perpendicular a+b=0; coincident h^2=ab; distinct real h^2>ab (for general equation use its second-degree terms)"
+  },
+  "HB": {
+   "name": "Angle bisectors of a homogeneous pair",
+   "method": "(x^2-y^2)/(a-b) = xy/h"
+  },
+  "GP": {
+   "name": "General second-degree equation: condition for a pair, factorising",
+   "method": "abc+2fgh-af^2-bg^2-ch^2 = 0; parallel h^2=ab; perpendicular a+b=0; factor into two linear factors and compare coefficients"
+  },
+  "GI": {
+   "name": "General pair: point of intersection or distance between parallel lines",
+   "method": "Intersection from dS/dx=0, dS/dy=0 (shift origin there to make it homogeneous); parallel pair: write as (lx+my)^2+k(lx+my)+c, distance = |c1-c2|/sqrt(l^2+m^2)"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "PD",
+  "2": "GP",
+  "3": "TA",
+  "4": "PD",
+  "5": "HS",
+  "6": "LE",
+  "7": "HS",
+  "8": "HA",
+  "9": "AN",
+  "10": "PD",
+  "11": "GP",
+  "12": "SF",
+  "13": "SF",
+  "14": "LE",
+  "15": "HS",
+  "16": "LE",
+  "17": "JE",
+  "18": "PD",
+  "19": "SF",
+  "20": "REF",
+  "21": "HA",
+  "22": "LE",
+  "23": "GI",
+  "24": "TA",
+  "25": "PD",
+  "26": "SF",
+  "27": "REF",
+  "28": "HA",
+  "29": "PD",
+  "30": "HS",
+  "31": "PD",
+  "32": "GI",
+  "33": "CON",
+  "34": "HS",
+  "35": "LE",
+  "36": "HB",
+  "37": "TA",
+  "38": "GI",
+  "39": "PD",
+  "40": "GI",
+  "41": "LE",
+  "42": "GI",
+  "43": "TA",
+  "44": "HA",
+  "45": "JE",
+  "46": "CON",
+  "47": "HA",
+  "48": "JE",
+  "49": "LE",
+  "50": "HS",
+  "51": "TA",
+  "52": "LE",
+  "53": "TA",
+  "54": "TA",
+  "55": "HA",
+  "56": "TA",
+  "57": "LE",
+  "58": "GI",
+  "59": "HA",
+  "60": "TA",
+  "61": "JE",
+  "62": "TA",
+  "63": "GI",
+  "64": "HS",
+  "65": "LE",
+  "66": "GI",
+  "67": "TA",
+  "68": "HA",
+  "69": "LE",
+  "70": "GI",
+  "71": "AN",
+  "72": "HS",
+  "73": "LE",
+  "74": "TA",
+  "75": "HS",
+  "76": "LE",
+  "77": "LE",
+  "78": "HB",
+  "80": "HA",
+  "81": "JE",
+  "82": "PD",
+  "83": "TA",
+  "84": "PD",
+  "85": "GI",
+  "86": "GI",
+  "87": "TA",
+  "88": "JE",
+  "89": "SF",
+  "90": "SF",
+  "91": "GP",
+  "92": "AN",
+  "93": "GI",
+  "94": "SF",
+  "95": "GI",
+  "96": "TA",
+  "97": "HS",
+  "98": "REF",
+  "99": "PD",
+  "100": "HS",
+  "101": "LE",
+  "102": "HS",
+  "103": "TA",
+  "104": "HS",
+  "105": "JE",
+  "106": "AN",
+  "107": "JE",
+  "108": "HS",
+  "109": "AN",
+  "110": "PD",
+  "111": "LE",
+  "112": "LE",
+  "113": "TA",
+  "114": "JE",
+  "115": "AN",
+  "116": "GP",
+  "117": "LE",
+  "118": "JE",
+  "119": "JE",
+  "120": "AN",
+  "122": "PD",
+  "123": "LE",
+  "124": "HB",
+  "125": "LE",
+  "126": "PD",
+  "127": "TA",
+  "128": "GP",
+  "129": "HS",
+  "130": "LE",
+  "131": "AN",
+  "132": "TA",
+  "133": "PD",
+  "134": "JE",
+  "135": "JE",
+  "136": "LE",
+  "137": "HA",
+  "138": "PD",
+  "139": "LE",
+  "140": "HA",
+  "141": "CON",
+  "142": "PD",
+  "143": "JE",
+  "144": "TA",
+  "145": "JE",
+  "146": "HA",
+  "147": "LE",
+  "148": "JE",
+  "149": "TA",
+  "150": "GP",
+  "151": "TA",
+  "152": "HS",
+  "153": "PD",
+  "154": "GI",
+  "155": "AN",
+  "156": "JE",
+  "157": "SF",
+  "158": "AN",
+  "159": "LE",
+  "160": "X",
+  "161": "TA",
+  "162": "AN",
+  "163": "HA",
+  "164": "LE",
+  "165": "JE",
+  "166": "TA",
+  "167": "PD",
+  "168": "SF",
+  "169": "LE",
+  "170": "HS",
+  "171": "JE",
+  "172": "CON",
+  "173": "HS",
+  "174": "JE",
+  "175": "LE",
+  "176": "HS",
+  "177": "JE",
+  "178": "SF",
+  "179": "JE",
+  "180": "AN",
+  "181": "X",
+  "182": "TA",
+  "183": "REF",
+  "184": "LE",
+  "185": "HB",
+  "186": "HS",
+  "187": "PD",
+  "188": "TA",
+  "189": "X",
+  "190": "SF",
+  "191": "HA",
+  "192": "HA",
+  "193": "LE",
+  "194": "HS",
+  "195": "AN",
+  "196": "HS",
+  "197": "JE",
+  "198": "HS",
+  "199": "PD",
+  "200": "HS",
+  "201": "PD",
+  "202": "HS",
+  "203": "JE",
+  "204": "HS",
+  "205": "LE",
+  "206": "HA",
+  "207": "HS",
+  "208": "TA",
+  "209": "LE",
+  "210": "HA",
+  "211": "PD",
+  "212": "HS",
+  "213": "HS",
+  "214": "SF",
+  "215": "PD",
+  "216": "PD",
+  "217": "LE",
+  "218": "HB",
+  "219": "JE",
+  "220": "HA",
+  "221": "JE",
+  "222": "LE",
+  "223": "PD",
+  "224": "HA",
+  "225": "JE",
+  "226": "PD",
+  "227": "HA",
+  "228": "HS",
+  "229": "LE",
+  "230": "GP",
+  "231": "PD",
+  "232": "HB",
+  "233": "GP",
+  "234": "GP",
+  "235": "HA",
+  "236": "GP",
+  "237": "LE",
+  "238": "HA",
+  "239": "AN",
+  "240": "JE",
+  "241": "HS",
+  "242": "X",
+  "243": "SF",
+  "244": "GP",
+  "245": "X",
+  "246": "LE",
+  "247": "HS",
+  "248": "JE",
+  "249": "HS",
+  "250": "PD",
+  "251": "HA",
+  "252": "LE",
+  "253": "SF",
+  "254": "HA",
+  "255": "GP",
+  "256": "AN",
+  "257": "HS",
+  "258": "GI",
+  "259": "LE",
+  "260": "HA",
+  "261": "JE",
+  "262": "LE",
+  "263": "HA",
+  "264": "JE",
+  "265": "JE",
+  "266": "SF",
+  "267": "AN",
+  "268": "HS",
+  "269": "HA",
+  "270": "SF",
+  "271": "LE",
+  "272": "JE",
+  "273": "JE",
+  "274": "LE",
+  "275": "LE",
+  "276": "GP",
+  "277": "HS",
+  "278": "GI",
+  "279": "HS",
+  "280": "HA",
+  "281": "JE",
+  "282": "X",
+  "283": "GP",
+  "284": "JE",
+  "285": "JE",
+  "286": "CON",
+  "287": "TA",
+  "288": "HB",
+  "289": "HS",
+  "290": "HA",
+  "291": "GP",
+  "292": "JE",
+  "293": "HA",
+  "294": "SF",
+  "296": "TA",
+  "297": "HB",
+  "298": "JE"
+ },
+ "fam": [
+  [
+   "Perpendiculars p1, p2 from origin to x sec t + y cosec t = a type lines: evaluate 4p1^2+p2^2",
+   [
+    1,
+    223
+   ]
+  ],
+  [
+   "ax^2 - y^2 + 2y + c = 1 represents perpendicular lines: find the two constants",
+   [
+    2,
+    11
+   ]
+  ],
+  [
+   "Area of the triangle formed by a pair of lines and a third line",
+   [
+    3,
+    208
+   ]
+  ],
+  [
+   "Slopes of ax^2+2hxy+by^2=0 in a given ratio: relation between h^2 and ab",
+   [
+    5,
+    50,
+    64,
+    97,
+    100,
+    173,
+    176,
+    198,
+    200,
+    207,
+    228,
+    277
+   ]
+  ],
+  [
+   "Slopes of a pair in a given ratio: find the unknown coefficient",
+   [
+    75,
+    104,
+    108,
+    129
+   ]
+  ],
+  [
+   "Line through the intersection of two lines with a given intercept (or through the origin)",
+   [
+    6,
+    52,
+    65,
+    69,
+    123,
+    246
+   ]
+  ],
+  [
+   "One line of the pair is given: find k",
+   [
+    7,
+    257,
+    276
+   ]
+  ],
+  [
+   "Points on one line at a given distance from another line",
+   [
+    10,
+    18,
+    142,
+    167
+   ]
+  ],
+  [
+   "Convert polar coordinates to Cartesian or back",
+   [
+    13,
+    26,
+    157,
+    168,
+    178,
+    190,
+    214,
+    253,
+    270
+   ]
+  ],
+  [
+   "Image of a point given in polar coordinates in an axis",
+   [
+    19,
+    266
+   ]
+  ],
+  [
+   "Line whose segment between the axes has a given midpoint",
+   [
+    14,
+    16,
+    237
+   ]
+  ],
+  [
+   "Pair of lines (through origin or a point) perpendicular to a given pair",
+   [
+    17,
+    145,
+    177
+   ]
+  ],
+  [
+   "Foot of the perpendicular from a point to a line",
+   [
+    20,
+    27,
+    98,
+    183
+   ]
+  ],
+  [
+   "Condition for the pair to be coincident",
+   [
+    21,
+    254
+   ]
+  ],
+  [
+   "Minimum area of triangle OAB for a line through a fixed point",
+   [
+    22,
+    35,
+    139
+   ]
+  ],
+  [
+   "Point of intersection of the lines of a general second-degree equation",
+   [
+    23,
+    42,
+    58,
+    66,
+    70,
+    278
+   ]
+  ],
+  [
+   "Product of perpendiculars from a point to a homogeneous pair",
+   [
+    25,
+    99,
+    216
+   ]
+  ],
+  [
+   "Sum of slopes of a pair equals k times their product",
+   [
+    204,
+    241,
+    268
+   ]
+  ],
+  [
+   "Angle between x^2 + 2xy cosec a (or sec t) + y^2 = 0 type pairs",
+   [
+    28,
+    191,
+    227,
+    293
+   ]
+  ],
+  [
+   "tan(a+b) where a, b are the angles the pair makes with the x-axis",
+   [
+    30,
+    34,
+    194,
+    202,
+    213
+   ]
+  ],
+  [
+   "Line from length p of perpendicular from origin and its angle (normal form)",
+   [
+    110,
+    153,
+    187,
+    201
+   ]
+  ],
+  [
+   "Family ax+by+c=0 with a linear condition on a, b, c: fixed point",
+   [
+    33,
+    286
+   ]
+  ],
+  [
+   "Two pairs x^2-2pxy-y^2=0 and x^2-2qxy-y^2=0 bisect each other's angles",
+   [
+    36,
+    288,
+    297
+   ]
+  ],
+  [
+   "Pair parallel to the axes through the intersection of a general pair",
+   [
+    38,
+    258
+   ]
+  ],
+  [
+   "Distance between the parallel lines of a pair",
+   [
+    40,
+    63,
+    86,
+    93,
+    95,
+    154
+   ]
+  ],
+  [
+   "L1: x/p + y/b = 1 through a point, L2 parallel to it: distance between them",
+   [
+    39,
+    122,
+    126
+   ]
+  ],
+  [
+   "Pair through the origin making a given angle with a given line",
+   [
+    48,
+    61,
+    114,
+    119,
+    148,
+    174,
+    261
+   ]
+  ],
+  [
+   "Acute angle t of a pair: evaluate a trig expression in t",
+   [
+    47,
+    55
+   ]
+  ],
+  [
+   "Line through a point that divides its intercept segment in a given ratio",
+   [
+    57,
+    77,
+    259
+   ]
+  ],
+  [
+   "Angle between the lines of x^2 - 3xy + ly^2 + 3x - 5y + 2 = 0",
+   [
+    68,
+    80,
+    137,
+    238,
+    263
+   ]
+  ],
+  [
+   "Circumcentre or circumradius of triangle formed by xy+2x+2y+4=0 and x+y+2=0",
+   [
+    74,
+    83,
+    296
+   ]
+  ],
+  [
+   "Combined equation of the angle bisectors of a homogeneous pair",
+   [
+    78,
+    124,
+    185,
+    218,
+    232
+   ]
+  ],
+  [
+   "Pair through a given point parallel to a given pair (or to the bisectors of the axes)",
+   [
+    81,
+    248,
+    292
+   ]
+  ],
+  [
+   "Combined equation of the bisectors of the angles between x=5 and y=3",
+   [
+    88,
+    284
+   ]
+  ],
+  [
+   "Rectangle with opposite vertices (1,3),(5,1), other vertices on y=2x+c",
+   [
+    87,
+    151
+   ]
+  ],
+  [
+   "Area of a square from two parallel sides",
+   [
+    103,
+    149
+   ]
+  ],
+  [
+   "Pair through origin each making 30 degrees with the Y-axis",
+   [
+    105,
+    107
+   ]
+  ],
+  [
+   "Bisector of angle PQR with P on the negative x-axis and Q at the origin",
+   [
+    109,
+    131
+   ]
+  ],
+  [
+   "Joint equation of the altitude and median from O of triangle O(0,0), A(1,2), B(3,4)",
+   [
+    118,
+    281
+   ]
+  ],
+  [
+   "Line through (2,3) forming a triangle of area 12 with the axes",
+   [
+    112,
+    125
+   ]
+  ],
+  [
+   "Right isosceles triangle with right angle at (2,1) and hypotenuse 2x+y=3: pair of legs",
+   [
+    135,
+    143
+   ]
+  ],
+  [
+   "Condition (delta = 0) for a general equation to represent a pair: find k",
+   [
+    91,
+    116,
+    150,
+    230,
+    236,
+    255,
+    291
+   ]
+  ],
+  [
+   "Centroid of the triangle formed by 6x^2+xy-y^2=0 and x+3y=10",
+   [
+    132,
+    166
+   ]
+  ],
+  [
+   "Lines through a point making 45 degrees with a given line",
+   [
+    9,
+    158,
+    162,
+    180
+   ]
+  ],
+  [
+   "Pair through origin forming an equilateral triangle with y=k or x=k",
+   [
+    156,
+    179,
+    219,
+    221,
+    225
+   ]
+  ],
+  [
+   "1/a^2 + 1/b^2 in terms of the perpendicular p from the origin",
+   [
+    133,
+    211
+   ]
+  ],
+  [
+   "Joint equation of lines through origin with given slopes or inclinations",
+   [
+    165,
+    197,
+    203,
+    264,
+    265,
+    272,
+    298
+   ]
+  ],
+  [
+   "Lines through the origin trisecting the first quadrant",
+   [
+    171,
+    240,
+    273,
+    285
+   ]
+  ],
+  [
+   "Slopes of a pair differ by a given number: find K",
+   [
+    186,
+    279
+   ]
+  ],
+  [
+   "Distance between 3x+4y=9 and 6x+8y=15",
+   [
+    199,
+    226
+   ]
+  ],
+  [
+   "One line of the pair bisects the angle between the axes",
+   [
+    196,
+    247,
+    289
+   ]
+  ],
+  [
+   "Pair of lines is perpendicular: find the parameter",
+   [
+    140,
+    192,
+    269
+   ]
+  ],
+  [
+   "Condition for px^2 - qy^2 = 0 to be distinct lines",
+   [
+    206,
+    280
+   ]
+  ],
+  [
+   "Line rotated about a point through a given angle",
+   [
+    73,
+    205
+   ]
+  ],
+  [
+   "Line through two points perpendicular to another: find the unknown coordinate",
+   [
+    117,
+    184
+   ]
+  ],
+  [
+   "Line through a point perpendicular to a given line",
+   [
+    229,
+    271
+   ]
+  ],
+  [
+   "Acute angle between two lines in normal form",
+   [
+    120,
+    256
+   ]
+  ],
+  [
+   "Three lines concurrent: find k",
+   [
+    141,
+    172
+   ]
+  ],
+  [
+   "(Misfiled) Centroid of a triangle in 3D: find unknown coordinates",
+   [
+    160,
+    181,
+    242
+   ]
+  ],
+  [
+   "(Misfiled) Incentre of a triangle in 3D",
+   [
+    189,
+    245
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   246,
+   "As printed, -2y+8=0 and 3x-y+4=0 meet at (0,4), so the line through the origin is x=0, which is not an option; key B (5x-4y=0) suggests a typo in the question"
+  ]
+ ],
+ "notes": "Question numbers 79, 121 and 295 do not appear on any sheet. Misfiled (3D geometry / vectors): 160, 181, 189, 242, 245, 282 -> mathematics__three-dimensional-geometry. Several questions are exact duplicates across papers (e.g. 50=198, 122=126, 137=238, 118=281); keys are consistent within each family."
+}
