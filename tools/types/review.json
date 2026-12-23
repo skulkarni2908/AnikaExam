@@ -288,6 +288,10 @@
    "108 -> application of derivatives (minimum of sin⁴x + cos⁴x). 153 -> not a limits question (continuous compounding A = Pe^{rt}; could be kept as an 'application of e'). #72: third piece as printed ((16+√x)^{1/2} − 4)/16 tends to 0; it is the misprinted version of √x/(√(16+√x) − 4) in its family, key 8 assumes the correct form. #168 question text is garbled LaTeX (same set-up as #23/#147). Continuity 'find k / f(a)' questions are typed by the limit technique (SL/TA/ALG/ONE); PW is used only when constants appear in several pieces."
   ],
   [
+   "mathematics__linear-programming",
+   "All numeric keys checked by corner-point evaluation; none found wrong. #121 has 'Math input error' placeholders for the food costs in the source text (key A still identifiable from the constraints)."
+  ],
+  [
    "mathematics__mathematical-reasoning",
    "#179 has a typo in the question (asks p∧q twice; meant p∨q); key consistent with #159. #255, #261, #262, #264, #265, #271 are Boolean algebra (older syllabus) but kept in this chapter as type BA/DU. Circuit-only checks for #78, #100, #131, #133, #230 not verified (small diagrams)."
   ],

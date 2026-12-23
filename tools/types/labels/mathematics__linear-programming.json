@@ -1,0 +1,327 @@
+{
+ "chapter": "mathematics__linear-programming",
+ "range": [
+  1,
+  128
+ ],
+ "types": {
+  "OPT": {
+   "name": "Max/min value or optimal point by the corner-point method",
+   "method": "Solve boundary lines pairwise for the corner points of the feasible region, evaluate Z at each, pick max/min (or their difference)"
+  },
+  "GO": {
+   "name": "Optimum of Z over a feasible region given as a graph",
+   "method": "Read the corner points off the graph (intersect the drawn lines), evaluate Z at each"
+  },
+  "SOL": {
+   "name": "Nature of the optimal solution: unique, infinitely many, none, unbounded",
+   "method": "If Z is parallel to a binding edge → infinitely many (every point of that segment); empty region → no solution; open region in the direction of improvement → unbounded"
+  },
+  "REG": {
+   "name": "Nature of the feasible region: bounded/unbounded/empty, its corner points, a point inside it",
+   "method": "Sketch the half-planes; check whether the intersection is closed, empty, and list its vertices (test points by substitution)"
+  },
+  "GC": {
+   "name": "Graph to constraints: identify the inequalities of a shaded region",
+   "method": "Find each line's equation from its intercepts, test the origin (or a point inside) to fix ≤ or ≥"
+  },
+  "CG": {
+   "name": "Constraints to graph: pick the figure/region for a given system",
+   "method": "Draw each line by intercepts, shade the side that satisfies a test point, take the common region"
+  },
+  "FOR": {
+   "name": "Word problem: formulate (and solve) the LPP",
+   "method": "Define variables, write the objective as profit/cost per unit, one constraint per resource (time, capacity, nutrients), add x, y ≥ 0"
+  },
+  "PQ": {
+   "name": "Condition on the objective coefficients so the optimum is at given corner(s)",
+   "method": "Equal Z at two corners → relation (e.g. 3p = p + q); optimum at one corner only → strict inequality"
+  },
+  "TH": {
+   "name": "Theory: terms and the corner-point theorem",
+   "method": "Optimum of an LPP on a convex region occurs at at least one corner; two adjacent optimal corners → infinitely many solutions; feasible region is convex"
+  }
+ },
+ "q": {
+  "1": "GC",
+  "2": "OPT",
+  "3": "SOL",
+  "4": "SOL",
+  "5": "OPT",
+  "6": "OPT",
+  "7": "OPT",
+  "8": "OPT",
+  "9": "OPT",
+  "10": "FOR",
+  "11": "SOL",
+  "12": "OPT",
+  "13": "FOR",
+  "14": "GC",
+  "15": "OPT",
+  "16": "OPT",
+  "17": "GC",
+  "18": "SOL",
+  "19": "CG",
+  "20": "OPT",
+  "21": "REG",
+  "22": "OPT",
+  "23": "OPT",
+  "24": "OPT",
+  "25": "REG",
+  "26": "PQ",
+  "27": "OPT",
+  "28": "CG",
+  "29": "OPT",
+  "30": "SOL",
+  "31": "FOR",
+  "32": "SOL",
+  "33": "OPT",
+  "34": "REG",
+  "35": "OPT",
+  "36": "CG",
+  "37": "GC",
+  "38": "OPT",
+  "39": "SOL",
+  "40": "SOL",
+  "41": "GO",
+  "42": "GC",
+  "43": "CG",
+  "44": "CG",
+  "45": "GO",
+  "46": "OPT",
+  "47": "CG",
+  "48": "REG",
+  "49": "FOR",
+  "50": "GC",
+  "51": "CG",
+  "52": "GC",
+  "53": "OPT",
+  "54": "SOL",
+  "55": "OPT",
+  "56": "GC",
+  "57": "SOL",
+  "58": "GC",
+  "59": "GC",
+  "60": "OPT",
+  "61": "GC",
+  "62": "CG",
+  "63": "GO",
+  "64": "GC",
+  "65": "OPT",
+  "66": "GO",
+  "67": "OPT",
+  "68": "GC",
+  "69": "GO",
+  "70": "REG",
+  "71": "CG",
+  "72": "GC",
+  "73": "OPT",
+  "74": "GC",
+  "75": "REG",
+  "76": "REG",
+  "77": "GO",
+  "78": "GC",
+  "79": "OPT",
+  "80": "TH",
+  "81": "OPT",
+  "82": "GO",
+  "83": "OPT",
+  "84": "CG",
+  "85": "REG",
+  "86": "REG",
+  "87": "OPT",
+  "88": "OPT",
+  "89": "REG",
+  "90": "OPT",
+  "91": "OPT",
+  "92": "GC",
+  "93": "CG",
+  "94": "GC",
+  "95": "TH",
+  "96": "OPT",
+  "97": "SOL",
+  "98": "OPT",
+  "99": "OPT",
+  "100": "OPT",
+  "101": "OPT",
+  "102": "OPT",
+  "103": "OPT",
+  "104": "OPT",
+  "105": "GC",
+  "106": "SOL",
+  "107": "REG",
+  "108": "OPT",
+  "109": "PQ",
+  "110": "OPT",
+  "111": "OPT",
+  "112": "SOL",
+  "113": "OPT",
+  "114": "OPT",
+  "115": "OPT",
+  "116": "TH",
+  "117": "OPT",
+  "118": "SOL",
+  "119": "GC",
+  "120": "REG",
+  "121": "FOR",
+  "122": "OPT",
+  "123": "OPT",
+  "124": "REG",
+  "125": "SOL",
+  "126": "FOR",
+  "127": "REG",
+  "128": "TH"
+ },
+ "fam": [
+  [
+   "Minimum of z = 4x + 6y with x + 2y ≥ 80, 3x + y ≥ 75 (254 at (14, 33))",
+   [
+    2,
+    82,
+    87
+   ]
+  ],
+  [
+   "Constraints x + 3y ≤ 60, x + y ≥ 10, x ≤ y: max / min / difference of Z",
+   [
+    9,
+    22,
+    29,
+    35
+   ]
+  ],
+  [
+   "z = 3x + y with 2x + 3y ≤ 6, x + y ≥ 1",
+   [
+    12,
+    23
+   ]
+  ],
+  [
+   "Minimum of z = 5x + 8y with 0 ≤ x ≤ 4, y vs 2, x + y ≥ 5",
+   [
+    6,
+    96,
+    100
+   ]
+  ],
+  [
+   "z = 10x + 25y with 0 ≤ x ≤ 3, 0 ≤ y ≤ 3, x + y vs 5",
+   [
+    63,
+    90,
+    98,
+    103,
+    114
+   ]
+  ],
+  [
+   "Maximum of z = 3x + 5y with 3x + 2y ≤ 18, x ≤ 4, y ≤ 6",
+   [
+    67,
+    99
+   ]
+  ],
+  [
+   "Maximum of Z = 5x + 2y with 2x − y ≥ 2, x + 2y ≤ 8",
+   [
+    73,
+    81
+   ]
+  ],
+  [
+   "Minimum of z = 4x + 5y with 2x + y ≥ 7, 2x + 3y ≤ 15, y ≤ 3: lies on the x-axis",
+   [
+    91,
+    117
+   ]
+  ],
+  [
+   "Minimise z = x + y with x + y ≥ 2, x + 2y ≤ 8, y ≤ 3: infinitely many points",
+   [
+    32,
+    39
+   ]
+  ],
+  [
+   "Maximise z = x + y with x + y ≤ 10, x ≤ 6 (and a third constraint): infinitely many points",
+   [
+    54,
+    57,
+    118
+   ]
+  ],
+  [
+   "Region −x + y ≤ 1, −x + 3y ≤ 9: unbounded feasible space",
+   [
+    120,
+    127
+   ]
+  ],
+  [
+   "Region with x + y ≥ 10 inside 2x + 3y ≤ 18: empty set",
+   [
+    48,
+    75
+   ]
+  ],
+  [
+   "Common region bounded/unbounded and origin/non-origin side",
+   [
+    86,
+    89
+   ]
+  ],
+  [
+   "Graph of x + y ≥ 1, 7x + 9y ≤ 63, y ≤ 5, x ≤ 6",
+   [
+    51,
+    93
+   ]
+  ],
+  [
+   "Shaded region O, A(5,0), B(5,3), C(3,3): x − y ≥ 0, x ≤ 5, y ≤ 3",
+   [
+    94,
+    119
+   ]
+  ],
+  [
+   "Shaded region for x + 2y ≥ 6, 5x + 3y ≥ 15, x ≤ 7, y ≤ 6",
+   [
+    56,
+    78
+   ]
+  ],
+  [
+   "Shaded region for 3x + 4y ≤ 18, 2x + 3y ≥ 3, x − 6y ≤ 3, −x + 2y ≤ 2",
+   [
+    74,
+    92
+   ]
+  ],
+  [
+   "Shaded region for 2x + y ≥ 2, x − y ≤ 1, x + 2y ≤ 8",
+   [
+    14,
+    68
+   ]
+  ],
+  [
+   "Condition on coefficients so the minimum occurs at given corner(s)",
+   [
+    26,
+    109
+   ]
+  ],
+  [
+   "Optimum over a convex set occurs at at least one corner point",
+   [
+    80,
+    116
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "All numeric keys checked by corner-point evaluation; none found wrong. #121 has 'Math input error' placeholders for the food costs in the source text (key A still identifiable from the constraints)."
+}
