@@ -71,6 +71,11 @@
    "For t = 3^x = √3 > 1, sin⁻¹(2t/(1+t²)) = π − 2tan⁻¹t, so f′(1/2) = −√3·log√3 (option C), not +√3·log√3 (key A)"
   ],
   [
+   "mathematics__hyperbola",
+   9,
+   "Same question and options as #8 (key B). Ellipse foci (±4,0), e = 2 → a = 2, b² = 12 → x²/4 − y²/12 = 1, option B; key C is wrong"
+  ],
+  [
    "mathematics__indefinite-integration",
    404,
    "Key B (−tan⁻¹(cos 2x)) is correct, but D (tan⁻¹(tan²x)) is also correct: the two differ by the constant π/4"
@@ -356,6 +361,10 @@
   [
    "mathematics__functions",
    "111 -> calculus of finite differences (operators Δ, ∇; numerical methods), not functions. #47 and #93 are not in the source (no sheet). Keys spot-checked by working: 5, 14, 15, 17, 20, 22, 24, 26, 30, 35, 37, 44, 48, 52, 54, 57, 58, 59, 60, 61, 63, 77, 80, 82, 89, 90, 91, 94, 97, 101, 107, 108 all agree."
+  ],
+  [
+   "mathematics__hyperbola",
+   "Small chapter: 6 types, RH has one question (#22). #8 and #9 are exact duplicates with different keys."
   ],
   [
    "mathematics__indefinite-integration",

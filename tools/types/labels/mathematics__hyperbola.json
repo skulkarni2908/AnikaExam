@@ -1,0 +1,120 @@
+{
+ "chapter": "mathematics__hyperbola",
+ "range": [
+  1,
+  26
+ ],
+ "types": {
+  "TC": {
+   "name": "Tangents: condition of tangency, tangent at a point, common tangent",
+   "method": "y = mx + c touches x²/a² − y²/b² = 1 iff c² = a²m² − b²; tangent at (x₁,y₁): xx₁/a² − yy₁/b² = 1; at (a secθ, b tanθ): slope b secθ/(a tanθ)"
+  },
+  "PR": {
+   "name": "Properties from the equation: centre, eccentricity, axes, directrices",
+   "method": "Complete squares to (x−h)²/a² − (y−k)²/b² = 1; e² = 1 + b²/a², transverse 2a, conjugate 2b, directrices x = ±a/e; rectangular e = √2"
+  },
+  "EQ": {
+   "name": "Find the hyperbola from given data (points, foci, e, latus rectum)",
+   "method": "Use ae = focus distance, b² = a²(e² − 1), latus rectum 2b²/a, substitute given points"
+  },
+  "LO": {
+   "name": "Locus of intersection of two lines with a parameter",
+   "method": "Solve each line for the parameter and eliminate it (multiply the two) → x²/a² − y²/b² = 1"
+  },
+  "FD": {
+   "name": "Focal distances: SP·S′P",
+   "method": "SP = ex − a, S′P = ex + a → SP·S′P = e²x² − a²"
+  },
+  "RH": {
+   "name": "Rectangular hyperbola xy = c²: parametric normal",
+   "method": "Point (ct, c/t); normal at t meets again at t′ with t³t′ = −1"
+  }
+ },
+ "q": {
+  "1": "TC",
+  "2": "LO",
+  "3": "PR",
+  "4": "TC",
+  "5": "TC",
+  "6": "EQ",
+  "7": "TC",
+  "8": "EQ",
+  "9": "EQ",
+  "10": "TC",
+  "11": "PR",
+  "12": "PR",
+  "13": "PR",
+  "14": "EQ",
+  "15": "PR",
+  "16": "FD",
+  "17": "PR",
+  "18": "LO",
+  "19": "PR",
+  "20": "FD",
+  "21": "EQ",
+  "22": "RH",
+  "23": "PR",
+  "24": "TC",
+  "25": "TC",
+  "26": "TC"
+ },
+ "fam": [
+  [
+   "Hyperbola whose foci coincide with those of a given ellipse",
+   [
+    8,
+    9,
+    14
+   ]
+  ],
+  [
+   "Eccentricity of 16x² − 3y² − 32x ± 12y − 44 = 0",
+   [
+    3,
+    17
+   ]
+  ],
+  [
+   "Locus of intersection of two lines with a variable parameter",
+   [
+    2,
+    18
+   ]
+  ],
+  [
+   "SP·S′P for a point P on the hyperbola",
+   [
+    16,
+    20
+   ]
+  ],
+  [
+   "Line y = mx + c tangent to the hyperbola: find c (k, λ)",
+   [
+    1,
+    4
+   ]
+  ],
+  [
+   "Tangent parallel / perpendicular to a given line",
+   [
+    10,
+    25
+   ]
+  ],
+  [
+   "e₁, e₂ of two related curves (ellipse & hyperbola, conjugate hyperbolas): find e₁² + e₂² or 1/e₁² + 1/e₂²",
+   [
+    11,
+    23
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   9,
+   "Same question and options as #8 (key B). Ellipse foci (±4,0), e = 2 → a = 2, b² = 12 → x²/4 − y²/12 = 1, option B; key C is wrong"
+  ]
+ ],
+ "notes": "Small chapter: 6 types, RH has one question (#22). #8 and #9 are exact duplicates with different keys."
+}
