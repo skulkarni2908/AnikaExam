@@ -1,0 +1,248 @@
+{
+ "chapter": "physics__vector-algebra",
+ "range": [
+  1,
+  67
+ ],
+ "types": {
+  "DOT": {
+   "name": "Dot product: value, angle between vectors, component along a vector",
+   "method": "A·B = AxBx + AyBy + AzBz = AB cos θ; cos θ = A·B/(AB); component of Q along P = Q·P̂"
+  },
+  "PP": {
+   "name": "Perpendicular / parallel condition: find the unknown or the condition",
+   "method": "Perpendicular ⇔ A·B = 0 (so (A+B)⊥(A−B) ⇔ |A| = |B|); parallel ⇔ component ratios equal"
+  },
+  "DC": {
+   "name": "Angle a vector makes with a coordinate axis (direction cosines)",
+   "method": "cos α = Ax/|A|, cos β = Ay/|A|, cos γ = Az/|A|"
+  },
+  "CMP": {
+   "name": "Components: addition, magnitude and unit vectors",
+   "method": "Add/subtract component-wise; |A| = √(Ax² + Ay² + Az²); unit vector = A/|A| and its squared components sum to 1"
+  },
+  "RES": {
+   "name": "Resultant by the parallelogram law: magnitude and angle conditions",
+   "method": "R² = A² + B² + 2AB cos θ, tan α = B sin θ/(A + B cos θ); R² + S² (Q reversed) = 2(P² + Q²); equal forces: R = 2A cos(θ/2)"
+  },
+  "CRS": {
+   "name": "Cross product: magnitude, area of parallelogram, direction",
+   "method": "|A×B| = AB sin θ = area of parallelogram; determinant for components; A×B ⊥ both A and B; tan θ = |A×B|/(A·B)"
+  },
+  "TRI": {
+   "name": "Do three vectors form a (right-angled) triangle?",
+   "method": "Check whether one vector equals the sum of the other two, then test Pythagoras with the squared magnitudes"
+  },
+  "T": {
+   "name": "Theory: algebraic properties of vector operations",
+   "method": "Addition and dot product are commutative; A×B = −B×A; A − B = −(B − A)"
+  }
+ },
+ "q": {
+  "1": "DOT",
+  "2": "DOT",
+  "3": "DOT",
+  "4": "DC",
+  "5": "RES",
+  "6": "RES",
+  "7": "RES",
+  "8": "PP",
+  "9": "RES",
+  "10": "PP",
+  "11": "PP",
+  "12": "CRS",
+  "13": "RES",
+  "14": "CMP",
+  "15": "DC",
+  "16": "PP",
+  "17": "RES",
+  "18": "PP",
+  "19": "DOT",
+  "20": "T",
+  "21": "CMP",
+  "22": "PP",
+  "23": "PP",
+  "24": "PP",
+  "25": "PP",
+  "26": "DOT",
+  "27": "PP",
+  "28": "CRS",
+  "29": "CRS",
+  "30": "PP",
+  "31": "DOT",
+  "32": "DOT",
+  "33": "CMP",
+  "34": "TRI",
+  "35": "CMP",
+  "36": "CRS",
+  "37": "RES",
+  "38": "RES",
+  "39": "RES",
+  "40": "PP",
+  "41": "DC",
+  "42": "CRS",
+  "43": "RES",
+  "44": "CMP",
+  "45": "CMP",
+  "46": "RES",
+  "47": "RES",
+  "48": "PP",
+  "49": "RES",
+  "51": "DC",
+  "52": "CMP",
+  "53": "RES",
+  "54": "RES",
+  "55": "RES",
+  "57": "TRI",
+  "58": "CRS",
+  "59": "RES",
+  "60": "PP",
+  "61": "PP",
+  "62": "CMP",
+  "63": "DOT",
+  "64": "RES",
+  "65": "RES",
+  "66": "CMP",
+  "67": "TRI"
+ },
+ "fam": [
+  [
+   "P = i+j+k, Q = −(i+j+k): angle between (P − Q) and P",
+   [
+    1,
+    19
+   ]
+  ],
+  [
+   "(A·B)·(C) with A = 2i−3j+k, B = 3i+j−2k, C = 3i+2j+k",
+   [
+    31,
+    32
+   ]
+  ],
+  [
+   "Magnitude of A·B or |A×B| from given magnitudes and angle",
+   [
+    2,
+    29
+   ]
+  ],
+  [
+   "Vector with given x, y components and another along an axis: P·Q or Q − P",
+   [
+    3,
+    62
+   ]
+  ],
+  [
+   "Angle a vector makes with a coordinate axis (e.g. B = 3i+2j+4k with the y-axis)",
+   [
+    4,
+    15,
+    41,
+    51
+   ]
+  ],
+  [
+   "(A + B) ⊥ (A − B): A and B must be equal in magnitude",
+   [
+    23,
+    24,
+    27,
+    61
+   ]
+  ],
+  [
+   "ai+bj+k ⊥ 2i−3j+4k with 3a+2b = 7: find x where a/b = x/2",
+   [
+    18,
+    25
+   ]
+  ],
+  [
+   "Unit vector ai+bj ⊥ (i+j): find a, b",
+   [
+    22,
+    60
+   ]
+  ],
+  [
+   "Unit vector with one unknown component: find m, b or c",
+   [
+    14,
+    44,
+    66
+   ]
+  ],
+  [
+   "A added to (i−2j+2k) + (−2i+j−k) gives a unit vector along y: find |A|",
+   [
+    21,
+    52
+   ]
+  ],
+  [
+   "|A×B| = k(A·B): magnitude of A + B",
+   [
+    5,
+    13,
+    49
+   ]
+  ],
+  [
+   "Resultant ⊥ P and |P| = |R|: angle between P and Q",
+   [
+    6,
+    64
+   ]
+  ],
+  [
+   "A (magnitude 6) + B along x gives resultant along y, three times B: find B",
+   [
+    7,
+    38
+   ]
+  ],
+  [
+   "Doubling B makes the new resultant ⊥ A: find |C|",
+   [
+    9,
+    37,
+    46
+   ]
+  ],
+  [
+   "Resultant R, and S with Q reversed: R² + S²",
+   [
+    17,
+    43,
+    59
+   ]
+  ],
+  [
+   "Two equal forces whose resultant is a given fraction of either: angle between them",
+   [
+    47,
+    53,
+    55
+   ]
+  ],
+  [
+   "Angle between A + B (+ C) and A × B",
+   [
+    36,
+    42
+   ]
+  ],
+  [
+   "A = 3i−2j+k, B = i−3j+5k, C = 2i ± j ∓ 4k: do they form a right-angled triangle?",
+   [
+    34,
+    57,
+    67
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#50 and #56 have no sheet (not in source). #34 prints C = 2i − j + 4k, so key C (no triangle) is right as printed; #57/#67 use C = 2i + j − 4k, where A = B + C and B² = A² + C² (right-angled). #34 is probably a sign typo of the same question. #65 only makes sense reading (A+B) and (A−B) as magnitudes; then key C is correct. All other keys checked by working agree."
+}

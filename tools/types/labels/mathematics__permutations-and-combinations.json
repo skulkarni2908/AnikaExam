@@ -1,0 +1,276 @@
+{
+ "chapter": "mathematics__permutations-and-combinations",
+ "range": [
+  1,
+  85
+ ],
+ "types": {
+  "WA": {
+   "name": "Arranging letters of a word (repeated letters, conditions, dictionary rank)",
+   "method": "n!/(p!q!…); vowels together → treat as one block; alternate/odd places → fill those places first; rank → count words letter by letter"
+  },
+  "NF": {
+   "name": "Forming numbers from given digits",
+   "method": "Fill the restricted place first (leading digit ≠ 0, last digits for divisibility by 2/4/5/25, digit sum for 3); range → fix the first digit"
+  },
+  "LA": {
+   "name": "Linear arrangements with restrictions (together, apart, fixed places)",
+   "method": "Together → block × internal order; fixed/odd places → place restricted ones first, then the rest"
+  },
+  "CA": {
+   "name": "Circular arrangements and necklaces",
+   "method": "(n−1)! around a table, (n−1)!/2 for necklace; no two X together → (m−1)!·mPk; never together → total − together"
+  },
+  "SC": {
+   "name": "Selections and committees with conditions",
+   "method": "Split into cases (at least/at most), multiply nCr for each group, add cases; selection then arrangement → ×r!"
+  },
+  "GE": {
+   "name": "Geometric counting: diagonals, triangles, intersections, handshakes",
+   "method": "Diagonals n(n−3)/2; triangles nC3 (− collinear); handshakes nC2; line–line 1, circle–circle 2, line–circle 2 points"
+  },
+  "FI": {
+   "name": "nCr, nPr and factorial identities and equations",
+   "method": "nCr + nC(r−1) = (n+1)Cr, nCr = nC(n−r), greatest nCr at r = n/2; simplify factorial ratios and solve for n"
+  },
+  "RP": {
+   "name": "Independent choices / repetition allowed (2ⁿ − 1, colourings)",
+   "method": "Multiply choices per item (2 per true/false → 2ⁿ, minus excluded cases); circular colouring (k−1)ⁿ + (−1)ⁿ(k−1)"
+  }
+ },
+ "q": {
+  "1": "FI",
+  "2": "GE",
+  "3": "GE",
+  "4": "WA",
+  "5": "NF",
+  "6": "SC",
+  "7": "GE",
+  "8": "FI",
+  "9": "LA",
+  "10": "NF",
+  "11": "FI",
+  "12": "WA",
+  "13": "FI",
+  "14": "CA",
+  "15": "RP",
+  "16": "CA",
+  "17": "RP",
+  "18": "WA",
+  "19": "WA",
+  "20": "NF",
+  "21": "SC",
+  "22": "NF",
+  "23": "RP",
+  "24": "CA",
+  "25": "LA",
+  "26": "FI",
+  "27": "CA",
+  "28": "CA",
+  "29": "SC",
+  "30": "GE",
+  "31": "FI",
+  "32": "CA",
+  "33": "NF",
+  "34": "CA",
+  "35": "FI",
+  "36": "GE",
+  "37": "FI",
+  "38": "GE",
+  "39": "FI",
+  "40": "NF",
+  "41": "CA",
+  "42": "NF",
+  "43": "LA",
+  "44": "SC",
+  "45": "WA",
+  "46": "NF",
+  "47": "WA",
+  "48": "SC",
+  "49": "RP",
+  "50": "RP",
+  "51": "CA",
+  "52": "SC",
+  "53": "WA",
+  "54": "NF",
+  "55": "LA",
+  "56": "GE",
+  "57": "SC",
+  "58": "FI",
+  "59": "RP",
+  "60": "WA",
+  "61": "GE",
+  "62": "LA",
+  "63": "LA",
+  "64": "SC",
+  "65": "SC",
+  "66": "GE",
+  "67": "SC",
+  "68": "SC",
+  "69": "SC",
+  "70": "CA",
+  "71": "RP",
+  "72": "SC",
+  "73": "CA",
+  "74": "SC",
+  "75": "NF",
+  "76": "WA",
+  "77": "LA",
+  "78": "SC",
+  "79": "SC",
+  "80": "NF",
+  "81": "GE",
+  "82": "RP",
+  "83": "CA",
+  "84": "FI",
+  "85": "WA"
+ },
+ "fam": [
+  [
+   "Maximum points of intersection of circles and straight lines",
+   [
+    2,
+    36
+   ]
+  ],
+  [
+   "Handshakes: everyone shakes hands with everyone, find number of people",
+   [
+    3,
+    66
+   ]
+  ],
+  [
+   "Polygon has k diagonals: find number of sides",
+   [
+    7,
+    56,
+    81
+   ]
+  ],
+  [
+   "Man and wife each with 7 relatives/friends: party of 3 ladies and 3 gentlemen",
+   [
+    6,
+    68
+   ]
+  ],
+  [
+   "True/false test, no one all correct, unique answer sequences: max students",
+   [
+    15,
+    17,
+    82
+   ]
+  ],
+  [
+   "Round table: no two women/girls together",
+   [
+    14,
+    41,
+    70
+   ]
+  ],
+  [
+   "Round table: particular persons together / never together",
+   [
+    16,
+    28,
+    51,
+    73
+   ]
+  ],
+  [
+   "Five persons in a circle, hats/caps of 3 colours, neighbours different",
+   [
+    50,
+    59
+   ]
+  ],
+  [
+   "Rearrange digits (223355888, 445577888, 1234321) so odd digits are in even/odd places",
+   [
+    54,
+    75,
+    80
+   ]
+  ],
+  [
+   "Girls / men / vowels only in odd places",
+   [
+    25,
+    76,
+    77
+   ]
+  ],
+  [
+   "Books on shelf, books of the same subject together",
+   [
+    9,
+    55
+   ]
+  ],
+  [
+   "5 students on a platform: B1 in 2nd position, G1 and G2 adjacent",
+   [
+    62,
+    63
+   ]
+  ],
+  [
+   "Linguistic club 6 girls 4 boys: team of 4 with leader, at most one boy",
+   [
+    57,
+    65
+   ]
+  ],
+  [
+   "11 questions in two sections (6 + 5): choose 6, at least 2 from each",
+   [
+    67,
+    74
+   ]
+  ],
+  [
+   "Committee of 5 with at most 2 ladies / at least 2 girls",
+   [
+    64,
+    78
+   ]
+  ],
+  [
+   "Necklace of 8 beads/pearls",
+   [
+    24,
+    83
+   ]
+  ],
+  [
+   "Telescoping sums of nCr using nCr + nC(r−1) = (n+1)Cr",
+   [
+    26,
+    31,
+    35,
+    37
+   ]
+  ],
+  [
+   "Numbers from given digits divisible by 3, 4 or 25",
+   [
+    10,
+    33,
+    42
+   ]
+  ],
+  [
+   "Numbers from given digits in a range (400–1000, >24000, 10–1000)",
+   [
+    5,
+    20,
+    22
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "#32 (family of 10 at round table, parents together, sexes alternate): key D 576 is the source answer, but a direct count gives 2·4!·4! = 1152, which is not among the options; left out of doubtful_keys since no option matches. All other keys checked and agree."
+}

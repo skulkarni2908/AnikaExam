@@ -390,6 +390,10 @@
    "Questions #31 and #40 are absent from the sheets (41 questions). All keys checked by working; none look wrong. #32 wording ('intercepts of the latus rectum') means segments of a focal chord."
   ],
   [
+   "mathematics__permutations-and-combinations",
+   "#32 (family of 10 at round table, parents together, sexes alternate): key D 576 is the source answer, but a direct count gives 2·4!·4! = 1152, which is not among the options; left out of doubtful_keys since no option matches. All other keys checked and agree."
+  ],
+  [
    "mathematics__probability",
    "No misfiled questions. 32: question text truncated in the source (condition on a, b missing), key not checked. 36: wording of the winning rule is unclear; key not checked. 188: as worded (solve prob 3/7, unable at most two) no option matches; options assume the 4/7 event happens at least 18 times, so key B fits the intended reading. 213: the given f(x) is negative for x>1/√2 (not a valid p.d.f.), but key C matches the integral. All other keys checked by working where feasible."
   ],
@@ -516,6 +520,10 @@
   [
    "physics__simple-harmonic-motion",
    "181 -> physics__waves (phase difference between two points of a travelling wave). Many verbatim duplicates across papers (e.g. 62/88/147, 42/154, 39/1). Checked keys numerically for nearly all numericals; none found wrong."
+  ],
+  [
+   "physics__vector-algebra",
+   "#50 and #56 have no sheet (not in source). #34 prints C = 2i − j + 4k, so key C (no triangle) is right as printed; #57/#67 use C = 2i + j − 4k, where A = B + C and B² = A² + C² (right-angled). #34 is probably a sign typo of the same question. #65 only makes sense reading (A+B) and (A−B) as magnitudes; then key C is correct. All other keys checked by working agree."
   ],
   [
    "physics__wave-optics",
