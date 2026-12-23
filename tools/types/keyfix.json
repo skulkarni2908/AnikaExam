@@ -1,0 +1,34 @@
+{
+"fix": {
+"chemistry__iupac-nomenclature_40.jpg": "C",
+"chemistry__iupac-nomenclature_46.jpg": "C",
+"chemistry__p-block-elements_109.jpg": "B",
+"chemistry__states-of-matter_51.jpg": "A",
+"mathematics__area-under-the-curves_67.jpg": "A",
+"mathematics__inverse-trigonometric-functions_66.jpg": "C",
+"mathematics__limits-continuity-and-differentiability_124.jpg": "B",
+"mathematics__mathematical-reasoning_49.jpg": "B",
+"mathematics__trigonometric-equations_54.jpg": "C",
+"physics__atoms-and-nuclei_179.jpg": "C",
+"physics__atoms-and-nuclei_140.jpg": "D",
+"physics__electromagnetic-induction_101.jpg": "A",
+"physics__electromagnetic-induction_168.jpg": "D",
+"physics__gravitation_182.jpg": "D",
+"physics__magnetism-and-matter_75.jpg": "A",
+"physics__ray-optics_69.jpg": "D",
+"mathematics__differentiation_182.jpg": "C",
+"physics__alternating-current_200.jpg": "A",
+"physics__alternating-current_204.jpg": "B",
+"physics__motion_66.jpg": "A",
+"mathematics__hyperbola_9.jpg": "B"
+},
+"exclude": [
+"chemistry__ionic-equilibrum_242.jpg",
+"mathematics__circle_72.jpg",
+"mathematics__limits-continuity-and-differentiability_66.jpg",
+"mathematics__straight-lines-and-pair-of-straight-lines_246.jpg",
+"physics__circular-motion_78.jpg",
+"mathematics__permutations-and-combinations_32.jpg"
+],
+"note": "Already applied earlier: waves 266, DE 186/404, heat 346, wave optics 158/169/247 fixed; thermo 225, heat 210, wave optics 237 excluded. Multi-correct (key is one correct answer) left as is."
+}

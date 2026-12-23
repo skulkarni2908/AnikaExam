@@ -108,14 +108,15 @@ td.num,th.num{text-align:right}
 const D = window.QDATA;
 const SUBJ = D.subjects;
 const CH = D.chapters.map((c,i)=>({id:i,subj:c[0],name:c[1]}));
-const Q = D.q.map((r,i)=>({id:i,ch:r[0],n:r[1],tag:r[2],ans:r[3],img:"img/"+r[4],subj:CH[r[0]].subj,year:+r[2].slice(0,4)})).filter(q=>!(D.exclude||[]).includes(q.img.slice(4)));  // questions with no correct option are left out
+const MV=D.moved||{};
+const Q = D.q.map((r,i)=>{ const mv=MV[r[4]]; const c=mv!==undefined?mv:r[0]; return {id:i,ch:c,n:r[1],tag:r[2],ans:r[3],img:"img/"+r[4],subj:CH[c].subj,year:+r[2].slice(0,4),moved:mv!==undefined} }).filter(q=>!(D.exclude||[]).includes(q.img.slice(4)));  // questions with no correct option are left out
 const YEARS = [...new Set(Q.map(q=>q.year))].sort((a,b)=>a-b);
 /* Std XI / XII per chapter (MHT CET syllabus): 11, 12, or 0 = spans both */
-Q.forEach(q=>{ const c=CH[q.ch]; if(c.cls===undefined){ const m=q.img.match(/^img\/(.+)_\d+\.jpg$/); const QC=window.QCLASS||{}; c.cls= QC["name:"+c.name]!==undefined ? QC["name:"+c.name] : QC[m&&m[1]]; if(c.cls===undefined) c.cls=0 } });
+Q.forEach(q=>{ if(q.moved) return; const c=CH[q.ch]; if(c.cls===undefined){ const m=q.img.match(/^img\/(.+)_\d+\.jpg$/); const QC=window.QCLASS||{}; c.cls= QC["name:"+c.name]!==undefined ? QC["name:"+c.name] : QC[m&&m[1]]; if(c.cls===undefined) c.cls=0 } });
 const clsTag = c=> c.cls===11?"XI":c.cls===12?"XII":c.cls===-1?"not in current syllabus":"XI+XII";
 /* Question types (trial chapters): q.ty = type code, q.fam = repeat-family index */
 const QT = window.QTYPES||{}; const QTCH = {};   // chapter id -> {base, types, fam}
-Q.forEach(q=>{ const m=q.img.match(/^img\/(.+)_(\d+)\.jpg$/); if(!m||!QT[m[1]]) return; const T_=QT[m[1]];
+Q.forEach(q=>{ if(q.moved) return; const m=q.img.match(/^img\/(.+)_(\d+)\.jpg$/); if(!m||!QT[m[1]]) return; const T_=QT[m[1]];
   q.ty=T_.q[m[2]]; QTCH[q.ch]=QTCH[q.ch]||{base:m[1],types:T_.types,fam:T_.fam};
   T_.fam.forEach((f,fi)=>{ if(f[1].includes(+m[2])) q.fam=fi }) });
 /* weight: how often this kind of question has been asked (trial chapters); others stay 1 */
@@ -673,7 +674,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.23-2010"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.23-2130"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
