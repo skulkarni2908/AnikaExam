@@ -346,6 +346,10 @@
    "204 -> mathematics__application-of-derivatives (extreme points of f). 208 -> mathematics__limits-continuity-and-differentiability (where is x/(1+|x|) differentiable). No new types added; all part-1 codes reused. #194 read as the standard ∛(1+3x)∜(1+4x)⁵√(1+5x)/(⁷√(1+7x)⁸√(1+8x)) (key C = 1 fits). #248 sin⁻¹((5x+12√(1−x²))/13): sign of answer depends on the x-range, which is not given; key C (−1/√(1−x²)) not flagged. #265 question text is garbled LaTeX (sin⁻¹(3x−4x³), likely for x in (1/2,1)); key B fits that. #346 (x²−y²)/(x²+y²) = 100 is degenerate (no real non-zero points) but key A is the formal answer. All other keys worked out and consistent."
   ],
   [
+   "mathematics__ellipse",
+   "All keys checked by working; none look wrong. #1 and #32 are the same question (key B vs A only because option order differs)."
+  ],
+  [
    "mathematics__functions",
    "111 -> calculus of finite differences (operators Δ, ∇; numerical methods), not functions. #47 and #93 are not in the source (no sheet). Keys spot-checked by working: 5, 14, 15, 17, 20, 22, 24, 26, 30, 35, 37, 44, 48, 52, 54, 57, 58, 59, 60, 61, 63, 77, 80, 82, 89, 90, 91, 94, 97, 101, 107, 108 all agree."
   ],
