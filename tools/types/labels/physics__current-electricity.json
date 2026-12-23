@@ -1,0 +1,732 @@
+{
+ "chapter": "physics__current-electricity",
+ "range": [
+  1,
+  253
+ ],
+ "types": {
+  "MB": {
+   "name": "Metre bridge: balance point, unknown resistance, shifts",
+   "method": "X/R = l/(100−l); interchanging gaps puts null at 100−l; series/shunt changes the gap value; X = ρL/A for wires; current drawn = E/(gap pair ∥ bridge wire)"
+  },
+  "WB": {
+   "name": "Wheatstone bridge network: balance condition and balanced-bridge currents",
+   "method": "Balanced if P/Q = R/S → no current in G (drop that arm), then split current between the two outer paths; else compare node potentials"
+  },
+  "PG": {
+   "name": "Potentiometer: potential gradient and balancing length",
+   "method": "k = V_wire/L = I·R_wire/L = Iρ/A with I = E/(R_wire+R+r); emf = k·l; longer wire with same driver → smaller k → longer balancing length"
+  },
+  "PE": {
+   "name": "Potentiometer: comparing emfs (sum and difference, cells between points)",
+   "method": "E1/E2 = l1/l2; assisting/opposing: (E1+E2)/(E1−E2) = l1/l2; cells A-B and A-C: E1 ∝ l_AB, E1±E2 ∝ l_AC"
+  },
+  "PI": {
+   "name": "Potentiometer: internal resistance of a cell",
+   "method": "r = R(l1 − l2)/l2 = R(E/V − 1); with two shunts R1, R2: l ∝ R/(R+r), solve the two equations"
+  },
+  "G": {
+   "name": "Galvanometer to ammeter / voltmeter: shunt and series resistance",
+   "method": "Shunt S = I_g G/(I − I_g) (= G/(n−1) for n-fold range); voltmeter R = V/I_g − G = G(V/V_g − 1); fraction through G = S/(G+S)"
+  },
+  "KJ": {
+   "name": "Kirchhoff's junction rule: unknown current at a junction",
+   "method": "Σ currents in = Σ currents out at each node (work node by node)"
+  },
+  "KC": {
+   "name": "Kirchhoff's loop rule: multi-loop circuits, loop equations, V_A − V_B",
+   "method": "ΣE = ΣIR around a loop; V_A − V_B = Σ(IR drops) ± emfs along the path (drop across a cell from + to −)"
+  },
+  "RC": {
+   "name": "Series-parallel networks: equivalent resistance and current division",
+   "method": "Series add, parallel 1/R = Σ1/R; reduce step by step, I = V/R_eq; parallel branches share current in inverse ratio of resistance; tolerance of series combination"
+  },
+  "CE": {
+   "name": "Cells: emf, internal resistance, terminal voltage, cells in series/parallel",
+   "method": "I = ΣE/(R + Σr) (opposing cells subtract); V = E − Ir = ER/(R+r); identical cells in parallel: E, r/n"
+  },
+  "RS": {
+   "name": "Resistance and resistivity: geometry, stretching, temperature",
+   "method": "R = ρL/A; stretching at constant volume R ∝ L² ∝ 1/d⁴; metals R rises with T, semiconductors/NTC fall; PTC rises"
+  },
+  "P": {
+   "name": "Electric power",
+   "method": "P = VI = I²R = V²/R; maximum power from a cell E²/4r when R = r"
+  },
+  "DV": {
+   "name": "Current from moving charge (orbiting electron)",
+   "method": "I = q/T = ev/2πr"
+  },
+  "TE": {
+   "name": "Thermoelectricity: neutral and inversion temperature",
+   "method": "θ_n = (θ_c + θ_i)/2; θ_n is independent of the cold-junction temperature; thermo-emf is zero at θ_i"
+  },
+  "T": {
+   "name": "Theory: Kirchhoff's laws basis, potentiometer vs voltmeter, instruments",
+   "method": "Recall: KCL ← charge conservation, KVL ← energy conservation; potentiometer draws no current at null (not a direct-reading instrument)"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "MB",
+  "2": "RS",
+  "3": "PE",
+  "4": "RC",
+  "5": "RC",
+  "6": "PG",
+  "7": "MB",
+  "8": "CE",
+  "9": "MB",
+  "10": "PG",
+  "11": "RC",
+  "12": "MB",
+  "13": "PG",
+  "14": "PG",
+  "15": "MB",
+  "16": "PG",
+  "17": "PI",
+  "18": "PE",
+  "19": "PG",
+  "20": "KJ",
+  "21": "MB",
+  "22": "PE",
+  "23": "KC",
+  "24": "MB",
+  "25": "MB",
+  "26": "PE",
+  "27": "PE",
+  "28": "KJ",
+  "29": "PG",
+  "30": "G",
+  "31": "RC",
+  "32": "KJ",
+  "33": "G",
+  "34": "G",
+  "35": "WB",
+  "36": "PG",
+  "37": "MB",
+  "38": "MB",
+  "39": "PG",
+  "40": "WB",
+  "41": "PE",
+  "42": "PG",
+  "43": "MB",
+  "44": "RS",
+  "45": "PG",
+  "46": "WB",
+  "47": "MB",
+  "48": "G",
+  "49": "PG",
+  "50": "MB",
+  "51": "G",
+  "52": "KJ",
+  "53": "WB",
+  "54": "T",
+  "55": "G",
+  "56": "PG",
+  "57": "CE",
+  "58": "G",
+  "59": "RC",
+  "60": "G",
+  "61": "PG",
+  "63": "WB",
+  "64": "CE",
+  "65": "PE",
+  "66": "CE",
+  "67": "G",
+  "68": "KC",
+  "69": "WB",
+  "70": "G",
+  "71": "PG",
+  "72": "KJ",
+  "73": "PG",
+  "74": "G",
+  "75": "KC",
+  "76": "PI",
+  "77": "PI",
+  "78": "CE",
+  "79": "G",
+  "80": "G",
+  "81": "G",
+  "82": "G",
+  "83": "G",
+  "84": "KC",
+  "85": "KJ",
+  "86": "G",
+  "88": "PI",
+  "89": "PG",
+  "90": "T",
+  "91": "KJ",
+  "92": "RC",
+  "93": "KC",
+  "94": "G",
+  "95": "PE",
+  "96": "CE",
+  "97": "G",
+  "98": "WB",
+  "99": "G",
+  "100": "MB",
+  "101": "WB",
+  "102": "G",
+  "103": "MB",
+  "104": "PG",
+  "105": "G",
+  "106": "MB",
+  "107": "P",
+  "108": "G",
+  "109": "PE",
+  "110": "X",
+  "111": "KC",
+  "112": "G",
+  "113": "MB",
+  "114": "G",
+  "115": "PE",
+  "116": "MB",
+  "117": "KJ",
+  "118": "PG",
+  "119": "G",
+  "120": "CE",
+  "121": "WB",
+  "122": "PG",
+  "123": "MB",
+  "124": "PG",
+  "125": "PE",
+  "126": "CE",
+  "127": "WB",
+  "128": "WB",
+  "129": "PE",
+  "130": "MB",
+  "131": "G",
+  "132": "G",
+  "133": "CE",
+  "134": "G",
+  "135": "KJ",
+  "136": "G",
+  "137": "MB",
+  "138": "WB",
+  "139": "G",
+  "140": "DV",
+  "141": "PG",
+  "142": "G",
+  "143": "WB",
+  "144": "G",
+  "145": "MB",
+  "146": "PE",
+  "147": "WB",
+  "148": "KJ",
+  "149": "PG",
+  "150": "PE",
+  "151": "KC",
+  "152": "MB",
+  "153": "PG",
+  "154": "G",
+  "155": "PI",
+  "156": "PG",
+  "157": "G",
+  "158": "MB",
+  "159": "MB",
+  "160": "G",
+  "161": "G",
+  "162": "MB",
+  "163": "RC",
+  "164": "KJ",
+  "165": "PE",
+  "166": "PI",
+  "167": "RC",
+  "168": "MB",
+  "169": "PE",
+  "170": "PI",
+  "171": "T",
+  "172": "WB",
+  "173": "T",
+  "174": "G",
+  "175": "WB",
+  "176": "MB",
+  "177": "MB",
+  "178": "G",
+  "179": "PG",
+  "180": "G",
+  "181": "KC",
+  "182": "G",
+  "183": "DV",
+  "184": "CE",
+  "185": "PG",
+  "186": "KJ",
+  "187": "G",
+  "188": "G",
+  "189": "PE",
+  "190": "PG",
+  "191": "G",
+  "192": "MB",
+  "193": "PG",
+  "194": "RC",
+  "195": "T",
+  "196": "G",
+  "197": "G",
+  "198": "MB",
+  "199": "PG",
+  "200": "PE",
+  "201": "MB",
+  "202": "KJ",
+  "203": "PG",
+  "204": "RS",
+  "205": "PG",
+  "206": "G",
+  "207": "PE",
+  "208": "CE",
+  "209": "G",
+  "210": "PI",
+  "211": "G",
+  "212": "PI",
+  "213": "G",
+  "214": "KJ",
+  "215": "PG",
+  "216": "PG",
+  "217": "T",
+  "218": "G",
+  "219": "MB",
+  "220": "MB",
+  "221": "PG",
+  "222": "WB",
+  "223": "G",
+  "224": "KC",
+  "225": "MB",
+  "226": "X",
+  "227": "RS",
+  "228": "G",
+  "229": "WB",
+  "230": "G",
+  "231": "RS",
+  "232": "WB",
+  "233": "PG",
+  "234": "G",
+  "235": "MB",
+  "236": "G",
+  "237": "PG",
+  "238": "MB",
+  "239": "TE",
+  "240": "G",
+  "241": "P",
+  "242": "TE",
+  "243": "G",
+  "244": "T",
+  "245": "TE",
+  "246": "PG",
+  "247": "TE",
+  "248": "G",
+  "249": "PI",
+  "250": "G",
+  "251": "T",
+  "252": "X",
+  "253": "CE"
+ },
+ "fam": [
+  [
+   "Balanced metre bridge with wire resistance per cm: current drawn from the battery",
+   [
+    1,
+    12,
+    168,
+    238
+   ]
+  ],
+  [
+   "Metre bridge: R shunted by an equal resistance, balance moves to 1.6 l₁; find R",
+   [
+    15,
+    25,
+    176
+   ]
+  ],
+  [
+   "Metre bridge, equal-length wires with diameters 3:1, null at 40 cm: ratio of resistivities",
+   [
+    7,
+    43,
+    177,
+    198,
+    220
+   ]
+  ],
+  [
+   "Metre bridge: distance of the null point from the centre of the wire",
+   [
+    37,
+    38,
+    113,
+    158
+   ]
+  ],
+  [
+   "Metre bridge: gap resistances interchanged, shift of the balance point",
+   [
+    24,
+    106,
+    152,
+    159
+   ]
+  ],
+  [
+   "Metre bridge 2 Ω and 3 Ω: shunt on 3 Ω shifts balance by 22.5 cm; find shunt",
+   [
+    47,
+    50,
+    103
+   ]
+  ],
+  [
+   "Metre bridge: resistance added in series with the smaller one shifts the null point; find it",
+   [
+    123,
+    145,
+    201,
+    235
+   ]
+  ],
+  [
+   "Metre bridge X and 9 Ω, null at 40 cm: how to connect 3 Ω to bring it to 50 cm",
+   [
+    9,
+    225
+   ]
+  ],
+  [
+   "Balanced bridge with a current (2.1 A etc.) entering: current in one arm",
+   [
+    46,
+    147,
+    175,
+    229,
+    232
+   ]
+  ],
+  [
+   "Balanced bridge with current entering: PD between the input point and a bridge node",
+   [
+    98,
+    127,
+    128
+   ]
+  ],
+  [
+   "Unbalanced bridge 4,4,1,3 Ω: direction of current through the galvanometer",
+   [
+    138,
+    143
+   ]
+  ],
+  [
+   "Wheatstone bridge with S₁ ∥ S₂ in the fourth arm: balance condition",
+   [
+    101,
+    172
+   ]
+  ],
+  [
+   "Potentiometer: PD V across wire of length L, emf balanced by a given length",
+   [
+    36,
+    39,
+    42,
+    56,
+    149,
+    199
+   ]
+  ],
+  [
+   "Potentiometer wire in series with a resistor and driver cell: emf balanced / potential gradient",
+   [
+    19,
+    29,
+    122,
+    193,
+    205,
+    246
+   ]
+  ],
+  [
+   "Potentiometer wire in series with 490/495 Ω and 2 V, gradient 0.2 mV/cm: wire resistance",
+   [
+    10,
+    104
+   ]
+  ],
+  [
+   "10 m wire of 20 Ω with 3 V battery and 10 Ω: potential gradient",
+   [
+    118,
+    190
+   ]
+  ],
+  [
+   "Potential gradient = Iρ/A",
+   [
+    14,
+    156,
+    233
+   ]
+  ],
+  [
+   "Potentiometer wire lengthened (same driver): new balance point",
+   [
+    13,
+    61,
+    71,
+    153,
+    203,
+    215,
+    221
+   ]
+  ],
+  [
+   "Potentiometer wire lengthened without changing the cell: balancing length increases or decreases?",
+   [
+    45,
+    73,
+    179,
+    237
+   ]
+  ],
+  [
+   "Null point on 7th wire to be moved to 9th wire: what to change",
+   [
+    16,
+    141
+   ]
+  ],
+  [
+   "Two cells assisting then opposing (polarity of E₂ reversed): balancing length or E₁/E₂",
+   [
+    3,
+    26,
+    95,
+    115,
+    129,
+    169,
+    189,
+    207
+   ]
+  ],
+  [
+   "Cell E₁ alone gives l₁, with E₂ opposing gives l₂: E₁/E₂",
+   [
+    27,
+    65,
+    109
+   ]
+  ],
+  [
+   "Potentiometer across A-B then A-C of two cells in series: ratio of emfs",
+   [
+    22,
+    146,
+    150,
+    200
+   ]
+  ],
+  [
+   "Cell shunted by two resistances, two balancing lengths: internal resistance",
+   [
+    17,
+    76,
+    77,
+    88,
+    155,
+    166
+   ]
+  ],
+  [
+   "Balancing length halves on shunting with R: internal resistance",
+   [
+    170,
+    210
+   ]
+  ],
+  [
+   "Voltmeter range doubled/tripled by changing series resistance: find G or the resistance",
+   [
+    30,
+    33,
+    55,
+    58,
+    82,
+    83,
+    142,
+    157,
+    209,
+    243
+   ]
+  ],
+  [
+   "Series resistance for a voltmeter of range V from galvanometer range V_g: G(V/V_g − 1)",
+   [
+    34,
+    108,
+    114,
+    131,
+    161,
+    206
+   ]
+  ],
+  [
+   "Shunt so that only x% of the main current passes through the galvanometer",
+   [
+    60,
+    74,
+    79,
+    99,
+    119,
+    132,
+    139,
+    144,
+    182,
+    211
+   ]
+  ],
+  [
+   "Shunt as a fraction of G: fraction of current / new sensitivity",
+   [
+    136,
+    234
+   ]
+  ],
+  [
+   "Ammeter range increased n times: shunt G/(n−1)",
+   [
+    160,
+    223,
+    250
+   ]
+  ],
+  [
+   "Galvanometer shunted by S: range increased n times, then with another shunt",
+   [
+    102,
+    105
+   ]
+  ],
+  [
+   "Shunted galvanometer: series resistance to keep the main current unchanged",
+   [
+    112,
+    154
+   ]
+  ],
+  [
+   "Two identical galvanometers made into ammeter vs milliammeter / voltmeter vs millivoltmeter",
+   [
+    81,
+    97
+   ]
+  ],
+  [
+   "Galvanometer with battery and series resistance: reduce full deflection to fewer divisions",
+   [
+    236,
+    248
+   ]
+  ],
+  [
+   "V_A − V_B across a branch with resistors and a cell carrying current I",
+   [
+    75,
+    84,
+    93
+   ]
+  ],
+  [
+   "Three-branch circuit with 8 V, 6 V, 12 V cells and 28 Ω, 54 Ω: current in the middle branch",
+   [
+    111,
+    181
+   ]
+  ],
+  [
+   "Two-cell circuit: correct Kirchhoff loop equation",
+   [
+    151,
+    224
+   ]
+  ],
+  [
+   "Two opposing cells (200 V/10 V or 100 V/5 V) with a resistor: current",
+   [
+    66,
+    96,
+    184,
+    208
+   ]
+  ],
+  [
+   "Two cells of equal emf in series: PD across one becomes zero; find R",
+   [
+    78,
+    120
+   ]
+  ],
+  [
+   "Cell with internal resistance across an external R: terminal voltage / internal resistance",
+   [
+    133,
+    253
+   ]
+  ],
+  [
+   "Current in one parallel branch given: total current in the circuit",
+   [
+    5,
+    167
+   ]
+  ],
+  [
+   "Network I₁, I₄, I₅ given: find I₂, I₃, I₆",
+   [
+    28,
+    214
+   ]
+  ],
+  [
+   "Junction with 1 A, 2 A, 3 A in, 1.2, 0.8, 0.5, 1.7 A: find I",
+   [
+    148,
+    164
+   ]
+  ],
+  [
+   "Kirchhoff's current and voltage laws are based on conservation of",
+   [
+    54,
+    90,
+    171,
+    173,
+    217
+   ]
+  ],
+  [
+   "Why a potentiometer is preferred over a voltmeter (draws no current)",
+   [
+    244,
+    251
+   ]
+  ],
+  [
+   "Current due to an electron orbiting the nucleus",
+   [
+    140,
+    183
+   ]
+  ],
+  [
+   "Cold junction temperature lowered: effect on neutral temperature",
+   [
+    239,
+    247
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "110 -> alternating current (a.c. coil power); 226 -> moving-charges-and-magnetism (MCG pole pieces); 252 -> moving-charges-and-magnetism / magnetism (tangent galvanometer). #55, #83 and #243 are the same question (100 Ω in series, 1000 Ω to double the range) but #55/#83 are keyed 800 Ω (1000 Ω replaces 100 Ω) and #243 is keyed 900 Ω (1000 Ω added): wording is ambiguous, so not listed as wrong keys. #162 text is cut off on the sheet; labelled MB. #111 and #181 are the same circuit with different keys (−5/6 A vs −7/18 A); consistent with the 12 V cell's polarity differing between the figures. #249 wording ('110 cm with shunt, 100 cm without') is reversed from physics, but the key 1 Ω matches r = R(l1−l2)/l2. Galvanometer-to-meter conversions are kept in this chapter (type G)."
+}
