@@ -16,6 +16,11 @@
    "As printed (20% dissociated in 0.01 M), Ka = (0.2)²×0.01 = 4×10⁻⁴ (5×10⁻⁴ with 1−α); all options are ×10⁻⁶. Key D (4×10⁻⁶) fits 2% dissociation, so the question text likely has a typo"
   ],
   [
+   "chemistry__states-of-matter",
+   51,
+   "Same mass at constant T and volume: pressure ∝ 1/M, so H₂ (A) is highest, not Cl₂ (D); cf. #37 keyed A"
+  ],
+  [
    "chemistry__thermodynamics",
    225,
    "Work done is −800 J (by the system) so PΔV = +800 J and ΔH = ΔU + PΔV = 600 + 800 = +1400 J; no option matches (A is −1400). Key C (−200 J) uses ΔH = ΔU + w, inconsistent with #209 where key = ΔU + PΔV"
@@ -69,6 +74,11 @@
    "physics__atoms-and-nuclei",
    140,
    "v ∝ 1/n, so going from n=2 to n=1 the speed doubles: 100% increase (D); 50% (key B) only if the change is measured against the final speed"
+  ],
+  [
+   "physics__circular-motion",
+   78,
+   "Bob pushed so it swings to 60° with L = 2 m: v² = 2gL(1−cos60°) = 20, ω = v/L = √5 ≈ 2.24 rad/s; keyed C (2√2.5 = √10) does not match and no option equals √5"
   ],
   [
    "physics__electromagnetic-induction",
@@ -168,6 +178,10 @@
    "No misfiled questions. #234 (relative SN1 rate of (CH3)2CH-Br, key D = 1.0) depends on the textbook's rate table; not verified, left as is. #244 says 'sodium and dry acetone' (should be NaI in dry acetone), key B Finkelstein is fine. Multi-step questions are typed by their key step: #71/#233 PR, #231 MT, #203 NU, #236 PR."
   ],
   [
+   "chemistry__hydrocarbons",
+   "17 -> alcohol-phenols-and-ethers (phenol + HCHO); 41 -> aldehyde-and-ketone / carboxylic acids (RMgBr + CO2); 100, 105 -> haloalkanes-and-haloarenes (bp of halomethanes). No #144 on the sheets. #61: options A (3-bromo-2-methylbutane) and C (2-bromo-3-methylbutane) are the same compound; key C is the correct IUPAC name. #154: 2 C6H5Cl + Na -> biphenyl is strictly Fittig, but 'Fittig' is not an option, so key A (Wurtz-Fittig) is the intended answer. #135: Br2/hv on isobutane mainly gives the tertiary bromide, the question shows the primary one; key D (Br2/UV) is still the only sensible reagent."
+  ],
+  [
    "chemistry__ionic-equilibrum",
    "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
   ],
@@ -182,6 +196,10 @@
   [
    "chemistry__solid-state",
    "225 -> nanochemistry (MH Std 12 Green Chemistry and Nanochemistry; no such chapter in data, nearest is chemistry__environmental-chemistry): 2-D nanostructure question. Exact duplicates: 211=216, 212=217. Keys spot-checked by calculation for most numericals; none found wrong. #325 (NaCl/KCl 'not isomorphous') follows the Maharashtra textbook convention, consistent with #249."
+  ],
+  [
+   "chemistry__states-of-matter",
+   "#41 is absent from the sheets (numbering jumps 40 -> 42), so 100 questions; #100 (actual volume of molecules in 20 cm³ water, key 10 cm³) looks odd but was not flagged. #88 key 48.1 °C (CO₂ obeys Boyle's law above it) accepted."
   ],
   [
    "chemistry__thermodynamics",
@@ -262,6 +280,14 @@
   [
    "physics__atoms-and-nuclei",
    "192 -> dual nature of radiation and matter (de Broglie wavelength in a potential step). #93 and #246 (binding energy of O-17): every option has M_O first, so the keyed option is the right formula with its sign reversed; key accepted. #198: Brackett listed as both 'infrared' and 'near infrared'; key D accepted. #163 says 'mass of photon' (typo for atom). Bohr-model questions are split by method: BR (kinematics), BE (energies), BQ (L = nh/2π uses), MM (magnetic moment/field). Most keys checked by working; none others found wrong."
+  ],
+  [
+   "physics__capacitor",
+   "No misfiled questions. Keys checked on most numericals; none found wrong. #96 'work done in charging' keyed as energy stored (3/4 CV²); battery work would be 3/2 CV², wording ambiguous so not flagged. Some network diagrams (#5, #22, #99, #101, #102, #124, #131, #153, #155) were not re-solved."
+  ],
+  [
+   "physics__circular-motion",
+   "No misfiled questions. Families are kept narrow; clock-hand questions are split into single-hand and relative-speed families."
   ],
   [
    "physics__current-electricity",

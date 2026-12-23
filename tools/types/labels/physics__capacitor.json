@@ -1,0 +1,620 @@
+{
+ "chapter": "physics__capacitor",
+ "range": [
+  1,
+  196
+ ],
+ "types": {
+  "PP": {
+   "name": "Capacitance from geometry: parallel plate (C = Kε₀A/d) and sphere/earth",
+   "method": "C = Kε₀A/d (scale with A, d, K; parallel plates of different d just add); sphere C = 4πε₀R, earth R = 3V/A"
+  },
+  "DS": {
+   "name": "Partly filled or layered dielectric / metal slab",
+   "method": "Layers across the gap in series: C = ε₀A/(d − t + t/K) (metal sheet K→∞); side-by-side halves in parallel: C₀(K₁+K₂)/2"
+  },
+  "N": {
+   "name": "Series/parallel networks: equivalent C, charge and voltage sharing",
+   "method": "Series 1/C = Σ1/Cᵢ (same Q, V ∝ 1/C), parallel C = ΣCᵢ (same V, Q ∝ C); reduce network step by step"
+  },
+  "E": {
+   "name": "Energy stored in a capacitor and energy density",
+   "method": "U = ½CV² = Q²/2C = ½QV; u = ½ε₀E², U = ½ε₀E²Ad; battery does QV, half is stored"
+  },
+  "CP": {
+   "name": "Charge sharing: common potential and energy loss on connecting charged capacitors",
+   "method": "V = (C₁V₁ ± C₂V₂)/(C₁+C₂); loss = C₁C₂(V₁ − V₂)²/2(C₁+C₂)"
+  },
+  "BD": {
+   "name": "Inserting a dielectric or moving the plates with battery connected or removed",
+   "method": "Battery removed: Q constant, V and U scale with 1/C (work = U_f − U_i); battery connected: V constant, Q and U scale with C"
+  },
+  "F": {
+   "name": "Force between the plates",
+   "method": "F = Q²/2ε₀A = QE/2 = CV²/2d (independent of d at fixed Q)"
+  },
+  "QV": {
+   "name": "Basic Q = CV, charge on plates, V-Q graph, field E = V/d",
+   "method": "C = Q/V (slope of Q-V), V = (q₁ − q₂)/2C for plates with q₁,q₂; E = Q/Cd"
+  },
+  "RC": {
+   "name": "Capacitor in a DC circuit with resistors (steady state)",
+   "method": "In steady state no current through the capacitor branch; V across it from the rest of the circuit, Q = CV"
+  },
+  "DI": {
+   "name": "Displacement current",
+   "method": "I_d = C dV/dt = ε₀ dΦ_E/dt; through part of the area, scale by area fraction"
+  },
+  "T": {
+   "name": "Theory: function of dielectric, factors affecting C, polarisation",
+   "method": "Recall: dielectric lowers effective field/potential and raises C; C ∝ KA/d; P = ε₀χE"
+  }
+ },
+ "q": {
+  "1": "DS",
+  "2": "PP",
+  "3": "BD",
+  "4": "PP",
+  "5": "N",
+  "6": "DS",
+  "7": "F",
+  "8": "CP",
+  "9": "BD",
+  "10": "DS",
+  "11": "DS",
+  "12": "DS",
+  "13": "E",
+  "14": "N",
+  "15": "QV",
+  "16": "DS",
+  "17": "DS",
+  "18": "E",
+  "19": "BD",
+  "20": "CP",
+  "21": "DS",
+  "22": "N",
+  "23": "E",
+  "24": "PP",
+  "25": "E",
+  "26": "QV",
+  "27": "N",
+  "28": "N",
+  "29": "E",
+  "30": "DS",
+  "31": "F",
+  "32": "BD",
+  "33": "N",
+  "34": "PP",
+  "35": "E",
+  "36": "T",
+  "37": "N",
+  "38": "PP",
+  "39": "DS",
+  "40": "BD",
+  "41": "CP",
+  "42": "PP",
+  "43": "N",
+  "44": "PP",
+  "45": "DS",
+  "46": "N",
+  "47": "E",
+  "48": "DS",
+  "49": "QV",
+  "50": "N",
+  "51": "T",
+  "52": "N",
+  "53": "DS",
+  "54": "N",
+  "55": "QV",
+  "56": "N",
+  "57": "CP",
+  "58": "DS",
+  "59": "N",
+  "60": "PP",
+  "61": "E",
+  "62": "QV",
+  "63": "N",
+  "64": "E",
+  "65": "BD",
+  "66": "DS",
+  "67": "DS",
+  "68": "DI",
+  "69": "DS",
+  "70": "DI",
+  "71": "BD",
+  "72": "DS",
+  "73": "QV",
+  "74": "DS",
+  "75": "BD",
+  "76": "E",
+  "77": "N",
+  "78": "N",
+  "79": "N",
+  "80": "BD",
+  "81": "N",
+  "82": "CP",
+  "83": "E",
+  "84": "DS",
+  "85": "T",
+  "86": "RC",
+  "87": "CP",
+  "88": "DS",
+  "89": "DS",
+  "90": "BD",
+  "91": "PP",
+  "92": "E",
+  "93": "QV",
+  "94": "E",
+  "95": "DS",
+  "96": "E",
+  "97": "N",
+  "98": "PP",
+  "99": "N",
+  "100": "E",
+  "101": "N",
+  "102": "N",
+  "103": "QV",
+  "104": "PP",
+  "105": "N",
+  "106": "BD",
+  "107": "CP",
+  "108": "E",
+  "109": "DS",
+  "110": "BD",
+  "111": "N",
+  "112": "E",
+  "113": "E",
+  "114": "DS",
+  "115": "E",
+  "116": "BD",
+  "117": "E",
+  "118": "BD",
+  "119": "F",
+  "120": "N",
+  "121": "BD",
+  "122": "F",
+  "123": "E",
+  "124": "N",
+  "125": "BD",
+  "126": "PP",
+  "127": "E",
+  "128": "N",
+  "129": "BD",
+  "130": "BD",
+  "131": "N",
+  "132": "N",
+  "133": "PP",
+  "134": "DS",
+  "135": "E",
+  "136": "N",
+  "137": "N",
+  "138": "PP",
+  "139": "N",
+  "140": "E",
+  "141": "N",
+  "142": "PP",
+  "143": "CP",
+  "144": "E",
+  "145": "N",
+  "146": "DS",
+  "147": "F",
+  "148": "E",
+  "149": "BD",
+  "150": "N",
+  "151": "BD",
+  "152": "CP",
+  "153": "N",
+  "154": "PP",
+  "155": "N",
+  "156": "DS",
+  "157": "PP",
+  "158": "T",
+  "159": "PP",
+  "160": "N",
+  "161": "N",
+  "162": "T",
+  "163": "N",
+  "164": "PP",
+  "165": "N",
+  "166": "BD",
+  "167": "QV",
+  "168": "E",
+  "169": "N",
+  "170": "E",
+  "171": "N",
+  "172": "BD",
+  "173": "N",
+  "174": "N",
+  "175": "N",
+  "176": "N",
+  "177": "T",
+  "178": "E",
+  "179": "PP",
+  "180": "N",
+  "181": "E",
+  "182": "BD",
+  "183": "BD",
+  "184": "N",
+  "185": "E",
+  "186": "BD",
+  "187": "PP",
+  "188": "PP",
+  "189": "E",
+  "190": "E",
+  "191": "T",
+  "192": "BD",
+  "193": "N",
+  "194": "RC",
+  "195": "E",
+  "196": "PP"
+ },
+ "fam": [
+  [
+   "Earth as a charged sphere: capacitance in terms of its volume V and area A",
+   [
+    4,
+    42,
+    60,
+    126,
+    159
+   ]
+  ],
+  [
+   "Parallel-plate capacitors of equal area with separations d, 2d, 3d... joined in parallel",
+   [
+    2,
+    34,
+    44,
+    187
+   ]
+  ],
+  [
+   "Slab 1 mm thick (K = 5 or 4) in a 2–3 mm gap, area 40/50 cm²: new capacitance",
+   [
+    6,
+    45,
+    66,
+    89
+   ]
+  ],
+  [
+   "Two dielectrics K₁, K₂ each filling half the gap (layers in series)",
+   [
+    1,
+    10,
+    69,
+    74
+   ]
+  ],
+  [
+   "Two dielectrics side by side, each over half the plate area (parallel)",
+   [
+    48,
+    53,
+    84,
+    95,
+    114
+   ]
+  ],
+  [
+   "Slab of thickness d/2, 3d/4 or 4d/5 inserted: new capacitance in terms of C and K",
+   [
+    11,
+    12,
+    21,
+    30
+   ]
+  ],
+  [
+   "Capacitance changes by a given factor with a slab of thickness t: find K or t",
+   [
+    17,
+    39,
+    72
+   ]
+  ],
+  [
+   "Dielectric layers of different thicknesses stacked between the plates",
+   [
+    88,
+    109,
+    146
+   ]
+  ],
+  [
+   "Metal (conducting) sheet of thickness 2d/3 or d/2 inserted: capacitance ratio",
+   [
+    58,
+    134
+   ]
+  ],
+  [
+   "Charge Q at V, charge Q₁ when V drops by V₁: find V or C",
+   [
+    15,
+    49,
+    167
+   ]
+  ],
+  [
+   "Two identical plates with charges q₁, q₂ form a capacitor: potential difference",
+   [
+    26,
+    55
+   ]
+  ],
+  [
+   "V versus Q graph for two capacitors A and B: which has larger capacitance",
+   [
+    62,
+    73
+   ]
+  ],
+  [
+   "Charge increased by 2 or 3 C raises energy by 21% or 44%: find original charge",
+   [
+    47,
+    64,
+    100,
+    127,
+    148
+   ]
+  ],
+  [
+   "Energy stored in terms of uniform field E, area A and separation d",
+   [
+    18,
+    117,
+    123,
+    168,
+    170,
+    195
+   ]
+  ],
+  [
+   "Energy density between the plates in terms of q and A, or V and d",
+   [
+    112,
+    189
+   ]
+  ],
+  [
+   "Series versus parallel combination: energy ratio, or voltage ratio for equal energy",
+   [
+    23,
+    29,
+    35,
+    83,
+    115,
+    178
+   ]
+  ],
+  [
+   "Series of N₁ capacitors at one voltage and parallel of N₂ at another store equal energy: find C",
+   [
+    61,
+    76,
+    181
+   ]
+  ],
+  [
+   "Work to raise voltage from 5 V to 10 V is W: work from 10 V to 15 V",
+   [
+    92,
+    185
+   ]
+  ],
+  [
+   "Energy stored versus work done by the battery while charging (50%)",
+   [
+    135,
+    140
+   ]
+  ],
+  [
+   "Two charged capacitors joined in parallel, like plates together: common potential",
+   [
+    8,
+    57
+   ]
+  ],
+  [
+   "Charged C₁ joined to uncharged C₂: resulting potential",
+   [
+    41,
+    152
+   ]
+  ],
+  [
+   "C at V and 3C at 3V joined positive to negative: final energy",
+   [
+    20,
+    87
+   ]
+  ],
+  [
+   "Two identical capacitors at V₁ and V₂ joined: loss of energy",
+   [
+    82,
+    107,
+    143
+   ]
+  ],
+  [
+   "Two identical capacitors in series or parallel, one filled with dielectric K: change in effective capacitance",
+   [
+    3,
+    71,
+    80,
+    183
+   ]
+  ],
+  [
+   "Two identical capacitors in series, one dipped in dielectric K: voltage or charge of the other",
+   [
+    40,
+    75,
+    129,
+    151,
+    166,
+    186
+   ]
+  ],
+  [
+   "Charged capacitor isolated, plates pulled apart to 3 or 4 times: work done / new energy",
+   [
+    65,
+    110,
+    130,
+    172
+   ]
+  ],
+  [
+   "Charged capacitor isolated, plates pulled apart: which quantity changes",
+   [
+    90,
+    118,
+    121
+   ]
+  ],
+  [
+   "Charged capacitor (battery removed) gets a dielectric slab: what happens to Q, V, energy",
+   [
+    19,
+    116,
+    125,
+    149,
+    182,
+    192
+   ]
+  ],
+  [
+   "Force on each plate in terms of Q and E",
+   [
+    31,
+    147
+   ]
+  ],
+  [
+   "Force between plates in terms of C, V and d",
+   [
+    119,
+    122
+   ]
+  ],
+  [
+   "Function of a dielectric in a capacitor",
+   [
+    36,
+    51,
+    85,
+    162
+   ]
+  ],
+  [
+   "Capacitance of a parallel plate capacitor increases if...",
+   [
+    177,
+    191
+   ]
+  ],
+  [
+   "n identical capacitors charged in parallel, then reconnected in series",
+   [
+    43,
+    59,
+    120
+   ]
+  ],
+  [
+   "Triangle network: two capacitors in series in parallel with a third across a battery: charges",
+   [
+    14,
+    52
+   ]
+  ],
+  [
+   "Four-capacitor network (C₁=C, C₂=2C, C₃=3C, C₄=4C): ratio of charges on C₂ and C₄",
+   [
+    37,
+    136,
+    171
+   ]
+  ],
+  [
+   "2C, 3C, 4C (or 2C each) in parallel then in series with unknown C′: find C′",
+   [
+    27,
+    128
+   ]
+  ],
+  [
+   "Seven 2 µF capacitors to give 10/11 or 6/13 µF: which combination",
+   [
+    54,
+    81,
+    97,
+    173,
+    180
+   ]
+  ],
+  [
+   "Three equal capacitors in parallel with one more in series: find each C",
+   [
+    79,
+    184,
+    193
+   ]
+  ],
+  [
+   "n identical capacitors in series versus parallel: ratio of capacitances",
+   [
+    139,
+    174,
+    176
+   ]
+  ],
+  [
+   "Capacitors in series across V: voltage across one, or ratio of voltages",
+   [
+    33,
+    78,
+    111,
+    141,
+    175
+   ]
+  ],
+  [
+   "Two capacitors in parallel, then in series with a third across a battery: charge on one",
+   [
+    161,
+    165
+   ]
+  ],
+  [
+   "Circular plates: radius × √2 or √3 and separation halved: C₁ : C₂",
+   [
+    24,
+    91
+   ]
+  ],
+  [
+   "Plate separation changed and gap filled with dielectric: new C or K",
+   [
+    38,
+    98,
+    154,
+    179
+   ]
+  ],
+  [
+   "Oil (dielectric) removed from a capacitor: new capacitance",
+   [
+    157,
+    196
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No misfiled questions. Keys checked on most numericals; none found wrong. #96 'work done in charging' keyed as energy stored (3/4 CV²); battery work would be 3/2 CV², wording ambiguous so not flagged. Some network diagrams (#5, #22, #99, #101, #102, #124, #131, #153, #155) were not re-solved."
+}

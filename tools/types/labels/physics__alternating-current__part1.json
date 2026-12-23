@@ -1,0 +1,610 @@
+{
+ "chapter": "physics__alternating-current",
+ "range": [
+  1,
+  183
+ ],
+ "types": {
+  "PH": {
+   "name": "Pure R, L or C: phase relation, phasor diagram, instantaneous current, zero power",
+   "method": "In L current lags V by π/2, in C leads by π/2, in R in phase; I = (E₀/X) sin(ωt ± π/2); average power in pure L or C = 0"
+  },
+  "RX": {
+   "name": "Reactance of pure L or C: value, current, scaling with f",
+   "method": "X_L = 2πfL, X_C = 1/(2πfC); I_rms = V_rms/X; X_L ∝ f, X_C ∝ 1/f; for dc X_L = 0"
+  },
+  "IV": {
+   "name": "Instantaneous value and timing of a.c.",
+   "method": "v = V₀ sin(ωt + φ), V₀ = √2 V_rms; set ωt + φ = π/2 (maximum) or sin = given fraction and solve t; current zero 2f times a second"
+  },
+  "Z": {
+   "name": "Series LR / RC / LCR: impedance, current, phase angle, voltage sum",
+   "method": "Z = √(R² + (X_L − X_C)²), I = V/Z, tanφ = (X_L − X_C)/R, V² = V_R² + (V_L − V_C)²; dc gives R, ac gives Z"
+  },
+  "PW": {
+   "name": "Power and power factor",
+   "method": "P = V_rms I_rms cosφ = I²R = (V/Z)²R, cosφ = R/Z; with equations P = (V₀I₀/2)cosφ; apparent/true = Z/R"
+  },
+  "RES": {
+   "name": "Series resonance: frequency, L or C for resonance, conditions",
+   "method": "ω₀ = 1/√(LC), X_L = X_C, Z = R, I max, in phase; V_L = V_C = I·ω₀L; f ∝ 1/√(LC) for scaling; combine L's and C's first"
+  },
+  "LC": {
+   "name": "LC oscillations and stored energy",
+   "method": "½CV² = ½LI₀² → I₀ = V√(C/L); equal energy at q = Q/√2; current max after T/4; at max current in LCR V_C = IR so U_L/U_C = L/(CR²)"
+  },
+  "TR": {
+   "name": "Transformer: turns, voltage, current, efficiency",
+   "method": "V_s/V_p = N_s/N_p = I_p/I_s (ideal); η = V_sI_s/(V_pI_p); impedance matching N_p/N_s = √(Z_p/Z_s); laminated core cuts eddy currents"
+  },
+  "MI": {
+   "name": "Mutual inductance: peak emf / current in secondary",
+   "method": "e₀ = M·ω·I₀; secondary current = e₀/√(R² + (ωL_s)²)"
+  },
+  "QL": {
+   "name": "Qualitative: how current, brightness or impedance changes",
+   "method": "Reason from X_L ∝ f·L, X_C ∝ 1/(fC) and Z = √(R² + (X_L − X_C)²): more Z → less current → dimmer bulb; Z vs f is minimum at resonance"
+  }
+ },
+ "q": {
+  "1": "PH",
+  "2": "RES",
+  "3": "LC",
+  "4": "RES",
+  "5": "TR",
+  "6": "LC",
+  "7": "PW",
+  "8": "IV",
+  "9": "TR",
+  "10": "IV",
+  "11": "QL",
+  "12": "RX",
+  "13": "RX",
+  "14": "RES",
+  "15": "RX",
+  "16": "TR",
+  "17": "Z",
+  "18": "IV",
+  "19": "LC",
+  "20": "TR",
+  "21": "QL",
+  "22": "RX",
+  "23": "IV",
+  "24": "TR",
+  "25": "RX",
+  "26": "PW",
+  "27": "RX",
+  "28": "RES",
+  "29": "RES",
+  "30": "RES",
+  "31": "TR",
+  "32": "Z",
+  "33": "Z",
+  "34": "RX",
+  "35": "PW",
+  "36": "RES",
+  "37": "Z",
+  "38": "QL",
+  "39": "Z",
+  "40": "TR",
+  "41": "RES",
+  "42": "RES",
+  "43": "Z",
+  "44": "LC",
+  "45": "MI",
+  "46": "PH",
+  "47": "PW",
+  "48": "Z",
+  "49": "RX",
+  "50": "RES",
+  "51": "Z",
+  "52": "Z",
+  "53": "Z",
+  "54": "LC",
+  "55": "PW",
+  "56": "Z",
+  "57": "RX",
+  "58": "PH",
+  "59": "PW",
+  "60": "RES",
+  "61": "RES",
+  "62": "RES",
+  "63": "TR",
+  "64": "MI",
+  "65": "Z",
+  "66": "RES",
+  "67": "QL",
+  "68": "QL",
+  "69": "IV",
+  "70": "TR",
+  "71": "QL",
+  "72": "RES",
+  "73": "RES",
+  "74": "PW",
+  "75": "RX",
+  "76": "RX",
+  "77": "RES",
+  "78": "RES",
+  "79": "PW",
+  "80": "LC",
+  "81": "RES",
+  "82": "IV",
+  "83": "RES",
+  "84": "QL",
+  "85": "PW",
+  "86": "PW",
+  "87": "TR",
+  "88": "PW",
+  "89": "PW",
+  "90": "Z",
+  "91": "RES",
+  "92": "Z",
+  "93": "Z",
+  "94": "RES",
+  "95": "TR",
+  "96": "RES",
+  "97": "Z",
+  "98": "RES",
+  "99": "PW",
+  "100": "PW",
+  "101": "RES",
+  "102": "PH",
+  "103": "LC",
+  "104": "Z",
+  "105": "Z",
+  "106": "Z",
+  "107": "RX",
+  "108": "PH",
+  "109": "PW",
+  "110": "RES",
+  "111": "LC",
+  "112": "PW",
+  "113": "QL",
+  "114": "PH",
+  "115": "PH",
+  "116": "TR",
+  "117": "RES",
+  "118": "IV",
+  "119": "RX",
+  "120": "QL",
+  "121": "Z",
+  "122": "RES",
+  "123": "Z",
+  "124": "Z",
+  "125": "RES",
+  "126": "RES",
+  "127": "LC",
+  "128": "PW",
+  "129": "Z",
+  "130": "RES",
+  "131": "PW",
+  "132": "TR",
+  "133": "QL",
+  "134": "RES",
+  "135": "Z",
+  "136": "Z",
+  "137": "PW",
+  "138": "PW",
+  "139": "PW",
+  "140": "RX",
+  "141": "IV",
+  "142": "RES",
+  "143": "Z",
+  "144": "QL",
+  "145": "TR",
+  "146": "PW",
+  "147": "QL",
+  "148": "IV",
+  "149": "TR",
+  "150": "RX",
+  "151": "RES",
+  "152": "QL",
+  "153": "Z",
+  "154": "Z",
+  "155": "RES",
+  "156": "MI",
+  "157": "Z",
+  "158": "LC",
+  "159": "RES",
+  "160": "Z",
+  "161": "Z",
+  "162": "QL",
+  "163": "Z",
+  "164": "TR",
+  "165": "RES",
+  "166": "Z",
+  "167": "PW",
+  "168": "RES",
+  "169": "RX",
+  "170": "PW",
+  "171": "QL",
+  "172": "PH",
+  "173": "RES",
+  "174": "QL",
+  "175": "IV",
+  "176": "QL",
+  "177": "RES",
+  "178": "QL",
+  "179": "QL",
+  "180": "RES",
+  "181": "Z",
+  "182": "TR",
+  "183": "RES"
+ },
+ "fam": [
+  [
+   "Phasor diagram between current and emf for a pure capacitor or pure inductor",
+   [
+    1,
+    46,
+    114
+   ]
+  ],
+  [
+   "R, L = k/π² H and unknown C in series on 50 Hz: current in phase with voltage, find C (and power)",
+   [
+    2,
+    83,
+    94,
+    101,
+    151
+   ]
+  ],
+  [
+   "Charged capacitor connected across a pure coil: maximum current in the coil",
+   [
+    3,
+    19,
+    111,
+    158
+   ]
+  ],
+  [
+   "Ratio of energies in inductor and capacitor of a discharging LCR circuit when current is maximum",
+   [
+    6,
+    80,
+    103
+   ]
+  ],
+  [
+   "V = V₀ sin(ωt + φ): time when voltage (or current) is maximum for the first time",
+   [
+    8,
+    18,
+    141,
+    148
+   ]
+  ],
+  [
+   "Transformer of efficiency η on V volts and P watts, secondary current given: secondary voltage and primary current",
+   [
+    9,
+    31
+   ]
+  ],
+  [
+   "Same current in a pure-L and a pure-C circuit, frequency increased: how the currents change",
+   [
+    11,
+    113
+   ]
+  ],
+  [
+   "AC voltage applied to a capacitor through an a.c. ammeter: ammeter reading",
+   [
+    12,
+    13,
+    27,
+    49,
+    140
+   ]
+  ],
+  [
+   "Amplifier output impedance 8000 Ω to 8 Ω speaker: transformer turns ratio",
+   [
+    16,
+    145
+   ]
+  ],
+  [
+   "Primary current at given voltage, secondary voltage given and x% power lost: secondary current",
+   [
+    20,
+    40,
+    116
+   ]
+  ],
+  [
+   "Coil in series with a bulb on a.c.: brightness decreases when",
+   [
+    21,
+    133,
+    176
+   ]
+  ],
+  [
+   "Power factor changes from 0.5 to 0.25: change in impedance",
+   [
+    26,
+    112
+   ]
+  ],
+  [
+   "LCR: L removed gives phase π/3, C removed gives π/3 again: power factor",
+   [
+    30,
+    60,
+    110,
+    125
+   ]
+  ],
+  [
+   "Frequency at which a 10 µF capacitor has reactance 2×10⁻³ Ω",
+   [
+    34,
+    75
+   ]
+  ],
+  [
+   "e = E₀ cos ωt on series LR or LCR with X_L, X_C as multiples of R: average power",
+   [
+    35,
+    131,
+    137,
+    167,
+    170
+   ]
+  ],
+  [
+   "Current (or voltage) leads by 45° in LCR at frequency F: find L",
+   [
+    37,
+    161
+   ]
+  ],
+  [
+   "Circuit A (R only) vs circuit B (R, L, C) on the same source: compare rms currents",
+   [
+    38,
+    178
+   ]
+  ],
+  [
+   "Series LCR at resonance: R, C, ω and V across R given: voltage across L or C",
+   [
+    41,
+    81,
+    126
+   ]
+  ],
+  [
+   "Oscillating LC circuit, max charge Q, energy shared equally: charge on capacitor",
+   [
+    44,
+    54
+   ]
+  ],
+  [
+   "R, X_L, X_C as multiples of each other: impedance and phase difference",
+   [
+    48,
+    166
+   ]
+  ],
+  [
+   "Series RC: frequency changed, current changes: ratio X_C/R or new current",
+   [
+    51,
+    163
+   ]
+  ],
+  [
+   "Voltages across L, C and R given: supply voltage",
+   [
+    53,
+    92
+   ]
+  ],
+  [
+   "Series LR, a capacitor is added: ratio of power factors",
+   [
+    55,
+    79,
+    138
+   ]
+  ],
+  [
+   "LR circuit with phase angle 45°: inductive reactance",
+   [
+    56,
+    105
+   ]
+  ],
+  [
+   "Pure capacitor on E = E₀ sin ωt: equation of instantaneous current",
+   [
+    58,
+    115
+   ]
+  ],
+  [
+   "e and i equations with phase π/3: average power dissipated",
+   [
+    59,
+    89,
+    146
+   ]
+  ],
+  [
+   "LC resonant frequency f: L and C changed by factors, new frequency (or L needed)",
+   [
+    61,
+    72,
+    91,
+    96,
+    168,
+    173,
+    177
+   ]
+  ],
+  [
+   "Transformer with 120 primary turns, 5 A, 1 kW input, 560 V output: secondary turns",
+   [
+    63,
+    164
+   ]
+  ],
+  [
+   "Peak current 2/π A in primary, M = 1 H, 50 Hz: peak emf in secondary",
+   [
+    64,
+    156
+   ]
+  ],
+  [
+   "2 µH inductor with variable capacitor at f kHz: capacitance 1/x F for maximum current",
+   [
+    66,
+    180
+   ]
+  ],
+  [
+   "Capacitor connected in series with an LR circuit: what happens to the current",
+   [
+    67,
+    120,
+    171,
+    174
+   ]
+  ],
+  [
+   "How the impedance of a series LCR circuit varies as frequency increases (statement or graph)",
+   [
+    68,
+    152,
+    162,
+    179
+   ]
+  ],
+  [
+   "e = e₀ sin ωt: time for emf to reach half its maximum",
+   [
+    69,
+    82,
+    118
+   ]
+  ],
+  [
+   "Lamp in series with a capacitor: brightness when capacitance or frequency is changed",
+   [
+    71,
+    84,
+    144,
+    147
+   ]
+  ],
+  [
+   "Series LCR at resonance: current and voltage in phase (correct statement)",
+   [
+    62,
+    73,
+    159
+   ]
+  ],
+  [
+   "R = 80 Ω, X_L = 70 Ω, X_C = 130 Ω: power factor",
+   [
+    74,
+    139
+   ]
+  ],
+  [
+   "Ratio of a coil's reactance on a.c. to that on d.c.",
+   [
+    76,
+    119,
+    150
+   ]
+  ],
+  [
+   "Ratio of apparent power to true power (or true to apparent) in series LCR",
+   [
+    85,
+    99
+   ]
+  ],
+  [
+   "R and Z of series LCR with rms voltage given: true power",
+   [
+    47,
+    86,
+    100,
+    128
+   ]
+  ],
+  [
+   "Ideal transformer steps 220 V up to kV to transmit a given power: secondary current",
+   [
+    87,
+    132,
+    182
+   ]
+  ],
+  [
+   "L = k/π mH, C = k/π F, R on 50 Hz: tangent of phase angle",
+   [
+    93,
+    160
+   ]
+  ],
+  [
+   "Series LR with given R and L (or X_L): phase angle between voltage and current",
+   [
+    97,
+    123,
+    135,
+    136,
+    154
+   ]
+  ],
+  [
+   "Combination of inductors and capacitors in a figure: resonant frequency",
+   [
+    98,
+    117
+   ]
+  ],
+  [
+   "Reactance when frequency and C (or L) are both scaled",
+   [
+    107,
+    169
+   ]
+  ],
+  [
+   "Peak 230 V, 50 Hz, R = 11.5 Ω, L = 2.5 H: C for maximum current and the current",
+   [
+    122,
+    130
+   ]
+  ],
+  [
+   "Coil on d.c. then on a.c. of the same voltage: impedance and inductance",
+   [
+    153,
+    157,
+    181
+   ]
+  ],
+  [
+   "Series LCR at resonance with V_R and V_L given: find C or L",
+   [
+    155,
+    183
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No misfiled questions in 1-183. #77 asks for 'ratio of quality factor and band width' but the key A expression equals Q itself (√(L/C)/R); no option equals Q/bandwidth, so the question wording is likely garbled. #76/#150 say reactance '3 H'/'H' (source typos for inductance). All other keys checked numerically and agree."
+}

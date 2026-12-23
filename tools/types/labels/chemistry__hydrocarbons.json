@@ -1,0 +1,534 @@
+{
+ "chapter": "chemistry__hydrocarbons",
+ "range": [
+  1,
+  179
+ ],
+ "types": {
+  "OX": {
+   "name": "Oxidation and ozonolysis of alkenes, alkynes, arenes and side chains",
+   "method": "Cold dil. alk. KMnO4 (Baeyer) -> diol; hot KMnO4/H+ cleaves C=C to acids/ketones (cyclohexene -> adipic acid), side chain -> benzoic acid; O3/Zn-H2O -> carbonyls (benzene -> glyoxal)"
+  },
+  "AD": {
+   "name": "Addition to C=C / C≡C: Markovnikov, peroxide effect, hydration, hydroboration, hydrogenation",
+   "method": "H adds to C with more H (stable carbocation); HBr + peroxide only -> anti-Markovnikov; B2H6/H2O2 -> anti-Markovnikov alcohol; Lindlar -> cis, Na/NH3 -> trans; HgSO4/H2SO4 -> ketone"
+  },
+  "PR": {
+   "name": "Preparation of hydrocarbons: Wurtz/Fittig, decarboxylation, Grignard, elimination, aromatisation",
+   "method": "2RX + 2Na -> R-R (mixtures give R-R, R-R', R'-R'); RCOONa + sodalime -> RH (one C less); RMgX + H2O/ROH/NH3 -> RH; alc. KOH/Hofmann/dehydration -> alkene; n-hexane/Cr2O3 or V2O5, 773 K -> benzene; CaC2 + H2O -> ethyne"
+  },
+  "HA": {
+   "name": "Free-radical halogenation of alkanes: product, selectivity, mechanism steps",
+   "method": "X2/hν via radical chain (initiation, propagation, termination); excess alkane -> mono, excess Cl2 -> CCl4; Br2 picks 3° > 2° > 1° H; count distinct H sets for isomers"
+  },
+  "AR": {
+   "name": "Electrophilic substitution of benzene: Friedel-Crafts, halogenation, nitration, directing groups",
+   "method": "RCl or RCOCl + anhyd. AlCl3; Fe/FeCl3 halogenation (o/p for -CH3, -OCH3, -Cl, -OH; meta for -SO3H, -NO2); activating groups react faster"
+  },
+  "PP": {
+   "name": "Physical properties and stability: boiling point, London forces, alkene stability, acidity",
+   "method": "Larger/less branched -> higher bp and stronger London forces; more alkyl groups on C=C -> more stable; sp C-H (terminal alkyne) most acidic"
+  },
+  "NM": {
+   "name": "Structure, formula and counting: homologues, bond-line formulas, carbon types, hybridisation",
+   "method": "Alkane CnH2n+2, homologues differ by CH2 = 14 g/mol; read bond-line formula; count 1°/2°/3° or sp/sp2/sp3 carbons"
+  },
+  "T": {
+   "name": "Theory: uses, sources, petroleum fractions, named reagents and general facts",
+   "method": "Recall: petrol C6-C8, diesel C15-C18, paraffin wax C21-C30, road surfacing >C35; LPG = butane; benzene carcinogenic; TEL anti-knock; Baeyer's/Br2 water tests"
+  },
+  "X": {
+   "name": "Not this chapter (misfiled by the source)",
+   "method": "—"
+  }
+ },
+ "q": {
+  "1": "OX",
+  "2": "AR",
+  "3": "OX",
+  "4": "PP",
+  "5": "OX",
+  "6": "AD",
+  "7": "AR",
+  "8": "PR",
+  "9": "PR",
+  "10": "HA",
+  "11": "OX",
+  "12": "NM",
+  "13": "PP",
+  "14": "AD",
+  "15": "NM",
+  "16": "PR",
+  "17": "X",
+  "18": "AD",
+  "19": "PR",
+  "20": "HA",
+  "21": "OX",
+  "22": "AR",
+  "23": "OX",
+  "24": "PR",
+  "25": "PP",
+  "26": "PR",
+  "27": "AR",
+  "28": "OX",
+  "29": "AD",
+  "30": "PR",
+  "31": "PR",
+  "32": "OX",
+  "33": "T",
+  "34": "AR",
+  "35": "T",
+  "36": "HA",
+  "37": "HA",
+  "38": "AR",
+  "39": "OX",
+  "40": "PR",
+  "41": "X",
+  "42": "AD",
+  "43": "NM",
+  "44": "PR",
+  "45": "AD",
+  "46": "PR",
+  "47": "OX",
+  "48": "PR",
+  "49": "NM",
+  "50": "PR",
+  "51": "PR",
+  "52": "PR",
+  "53": "NM",
+  "54": "NM",
+  "55": "PR",
+  "56": "AD",
+  "57": "PR",
+  "58": "OX",
+  "59": "T",
+  "60": "NM",
+  "61": "AD",
+  "62": "OX",
+  "63": "PR",
+  "64": "PP",
+  "65": "PR",
+  "66": "AD",
+  "67": "HA",
+  "68": "NM",
+  "69": "OX",
+  "70": "PR",
+  "71": "NM",
+  "72": "AD",
+  "73": "OX",
+  "74": "PP",
+  "75": "NM",
+  "76": "NM",
+  "77": "PR",
+  "78": "PP",
+  "79": "OX",
+  "80": "PR",
+  "81": "HA",
+  "82": "PR",
+  "83": "HA",
+  "84": "PP",
+  "85": "PR",
+  "86": "OX",
+  "87": "PR",
+  "88": "AR",
+  "89": "OX",
+  "90": "PP",
+  "91": "PR",
+  "92": "AD",
+  "93": "PR",
+  "94": "NM",
+  "95": "PR",
+  "96": "PR",
+  "97": "PR",
+  "98": "NM",
+  "99": "PP",
+  "100": "X",
+  "101": "OX",
+  "102": "T",
+  "103": "OX",
+  "104": "NM",
+  "105": "X",
+  "106": "NM",
+  "107": "PR",
+  "108": "OX",
+  "109": "PR",
+  "110": "OX",
+  "111": "OX",
+  "112": "T",
+  "113": "OX",
+  "114": "AR",
+  "115": "PR",
+  "116": "T",
+  "117": "PR",
+  "118": "AR",
+  "119": "T",
+  "120": "AD",
+  "121": "AD",
+  "122": "T",
+  "123": "OX",
+  "124": "PR",
+  "125": "AD",
+  "126": "PR",
+  "127": "OX",
+  "128": "PP",
+  "129": "PP",
+  "130": "AD",
+  "131": "NM",
+  "132": "HA",
+  "133": "AD",
+  "134": "NM",
+  "135": "HA",
+  "136": "HA",
+  "137": "T",
+  "138": "NM",
+  "139": "T",
+  "140": "T",
+  "141": "AD",
+  "142": "AD",
+  "143": "NM",
+  "145": "PR",
+  "146": "PR",
+  "147": "PR",
+  "148": "HA",
+  "149": "OX",
+  "150": "T",
+  "151": "AD",
+  "152": "PP",
+  "153": "PR",
+  "154": "PR",
+  "155": "AD",
+  "156": "PR",
+  "157": "PR",
+  "158": "AD",
+  "159": "AD",
+  "160": "HA",
+  "161": "PR",
+  "162": "AR",
+  "163": "OX",
+  "164": "PR",
+  "165": "PP",
+  "166": "T",
+  "167": "AR",
+  "168": "T",
+  "169": "AR",
+  "170": "T",
+  "171": "T",
+  "172": "AR",
+  "173": "PR",
+  "174": "HA",
+  "175": "AR",
+  "176": "AD",
+  "177": "AD",
+  "178": "PP",
+  "179": "PR"
+ },
+ "fam": [
+  [
+   "Ethene/alkene + cold dilute alkaline KMnO4 (Baeyer's reagent): product",
+   [
+    1,
+    39,
+    73
+   ]
+  ],
+  [
+   "Baeyer's reagent: what it is / what it is used for",
+   [
+    23,
+    163
+   ]
+  ],
+  [
+   "Benzene + O3 then Zn/H2O -> glyoxal (product or reagent)",
+   [
+    3,
+    103,
+    110
+   ]
+  ],
+  [
+   "Cyclohexene (or ring alkene) + hot KMnO4/dil. H2SO4 -> adipic acid",
+   [
+    11,
+    32,
+    47,
+    108,
+    111,
+    149
+   ]
+  ],
+  [
+   "General: alkenes + KMnO4 in dil. H2SO4 give",
+   [
+    21,
+    62
+   ]
+  ],
+  [
+   "Named alkene (but-2-ene, propene) + acidic KMnO4: acid formed",
+   [
+    28,
+    89
+   ]
+  ],
+  [
+   "Ethylbenzene + nitric acid -> benzoic acid",
+   [
+    58,
+    123
+   ]
+  ],
+  [
+   "Ozonolysis products of propene / but-2-ene",
+   [
+    79,
+    86,
+    127
+   ]
+  ],
+  [
+   "Alkyne -> cis-alkene: Lindlar's catalyst (Pd-C/quinoline)",
+   [
+    6,
+    42,
+    92,
+    121
+   ]
+  ],
+  [
+   "HBr/HCl/HI with peroxide: peroxide effect only for HBr",
+   [
+    14,
+    61,
+    125,
+    141,
+    159
+   ]
+  ],
+  [
+   "2-Methylbut-2-ene + HCl: Markovnikov product",
+   [
+    45,
+    133
+   ]
+  ],
+  [
+   "Hydroboration-oxidation of but-1-ene / propene -> primary alcohol",
+   [
+    56,
+    66,
+    72,
+    120,
+    158
+   ]
+  ],
+  [
+   "Mixture of two alkyl halides + Na (Wurtz): which alkane is NOT formed",
+   [
+    26,
+    46,
+    82,
+    93,
+    124,
+    164
+   ]
+  ],
+  [
+   "Which alkyl halide gives a named symmetric alkane by Wurtz",
+   [
+    16,
+    126
+   ]
+  ],
+  [
+   "General product of Wurtz reaction (R-R, double the carbons)",
+   [
+    9,
+    115,
+    157
+   ]
+  ],
+  [
+   "Wurtz stoichiometry: CH3X + Na -> ethane (molar mass / grams of Na)",
+   [
+    85,
+    156
+   ]
+  ],
+  [
+   "Which equation is a Fittig reaction",
+   [
+    40,
+    63
+   ]
+  ],
+  [
+   "Name the reaction: aryl halide + Na -> biphenyl",
+   [
+    52,
+    117,
+    154
+   ]
+  ],
+  [
+   "Name the reaction: aryl halide + alkyl halide + Na -> alkylbenzene (Wurtz-Fittig)",
+   [
+    55,
+    57,
+    65
+   ]
+  ],
+  [
+   "CaC2 + H2O -> ethyne",
+   [
+    19,
+    48
+   ]
+  ],
+  [
+   "n-Hexane over Cr2O3/V2O5 at 773 K -> benzene (aromatisation)",
+   [
+    8,
+    30,
+    147,
+    161
+   ]
+  ],
+  [
+   "Decarboxylation of a sodium carboxylate with sodalime",
+   [
+    31,
+    87,
+    153,
+    173
+   ]
+  ],
+  [
+   "Grignard reagent + H2O/CH3OH/NH3 -> alkane",
+   [
+    51,
+    70,
+    80,
+    97,
+    107
+   ]
+  ],
+  [
+   "Hofmann elimination of a quaternary ammonium salt -> ethene",
+   [
+    91,
+    109
+   ]
+  ],
+  [
+   "Chlorination of methane: excess Cl2 vs excess CH4",
+   [
+    20,
+    36,
+    37
+   ]
+  ],
+  [
+   "Bromination of propane / isobutane in UV: major product",
+   [
+    67,
+    81,
+    83,
+    132
+   ]
+  ],
+  [
+   "Number of monohalo isomers on halogenating an alkane",
+   [
+    148,
+    174
+   ]
+  ],
+  [
+   "Friedel-Crafts acylation: reagent / catalyst / species used",
+   [
+    2,
+    22,
+    34
+   ]
+  ],
+  [
+   "Friedel-Crafts alkylation: reactants / name (C6H6 + CH3Cl)",
+   [
+    27,
+    172
+   ]
+  ],
+  [
+   "Identify o/p- or meta-directing group",
+   [
+    114,
+    167
+   ]
+  ],
+  [
+   "Stability order of alkyl-substituted alkenes (R2C=CR2 most stable)",
+   [
+    25,
+    74,
+    78,
+    84,
+    99
+   ]
+  ],
+  [
+   "Highest boiling point among isomeric alkanes (branching lowers bp)",
+   [
+    64,
+    129,
+    152
+   ]
+  ],
+  [
+   "Stronger London forces: n-pentane vs branched/smaller alkanes",
+   [
+    13,
+    128
+   ]
+  ],
+  [
+   "Molar mass difference between alkane homologues (14 g/mol)",
+   [
+    43,
+    49,
+    54,
+    75,
+    138
+   ]
+  ],
+  [
+   "Identify the bond-line formula of a named hydrocarbon",
+   [
+    12,
+    68
+   ]
+  ],
+  [
+   "Count C/H atoms or 1°/2°/3°/sp2 carbons in n mol of a hydrocarbon",
+   [
+    60,
+    94,
+    98,
+    104,
+    106
+   ]
+  ],
+  [
+   "Carbon-number range of petroleum fractions and their uses (road surfacing, diesel, wax, petrol)",
+   [
+    59,
+    116,
+    137,
+    139,
+    150
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "17 -> alcohol-phenols-and-ethers (phenol + HCHO); 41 -> aldehyde-and-ketone / carboxylic acids (RMgBr + CO2); 100, 105 -> haloalkanes-and-haloarenes (bp of halomethanes). No #144 on the sheets. #61: options A (3-bromo-2-methylbutane) and C (2-bromo-3-methylbutane) are the same compound; key C is the correct IUPAC name. #154: 2 C6H5Cl + Na -> biphenyl is strictly Fittig, but 'Fittig' is not an option, so key A (Wurtz-Fittig) is the intended answer. #135: Br2/hv on isobutane mainly gives the tertiary bromide, the question shows the primary one; key D (Br2/UV) is still the only sensible reagent."
+}

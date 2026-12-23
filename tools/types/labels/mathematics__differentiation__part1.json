@@ -1,0 +1,516 @@
+{
+ "chapter": "mathematics__differentiation",
+ "range": [
+  1,
+  187
+ ],
+ "types": {
+  "CH": {
+   "name": "Chain rule with given f′ values / composite functions",
+   "method": "d/dx f(g(x)) = f′(g(x))·g′(x); differentiate layer by layer and plug in the given values"
+  },
+  "DW": {
+   "name": "Derivative of one function with respect to another",
+   "method": "du/dv = (du/dx)/(dv/dx); simplify inverse-trig forms first (e.g. to k·tan⁻¹x, k·sin⁻¹x)"
+  },
+  "TS": {
+   "name": "Inverse-trig expression: simplify by substitution, then differentiate",
+   "method": "Put x = tanθ, sinθ, cosθ (or t = aˣ, log x) so the expression becomes a multiple of θ, then differentiate"
+  },
+  "IM": {
+   "name": "Implicit differentiation",
+   "method": "Differentiate both sides w.r.t. x treating y as y(x), collect y′; simplify the relation first where possible"
+  },
+  "LOG": {
+   "name": "Logarithmic differentiation (variable powers, long products)",
+   "method": "Take log: log y = g(x)·log f(x) or Σ log(factors); then y′ = y·(derivative of log y)"
+  },
+  "INF": {
+   "name": "Infinite nested expression (radical, power tower, continued fraction)",
+   "method": "Replace the repeating tail by y (e.g. y² = f(x) + y, y = x^y), then differentiate implicitly"
+  },
+  "PAR": {
+   "name": "Parametric dy/dx",
+   "method": "dy/dx = (dy/dt)/(dx/dt), or eliminate the parameter"
+  },
+  "PS": {
+   "name": "Second derivative of parametric functions",
+   "method": "d²y/dx² = [d/dt(dy/dx)]/(dx/dt); d²x/dy² similarly"
+  },
+  "SO": {
+   "name": "Second-order derivatives and differential relations",
+   "method": "Find y′, y″ (or d²x/dy² = −y″/y′³), then eliminate constants to get the relation"
+  },
+  "NTH": {
+   "name": "nth / higher derivative pattern",
+   "method": "dⁿ/dxⁿ (ax+b)⁻¹ = (−1)ⁿ n! aⁿ/(ax+b)ⁿ⁺¹; dⁿ/dxⁿ log x = (−1)ⁿ⁻¹(n−1)!/xⁿ"
+  },
+  "INV": {
+   "name": "Derivative of an inverse function",
+   "method": "If g = f⁻¹ and f(a) = b, then g′(b) = 1/f′(a)"
+  },
+  "FE": {
+   "name": "Functional relation or series: find f, then f′",
+   "method": "Solve the relation for f (replace x by 1/x, sum the series, use constants f′(1), f″(2)…) then differentiate"
+  },
+  "BAS": {
+   "name": "Direct differentiation with standard rules (after simplifying)",
+   "method": "Simplify algebraically/trigonometrically, then apply sum, product, quotient rules and standard derivatives"
+  }
+ },
+ "q": {
+  "1": "CH",
+  "2": "CH",
+  "3": "SO",
+  "4": "SO",
+  "5": "TS",
+  "6": "CH",
+  "7": "CH",
+  "8": "BAS",
+  "9": "FE",
+  "10": "FE",
+  "11": "IM",
+  "12": "TS",
+  "13": "DW",
+  "14": "BAS",
+  "15": "FE",
+  "16": "TS",
+  "17": "DW",
+  "18": "INF",
+  "19": "LOG",
+  "20": "DW",
+  "21": "PAR",
+  "22": "LOG",
+  "23": "IM",
+  "24": "SO",
+  "25": "LOG",
+  "26": "PAR",
+  "27": "BAS",
+  "28": "NTH",
+  "29": "LOG",
+  "30": "TS",
+  "31": "LOG",
+  "32": "BAS",
+  "33": "BAS",
+  "34": "TS",
+  "35": "SO",
+  "36": "PAR",
+  "37": "BAS",
+  "38": "PS",
+  "39": "BAS",
+  "40": "BAS",
+  "41": "PS",
+  "42": "PS",
+  "43": "LOG",
+  "44": "TS",
+  "45": "IM",
+  "46": "PS",
+  "47": "PS",
+  "48": "TS",
+  "49": "IM",
+  "50": "LOG",
+  "51": "DW",
+  "52": "SO",
+  "53": "TS",
+  "54": "INV",
+  "55": "IM",
+  "56": "TS",
+  "57": "PS",
+  "58": "TS",
+  "59": "DW",
+  "60": "TS",
+  "61": "IM",
+  "62": "CH",
+  "63": "BAS",
+  "64": "DW",
+  "65": "IM",
+  "66": "BAS",
+  "67": "BAS",
+  "68": "NTH",
+  "69": "DW",
+  "70": "INF",
+  "71": "DW",
+  "72": "BAS",
+  "73": "LOG",
+  "74": "BAS",
+  "75": "BAS",
+  "76": "DW",
+  "77": "TS",
+  "78": "TS",
+  "79": "CH",
+  "80": "SO",
+  "81": "TS",
+  "82": "CH",
+  "83": "IM",
+  "84": "BAS",
+  "85": "TS",
+  "86": "SO",
+  "87": "INV",
+  "88": "TS",
+  "89": "TS",
+  "90": "CH",
+  "91": "IM",
+  "92": "TS",
+  "93": "SO",
+  "94": "CH",
+  "95": "DW",
+  "96": "BAS",
+  "97": "SO",
+  "98": "SO",
+  "99": "CH",
+  "100": "SO",
+  "101": "INF",
+  "102": "CH",
+  "103": "BAS",
+  "104": "INF",
+  "105": "IM",
+  "106": "IM",
+  "107": "TS",
+  "108": "PAR",
+  "109": "DW",
+  "110": "FE",
+  "111": "CH",
+  "112": "BAS",
+  "113": "TS",
+  "114": "INF",
+  "115": "SO",
+  "116": "FE",
+  "117": "PS",
+  "118": "IM",
+  "119": "TS",
+  "120": "PAR",
+  "121": "INF",
+  "122": "CH",
+  "123": "LOG",
+  "124": "DW",
+  "125": "NTH",
+  "126": "PAR",
+  "127": "TS",
+  "128": "LOG",
+  "129": "SO",
+  "130": "SO",
+  "131": "DW",
+  "132": "BAS",
+  "133": "LOG",
+  "134": "DW",
+  "135": "LOG",
+  "136": "CH",
+  "137": "BAS",
+  "138": "LOG",
+  "139": "TS",
+  "140": "IM",
+  "141": "SO",
+  "142": "CH",
+  "143": "CH",
+  "144": "CH",
+  "145": "TS",
+  "146": "CH",
+  "147": "PS",
+  "148": "BAS",
+  "149": "DW",
+  "150": "CH",
+  "151": "LOG",
+  "152": "IM",
+  "154": "BAS",
+  "155": "BAS",
+  "156": "LOG",
+  "157": "TS",
+  "158": "LOG",
+  "159": "IM",
+  "160": "IM",
+  "161": "IM",
+  "162": "TS",
+  "163": "INF",
+  "164": "IM",
+  "165": "SO",
+  "166": "TS",
+  "167": "IM",
+  "168": "CH",
+  "169": "TS",
+  "170": "DW",
+  "171": "INV",
+  "172": "SO",
+  "173": "INV",
+  "174": "LOG",
+  "175": "LOG",
+  "176": "DW",
+  "177": "LOG",
+  "178": "BAS",
+  "179": "TS",
+  "180": "BAS",
+  "181": "PAR",
+  "182": "TS",
+  "183": "BAS",
+  "184": "LOG",
+  "185": "BAS",
+  "186": "CH",
+  "187": "PS"
+ },
+ "fam": [
+  [
+   "y = f((2x−1)/(x²+1)) with f′ given: dy/dx",
+   [
+    1,
+    62
+   ]
+  ],
+  [
+   "f(x) = √(1+cos²(x²)): f′(√π/2)",
+   [
+    6,
+    111
+   ]
+  ],
+  [
+   "y^(1/n) + y^(−1/n) = 2x: (x²−1)y″ + xy′ or (x²−1)y′² relation",
+   [
+    3,
+    80
+   ]
+  ],
+  [
+   "√(1−x⁶) + √(1−y⁶) = a³(x³−y³): dy/dx",
+   [
+    5,
+    34
+   ]
+  ],
+  [
+   "tan⁻¹(2t/(1−t²)) with t a power of x: dy/dx",
+   [
+    12,
+    169
+   ]
+  ],
+  [
+   "Derivative of f(trig x) w.r.t. g(trig x) at a point, given f′ and g′ values",
+   [
+    13,
+    17,
+    51
+   ]
+  ],
+  [
+   "Derivative of tan⁻¹(a+bx) at x = 0 is 1: find an expression in a, b",
+   [
+    14,
+    96
+   ]
+  ],
+  [
+   "Derivative of tan⁻¹((√(1+x²)−1)/x) w.r.t. another inverse-trig function",
+   [
+    20,
+    69,
+    95,
+    124
+   ]
+  ],
+  [
+   "x^y·y^x = 1: dy/dx",
+   [
+    22,
+    31
+   ]
+  ],
+  [
+   "y = 1/(ax+b): higher-order derivative",
+   [
+    28,
+    68
+   ]
+  ],
+  [
+   "y = sin(2 sin⁻¹x): dy/dx",
+   [
+    30,
+    56
+   ]
+  ],
+  [
+   "y = x ± eˣ: d²x/dy²",
+   [
+    35,
+    93
+   ]
+  ],
+  [
+   "x, y as exponentials of inverse-trig functions of t whose exponents add to a constant",
+   [
+    36,
+    187
+   ]
+  ],
+  [
+   "x = a sin³t, y = a cos³t: d²y/dx² at a point",
+   [
+    38,
+    47
+   ]
+  ],
+  [
+   "Derivative of a product of linear factors at one of its roots",
+   [
+    43,
+    138
+   ]
+  ],
+  [
+   "y = cos² or sin² of cot⁻¹√((1∓x)/(1±x)): dy/dx",
+   [
+    44,
+    89,
+    127,
+    162
+   ]
+  ],
+  [
+   "√(y+x) + √(y−x) = c: dy/dx",
+   [
+    49,
+    91
+   ]
+  ],
+  [
+   "f(x) = cos x cos 2x cos 4x cos 8x cos 16x: f′(π/4)",
+   [
+    67,
+    74
+   ]
+  ],
+  [
+   "cot f(x) = (3x−x³)/(1−3x²) with g a multiple of tan⁻¹x: limit (f(x)−f(a))/(g(x)−g(a))",
+   [
+    71,
+    76
+   ]
+  ],
+  [
+   "y = [(x+1)(2x+1)…(nx+1)]ᵏ (or (n²x+1) factors): dy/dx at x = 0",
+   [
+    73,
+    151,
+    174,
+    175
+   ]
+  ],
+  [
+   "f″ = −f, g = f′, h = f² + g² (h constant): find h(10)",
+   [
+    75,
+    155,
+    178,
+    183
+   ]
+  ],
+  [
+   "sin⁻¹ or cos⁻¹ of a 2t/(1+t²) form with t = aˣ or log x: dy/dx",
+   [
+    77,
+    157,
+    182
+   ]
+  ],
+  [
+   "eʸ + xy = e: (y′, y″) at x = 0",
+   [
+    83,
+    106
+   ]
+  ],
+  [
+   "f(x) = cx³ + d·e^(x/2), g = f⁻¹: g′ at f(0)",
+   [
+    87,
+    173
+   ]
+  ],
+  [
+   "y = √(f(x) + √(f(x) + …∞)): dy/dx",
+   [
+    70,
+    101,
+    104
+   ]
+  ],
+  [
+   "g(x) = [f(a·h(x)+b)]²: g′ at a point",
+   [
+    94,
+    143
+   ]
+  ],
+  [
+   "f(x) defined using its own f′(1), f″(2), …: find f(x)",
+   [
+    110,
+    116
+   ]
+  ],
+  [
+   "x = sin θ, y = sin³θ: d²y/dx²",
+   [
+    117,
+    147
+   ]
+  ],
+  [
+   "f(1) = 1, f′(1) = k: derivative of f(f(f(x))) + (f(x))² at x = 1",
+   [
+    136,
+    144,
+    146,
+    150
+   ]
+  ],
+  [
+   "y = ax^(n+1) + bx^(−n): x²y″",
+   [
+    141,
+    165
+   ]
+  ],
+  [
+   "y = sec(tan⁻¹x): dy/dx at x = 1",
+   [
+    145,
+    179
+   ]
+  ],
+  [
+   "f(x) = log_(x²)(log x): f′(e)",
+   [
+    154,
+    180
+   ]
+  ],
+  [
+   "log(x+y) = 2xy: y′(0)",
+   [
+    160,
+    164
+   ]
+  ],
+  [
+   "y = e^(ax)·((x+p)/(x+q))ᵏ or its log: dy/dx",
+   [
+    177,
+    184
+   ]
+  ],
+  [
+   "y = A cos nx + B sin nx: relation between y and its derivatives",
+   [
+    172,
+    185
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   182,
+   "For t = 3^x = √3 > 1, sin⁻¹(2t/(1+t²)) = π − 2tan⁻¹t, so f′(1/2) = −√3·log√3 (option C), not +√3·log√3 (key A)"
+  ]
+ ],
+ "notes": "#153 does not exist in the sheets (numbering skips it); 186 questions labelled. #23 (3x²+4xy+5y²=0) is degenerate (only real point is the origin) but key y/x is the intended homogeneous answer. All keys worked out except #4, #86, #130, #181 (standard results, consistent)."
+}

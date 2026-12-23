@@ -1,0 +1,537 @@
+{
+ "chapter": "physics__circular-motion",
+ "range": [
+  1,
+  168
+ ],
+ "types": {
+  "K": {
+   "name": "UCM kinematics: angle, ω, period, v = rω, displacement, average acceleration, clock hands",
+   "method": "θ = vt/r, ω = 2π/T = 2πn, v = rω; clock: second 2π/60, minute 2π/3600, hour 2π/43200 rad/s; average a = Δv/Δt"
+  },
+  "CF": {
+   "name": "Centripetal force or acceleration: values and ratios (horizontal circle, spring, friction on disc)",
+   "method": "F = mv²/r = mω²r = 4π²n²mr; a = v²/r = 2E/(mr); spring kx = mω²(l+x); slipping μg = ω²r"
+  },
+  "CP": {
+   "name": "Conical pendulum, cone/funnel, string about a vertical axis, hanging bob in a turning vehicle",
+   "method": "T cosθ = mg, T sinθ = mv²/r ⇒ tanθ = v²/(rg); string tension T = mω²L; funnel height h = v²/g"
+  },
+  "VC": {
+   "name": "Vertical circle and pendulum: tension, critical speed, speed by energy",
+   "method": "T_bottom = mg + mv²/r, T_top = mv²/r − mg; just completing loop v_top = √(gr), v_bottom = √(5gr), T_bottom = 6mg; v² = u² − 2gh; pendulum T_max = mg(3 − 2cosθ), T_min = mg cosθ"
+  },
+  "BR": {
+   "name": "Normal reaction on a convex/concave road (bridge, hill)",
+   "method": "N = mg − mv²/R at top of convex, N = mg + mv²/R at bottom of concave; weightless when v = √(gR)"
+  },
+  "BK": {
+   "name": "Curved roads: friction-limited speed, banking angle, raised outer edge, wall of death",
+   "method": "level road v² = μrg; banked tanθ = v²/(rg) ≈ h/b; wall of death v_min = √(rg/μ)"
+  },
+  "TA": {
+   "name": "Non-uniform circular motion: angular acceleration, tangential vs centripetal acceleration",
+   "method": "ω = ω₀ + αt, θ = ω₀t + ½αt², ω² = ω₀² + 2αθ; a_t = rα, a_c = v²/r, a = √(a_t² + a_c²)"
+  },
+  "T": {
+   "name": "Theory: what is constant in UCM, directions of v, a, ω, α, work by centripetal force",
+   "method": "Recall: in UCM speed and KE constant, v ⟂ a, a towards centre, a_t = 0, α = 0, centripetal force does no work"
+  }
+ },
+ "q": {
+  "1": "K",
+  "2": "BK",
+  "3": "K",
+  "4": "VC",
+  "5": "VC",
+  "6": "K",
+  "7": "CF",
+  "8": "K",
+  "9": "K",
+  "10": "TA",
+  "11": "K",
+  "12": "VC",
+  "13": "VC",
+  "14": "CF",
+  "15": "K",
+  "16": "K",
+  "17": "TA",
+  "18": "CP",
+  "19": "TA",
+  "20": "BR",
+  "21": "VC",
+  "22": "K",
+  "23": "CP",
+  "24": "K",
+  "25": "VC",
+  "26": "K",
+  "27": "TA",
+  "28": "K",
+  "29": "VC",
+  "30": "VC",
+  "31": "CP",
+  "32": "CP",
+  "33": "CF",
+  "34": "BK",
+  "35": "CF",
+  "36": "BK",
+  "37": "CF",
+  "38": "BK",
+  "39": "BR",
+  "40": "CP",
+  "41": "CF",
+  "42": "VC",
+  "43": "VC",
+  "44": "TA",
+  "45": "T",
+  "46": "K",
+  "47": "VC",
+  "48": "VC",
+  "49": "TA",
+  "50": "K",
+  "51": "K",
+  "52": "CF",
+  "53": "TA",
+  "54": "T",
+  "55": "CF",
+  "56": "CF",
+  "57": "CP",
+  "58": "T",
+  "59": "TA",
+  "60": "K",
+  "61": "K",
+  "62": "VC",
+  "63": "TA",
+  "64": "CF",
+  "65": "K",
+  "66": "BK",
+  "67": "CP",
+  "68": "CF",
+  "69": "K",
+  "70": "VC",
+  "71": "BK",
+  "72": "K",
+  "73": "CP",
+  "74": "CP",
+  "75": "K",
+  "76": "CF",
+  "77": "TA",
+  "78": "VC",
+  "79": "TA",
+  "80": "VC",
+  "81": "T",
+  "82": "CF",
+  "83": "TA",
+  "84": "VC",
+  "85": "T",
+  "86": "CF",
+  "87": "VC",
+  "88": "K",
+  "89": "CP",
+  "90": "TA",
+  "91": "CF",
+  "92": "CP",
+  "93": "T",
+  "94": "BK",
+  "95": "CF",
+  "96": "BK",
+  "97": "CP",
+  "98": "K",
+  "99": "VC",
+  "100": "K",
+  "101": "K",
+  "102": "K",
+  "103": "BK",
+  "104": "K",
+  "105": "CF",
+  "106": "CF",
+  "107": "VC",
+  "108": "CF",
+  "109": "K",
+  "110": "K",
+  "111": "CF",
+  "112": "BK",
+  "113": "CF",
+  "114": "TA",
+  "115": "T",
+  "116": "CP",
+  "117": "VC",
+  "118": "TA",
+  "119": "TA",
+  "120": "T",
+  "121": "BK",
+  "122": "TA",
+  "123": "CF",
+  "124": "TA",
+  "125": "K",
+  "126": "CF",
+  "127": "CP",
+  "128": "BK",
+  "129": "K",
+  "130": "CP",
+  "131": "T",
+  "132": "K",
+  "133": "CF",
+  "134": "VC",
+  "135": "CP",
+  "136": "K",
+  "137": "CF",
+  "138": "T",
+  "139": "CF",
+  "140": "K",
+  "141": "VC",
+  "142": "CP",
+  "143": "CF",
+  "144": "T",
+  "145": "T",
+  "146": "CF",
+  "147": "VC",
+  "148": "CF",
+  "149": "VC",
+  "150": "TA",
+  "151": "T",
+  "152": "TA",
+  "153": "TA",
+  "154": "TA",
+  "155": "K",
+  "156": "VC",
+  "157": "TA",
+  "158": "K",
+  "159": "CF",
+  "160": "BK",
+  "161": "VC",
+  "162": "CF",
+  "163": "CF",
+  "164": "TA",
+  "165": "K",
+  "166": "CF",
+  "167": "BR",
+  "168": "CF"
+ },
+ "fam": [
+  [
+   "Angle described in t seconds at speed v on radius r (θ = vt/r)",
+   [
+    1,
+    100
+   ]
+  ],
+  [
+   "Angular speed of one clock hand (rad/s, degrees per second, or ratio of two hands)",
+   [
+    3,
+    26,
+    98,
+    109,
+    132,
+    155,
+    165
+   ]
+  ],
+  [
+   "Relative angular speed of two clock hands (hour–minute, minute–second, hour–second)",
+   [
+    6,
+    24,
+    101,
+    104,
+    129
+   ]
+  ],
+  [
+   "Half revolution of UCM: displacement and distance (2R, πR)",
+   [
+    11,
+    102
+   ]
+  ],
+  [
+   "Reaches the other end of the diameter in 3 s: angular speed",
+   [
+    16,
+    60
+   ]
+  ],
+  [
+   "Radius π/2 m, x revolutions in time t: tangential velocity (π²x/t)",
+   [
+    22,
+    46,
+    75,
+    88,
+    136
+   ]
+  ],
+  [
+   "Two bodies with the same period: ratio of ω, v, acceleration or force",
+   [
+    15,
+    37,
+    51,
+    72,
+    126,
+    140
+   ]
+  ],
+  [
+   "Half revolution at uniform speed: magnitude of average acceleration (2v²/πr)",
+   [
+    65,
+    125
+   ]
+  ],
+  [
+   "Masses m and 3m whirled in radii r and r/3 with equal centripetal force: speed ratio n",
+   [
+    14,
+    33,
+    82,
+    86,
+    133
+   ]
+  ],
+  [
+   "Real force towards centre in terms of period: √F = (2π/T)√(mr)",
+   [
+    7,
+    148
+   ]
+  ],
+  [
+   "Mass on a spring whirled on a smooth table: extension vs natural length",
+   [
+    41,
+    76,
+    137
+   ]
+  ],
+  [
+   "Centripetal force when m, v, r change by given factors: % change",
+   [
+    56,
+    95,
+    106
+   ]
+  ],
+  [
+   "UCM with given diameter and frequency: acceleration (4π²n²r)",
+   [
+    64,
+    108,
+    111,
+    146
+   ]
+  ],
+  [
+   "Speed doubled at constant radius: ratio of centripetal acceleration (4:1)",
+   [
+    91,
+    105
+   ]
+  ],
+  [
+   "Centripetal acceleration in terms of kinetic energy (a = 2E/mr)",
+   [
+    123,
+    162
+   ]
+  ],
+  [
+   "UCM with angular momentum L: kinetic energy or centripetal force in terms of L",
+   [
+    55,
+    166
+   ]
+  ],
+  [
+   "String about a vertical axis through the fixed end at n rps: tension T = mω²L (or ω from T)",
+   [
+    23,
+    31,
+    67,
+    74,
+    89,
+    92,
+    135,
+    142
+   ]
+  ],
+  [
+   "Particle on the smooth inner surface of a cone/funnel: height of circle h = v²/g (or speed)",
+   [
+    18,
+    32,
+    57,
+    130
+   ]
+  ],
+  [
+   "Conical pendulum bob: centripetal force mgr/√(L² − r²)",
+   [
+    73,
+    97
+   ]
+  ],
+  [
+   "Stone whirled in a vertical circle at n rpm: tension at the lowest point",
+   [
+    5,
+    12,
+    29
+   ]
+  ],
+  [
+   "Just completing the loop: apparent weight at the lowest point (6mg)",
+   [
+    13,
+    70
+   ]
+  ],
+  [
+   "Bucket of water in a vertical circle: minimum frequency or period",
+   [
+    21,
+    80,
+    84,
+    87,
+    134
+   ]
+  ],
+  [
+   "Pendulum with amplitude θ: T_max = k·T_min, find θ",
+   [
+    25,
+    42
+   ]
+  ],
+  [
+   "String with maximum tension whirled in a vertical circle: maximum angular velocity",
+   [
+    47,
+    99
+   ]
+  ],
+  [
+   "Constant speed in a vertical circle: ratio of max to min tension",
+   [
+    4,
+    147
+   ]
+  ],
+  [
+   "Critical speed at top: centripetal acceleration when string is horizontal (3g)",
+   [
+    107,
+    149
+   ]
+  ],
+  [
+   "Max safe speed on dry vs wet road: ratio of friction coefficients",
+   [
+    2,
+    66
+   ]
+  ],
+  [
+   "Banked road: raise safe speed by x% → increase in radius of curvature",
+   [
+    38,
+    94
+   ]
+  ],
+  [
+   "Outer edge/rail raised by h over width b: height, radius or safe speed (tanθ ≈ h/b)",
+   [
+    36,
+    71,
+    96,
+    112,
+    128
+   ]
+  ],
+  [
+   "Motorcyclist on the wall of a cylinder (wall of death): minimum speed √(rg/μ)",
+   [
+    34,
+    121
+   ]
+  ],
+  [
+   "Level road: friction coefficient or minimum radius for safe speed (v² = μrg)",
+   [
+    103,
+    160
+   ]
+  ],
+  [
+   "Constant angular acceleration from rest: time when tangential = centripetal acceleration",
+   [
+    17,
+    63,
+    79,
+    114
+   ]
+  ],
+  [
+   "Given speed, radius and tangential acceleration: net acceleration",
+   [
+    10,
+    119,
+    164
+   ]
+  ],
+  [
+   "Non-uniform circular motion: ratio of radial and tangential acceleration",
+   [
+    27,
+    83,
+    124,
+    150
+   ]
+  ],
+  [
+   "From rest with uniform angular acceleration: ratio of angles in successive intervals",
+   [
+    44,
+    59
+   ]
+  ],
+  [
+   "Average velocity over small angle θ from rest with angular acceleration α",
+   [
+    53,
+    122
+   ]
+  ],
+  [
+   "Constant tangential acceleration: KE or speed after n revolutions → tangential acceleration",
+   [
+    77,
+    90,
+    154
+   ]
+  ],
+  [
+   "Ceiling fan switched off: ω falls to a fraction in n rotations, more rotations before rest",
+   [
+    49,
+    152
+   ]
+  ],
+  [
+   "Uniform circular motion: which quantity is constant (kinetic energy)",
+   [
+    54,
+    81,
+    85
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   78,
+   "Bob pushed so it swings to 60° with L = 2 m: v² = 2gL(1−cos60°) = 20, ω = v/L = √5 ≈ 2.24 rad/s; keyed C (2√2.5 = √10) does not match and no option equals √5"
+  ]
+ ],
+ "notes": "No misfiled questions. Families are kept narrow; clock-hand questions are split into single-hand and relative-speed families."
+}

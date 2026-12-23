@@ -1,0 +1,362 @@
+{
+ "chapter": "chemistry__states-of-matter",
+ "range": [
+  1,
+  101
+ ],
+ "types": {
+  "GL": {
+   "name": "Gas laws numericals: Boyle, Charles, Gay-Lussac, combined",
+   "method": "P₁V₁ = P₂V₂ (const T); V₁/T₁ = V₂/T₂ (const P, T in K); P₁V₁/T₁ = P₂V₂/T₂"
+  },
+  "LS": {
+   "name": "Gas laws: statements, equations and graphs",
+   "method": "Recall: Boyle PV = const (PV vs P flat), Charles V ∝ T, Gay-Lussac P ∝ T, Vₜ = V₀(1 + t/273), absolute zero −273.15 °C"
+  },
+  "IG": {
+   "name": "Ideal gas equation PV = nRT",
+   "method": "Solve for n, P, V or T; n = m/M; at fixed P, V, T pressure ∝ n (lightest gas highest); density d = PM/RT"
+  },
+  "MV": {
+   "name": "Molar volume at STP and gas stoichiometry",
+   "method": "1 mol = 22.4 dm³ at STP (22.414 L); n = V/22.4; moles from the balanced equation"
+  },
+  "DP": {
+   "name": "Dalton's law of partial pressures",
+   "method": "pᵢ = xᵢ·P_total; convert masses to moles (m/M) and compare; pᵢ ratio = mole ratio"
+  },
+  "RG": {
+   "name": "Real gases: compressibility factor and deviation",
+   "method": "Z = PV/nRT; V_real = Z × 22.4 at STP; Z > 1 positive deviation (H₂, He)"
+  },
+  "LQ": {
+   "name": "Liquefaction, critical constants and Andrews isotherms",
+   "method": "Higher critical T and stronger forces → easier to liquefy (NH₃, SO₂, Cl₂ easy; O₂, N₂, He hard); CO₂ T_c = 30.98 °C, P_c = 73 atm"
+  },
+  "IF": {
+   "name": "Intermolecular forces",
+   "method": "Non-polar molecules (N₂): only London dispersion forces"
+  },
+  "KT": {
+   "name": "Kinetic theory and ideal gas behaviour",
+   "method": "Recall: KE ∝ T only; ideal gas has no attraction, elastic collisions, does not exist; monatomic gas: translation only"
+  },
+  "VS": {
+   "name": "Liquids: viscosity",
+   "method": "Recall: SI unit of η is N s m⁻² (Pa s); applications of viscosity"
+  }
+ },
+ "q": {
+  "1": "LQ",
+  "2": "IF",
+  "3": "RG",
+  "4": "IG",
+  "5": "GL",
+  "6": "GL",
+  "7": "GL",
+  "8": "LQ",
+  "9": "GL",
+  "10": "DP",
+  "11": "IG",
+  "12": "VS",
+  "13": "DP",
+  "14": "DP",
+  "15": "GL",
+  "16": "LS",
+  "17": "GL",
+  "18": "KT",
+  "19": "GL",
+  "20": "RG",
+  "21": "GL",
+  "22": "IG",
+  "23": "GL",
+  "24": "KT",
+  "25": "IF",
+  "26": "DP",
+  "27": "DP",
+  "28": "DP",
+  "29": "DP",
+  "30": "DP",
+  "31": "MV",
+  "32": "MV",
+  "33": "KT",
+  "34": "DP",
+  "35": "RG",
+  "36": "LS",
+  "37": "IG",
+  "38": "IG",
+  "39": "LS",
+  "40": "MV",
+  "42": "LQ",
+  "43": "DP",
+  "44": "GL",
+  "45": "GL",
+  "46": "RG",
+  "47": "GL",
+  "48": "LS",
+  "49": "IG",
+  "50": "IG",
+  "51": "IG",
+  "52": "DP",
+  "53": "IG",
+  "54": "DP",
+  "55": "GL",
+  "56": "DP",
+  "57": "MV",
+  "58": "GL",
+  "59": "GL",
+  "60": "MV",
+  "61": "RG",
+  "62": "RG",
+  "63": "GL",
+  "64": "VS",
+  "65": "GL",
+  "66": "LS",
+  "67": "LQ",
+  "68": "DP",
+  "69": "GL",
+  "70": "IG",
+  "71": "IG",
+  "72": "GL",
+  "73": "GL",
+  "74": "IG",
+  "75": "MV",
+  "76": "GL",
+  "77": "GL",
+  "78": "GL",
+  "79": "LQ",
+  "80": "MV",
+  "81": "GL",
+  "82": "GL",
+  "83": "GL",
+  "84": "VS",
+  "85": "LS",
+  "86": "MV",
+  "87": "IG",
+  "88": "LQ",
+  "89": "LQ",
+  "90": "GL",
+  "91": "GL",
+  "92": "GL",
+  "93": "GL",
+  "94": "IG",
+  "95": "LQ",
+  "96": "DP",
+  "97": "MV",
+  "98": "IG",
+  "99": "MV",
+  "100": "KT",
+  "101": "KT"
+ },
+ "fam": [
+  [
+   "CO₂ critical temperature / Andrews isotherm temperatures for CO₂",
+   [
+    1,
+    88,
+    95
+   ]
+  ],
+  [
+   "Intermolecular forces present in N₂ (dinitrogen)",
+   [
+    2,
+    25
+   ]
+  ],
+  [
+   "Which gas is difficult (or easy) to liquefy",
+   [
+    8,
+    42,
+    67,
+    89
+   ]
+  ],
+  [
+   "Hot air balloon cools: new volume (Charles' law)",
+   [
+    9,
+    58
+   ]
+  ],
+  [
+   "Charles' law: new volume at constant pressure after a temperature change",
+   [
+    5,
+    6,
+    15,
+    55,
+    69,
+    78,
+    93
+   ]
+  ],
+  [
+   "Charles' law: temperature at which the volume reaches a given value (e.g. doubles)",
+   [
+    63,
+    65,
+    76,
+    91,
+    92
+   ]
+  ],
+  [
+   "Boyle's law: new volume when pressure changes at constant temperature",
+   [
+    17,
+    23,
+    45,
+    47,
+    72,
+    73,
+    81,
+    82
+   ]
+  ],
+  [
+   "Boyle's law: new pressure after compression at constant temperature",
+   [
+    59,
+    90
+   ]
+  ],
+  [
+   "Balloon expands as it rises (2.27 L): final pressure or rise in volume",
+   [
+    77,
+    83
+   ]
+  ],
+  [
+   "Combined gas law: volume or pressure at new P and T (or at STP)",
+   [
+    7,
+    19,
+    21,
+    44
+   ]
+  ],
+  [
+   "Gay-Lussac's law: which relation is correct",
+   [
+    36,
+    66
+   ]
+  ],
+  [
+   "Partial pressure of one gas from masses of a mixture and total pressure",
+   [
+    10,
+    34,
+    43,
+    52,
+    68
+   ]
+  ],
+  [
+   "Ratio of partial pressures for given or equal masses of two gases",
+   [
+    13,
+    27,
+    56
+   ]
+  ],
+  [
+   "Mass ratio (or mass of Ne) needed for equal partial pressures",
+   [
+    14,
+    28
+   ]
+  ],
+  [
+   "Equal (or given) masses of several gases in one container: minimum or maximum partial pressure",
+   [
+    26,
+    29,
+    30
+   ]
+  ],
+  [
+   "Equal masses of gases in separate vessels of same volume and T: highest pressure",
+   [
+    37,
+    51
+   ]
+  ],
+  [
+   "Compressibility factor: which formula",
+   [
+    46,
+    61
+   ]
+  ],
+  [
+   "Molar volume of a real gas at STP from Z",
+   [
+    35,
+    62
+   ]
+  ],
+  [
+   "Number of moles from PV = nRT",
+   [
+    11,
+    49,
+    70
+   ]
+  ],
+  [
+   "Temperature of 2 mol gas from PV = nRT",
+   [
+    22,
+    53
+   ]
+  ],
+  [
+   "Pressure of a gas from PV = nRT (2 mol at 546 K in 44.8 L, etc.)",
+   [
+    71,
+    87,
+    94
+   ]
+  ],
+  [
+   "Volume of n moles of gas at STP",
+   [
+    40,
+    60,
+    80
+   ]
+  ],
+  [
+   "Molar volume at STP: 1 mol = 22.4 dm³ (or moles in 1 m³)",
+   [
+    31,
+    97
+   ]
+  ],
+  [
+   "Volume of gas at STP from combustion (carbon or methane)",
+   [
+    57,
+    86
+   ]
+  ],
+  [
+   "SI unit of coefficient of viscosity",
+   [
+    64,
+    84
+   ]
+  ]
+ ],
+ "doubtful_keys": [
+  [
+   51,
+   "Same mass at constant T and volume: pressure ∝ 1/M, so H₂ (A) is highest, not Cl₂ (D); cf. #37 keyed A"
+  ]
+ ],
+ "notes": "#41 is absent from the sheets (numbering jumps 40 -> 42), so 100 questions; #100 (actual volume of molecules in 20 cm³ water, key 10 cm³) looks odd but was not flagged. #88 key 48.1 °C (CO₂ obeys Boyle's law above it) accepted."
+}
