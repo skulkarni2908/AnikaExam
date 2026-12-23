@@ -1,0 +1,814 @@
+{
+ "chapter": "chemistry__haloalkanes-and-haloarenes",
+ "range": [
+  1,
+  255
+ ],
+ "types": {
+  "N": {
+   "name": "Classification, structure and naming of halides",
+   "method": "Allylic = X on sp3 C next to C=C; benzylic = X on sp3 C next to ring; vinylic = X on sp2 C=C; haloalkyne = X on sp C; haloarene = X on ring; 1°/2°/3° by carbons on C-X; CnH2n+1X"
+  },
+  "PH": {
+   "name": "Physical properties: boiling point, bond strength, density",
+   "method": "BP rises with mass/size: RI > RBr > RCl > RF, CHBr3 > CH2Br2 > CH3Br > CH3Cl; branching lowers BP; C-X bond strength C-F > C-Cl > C-Br > C-I"
+  },
+  "PR": {
+   "name": "Preparation of haloalkanes (alcohols, alkenes, alkanes, halogen exchange product)",
+   "method": "ROH + SOCl2/PCl5/PCl3/HX-ZnCl2; HX to alkene Markovnikov (peroxide HBr anti-Markovnikov); X2 high T on propene = allylic substitution; free-radical halogenation F2 > Cl2 > Br2 > I2; AgF on R-Br gives R-F"
+  },
+  "NR": {
+   "name": "Name reactions: identify the reaction or its reagent",
+   "method": "Finkelstein R-Cl/Br + NaI/dry acetone -> R-I; Swarts R-Cl/Br + AgF/Hg2F2/CoF2 -> R-F; Sandmeyer ArN2+ + CuCl/CuBr/CuCN; Gattermann Cu/HX; Balz-Schiemann HBF4 -> ArF; Wurtz R-X + Na; Fittig Ar-X + Na; Wurtz-Fittig Ar-X + R-X + Na"
+  },
+  "NU": {
+   "name": "Nucleophilic substitution products (ambident nucleophiles, hydrolysis, NH3, ethers)",
+   "method": "KCN -> R-CN (nitrile), AgCN -> R-NC; KNO2 -> R-O-N=O (nitrite), AgNO2 -> R-NO2; aq KOH -> ROH; NH3 -> amine; RONa or dry Ag2O -> ether; CH3COOAg -> ester; gem-dihalide hydrolysis -> carbonyl; follow-on reduction (Na/EtOH, Sn/HCl) to amine"
+  },
+  "SN": {
+   "name": "SN1 / SN2 mechanism: features and reactivity order",
+   "method": "SN2: one step, backside attack, inversion, pentacoordinate TS, rate depends on both, CH3 > 1° > 2° > 3°, polar aprotic (DMSO); SN1: two steps, planar sp2 carbocation, racemisation, 3° > 2° > 1°, polar protic solvent; leaving group R-I > R-Br > R-Cl"
+  },
+  "EL": {
+   "name": "Dehydrohalogenation (elimination) and its products",
+   "method": "Alc. KOH / strong bulky base: beta-H removed; Saytzeff: more substituted alkene major; ease 3° > 2° > 1°, R-I > R-Br > R-Cl; 3° halide + base/NH3 -> alkene"
+  },
+  "MT": {
+   "name": "Reactions with metals: Wurtz, Fittig, Grignard, reduction",
+   "method": "2RX + 2Na -> R-R (mixture of two halides gives 3 alkanes; 3° halides fail); 2ArX + 2Na -> Ar-Ar; RX + Mg/dry ether -> RMgX; RMgX + H2O/ROH/NH3 -> alkane; Zn-Cu/H -> alkane"
+  },
+  "AE": {
+   "name": "Haloarenes: electrophilic substitution (o/p products)",
+   "method": "X is deactivating but o,p-directing: nitration, Cl2/FeCl3, Friedel-Crafts (CH3Cl or CH3COCl/AlCl3) give 2- and 4- products, para major; ArI and ArF not made by direct EAS"
+  },
+  "AN": {
+   "name": "Haloarenes: nucleophilic substitution and low reactivity",
+   "method": "C-X has partial double-bond character (resonance, sp2 C) -> unreactive; o/p NO2 activates (more NO2 = faster, 2,4,6-trinitro + warm water -> picric acid; m-NO2 no help); Dow: NaOH 623 K -> sodium phenoxide -> phenol"
+  },
+  "ST": {
+   "name": "Stereochemistry: chirality, optical activity, racemisation",
+   "method": "Chiral C has 4 different groups; enantiomers are non-superimposable mirror images; racemic mixture zero rotation; SN1 at chiral C racemises, SN2 inverts"
+  },
+  "PC": {
+   "name": "Polyhalogen compounds: uses, toxicity, structures",
+   "method": "Recall: CHCl3 + O2/light -> COCl2 (phosgene); CH2Cl2 paint remover, fumigant, harms cornea; Freon-12 = CCl2F2 refrigerant (R-22 from CHCl3); DDT has 5 Cl, p,p'-structure; BHC gamma = lindane = gammexane; tear gas CCl3NO2; mustard gas no N"
+  }
+ },
+ "q": {
+  "1": "EL",
+  "2": "PR",
+  "3": "AE",
+  "4": "MT",
+  "5": "NU",
+  "6": "NR",
+  "7": "NU",
+  "8": "SN",
+  "9": "PC",
+  "10": "NU",
+  "11": "NR",
+  "12": "AE",
+  "13": "AE",
+  "14": "EL",
+  "15": "SN",
+  "16": "SN",
+  "17": "SN",
+  "18": "EL",
+  "19": "PC",
+  "20": "AE",
+  "21": "SN",
+  "22": "PC",
+  "23": "NU",
+  "24": "EL",
+  "25": "NU",
+  "26": "SN",
+  "27": "AN",
+  "28": "MT",
+  "29": "PR",
+  "30": "EL",
+  "31": "NR",
+  "32": "MT",
+  "33": "SN",
+  "34": "NU",
+  "35": "PH",
+  "36": "N",
+  "37": "NU",
+  "38": "MT",
+  "39": "MT",
+  "40": "ST",
+  "41": "PR",
+  "42": "MT",
+  "43": "NR",
+  "44": "NU",
+  "45": "MT",
+  "46": "N",
+  "47": "PC",
+  "48": "NR",
+  "49": "N",
+  "50": "NU",
+  "51": "SN",
+  "52": "SN",
+  "53": "MT",
+  "54": "SN",
+  "55": "N",
+  "56": "NR",
+  "57": "MT",
+  "58": "PC",
+  "59": "N",
+  "60": "NR",
+  "61": "SN",
+  "62": "ST",
+  "63": "NU",
+  "64": "NU",
+  "65": "NR",
+  "66": "PC",
+  "67": "EL",
+  "68": "NR",
+  "69": "SN",
+  "70": "MT",
+  "71": "PR",
+  "72": "AE",
+  "73": "NU",
+  "74": "SN",
+  "75": "N",
+  "76": "PH",
+  "77": "N",
+  "78": "PC",
+  "79": "AE",
+  "80": "PR",
+  "81": "AE",
+  "82": "NU",
+  "83": "ST",
+  "84": "AE",
+  "85": "AE",
+  "86": "AN",
+  "87": "PR",
+  "88": "AN",
+  "89": "N",
+  "90": "N",
+  "91": "SN",
+  "92": "MT",
+  "93": "NR",
+  "94": "N",
+  "95": "AN",
+  "96": "AN",
+  "97": "NU",
+  "98": "NR",
+  "99": "EL",
+  "100": "N",
+  "101": "N",
+  "102": "PR",
+  "103": "N",
+  "104": "AE",
+  "105": "EL",
+  "106": "NR",
+  "107": "PC",
+  "108": "PR",
+  "109": "PR",
+  "110": "PH",
+  "111": "SN",
+  "112": "NU",
+  "113": "N",
+  "114": "NU",
+  "115": "N",
+  "116": "PH",
+  "117": "PH",
+  "118": "PC",
+  "119": "N",
+  "120": "PC",
+  "121": "EL",
+  "122": "AE",
+  "123": "PC",
+  "124": "NR",
+  "125": "NU",
+  "126": "N",
+  "127": "AN",
+  "128": "PH",
+  "129": "PR",
+  "130": "PH",
+  "131": "AN",
+  "132": "AN",
+  "133": "AE",
+  "134": "NR",
+  "135": "NU",
+  "136": "N",
+  "137": "PC",
+  "138": "N",
+  "139": "EL",
+  "140": "MT",
+  "141": "PR",
+  "142": "N",
+  "143": "NU",
+  "144": "PH",
+  "145": "SN",
+  "146": "PR",
+  "147": "PC",
+  "148": "AN",
+  "149": "N",
+  "150": "NR",
+  "151": "EL",
+  "152": "PC",
+  "153": "PR",
+  "154": "SN",
+  "155": "NR",
+  "156": "AE",
+  "157": "N",
+  "158": "MT",
+  "159": "NU",
+  "160": "PR",
+  "161": "N",
+  "162": "MT",
+  "163": "NU",
+  "164": "NR",
+  "165": "SN",
+  "166": "AN",
+  "167": "NR",
+  "168": "SN",
+  "169": "MT",
+  "170": "MT",
+  "171": "PC",
+  "172": "MT",
+  "173": "AN",
+  "174": "NR",
+  "175": "SN",
+  "176": "NR",
+  "177": "NR",
+  "178": "N",
+  "179": "AN",
+  "180": "AN",
+  "181": "NR",
+  "182": "NU",
+  "183": "PH",
+  "184": "NU",
+  "185": "NU",
+  "186": "N",
+  "187": "NU",
+  "188": "N",
+  "189": "SN",
+  "190": "NR",
+  "191": "EL",
+  "192": "SN",
+  "193": "SN",
+  "194": "N",
+  "195": "SN",
+  "196": "N",
+  "197": "N",
+  "198": "N",
+  "199": "EL",
+  "200": "N",
+  "201": "MT",
+  "202": "NR",
+  "203": "NU",
+  "204": "AE",
+  "205": "PR",
+  "206": "NU",
+  "207": "MT",
+  "208": "NR",
+  "209": "AE",
+  "210": "EL",
+  "211": "PH",
+  "212": "NR",
+  "213": "AE",
+  "214": "MT",
+  "215": "SN",
+  "216": "PC",
+  "217": "PC",
+  "218": "PC",
+  "219": "SN",
+  "220": "PH",
+  "221": "SN",
+  "222": "NR",
+  "223": "MT",
+  "224": "AE",
+  "225": "PH",
+  "226": "NR",
+  "227": "PR",
+  "228": "MT",
+  "229": "PC",
+  "230": "N",
+  "231": "MT",
+  "232": "NR",
+  "233": "PR",
+  "234": "SN",
+  "235": "PC",
+  "236": "PR",
+  "237": "MT",
+  "238": "EL",
+  "239": "SN",
+  "240": "PH",
+  "241": "NU",
+  "242": "NR",
+  "243": "NU",
+  "244": "NR",
+  "245": "PC",
+  "246": "NU",
+  "247": "SN",
+  "248": "EL",
+  "249": "AN",
+  "250": "PC",
+  "251": "NU",
+  "252": "SN",
+  "253": "NU",
+  "254": "EL",
+  "255": "NU"
+ },
+ "fam": [
+  [
+   "Alkyl halide + AgNO2 gives nitroalkane (reagent or product)",
+   [
+    7,
+    10,
+    37,
+    73,
+    184,
+    206,
+    243
+   ]
+  ],
+  [
+   "Alkyl halide + KNO2 gives alkyl nitrite",
+   [
+    34,
+    163
+   ]
+  ],
+  [
+   "Alkyl halide + KCN gives alkyl nitrile (cyanide)",
+   [
+    5,
+    25,
+    97,
+    159
+   ]
+  ],
+  [
+   "Alkyl halide + AgCN gives isocyanide",
+   [
+    50,
+    64
+   ]
+  ],
+  [
+   "Methyl halide + KCN, then Na/C2H5OH: find B (ethylamine)",
+   [
+    112,
+    125,
+    143
+   ]
+  ],
+  [
+   "Bromoethane + silver acetate gives ethyl acetate",
+   [
+    63,
+    114
+   ]
+  ],
+  [
+   "2-halobutane + aqueous KOH/NaOH gives butan-2-ol; ethyl bromide + aq. KOH",
+   [
+    44,
+    82,
+    182
+   ]
+  ],
+  [
+   "Hydrolysis of a gem-dichloropropane (to acetone / aldehyde)",
+   [
+    246,
+    251,
+    255
+   ]
+  ],
+  [
+   "Type of reaction: R-Br + OH- / H2O -> ROH (nucleophilic substitution)",
+   [
+    17,
+    252
+   ]
+  ],
+  [
+   "Finkelstein reaction: R-Cl/R-Br + NaI in dry acetone -> R-I",
+   [
+    6,
+    11,
+    31,
+    106,
+    150,
+    167,
+    212,
+    242,
+    244
+   ]
+  ],
+  [
+   "Swarts reaction: alkyl fluoride from R-Cl/R-Br with AgF, Hg2F2, CoF2",
+   [
+    48,
+    56,
+    124,
+    134,
+    177,
+    181,
+    226,
+    232
+   ]
+  ],
+  [
+   "tert-Butyl bromide + AgF: major product (2-fluoro-2-methylpropane)",
+   [
+    102,
+    109,
+    153,
+    205
+   ]
+  ],
+  [
+   "Sandmeyer reaction: reagent, use, or compound NOT made by it",
+   [
+    60,
+    98,
+    164,
+    174,
+    222
+   ]
+  ],
+  [
+   "Name the sodium coupling: Wurtz, Fittig or Wurtz-Fittig (biphenyl / toluene / alkylbenzene)",
+   [
+    43,
+    65,
+    155,
+    176,
+    190,
+    202,
+    208
+   ]
+  ],
+  [
+   "Mixture of two alkyl halides + Na/dry ether: which alkanes form / which does NOT",
+   [
+    39,
+    57,
+    92,
+    162,
+    207,
+    237
+   ]
+  ],
+  [
+   "Wurtz product of a single alkyl halide (or find the halide from the product)",
+   [
+    4,
+    45,
+    158
+   ]
+  ],
+  [
+   "Which chloride + Na gives 3,4-diethyl-3,4-dimethylhexane",
+   [
+    42,
+    214
+   ]
+  ],
+  [
+   "2n moles of halide + 2n Na: moles of product",
+   [
+    38,
+    140
+   ]
+  ],
+  [
+   "Grignard reagent + water/alcohol/NH3 gives alkane",
+   [
+    28,
+    32,
+    169,
+    201
+   ]
+  ],
+  [
+   "Preparing a Grignard reagent: Mg in dry ether",
+   [
+    53,
+    170,
+    172
+   ]
+  ],
+  [
+   "2-bromobutane / 2-bromopentane / 2-chlorobutane + alc. KOH: Saytzeff alkene",
+   [
+    14,
+    30,
+    67,
+    199
+   ]
+  ],
+  [
+   "1-chlorobutane + alc. KOH gives but-1-ene",
+   [
+    18,
+    254
+   ]
+  ],
+  [
+   "3-Bromo-2-methylpentane + alc. KOH gives 2-methylpent-2-ene",
+   [
+    139,
+    151
+   ]
+  ],
+  [
+   "Order of ease of dehydrohalogenation 3° > 2° > 1°",
+   [
+    121,
+    191
+   ]
+  ],
+  [
+   "tert-Butyl bromide + strong base or alc. NH3 gives isobutylene",
+   [
+    24,
+    210,
+    238
+   ]
+  ],
+  [
+   "Alc. KOH then HBr (with/without peroxide), then next step",
+   [
+    71,
+    233
+   ]
+  ],
+  [
+   "Propene + Cl2/Br2 at high temperature: allylic halide",
+   [
+    141,
+    146
+   ]
+  ],
+  [
+   "Which alkene + HBr gives 1-bromo-1-methylcyclohexane",
+   [
+    87,
+    160
+   ]
+  ],
+  [
+   "Features of SN2 mechanism (which is / is NOT correct)",
+   [
+    15,
+    33,
+    54,
+    111,
+    154,
+    189
+   ]
+  ],
+  [
+   "Features of SN1 mechanism (which is / is NOT correct)",
+   [
+    145,
+    192,
+    195,
+    215
+   ]
+  ],
+  [
+   "Conditions favouring SN1 (bulky groups, polar protic solvent)",
+   [
+    61,
+    69
+   ]
+  ],
+  [
+   "Which alkyl halide reacts fastest / slowest by SN1",
+   [
+    16,
+    52,
+    91,
+    193,
+    221
+   ]
+  ],
+  [
+   "Which alkyl halide reacts fastest by SN2",
+   [
+    51,
+    165,
+    168,
+    175
+   ]
+  ],
+  [
+   "Tertiary halides least reactive / inert towards SN2",
+   [
+    21,
+    26
+   ]
+  ],
+  [
+   "Reactivity order of alkyl halides with ammonia (R-I > R-Br > R-Cl)",
+   [
+    74,
+    219
+   ]
+  ],
+  [
+   "Chlorobenzene + Cl2 / anhydrous FeCl3: major product",
+   [
+    12,
+    85,
+    133,
+    204
+   ]
+  ],
+  [
+   "Chlorobenzene + nitrating mixture: o- and p-chloronitrobenzene",
+   [
+    81,
+    104,
+    122,
+    209
+   ]
+  ],
+  [
+   "Chlorobenzene + acetyl chloride/AlCl3 gives 2- and 4-chloroacetophenone (find A)",
+   [
+    3,
+    72,
+    84,
+    213
+   ]
+  ],
+  [
+   "Find A: A + CH3Cl/AlCl3 gives 2- and 4-chlorotoluene",
+   [
+    79,
+    156
+   ]
+  ],
+  [
+   "Which nitrochlorobenzene has difficulty breaking C-X (meta)",
+   [
+    86,
+    132,
+    148,
+    180
+   ]
+  ],
+  [
+   "Order of reactivity of nitro-substituted chlorobenzenes (C-X cleavage)",
+   [
+    88,
+    95,
+    127,
+    179
+   ]
+  ],
+  [
+   "Substrate that gives 2,4,6-trinitrophenol with warm water",
+   [
+    96,
+    131
+   ]
+  ],
+  [
+   "Chlorobenzene + fused NaOH under pressure: intermediate",
+   [
+    166,
+    173
+   ]
+  ],
+  [
+   "Decreasing BP order CH3Cl, CH3Br, CH2Br2, CHBr3",
+   [
+    35,
+    76,
+    128
+   ]
+  ],
+  [
+   "BP order of halides by halogen (lowest/highest among CH3F...CH3I, RI > RBr > RCl > RF)",
+   [
+    110,
+    130,
+    144,
+    211,
+    240
+   ]
+  ],
+  [
+   "C-X bond strength in CH3-X (C-F strongest)",
+   [
+    116,
+    225
+   ]
+  ],
+  [
+   "Highest BP among isomeric / homologous alkyl halides",
+   [
+    183,
+    220
+   ]
+  ],
+  [
+   "Which is an allylic halide / NOT allylic",
+   [
+    36,
+    49,
+    90,
+    101,
+    126,
+    161,
+    200
+   ]
+  ],
+  [
+   "Which is a benzylic halide / NOT benzylic",
+   [
+    77,
+    100,
+    103,
+    115,
+    142,
+    197,
+    198
+   ]
+  ],
+  [
+   "Which is a vinylic halide",
+   [
+    94,
+    113,
+    157,
+    188
+   ]
+  ],
+  [
+   "Which is a haloalkyne / NOT haloalkyne",
+   [
+    46,
+    119,
+    138,
+    149
+   ]
+  ],
+  [
+   "Hybridisation of carbon bearing X in benzylic / vinylic / haloalkyne halides",
+   [
+    55,
+    89,
+    194,
+    196
+   ]
+  ],
+  [
+   "Which structure is a haloarene",
+   [
+    75,
+    136
+   ]
+  ],
+  [
+   "Chloroform in air and light gives phosgene",
+   [
+    58,
+    66,
+    147
+   ]
+  ],
+  [
+   "Freon-12 / refrigerant CCl2F2",
+   [
+    78,
+    123,
+    229,
+    245
+   ]
+  ],
+  [
+   "Structure of DDT / number of Cl in DDT",
+   [
+    120,
+    137,
+    218
+   ]
+  ],
+  [
+   "Gammexane / lindane / gamma-BHC",
+   [
+    19,
+    22
+   ]
+  ],
+  [
+   "Uses and effects of dichloromethane (eyes, paint remover, fumigant)",
+   [
+    9,
+    217,
+    235
+   ]
+  ]
+ ],
+ "doubtful_keys": [],
+ "notes": "No misfiled questions. #234 (relative SN1 rate of (CH3)2CH-Br, key D = 1.0) depends on the textbook's rate table; not verified, left as is. #244 says 'sodium and dry acetone' (should be NaI in dry acetone), key B Finkelstein is fine. Multi-step questions are typed by their key step: #71/#233 PR, #231 MT, #203 NU, #236 PR."
+}

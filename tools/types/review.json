@@ -104,6 +104,10 @@
    "Numbers 150, 210, 217 do not exist in this chapter. #224 asks for the SI unit of conductivity but no option is SI (key C is Ω⁻¹ cm⁻¹, the common cgs unit); key kept as best available. #225 asks for Al deposited from aqueous AlCl₃ (chemically Al is not deposited from aqueous solution); key fits the intended Faraday calculation. #209 and #215 are the same question; #216 repeats #211 with options shuffled. No misfiled questions."
   ],
   [
+   "chemistry__haloalkanes-and-haloarenes",
+   "No misfiled questions. #234 (relative SN1 rate of (CH3)2CH-Br, key D = 1.0) depends on the textbook's rate table; not verified, left as is. #244 says 'sodium and dry acetone' (should be NaI in dry acetone), key B Finkelstein is fine. Multi-step questions are typed by their key step: #71/#233 PR, #231 MT, #203 NU, #236 PR."
+  ],
+  [
    "chemistry__ionic-equilibrum",
    "#292 does not exist in this chapter (298 questions). 228, 277 -> chemistry__liquid-solution (solubility vs temperature); 276 -> surface chemistry/colloids (precipitating power, Hardy–Schulze). #287 (ammonium acetate pH change) is garbled: pH of CH₃COONH₄ is independent of concentration, so the change should be 0, but key D says 1; left as is, worth a check. #240: key B (H₃O⁺ and H₂O) is a valid conjugate pair, not literally 'conjugate acid and conjugate base' of the reaction; no option gives H₃O⁺/Cl⁻. #8 key assumes H₃PO₄ releases all three H⁺ ([H⁺] = 3×0.02×0.8)."
   ],
