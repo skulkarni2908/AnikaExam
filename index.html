@@ -85,6 +85,11 @@ td.num,th.num{text-align:right}
 @media(max-width:700px){header{gap:8px;padding:8px 12px;flex-wrap:wrap} header h1{font-size:16px} #hdrinfo{display:none} body.testing #acct{display:none} body.testing header h1{display:none} #hqt{font-size:14px!important} #hdrtimer{font-size:15px}}
 .warn{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;max-width:440px;width:calc(100% - 32px);background:var(--warnbg);border:1px solid #e3c685;border-left:5px solid var(--warn);color:#5c3d08;border-radius:10px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
 </style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>.sol{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}.sol .solbody{font-size:15px;line-height:1.6;overflow-x:auto}.sol .solbody img{max-width:100%;height:auto}.sol summary{cursor:pointer;font-weight:600;color:var(--pri)}</style>
 </head>
 <body>
 <header>
@@ -599,6 +604,19 @@ function openPast(id){
   $("#hdrhome").classList.remove("hide");
   renderResult("all");
 }
+/* ---- worked solutions (from the source site), loaded per chapter only when the review is shown ---- */
+const SOLC={};
+function solFile(img){ return "sol/"+img.replace(/_\d+\.jpg$/,"")+".json" }
+async function loadSol(f){ if(!SOLC[f]) SOLC[f]=fetch(f).then(r=>r.ok?r.json():{}).catch(()=>({})); return SOLC[f] }
+function mathify(el){ const go=()=>{ try{ renderMathInElement(el,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false}) }catch(e){} };
+  if(window.renderMathInElement) go(); else { let n=0; const t=setInterval(()=>{ if(window.renderMathInElement||++n>40){ clearInterval(t); go() } },250) } }
+function fillSolutions(){
+  document.querySelectorAll("details.sol").forEach(async d=>{
+    const img=d.dataset.sol, S=await loadSol(solFile(img)), body=d.querySelector(".solbody"), h=S[img];
+    if(!h){ body.textContent="No written solution is available for this question yet."; return }
+    body.classList.remove("muted"); body.innerHTML=h; body.querySelectorAll("a").forEach(a=>{a.target="_blank";a.rel="noopener"}); mathify(body);
+  });
+}
 function renderResult(filter){
   view="result"; document.body.classList.remove("testing");
   const R=T.res, tot=R.length;
@@ -634,8 +652,10 @@ function renderResult(filter){
       <b>Q${i+1}</b> <span class="tag">${SUBJ[r.q.subj]}</span><span class="muted">${esc(CH[r.q.ch].name)} · MHT CET ${esc(r.q.tag)}</span>${r.q.ty?` <span class="tag">${esc(tyName(r.q))}</span>`:""}</div>
       <div><span class="chip ${r.st}">${r.st==="ok"?"Correct":r.st==="bad"?"Wrong":"Skipped"}</span>${T.perQ>0&&T.time[i]>T.perQ?'<span class="chip skip">over time</span>':""}${T.guess[i]?'<span class="chip skip">guessed'+(r.st==="ok"?" · lucky":"")+'</span>':""}Your answer: <b>${r.a||"—"}</b> &nbsp; Correct: <b>${r.q.ans}</b> &nbsp; <span class="muted">${fmt(T.time[i])}</span></div></div>
       <img class="qimg" loading="lazy" src="${esc(r.q.img)}" alt="">
+      <details class="sol" data-sol="${esc(r.q.img.slice(4))}" ${r.st!=="ok"||T.guess[i]?"open":""}><summary>Solution</summary><div class="solbody muted">Loading…</div></details>
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
+  fillSolutions();
   app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{toggleFlag(e.dataset.flag);renderResult(filter)});
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
   const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
@@ -653,7 +673,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.23-1930"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.23-2010"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
