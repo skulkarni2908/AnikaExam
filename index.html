@@ -328,14 +328,14 @@ function renderSetup(){
       <div class="row" style="align-items:flex-end;margin:0 0 10px">
         <label class="f">From year<select id="mfrom">${YEARS.map(y=>`<option ${y===cfg.mockFrom?"selected":""}>${y}</option>`).join("")}</select></label>
         <label class="f">To year<select id="mto">${YEARS.map(y=>`<option ${y===cfg.mockTo?"selected":""}>${y}</option>`).join("")}</select></label>
-        <label class="f">Shift (optional)<select id="mshift"><option value="">Any: mix questions from all shifts in these years</option>${shifts.map(t=>`<option value="${esc(t)}" ${t===sh?"selected":""}>${esc(/Shift$/.test(t)?t:t+" (single paper)")}</option>`).join("")}</select></label>
+        <label class="f">Shift (optional)<select id="mshift" style="width:auto;max-width:100%"><option value="">Any: mix questions from all shifts in these years</option>${shifts.map(t=>`<option value="${esc(t)}" ${t===sh?"selected":""}>${esc(/Shift$/.test(t)?t:t+" (single paper)")}</option>`).join("")}</select></label>
       </div>
       ${sh?`<p style="margin:0 0 10px;padding:8px 10px;border-radius:8px;background:var(--pri2)">You'll sit the actual <b>MHT CET ${esc(sh)}</b> paper: its own questions in each subject, whatever chapters are ticked above. Chapters no longer in the syllabus are included if that paper had them.</p>`:`
       <label style="background:var(--pri2);border:1px solid var(--pri);border-radius:8px;padding:8px 10px;display:block;margin:0 0 10px"><input type="checkbox" id="mweighted" ${cfg.mockWeighted?"checked":""}> <b>Prioritise the most-repeated questions</b> <span class="muted">— picks the question types asked most often across these years, one of each before repeats</span></label>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="mocksplit" ${cfg.mockSplit?"checked":""}> Match the real paper's split: 20% Std XI and 80% Std XII questions in each subject (10 + 40 in a full paper). Chapters that span both years count for either.</label>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="mockold" ${cfg.mockOld?"checked":""}> Include chapters that are no longer in the syllabus (${CH.filter(c=>c.cls===-1).length} chapters, marked in the list above)</label>
       <p class="muted" style="margin:0 0 10px;font-size:13px">Uses the chapters ticked above.</p>`}
-      <div class="row"><label class="f">Paper size<select id="mocksize">${Object.entries(MOCK_SIZES).map(([k,v])=>`<option value="${k}" ${k===cfg.mockSize?"selected":""}>${v.label}</option>`).join("")}</select></label>
+      <div class="row"><label class="f">Paper size<select id="mocksize" style="width:auto;max-width:100%">${Object.entries(MOCK_SIZES).map(([k,v])=>`<option value="${k}" ${k===cfg.mockSize?"selected":""}>${v.label}</option>`).join("")}</select></label>
       <span class="muted" style="font-size:13px">Available${sh?" in this paper":" with your selection"}: Physics ${av[0]}, Chemistry ${av[1]}, Maths ${av[2]}${av.some((a,i)=>a<MS.n)?` <b style="color:var(--warn)">· fewer than ${MS.n} in a subject, so it will use what is there</b>`:""}</span>
       <span class="sp"></span><button class="pri" id="startmock" ${av[0]+av[1]&&av[2]?"":"disabled"}>Start mock paper</button></div></div>`; }
   const tchs = Object.keys(QTCH).map(Number);
@@ -731,7 +731,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-1110"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-1115"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
