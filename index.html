@@ -165,6 +165,38 @@ function toggleFlag(k){
   if(flags.has(k)){ flags.delete(k); if(sb&&user) cloudUnflag(k); else {pend.unflags.push(k);savePend()} }
   else { flags.add(k); pend.unflags=pend.unflags.filter(x=>x!==k); savePend(); if(sb&&user) sb.from("flags").upsert({qkey:k},{onConflict:"user_id,qkey"}).then(()=>{}) }
   LS.set("flags",[...flags]);
+  if(flags.has(k) && !(kchk[k]&&kchk[k].st==="done")) checkKey(k);
+}
+// ---- Gemini key check: runs when a key is flagged (needs sign-in + the check-key function) ----
+let kchk = LS.get("kchk",{});   // qkey -> {st:'wait'|'done'|'err', gemini_ans, agrees, explanation, err, reviewed}
+function saveK(){ LS.set("kchk",kchk) }
+async function checkKey(k){
+  const q=byKeyQ(k); if(!q) return;
+  if(!(sb&&user)){ kchk[k]={st:"err",err:"Sign in to get a Gemini check of this key."}; saveK(); paintChecks(); return }
+  kchk[k]={st:"wait"}; saveK(); paintChecks();
+  try{
+    const r=await sb.functions.invoke("check-key",{body:{qkey:k,key:q.ans}});
+    let d=r.data; if(r.error){ let m=r.error.message; try{ const b=await r.error.context.json(); if(b&&b.error) m=b.error }catch(e){} throw new Error(m) }
+    if(d&&d.error) throw new Error(d.error);
+    kchk[k]={st:"done",...d};
+  }catch(e){ kchk[k]={st:"err",err:"Couldn't check right now ("+String(e.message||e).slice(0,140)+")."} }
+  saveK(); paintChecks();
+}
+function byKeyQ(k){ return Q.find(q=>key(q)===k) }
+function checkBox(k){
+  const c=kchk[k]; if(!c) return "";
+  const base='margin-top:8px;padding:8px 10px;border-radius:6px;font-size:14px;';
+  if(c.st==="wait") return `<div style="${base}background:var(--card2,#f3f0ff)">✦ Gemini is checking this answer key…</div>`;
+  if(c.st==="err") return `<div style="${base}background:var(--warnbg)">${esc(c.err)} <button class="sm" data-recheck="${esc(k)}">Try again</button></div>`;
+  const rv=c.reviewed?`<div style="margin-top:6px"><b>Reviewed:</b> ${esc(c.reviewed)}</div>`:"";
+  const head=c.gemini_ans==null?`✦ Gemini couldn't solve this one from the image.`:
+    c.agrees?`✦ <b style="color:var(--ok)">Gemini agrees with the key (${esc(c.key_ans)}).</b>`:
+    `✦ <b style="color:var(--bad)">Gemini thinks the answer is ${esc(c.gemini_ans)}, not ${esc(c.key_ans)}.</b> <span class="muted">This is Gemini's opinion only; the key changes only after a proper check.</span>`;
+  return `<div style="${base}background:${c.agrees?"var(--okbg)":"var(--warnbg)"}">${head}${c.explanation?`<details style="margin-top:6px"><summary>Gemini's working</summary><div class="kexp">${esc(c.explanation)}</div></details>`:""}${rv}</div>`;
+}
+function paintChecks(){
+  document.querySelectorAll("[data-kchk]").forEach(el=>{ el.innerHTML=checkBox(el.dataset.kchk); mathify(el) });
+  document.querySelectorAll("[data-recheck]").forEach(b=>b.onclick=()=>checkKey(b.dataset.recheck));
 }
 function cloudUnflag(k){ sb.from("flags").delete().eq("qkey",k).then(r=>{ if(r.error){pend.unflags.push(k);savePend()} }) }
 function cloudDelTest(id){ synced.delete(id); LS.set("synced",[...synced]);
@@ -198,6 +230,9 @@ async function syncAll(){
     const remote=new Set(fr.data.map(x=>x.qkey)); const up=[...flags].filter(k=>!remote.has(k));
     if(up.length){ const r=await sb.from("flags").upsert(up.map(k=>({qkey:k})),{onConflict:"user_id,qkey"}); if(r.error) throw r.error }
     remote.forEach(k=>flags.add(k)); LS.set("flags",[...flags]);
+    // 4b. Gemini key checks (table may not exist yet)
+    try{ const kr=await sb.from("key_checks").select("qkey,key_ans,gemini_ans,agrees,explanation,model,reviewed,created_at").order("created_at",{ascending:true});
+      if(!kr.error){ kr.data.forEach(c=>{ kchk[c.qkey]={st:"done",...c} }); saveK() } }catch(e){}
     // 5. settings: newest wins
     const sr=await sb.from("settings").select("cfg,updated_at").maybeSingle(); if(sr.error) throw sr.error;
     const localAt=LS.get("cfgAt",0);
@@ -534,7 +569,7 @@ function renderTest(){
     <div class="row" style="justify-content:space-between"><div><span class="tag">${SUBJ[q.subj]}</span><span class="muted">${esc(CH[q.ch].name)}</span></div><div><span id="qtimer" class="qt muted"></span> &nbsp; <b>Question ${T.i+1}</b> <span class="muted">of ${T.qs.length}</span></div></div>
     <div style="margin-top:12px"><img class="qimg" src="${esc(q.img)}" alt="Question ${T.i+1}"></div>
     <div class="opts">${["A","B","C","D"].map(o=>{const a=T.ans[T.i],lock=T.instant&&a;const c=lock?(o===q.ans?"right":o===a?"wrong":""):(a===o?"sel":"");return `<button class="opt ${c}" data-o="${o}" ${lock?"disabled":""}>${o}</button>`}).join("")}</div>
-    ${T.instant&&T.ans[T.i]?`<div class="fb" style="margin:0 0 12px;padding:10px 12px;border-radius:8px;background:${T.ans[T.i]===q.ans?"var(--okbg)":"var(--badbg)"}"><b style="color:${T.ans[T.i]===q.ans?"var(--ok)":"var(--bad)"}">${T.ans[T.i]===q.ans?"✓ Correct":"✗ Wrong — correct answer is "+q.ans}</b> <span class="muted">· ${esc(q.tag)}</span> &nbsp; <button class="sm" id="fl">${flags.has(key(q))?"✓ Flagged as doubtful":"Key looks wrong? Flag it"}</button></div>`:""}
+    ${T.instant&&T.ans[T.i]?`<div class="fb" style="margin:0 0 12px;padding:10px 12px;border-radius:8px;background:${T.ans[T.i]===q.ans?"var(--okbg)":"var(--badbg)"}"><b style="color:${T.ans[T.i]===q.ans?"var(--ok)":"var(--bad)"}">${T.ans[T.i]===q.ans?"✓ Correct":"✗ Wrong — correct answer is "+q.ans}</b> <span class="muted">· ${esc(q.tag)}</span> &nbsp; <button class="sm" id="fl">${flags.has(key(q))?"✓ Flagged as doubtful":"Key looks wrong? Flag it"}</button><div data-kchk="${esc(key(q))}">${checkBox(key(q))}</div></div>`:""}
     <div class="row"><button id="prev" ${T.i===lo?"disabled":""}>← Previous</button><button id="next" ${T.i===hi-1?"disabled":""}>Next →</button>
       <label><input type="checkbox" id="mk" ${T.mark[T.i]?"checked":""}> Mark for review</label><label title="Tick before answering if you are guessing (key G)"><input type="checkbox" id="gs" ${T.guess[T.i]?"checked":""} ${T.instant&&T.ans[T.i]?"disabled":""}> I'm guessing</label><button id="clr" class="sm" ${T.instant&&T.ans[T.i]?"disabled":""}>Clear answer</button></div>
     <p class="muted" style="margin:10px 0 0;font-size:13px">Keys: A–D to answer, G to tick guessing, ← → to move, M to mark${T.instant?", F to flag the key as doubtful":""}.</p>
@@ -543,7 +578,7 @@ function renderTest(){
     ${legend(statusCounts(lo,hi),true)}
     <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">${SC?(T.sec<T.sections.length-1?"Submit section "+(T.sec+1)+" and go on":"Submit paper"):"Submit test"}</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
-  const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()};
+  const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()}; paintChecks();
   app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
   $("#prev").onclick=()=>go(T.i-1); $("#next").onclick=()=>go(T.i+1);
   $("#mk").onchange=()=>{T.mark[T.i]=$("#mk").checked;renderTest()};
@@ -656,9 +691,9 @@ function renderResult(filter){
       <img class="qimg" loading="lazy" src="${esc(r.q.img)}" alt="">
       ${(D.notes||{})[r.q.img.slice(4)]?`<div style="background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 10px;border-radius:6px;margin-top:8px;font-size:14px"><b>Note on this question:</b> ${esc(D.notes[r.q.img.slice(4)])}</div>`:""}
       <details class="sol" data-sol="${esc(r.q.img.slice(4))}" ${r.st!=="ok"||T.guess[i]?"open":""}><summary>Solution</summary><div class="solbody muted">Loading…</div></details>
-      <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
+      <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button><div data-kchk="${esc(key(r.q))}">${checkBox(key(r.q))}</div></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
-  fillSolutions();
+  fillSolutions(); paintChecks();
   app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{toggleFlag(e.dataset.flag);renderResult(filter)});
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
   const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
@@ -676,7 +711,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.23-2110"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-0840"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
