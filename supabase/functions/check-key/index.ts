@@ -24,6 +24,34 @@ Reply ONLY with JSON: {"answer":"A|B|C|D","explanation":"..."}
 The explanation is a short worked solution (3-8 steps) a Std XII student can follow; write maths in LaTeX inside $...$.
 If the question cannot be answered from the image (missing figure, text cut off), use "answer":"?" and say why.`;
 
+// Models often write LaTeX (\frac, \theta) inside JSON without doubling the backslash. Some of those
+// (\f, \t, \b, \n, \r) are valid JSON escapes, so they would silently turn into control characters.
+// fixTex doubles every lone backslash that starts a LaTeX command, keeping real JSON escapes.
+function fixTex(t: string): string {
+  let o = "";
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i], d = t[i + 1] ?? "", e = t[i + 2] ?? "";
+    if (c !== "\\") { o += c; continue; }
+    if (d === "\\") { o += "\\\\"; i++; continue; }                       // already escaped
+    if (d === '"' || d === "/" || (d === "u" && /^[0-9a-fA-F]{4}$/.test(t.slice(i + 2, i + 6)))) { o += c; continue; }
+    if ("bfnrt".includes(d) && d !== "" && !/[a-zA-Z]/.test(e)) { o += c; continue; }  // a real \n etc.
+    o += "\\\\";                                                           // LaTeX or other: make it literal
+  }
+  return o;
+}
+function readReply(txt: string): { answer?: string; explanation?: string } | null {
+  let t = txt.trim().replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "").trim();
+  const a = t.indexOf("{"), b = t.lastIndexOf("}");
+  if (a >= 0 && b > a) t = t.slice(a, b + 1);
+  for (const cand of [fixTex(t), t]) {
+    try { const o = JSON.parse(cand); if (o && typeof o === "object") return o; } catch (_) { /* try next */ }
+  }
+  const m = txt.match(/"answer"\s*:\s*"\s*([ABCD?])/i) ?? txt.match(/\banswer\s*(?:is|:)?\s*\(?([ABCD])\)?/i);
+  if (!m) return null;
+  const e = txt.match(/"explanation"\s*:\s*"([\s\S]*?)"\s*}?\s*$/);
+  return { answer: m[1].toUpperCase(), explanation: e ? e[1].replace(/\\n(?![a-zA-Z])/g, "\n") : "" };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ error: "POST only" }, 405);
@@ -75,21 +103,24 @@ Deno.serve(async (req) => {
       let r: Response;
       try {
       r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
-        signal: AbortSignal.timeout(25000),
+        signal: AbortSignal.timeout(30000),
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify({
           contents: [{ parts: [{ text: PROMPT }, { inline_data: { mime_type: "image/jpeg", data: b64 } }] }],
-          generationConfig: { responseMimeType: "application/json", temperature: 0, maxOutputTokens: 4096,
+          generationConfig: { responseMimeType: "application/json", temperature: 0, maxOutputTokens: 8192,
             thinkingConfig: ver(m) >= 3 ? { thinkingLevel: "low" } : { thinkingBudget: 1024 } },
         }),
       });
       } catch (e) { lastErr += ` | ${m}: ${String(e).slice(0, 60)}`; continue; }
       if (!r.ok) { lastErr += ` | ${m}: ${r.status} ${(await r.text()).replace(/\s+/g," ").slice(0, 120)}`; continue; }
       const j = await r.json();
-      const txt = j?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
-      try { out = JSON.parse(txt.replace(/^```json|```$/g, "").trim()); used = m; break; }
-      catch { lastErr += ` | ${m}: unreadable reply`; }
+      const txt = (j?.candidates?.[0]?.content?.parts ?? [])
+        .filter((p: { thought?: boolean }) => !p.thought)
+        .map((p: { text?: string }) => p.text ?? "").join("");
+      out = readReply(txt);
+      if (out) { used = m; break; }
+      lastErr += ` | ${m}: unreadable reply (${j?.candidates?.[0]?.finishReason ?? "?"}: ${txt.replace(/\s+/g, " ").slice(0, 80)})`;
     }
     if (!out) return json({ error: "Gemini did not answer. " + lastErr }, 502);
 
