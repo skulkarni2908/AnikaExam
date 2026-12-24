@@ -23,6 +23,7 @@ button.sm{padding:4px 9px;font-size:13px}
 .pill{padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);user-select:none}
 .pill.on{background:var(--pri2);border-color:var(--pri);color:var(--pri);font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 18px}
+.tsub{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:8px 0}.tsub>summary{cursor:pointer;font-size:15px;padding:2px 0}.tgrp{margin:12px 0 4px;font-size:13px;font-weight:600;color:var(--pri);border-bottom:1px solid var(--line);padding-bottom:3px}.tgrp.old{color:#b3261e}
 .chap{display:flex;gap:8px;align-items:center;padding:3px 0}
 .chap span.n{color:var(--mut);margin-left:auto;font-size:13px}
 .sub{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
@@ -292,12 +293,19 @@ function renderSetup(){
   const resumeCard = lv ? `<div class="card" style="border:2px solid var(--pri)"><h2>Unfinished test</h2><p style="margin:0 0 10px">${lv.qs.length} questions, ${lv.ans.filter(Boolean).length} answered, saved ${new Date(lv.savedAt).toLocaleString()}. The timer was paused while you were away.</p><div class="row"><button class="pri" id="resumelive">Resume test</button><button id="droplive">Discard it</button></div></div>` : "";
   let h = resumeCard+ac+`<div class="card"><h2>1 · Subjects</h2><div class="row">`+
     SUBJ.map((s,i)=>`<span class="pill ${cfg.subjects.includes(i)?"on":""}" data-subj="${i}">${s}</span>`).join("")+`</div></div>`;
-  h += `<div class="card"><h2>2 · Topics (chapters)</h2>`;
+  const GRP=[[11,"Std XI"],[0,"Std XI + XII (chapters that span both years)"],[12,"Std XII"],[-1,"Not in the current syllabus (left out by default)"]];
+  const tsel=si=>{ const all=CH.filter(c=>c.subj===si); return `${all.filter(c=>cfg.chapters.includes(c.id)).length} of ${all.length} chapters ticked` };
+  h += `<div class="card" id="topicscard"><h2>2 · Topics (chapters)</h2>
+    <div class="row" style="margin:0 0 6px;gap:6px"><span class="muted" style="font-size:13px;min-width:120px">All subjects:</span><button class="sm" data-gsel="cur">Current syllabus</button><button class="sm" data-gsel="11">Std XI</button><button class="sm" data-gsel="12">Std XII</button><button class="sm" data-gsel="all">All</button><button class="sm" data-gsel="none">None</button>
+    <span class="sp"></span><button class="sm" id="topexp">Expand all</button><button class="sm" id="topcol">Collapse all</button></div>`;
   SUBJ.forEach((s,si)=>{
     if(!cfg.subjects.includes(si)) return;
-    const chs = CH.filter(c=>c.subj===si).sort((a,b)=>(a.cls===-1)-(b.cls===-1));
-    h += `<div class="sub"><h3>${s} <button class="sm" data-cur="${si}">Current syllabus</button><button class="sm" data-c11="${si}">Std XI</button><button class="sm" data-c12="${si}">Std XII</button><button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button></h3><div class="grid">`+
-      chs.map((c,ci)=>`${c.cls===-1&&(ci===0||chs[ci-1].cls!==-1)?`<div style="grid-column:1/-1;margin-top:6px;font-size:12px;font-weight:600;color:#b3261e">Not in the current syllabus (left out by default)</div>`:""}<label class="chap${c.cls===-1?" oldch":""}"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${c.cls===-1?`${esc(c.name)}`:`${esc(c.name)} <span class="muted" style="font-size:11px">${clsTag(c)}</span>`}<span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div></div>`;
+    const open=(cfg.topicsOpen||{})[si];
+    h += `<details class="sub tsub" data-tsub="${si}" ${open?"open":""}><summary><b>${s}</b> <span class="muted" data-tcount="${si}" style="font-size:13px;font-weight:400">· ${tsel(si)}</span></summary>
+      <div class="row" style="margin:8px 0 4px;gap:6px"><span class="muted" style="font-size:13px;min-width:120px">${s} only:</span><button class="sm" data-cur="${si}">Current syllabus</button><button class="sm" data-c11="${si}">Std XI</button><button class="sm" data-c12="${si}">Std XII</button><button class="sm" data-all="${si}">All</button><button class="sm" data-none="${si}">None</button></div>`+
+      GRP.map(([k,lab])=>{ const cs=CH.filter(c=>c.subj===si&&c.cls===k); if(!cs.length) return "";
+        return `<div class="tgrp${k===-1?" old":""}">${lab} <span class="muted" style="font-weight:400">(${cs.length})</span></div><div class="grid">`+
+          cs.map(c=>`<label class="chap${k===-1?" oldch":""}"><input type="checkbox" data-ch="${c.id}" ${cfg.chapters.includes(c.id)?"checked":""}> ${esc(c.name)}<span class="n">${cnt.get(c.id)||0}</span></label>`).join("")+`</div>` }).join("")+`</details>`;
   });
   h += `</div>`;
   h += `<div class="card"><h2>3 · Test options</h2><div class="row" style="align-items:flex-end">
@@ -372,8 +380,8 @@ function renderSetup(){
   // wire
   app.querySelectorAll("[data-subj]").forEach(e=>e.onclick=()=>{const i=+e.dataset.subj;const k=cfg.subjects.indexOf(i);k>=0?cfg.subjects.splice(k,1):cfg.subjects.push(i);save();renderSetup()});
   app.querySelectorAll("[data-ch]").forEach(e=>e.onchange=()=>{const i=+e.dataset.ch;const s=new Set(cfg.chapters);e.checked?s.add(i):s.delete(i);cfg.chapters=[...s];save();updateCount()});
-  app.querySelectorAll("[data-all]").forEach(e=>e.onclick=()=>{const si=+e.dataset.all;const s=new Set(cfg.chapters);CH.filter(c=>c.subj===si).forEach(c=>s.add(c.id));cfg.chapters=[...s];save();renderSetup()});
-  app.querySelectorAll("[data-none]").forEach(e=>e.onclick=()=>{const si=+e.dataset.none;const rm=new Set(CH.filter(c=>c.subj===si).map(c=>c.id));cfg.chapters=cfg.chapters.filter(x=>!rm.has(x));save();renderSetup()});
+  app.querySelectorAll("[data-all]").forEach(e=>e.onclick=()=>selCls(+e.dataset.all,"all"));
+  app.querySelectorAll("[data-none]").forEach(e=>e.onclick=()=>selCls(+e.dataset.none,"none"));
   const bind=(id,fn)=>{$(id).onchange=fn;$(id).oninput=fn};
   const autoMin=()=>{if(cfg.auto){cfg.minutes=Math.round(cfg.n*(cfg.perQ||72)/60);$("#minutes").value=cfg.minutes}};
   bind("#n",()=>{cfg.n=Math.max(1,Math.min(300,+$("#n").value||1));autoMin();save();updateCount()});
@@ -399,8 +407,14 @@ function renderSetup(){
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
   $("#mht").onchange=()=>{cfg.mhtMarks=$("#mht").checked;save()};
-  const selCls=(si,k)=>{ const ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&(c.cls===k||c.cls===0)).map(c=>c.id)); save(); renderSetup() };
-  app.querySelectorAll("[data-cur]").forEach(e=>e.onclick=()=>{ const si=+e.dataset.cur, ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&c.cls!==-1).map(c=>c.id)); save(); renderSetup() });
+  const setSubj=(si,k)=>{ const ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&(k==="all"||(k==="cur"&&c.cls!==-1)||((k===11||k===12)&&(c.cls===k||c.cls===0)))).map(c=>c.id)) };
+  const keepTop=()=>{ save(); renderSetup(); const t=document.getElementById("topicscard"); if(t) t.scrollIntoView() };
+  const selCls=(si,k)=>{ setSubj(si,k); keepTop() };
+  app.querySelectorAll("[data-gsel]").forEach(e=>e.onclick=()=>{ const v=e.dataset.gsel, k=v==="11"?11:v==="12"?12:v; cfg.subjects.forEach(si=>setSubj(si,k)); keepTop() });
+  const setOpen=o=>{ cfg.topicsOpen={}; app.querySelectorAll("[data-tsub]").forEach(d=>{ d.open=o; cfg.topicsOpen[d.dataset.tsub]=o }); save() };
+  $("#topexp").onclick=()=>setOpen(true); $("#topcol").onclick=()=>setOpen(false);
+  app.querySelectorAll("[data-tsub]").forEach(d=>d.addEventListener("toggle",()=>{ cfg.topicsOpen=Object.assign({},cfg.topicsOpen); if(!!cfg.topicsOpen[d.dataset.tsub]!==d.open){ cfg.topicsOpen[d.dataset.tsub]=d.open; save() } }));
+  app.querySelectorAll("[data-cur]").forEach(e=>e.onclick=()=>selCls(+e.dataset.cur,"cur"));
   app.querySelectorAll("[data-c11]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c11,11));
   app.querySelectorAll("[data-c12]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c12,12));
   const mre=()=>{save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
@@ -421,6 +435,7 @@ function renderSetup(){
 function updateCount(){
   const p=pool().length;const s=$("#start");
   s.disabled=!p;s.nextElementSibling.textContent=p.toLocaleString()+" questions match your selection"+(p&&p<cfg.n?` — the test will use all ${p}`:"")+".";
+  app.querySelectorAll("[data-tcount]").forEach(e=>{const si=+e.dataset.tcount,all=CH.filter(c=>c.subj===si);e.textContent="· "+all.filter(c=>cfg.chapters.includes(c.id)).length+" of "+all.length+" chapters ticked"});
   const cnt=counts();app.querySelectorAll("[data-ch]").forEach(e=>{e.parentElement.querySelector(".n").textContent=cnt.get(+e.dataset.ch)||0});
 }
 function save(){LS.set("cfg",cfg);LS.set("cfgAt",Date.now());cloudSaveCfg()}
@@ -731,7 +746,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-1115"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-1350"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
