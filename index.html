@@ -162,6 +162,8 @@ function recountAttempted(){
   getTests().forEach(t=>{ if(t.id>since) (t.items||[]).forEach(it=>attempted.add(it.k)) });
   LS.set("attempted",[...attempted]);
 }
+// re-render without moving the page: keep the same scroll position
+function stay(fn){ const y=window.scrollY; fn(); window.scrollTo(0,y) }
 function toggleFlag(k){
   if(flags.has(k)){ flags.delete(k); if(sb&&user) cloudUnflag(k); else {pend.unflags.push(k);savePend()} }
   else { flags.add(k); pend.unflags=pend.unflags.filter(x=>x!==k); savePend(); if(sb&&user) sb.from("flags").upsert({qkey:k},{onConflict:"user_id,qkey"}).then(()=>{}) }
@@ -378,7 +380,7 @@ function renderSetup(){
   h += `</div>`;
   app.innerHTML = h;
   // wire
-  app.querySelectorAll("[data-subj]").forEach(e=>e.onclick=()=>{const i=+e.dataset.subj;const k=cfg.subjects.indexOf(i);k>=0?cfg.subjects.splice(k,1):cfg.subjects.push(i);save();renderSetup()});
+  app.querySelectorAll("[data-subj]").forEach(e=>e.onclick=()=>{const i=+e.dataset.subj;const k=cfg.subjects.indexOf(i);k>=0?cfg.subjects.splice(k,1):cfg.subjects.push(i);save();stay(renderSetup)});
   app.querySelectorAll("[data-ch]").forEach(e=>e.onchange=()=>{const i=+e.dataset.ch;const s=new Set(cfg.chapters);e.checked?s.add(i):s.delete(i);cfg.chapters=[...s];save();updateCount()});
   app.querySelectorAll("[data-all]").forEach(e=>e.onclick=()=>selCls(+e.dataset.all,"all"));
   app.querySelectorAll("[data-none]").forEach(e=>e.onclick=()=>selCls(+e.dataset.none,"none"));
@@ -399,7 +401,7 @@ function renderSetup(){
   const dl=$("#droplive"); if(dl) dl.onclick=()=>{ if(confirm("Discard the unfinished test?")){ clearLive(); renderSetup() } };
   const sa=$("#showall"); if(sa) sa.onclick=()=>{showAllPast=!showAllPast;renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   const tcd=document.getElementById("typescard"); if(tcd) tcd.addEventListener("toggle",()=>{ if(cfg.typesOpen!==tcd.open){cfg.typesOpen=tcd.open;save();const s=tcd.querySelector("summary .muted");if(s)s.textContent=s.textContent.replace(/click to \w+/,"click to "+(tcd.open?"hide":"show"))} });
-  const tcs=$("#tchsel"); if(tcs) tcs.onchange=()=>{typeCh=+tcs.value;renderSetup();document.getElementById("typescard").scrollIntoView()};
+  const tcs=$("#tchsel"); if(tcs) tcs.onchange=()=>{typeCh=+tcs.value;stay(renderSetup)};
   app.querySelectorAll("[data-prty]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.ty===e.dataset.prty)));
   app.querySelectorAll("[data-prfam]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.fam===+e.dataset.prfam)));
   app.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>openPast(+e.dataset.open));
@@ -408,7 +410,7 @@ function renderSetup(){
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
   $("#mht").onchange=()=>{cfg.mhtMarks=$("#mht").checked;save()};
   const setSubj=(si,k)=>{ const ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&(k==="all"||(k==="cur"&&c.cls!==-1)||((k===11||k===12)&&(c.cls===k||c.cls===0)))).map(c=>c.id)) };
-  const keepTop=()=>{ save(); renderSetup(); const t=document.getElementById("topicscard"); if(t) t.scrollIntoView() };
+  const keepTop=()=>{ save(); stay(renderSetup) };
   const selCls=(si,k)=>{ setSubj(si,k); keepTop() };
   app.querySelectorAll("[data-gsel]").forEach(e=>e.onclick=()=>{ const v=e.dataset.gsel, k=v==="11"?11:v==="12"?12:v; cfg.subjects.forEach(si=>setSubj(si,k)); keepTop() });
   const setOpen=o=>{ cfg.topicsOpen={}; app.querySelectorAll("[data-tsub]").forEach(d=>{ d.open=o; cfg.topicsOpen[d.dataset.tsub]=o }); save() };
@@ -417,7 +419,7 @@ function renderSetup(){
   app.querySelectorAll("[data-cur]").forEach(e=>e.onclick=()=>selCls(+e.dataset.cur,"cur"));
   app.querySelectorAll("[data-c11]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c11,11));
   app.querySelectorAll("[data-c12]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c12,12));
-  const mre=()=>{save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
+  const mre=()=>{save();stay(renderSetup)};
   const mfix=()=>{ if(cfg.mockShift&&!mockShifts().includes(cfg.mockShift)) cfg.mockShift="" };
   $("#mfrom").onchange=()=>{cfg.mockFrom=+$("#mfrom").value;if(cfg.mockTo<cfg.mockFrom)cfg.mockTo=cfg.mockFrom;mfix();mre()};
   $("#mto").onchange=()=>{cfg.mockTo=+$("#mto").value;if(cfg.mockFrom>cfg.mockTo)cfg.mockFrom=cfg.mockTo;mfix();mre()};
@@ -425,7 +427,7 @@ function renderSetup(){
   const mw=$("#mweighted"); if(mw) mw.onchange=()=>{cfg.mockWeighted=mw.checked;save()};
   const mo=$("#mockold"); if(mo) mo.onchange=()=>{cfg.mockOld=mo.checked;mre()};
   const ms=$("#mocksplit"); if(ms) ms.onchange=()=>{cfg.mockSplit=ms.checked;save()};
-  $("#mocksize").onchange=()=>{cfg.mockSize=$("#mocksize").value;save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
+  $("#mocksize").onchange=()=>{cfg.mockSize=$("#mocksize").value;mre()};
   $("#startmock").onclick=()=>startMock();
   $("#weighted").onchange=()=>{cfg.weighted=$("#weighted").checked;save()};
   $("#skipseen").onchange=()=>{cfg.skipSeen=$("#skipseen").checked;save();renderSetup()};
@@ -612,7 +614,7 @@ function renderTest(){
     ${legend(statusCounts(lo,hi),true)}
     <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">${SC?(T.sec<T.sections.length-1?"Submit section "+(T.sec+1)+" and go on":"Submit paper"):"Submit test"}</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
-  const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));renderTest()}; paintChecks(); app.querySelectorAll('.fill').forEach(mathify);
+  const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));stay(renderTest)}; paintChecks(); app.querySelectorAll('.fill').forEach(mathify);
   app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
   $("#prev").onclick=()=>go(T.i-1); $("#next").onclick=()=>go(T.i+1);
   $("#mk").onchange=()=>{T.mark[T.i]=$("#mk").checked;renderTest()};
@@ -729,7 +731,7 @@ function renderResult(filter){
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button><div data-kchk="${esc(key(r.q))}">${checkBox(key(r.q))}</div></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
   app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
   fillSolutions(); paintChecks(); app.querySelectorAll('.fill').forEach(mathify);
-  app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{toggleFlag(e.dataset.flag);renderResult(filter)});
+  app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{ const k=e.dataset.flag; toggleFlag(k); e.textContent=flags.has(k)?"✓ Flagged as doubtful":"Flag answer as doubtful"; paintChecks() });  // update in place: no re-render, no scroll jump
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
   const bp=$("#backpast"); if(bp) bp.onclick=()=>{renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()};
   $("#retry").onclick=()=>{
@@ -746,7 +748,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-1350"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-1400"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
