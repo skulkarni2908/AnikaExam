@@ -15,3 +15,5 @@ For each item:
 Write results as JSON Lines to the output path you are given: one object per item:
 {"img":..., "verdict":"site_ok"|"generated"|"fail", "mine":"A-D or null", "html":"... (generated only)", "note":"optional"}
 Write the file incrementally (append each line as you finish an item) so progress is not lost. When done, reply with just the counts per verdict.
+
+IMPORTANT: `mine` must be the option YOUR working actually arrives at. If your working arrives at none of the options, or you had to assume a misprint to reach the key, the verdict is "fail" (explain in `note`). Never copy the key into `mine`.
