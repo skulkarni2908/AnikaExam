@@ -262,7 +262,7 @@ function fmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m
 function stopTimer(){if(timerH){clearInterval(timerH);timerH=null}$("#hdrtimer").classList.add("hide");$("#hqt").classList.add("hide");hideWarn()}
 
 /* ---------------- Setup ---------------- */
-const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",mockSplit:true,mockOld:false,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
+const cfg = Object.assign({subjects:[0,1,2],chapters:null,n:30,from:YEARS[0],to:YEARS[YEARS.length-1],minutes:36,perQ:72,mockSize:"full",mockSplit:true,mockOld:false,mockFrom:YEARS[0],mockTo:YEARS[YEARS.length-1],mockShift:"",mockWeighted:true,weighted:true,typesOpen:false,instant:true,auto:true,mhtMarks:true,neg:0,skipSeen:false},LS.get("cfg",{}));
 if(!cfg.chapters) cfg.chapters = CH.filter(c=>c.cls!==-1).map(c=>c.id);
 if(!cfg.oldOff){ cfg.chapters = cfg.chapters.filter(id=>CH[id]&&CH[id].cls!==-1); cfg.oldOff=true; try{localStorage.setItem("cfg",JSON.stringify(cfg))}catch(e){} }
 
@@ -322,12 +322,21 @@ function renderSetup(){
     <span class="sp"></span><button id="resetseen" class="sm">Forget attempted questions</button></div>
     <p class="muted" style="margin:10px 0 0">Questions are drawn at random, split evenly across the chosen subjects, and each shows its original exam and year after you submit. Answer keys come from the source PDFs and have not been checked against the official CET Cell key.</p></div>`;
   { const mp=mockPool(); const av=[0,1,2].map(i=>mp.filter(q=>q.subj===i).length); const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full;
+    const shifts=mockShifts(), sh=cfg.mockShift;
     h += `<div class="card" id="mockcard"><h2>MHT CET mock paper <span class="muted" style="font-weight:400">· set up like the real PCM exam</span></h2>
-      <p class="muted" style="margin:0 0 10px">Section 1: Physics + Chemistry, then Section 2: Mathematics, each with its own timer. Section 1 closes when its time is up (or when you submit it) and you cannot go back to it. Maths 2 marks, Physics and Chemistry 1 mark, no negative marking, answers shown only at the end. Uses the chapters and years selected above${cfg.weighted?", most-repeated questions first":""}.</p>
+      <p class="muted" style="margin:0 0 10px">Section 1: Physics + Chemistry, then Section 2: Mathematics, each with its own timer. Section 1 closes when its time is up (or when you submit it) and you cannot go back to it. Maths 2 marks, Physics and Chemistry 1 mark, no negative marking, answers shown only at the end.</p>
+      <div class="row" style="align-items:flex-end;margin:0 0 10px">
+        <label class="f">From year<select id="mfrom">${YEARS.map(y=>`<option ${y===cfg.mockFrom?"selected":""}>${y}</option>`).join("")}</select></label>
+        <label class="f">To year<select id="mto">${YEARS.map(y=>`<option ${y===cfg.mockTo?"selected":""}>${y}</option>`).join("")}</select></label>
+        <label class="f">Shift (optional)<select id="mshift"><option value="">Any: mix questions from all shifts in these years</option>${shifts.map(t=>`<option value="${esc(t)}" ${t===sh?"selected":""}>${esc(/Shift$/.test(t)?t:t+" (single paper)")}</option>`).join("")}</select></label>
+      </div>
+      ${sh?`<p style="margin:0 0 10px;padding:8px 10px;border-radius:8px;background:var(--pri2)">You'll sit the actual <b>MHT CET ${esc(sh)}</b> paper: its own questions in each subject, whatever chapters are ticked above. Chapters no longer in the syllabus are included if that paper had them.</p>`:`
+      <label style="background:var(--pri2);border:1px solid var(--pri);border-radius:8px;padding:8px 10px;display:block;margin:0 0 10px"><input type="checkbox" id="mweighted" ${cfg.mockWeighted?"checked":""}> <b>Prioritise the most-repeated questions</b> <span class="muted">— picks the question types asked most often across these years, one of each before repeats</span></label>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="mocksplit" ${cfg.mockSplit?"checked":""}> Match the real paper's split: 20% Std XI and 80% Std XII questions in each subject (10 + 40 in a full paper). Chapters that span both years count for either.</label>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="mockold" ${cfg.mockOld?"checked":""}> Include chapters that are no longer in the syllabus (${CH.filter(c=>c.cls===-1).length} chapters, marked in the list above)</label>
+      <p class="muted" style="margin:0 0 10px;font-size:13px">Uses the chapters ticked above.</p>`}
       <div class="row"><label class="f">Paper size<select id="mocksize">${Object.entries(MOCK_SIZES).map(([k,v])=>`<option value="${k}" ${k===cfg.mockSize?"selected":""}>${v.label}</option>`).join("")}</select></label>
-      <span class="muted" style="font-size:13px">Available with your selection: Physics ${av[0]}, Chemistry ${av[1]}, Maths ${av[2]}${av.some((a,i)=>a<MS.n)?` <b style="color:var(--warn)">· fewer than ${MS.n} in a subject, so it will use what is there</b>`:""}</span>
+      <span class="muted" style="font-size:13px">Available${sh?" in this paper":" with your selection"}: Physics ${av[0]}, Chemistry ${av[1]}, Maths ${av[2]}${av.some((a,i)=>a<MS.n)?` <b style="color:var(--warn)">· fewer than ${MS.n} in a subject, so it will use what is there</b>`:""}</span>
       <span class="sp"></span><button class="pri" id="startmock" ${av[0]+av[1]&&av[2]?"":"disabled"}>Start mock paper</button></div></div>`; }
   const tchs = Object.keys(QTCH).map(Number);
   if(tchs.length){
@@ -355,8 +364,8 @@ function renderSetup(){
     h += `<div class="muted" style="font-size:12px;margin-bottom:4px">Score % of the latest ${Math.min(40,tests.length)} tests, oldest → newest</div><div style="display:flex;align-items:flex-end;gap:4px;height:96px;border-bottom:1px solid var(--line);margin-bottom:12px">`+
       tests.slice(-40).map(t=>{const p=t.max?Math.max(0,Math.round(t.score/t.max*100)):0;return `<div title="${esc(t.when)}: ${t.score} / ${t.max} (${p}%)" style="flex:1;max-width:34px;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%"><div style="font-size:10px;text-align:center;color:var(--mut);line-height:12px">${p}%</div>${p?`<div style="height:${Math.round(p*0.76)}px;background:var(--pri2);border:1px solid var(--pri);border-bottom:0;border-radius:4px 4px 0 0"></div>`:`<div style="height:10px;border:1px dashed var(--mut);border-bottom:0;border-radius:4px 4px 0 0"></div>`}</div>`}).join("")+`</div>`+
       `<table><tr><th>When</th><th>Subjects</th><th class="num">Qs</th><th class="num">Score</th><th class="num">Accuracy</th><th class="num">Time</th><th></th></tr>`+
-      shown.slice().reverse().map(t=>`<tr><td>${esc(t.when)}</td><td>${esc(t.subjects)}</td><td class="num">${t.n}</td><td class="num">${t.score} / ${t.max}</td><td class="num">${t.acc}%</td><td class="num">${fmt(t.elapsed||0)}</td><td class="num" style="white-space:nowrap"><button class="sm pri" data-open="${t.id}">Review</button> <button class="sm" data-del="${t.id}">Delete</button></td></tr>`).join("")+`</table>`+
-      `<p style="margin:10px 0 0">${tests.length>15?`<button class="sm" id="showall">${showAllPast?"Show latest 15 only":"Show all "+tests.length+" tests"}</button> `:""}<button class="sm" id="clearpast">Delete all saved tests</button></p>`;
+      shown.slice().reverse().map(t=>`<tr><td>${esc(t.when)}</td><td>${esc(t.subjects)}</td><td class="num">${t.n}</td><td class="num">${t.score} / ${t.max}</td><td class="num">${t.acc}%</td><td class="num">${fmt(t.elapsed||0)}</td><td class="num" style="white-space:nowrap"><button class="sm pri" data-open="${t.id}">Review</button></td></tr>`).join("")+`</table>`+
+      `<p style="margin:10px 0 0">${tests.length>15?`<button class="sm" id="showall">${showAllPast?"Show latest 15 only":"Show all "+tests.length+" tests"}</button>`:""}</p>`;
   }
   h += `</div>`;
   app.innerHTML = h;
@@ -386,8 +395,6 @@ function renderSetup(){
   app.querySelectorAll("[data-prty]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.ty===e.dataset.prty)));
   app.querySelectorAll("[data-prfam]").forEach(e=>e.onclick=()=>startTest(Q.filter(q=>q.ch===typeCh&&q.fam===+e.dataset.prfam)));
   app.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>openPast(+e.dataset.open));
-  app.querySelectorAll("[data-del]").forEach(e=>e.onclick=()=>{if(confirm("Delete this saved test?")){cloudDelTest(+e.dataset.del);saveTests(getTests().filter(t=>t.id!==+e.dataset.del));renderSetup();const p=document.getElementById("pasttests");if(p)p.scrollIntoView()}});
-  const cp=$("#clearpast"); if(cp) cp.onclick=()=>{if(confirm("Delete ALL saved tests, here and in your account?")){cloudDelAll();saveTests([]);renderSetup()}};
   $("#from").onchange=()=>{cfg.from=+$("#from").value;if(cfg.to<cfg.from){cfg.to=cfg.from}save();renderSetup()};
   $("#to").onchange=()=>{cfg.to=+$("#to").value;if(cfg.from>cfg.to){cfg.from=cfg.to}save();renderSetup()};
   $("#auto").onchange=()=>{cfg.auto=$("#auto").checked;autoMin();save()};
@@ -396,8 +403,14 @@ function renderSetup(){
   app.querySelectorAll("[data-cur]").forEach(e=>e.onclick=()=>{ const si=+e.dataset.cur, ids=CH.filter(c=>c.subj===si).map(c=>c.id); cfg.chapters=cfg.chapters.filter(id=>!ids.includes(id)).concat(CH.filter(c=>c.subj===si&&c.cls!==-1).map(c=>c.id)); save(); renderSetup() });
   app.querySelectorAll("[data-c11]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c11,11));
   app.querySelectorAll("[data-c12]").forEach(e=>e.onclick=()=>selCls(+e.dataset.c12,12));
-  $("#mockold").onchange=()=>{cfg.mockOld=$("#mockold").checked;save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
-  $("#mocksplit").onchange=()=>{cfg.mockSplit=$("#mocksplit").checked;save()};
+  const mre=()=>{save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
+  const mfix=()=>{ if(cfg.mockShift&&!mockShifts().includes(cfg.mockShift)) cfg.mockShift="" };
+  $("#mfrom").onchange=()=>{cfg.mockFrom=+$("#mfrom").value;if(cfg.mockTo<cfg.mockFrom)cfg.mockTo=cfg.mockFrom;mfix();mre()};
+  $("#mto").onchange=()=>{cfg.mockTo=+$("#mto").value;if(cfg.mockFrom>cfg.mockTo)cfg.mockFrom=cfg.mockTo;mfix();mre()};
+  $("#mshift").onchange=()=>{cfg.mockShift=$("#mshift").value;mre()};
+  const mw=$("#mweighted"); if(mw) mw.onchange=()=>{cfg.mockWeighted=mw.checked;save()};
+  const mo=$("#mockold"); if(mo) mo.onchange=()=>{cfg.mockOld=mo.checked;mre()};
+  const ms=$("#mocksplit"); if(ms) ms.onchange=()=>{cfg.mockSplit=ms.checked;save()};
   $("#mocksize").onchange=()=>{cfg.mockSize=$("#mocksize").value;save();renderSetup();document.getElementById("mockcard").scrollIntoView()};
   $("#startmock").onclick=()=>startMock();
   $("#weighted").onchange=()=>{cfg.weighted=$("#weighted").checked;save()};
@@ -446,21 +459,26 @@ function startTest(preset){
   window.onbeforeunload=e=>{if(T&&!T.done){e.preventDefault();e.returnValue=""}};
 }
 const MOCK_SIZES={full:{label:"Full paper: 50 + 50 + 50 questions, 90 + 90 min",n:50,min:90},half:{label:"Half paper: 25 + 25 + 25, 45 + 45 min",n:25,min:45},short:{label:"Short paper: 10 + 10 + 10, 18 + 18 min",n:10,min:18}};
-function mockPool(){ const chs=new Set(cfg.chapters); return Q.filter(q=>chs.has(q.ch)&&(cfg.mockOld||CH[q.ch].cls!==-1)&&q.year>=cfg.from&&q.year<=cfg.to&&(!cfg.skipSeen||!attempted.has(key(q)))) }
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function shiftSort(t){ const m=t.match(/^(\d{4})(?: (\d+)\w* (\w+) (Morning|Evening))?/); return m?(+m[1])*1e4+(m[3]?(MONTHS.indexOf(m[3])+1)*100+(+m[2])*2+(m[4]==="Evening"?1:0):0):0 }
+function mockShifts(){ return [...new Set(Q.filter(q=>q.year>=cfg.mockFrom&&q.year<=cfg.mockTo).map(q=>q.tag))].sort((a,b)=>shiftSort(a)-shiftSort(b)) }
+function mockPool(){ if(cfg.mockShift) return Q.filter(q=>q.tag===cfg.mockShift);
+  const chs=new Set(cfg.chapters); return Q.filter(q=>chs.has(q.ch)&&(cfg.mockOld||CH[q.ch].cls!==-1)&&q.year>=cfg.mockFrom&&q.year<=cfg.mockTo&&(!cfg.skipSeen||!attempted.has(key(q)))) }
 function startMock(){
   const MS=MOCK_SIZES[cfg.mockSize]||MOCK_SIZES.full, P=mockPool();
-  const ord=a=>cfg.weighted?weightedOrder(a):shuffle(a);
-  const take=i=>{ const a=P.filter(q=>q.subj===i); if(!cfg.mockSplit) return ord(a).slice(0,MS.n);
+  const W=!cfg.mockShift&&cfg.mockWeighted;
+  const ord=a=>W?weightedOrder(a):shuffle(a);
+  const take=i=>{ const a=P.filter(q=>q.subj===i); if(cfg.mockShift||!cfg.mockSplit) return ord(a).slice(0,MS.n);
     const n11=Math.round(MS.n*0.2), x11=ord(a.filter(q=>CH[q.ch].cls===11)), x12=ord(a.filter(q=>CH[q.ch].cls===12)), xb=ord(a.filter(q=>CH[q.ch].cls===0));
     let s11=x11.slice(0,n11); const bothUsed=xb.slice(0,n11-s11.length); s11=s11.concat(bothUsed);
     const restB=xb.slice(bothUsed.length); let s12=ord(x12.concat(restB)).slice(0,MS.n-s11.length);
     let out=s11.concat(s12); if(out.length<MS.n){ const have=new Set(out); out=out.concat(ord(a.filter(q=>!have.has(q))).slice(0,MS.n-out.length)) }  // top up if a year is short
     return out };
   const ph=take(0), ch=take(1), ma=take(2);
-  const s1=cfg.weighted?byWeight(ph.concat(ch)):ph.concat(ch), s2=cfg.weighted?byWeight(ma):ma;
+  const s1=W?byWeight(ph.concat(ch)):ph.concat(ch), s2=W?byWeight(ma):ma;
   if(!s1.length||!s2.length) return;
   const qs=s1.concat(s2), lim=MS.min*60;
-  T={mock:true,instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
+  T={mock:true,paper:cfg.mockShift||"",instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
      sections:[{name:"Physics + Chemistry",a:0,b:s1.length,limit:lim,perQ:cfg.perQ>0?lim/s1.length:0,start:Date.now(),used:0},{name:"Mathematics",a:s1.length,b:qs.length,limit:lim,perQ:cfg.perQ>0?lim/s2.length:0,start:0,used:0}],sec:0};
   T.perQ=T.sections[0].perQ;
   renderTest(); runTimers();
@@ -619,7 +637,7 @@ function finish(timeUp){
   LS.set("attempted",[...attempted]);
   const att=T.res.filter(r=>r.st!=="skip").length, ok=T.res.filter(r=>r.st==="ok").length;
   const tests=getTests();
-  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:(T.sections?"Mock paper: ":"")+[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
+  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:(T.sections?"Mock paper"+(T.paper?" ("+T.paper+")":"")+": ":"")+[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
     elapsed:Math.round(T.elapsed),limit:T.limit,mock:T.sections?T.sections.map(c=>({name:c.name,a:c.a,b:c.b,limit:c.limit,used:Math.round(c.used),timeUp:!!c.timeUp})):undefined,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
     items:T.qs.map((q,i)=>({k:key(q),a:T.ans[i],t:Math.round(T.time[i]),m:T.mark[i]?1:0,g:T.guess[i]?1:0}))});
   saveTests(tests); syncAll();
@@ -713,7 +731,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-0900"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-1110"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>

@@ -50,19 +50,19 @@ Deno.serve(async (req) => {
     const apiKey = Deno.env.get("GEMINI_API_KEY");
     if (!apiKey) return json({ error: "GEMINI_API_KEY is not set on the server" }, 500);
     // Ask Gemini which models this key can use today, newest "flash" first (model names keep changing).
+    const ver = (n: string) => parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) ?? [])[1] ?? "0");
     let models: string[] = [];
     try {
       const lr = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": apiKey } });
       if (lr.ok) {
         const lj = await lr.json();
-        const ver = (n: string) => parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) ?? [])[1] ?? "0");
-        models = (lj.models ?? [])
+        // Fastest first: newest "flash-lite", then newest "flash". Old/preview/experimental names skipped.
+        const names: string[] = (lj.models ?? [])
           .filter((m: { name: string; supportedGenerationMethods?: string[] }) =>
-            (m.supportedGenerationMethods ?? []).includes("generateContent") &&
-            /gemini-[\d.]+-flash(-\d+)?$/.test(m.name.replace("models/", "")))
-          .map((m: { name: string }) => m.name.replace("models/", ""))
-          .sort((a: string, b: string) => ver(b) - ver(a))
-          .slice(0, 3);
+            (m.supportedGenerationMethods ?? []).includes("generateContent"))
+          .map((m: { name: string }) => m.name.replace("models/", ""));
+        const pick = (re: RegExp) => names.filter((n) => re.test(n)).sort((x, y) => ver(y) - ver(x));
+        models = [...pick(/^gemini-[\d.]+-flash-lite$/).slice(0, 1), ...pick(/^gemini-[\d.]+-flash$/).slice(0, 2)];
       }
     } catch (_) { /* fall back below */ }
     const pinned = Deno.env.get("GEMINI_MODEL");
@@ -71,16 +71,17 @@ Deno.serve(async (req) => {
     const t0 = Date.now();
     let out: { answer?: string; explanation?: string } | null = null, used = "", lastErr = "";
     for (const m of models) {
-      if (Date.now() - t0 > 100000) { lastErr += " | out of time"; break; }
+      if (Date.now() - t0 > 90000) { lastErr += " | out of time"; break; }
       let r: Response;
       try {
       r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
-        signal: AbortSignal.timeout(40000),
+        signal: AbortSignal.timeout(25000),
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify({
           contents: [{ parts: [{ text: PROMPT }, { inline_data: { mime_type: "image/jpeg", data: b64 } }] }],
-          generationConfig: { responseMimeType: "application/json", temperature: 0 },
+          generationConfig: { responseMimeType: "application/json", temperature: 0, maxOutputTokens: 4096,
+            thinkingConfig: ver(m) >= 3 ? { thinkingLevel: "low" } : { thinkingBudget: 1024 } },
         }),
       });
       } catch (e) { lastErr += ` | ${m}: ${String(e).slice(0, 60)}`; continue; }
