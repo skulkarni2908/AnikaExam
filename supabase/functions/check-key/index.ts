@@ -62,15 +62,20 @@ Deno.serve(async (req) => {
             /gemini-[\d.]+-flash(-\d+)?$/.test(m.name.replace("models/", "")))
           .map((m: { name: string }) => m.name.replace("models/", ""))
           .sort((a: string, b: string) => ver(b) - ver(a))
-          .slice(0, 4);
+          .slice(0, 3);
       }
     } catch (_) { /* fall back below */ }
     const pinned = Deno.env.get("GEMINI_MODEL");
     if (pinned) models.unshift(pinned);
     if (!models.length) models = ["gemini-flash-latest"];
+    const t0 = Date.now();
     let out: { answer?: string; explanation?: string } | null = null, used = "", lastErr = "";
     for (const m of models) {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
+      if (Date.now() - t0 > 100000) { lastErr += " | out of time"; break; }
+      let r: Response;
+      try {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
+        signal: AbortSignal.timeout(40000),
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify({
@@ -78,6 +83,7 @@ Deno.serve(async (req) => {
           generationConfig: { responseMimeType: "application/json", temperature: 0 },
         }),
       });
+      } catch (e) { lastErr += ` | ${m}: ${String(e).slice(0, 60)}`; continue; }
       if (!r.ok) { lastErr += ` | ${m}: ${r.status} ${(await r.text()).replace(/\s+/g," ").slice(0, 120)}`; continue; }
       const j = await r.json();
       const txt = j?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
