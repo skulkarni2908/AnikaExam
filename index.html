@@ -495,7 +495,7 @@ function startMock(){
   const s1=W?byWeight(ph.concat(ch)):ph.concat(ch), s2=W?byWeight(ma):ma;
   if(!s1.length||!s2.length) return;
   const qs=s1.concat(s2), lim=MS.min*60;
-  T={mock:true,paper:cfg.mockShift||"",instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
+  T={mock:true,paper:cfg.mockShift||"",mw:W,size:cfg.mockSize,instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
      sections:[{name:"Physics + Chemistry",a:0,b:s1.length,limit:lim,perQ:cfg.perQ>0?lim/s1.length:0,start:Date.now(),used:0},{name:"Mathematics",a:s1.length,b:qs.length,limit:lim,perQ:cfg.perQ>0?lim/s2.length:0,start:0,used:0}],sec:0};
   T.perQ=T.sections[0].perQ;
   renderTest(); runTimers();
@@ -654,7 +654,7 @@ function finish(timeUp){
   LS.set("attempted",[...attempted]);
   const att=T.res.filter(r=>r.st!=="skip").length, ok=T.res.filter(r=>r.st==="ok").length;
   const tests=getTests();
-  tests.push({id:Date.now(),when:new Date().toLocaleString(),subjects:(T.sections?"Mock paper"+(T.paper?" ("+T.paper+")":"")+": ":"")+[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
+  tests.push({id:Date.now(),when:new Date().toLocaleString(),paper:T.paper||undefined,mw:T.mw||undefined,size:T.size||undefined,subjects:(T.sections?"Mock paper"+(T.paper?" ("+T.paper+")":"")+": ":"")+[...new Set(T.qs.map(q=>SUBJ[q.subj]))].join(", "),n:T.qs.length,score:T.score,max,acc:att?Math.round(ok/att*100):0,
     elapsed:Math.round(T.elapsed),limit:T.limit,mock:T.sections?T.sections.map(c=>({name:c.name,a:c.a,b:c.b,limit:c.limit,used:Math.round(c.used),timeUp:!!c.timeUp})):undefined,perQ:T.perQ,neg:T.neg,mht:T.mht,timeUp:!!T.timeUp,
     items:T.qs.map((q,i)=>({k:key(q),a:T.ans[i],t:Math.round(T.time[i]),m:T.mark[i]?1:0,g:T.guess[i]?1:0}))});
   saveTests(tests); syncAll();
@@ -672,7 +672,7 @@ function openPast(id){
   const items=rec.items.map(it=>({it,q:byKey.get(it.k)})).filter(x=>x.q);
   stopTimer(); window.onbeforeunload=null;
   T={guess:items.map(x=>!!x.it.g),qs:items.map(x=>x.q),ans:items.map(x=>x.it.a),mark:items.map(x=>!!x.it.m),time:items.map(x=>x.it.t),i:0,started:0,limit:rec.limit,done:true,
-     neg:rec.neg,mht:rec.mht,perQ:rec.perQ,warned:[],last:0,elapsed:rec.elapsed,timeUp:rec.timeUp,past:true,when:rec.when,sections:rec.mock&&items.length===rec.items.length?rec.mock:undefined};
+     neg:rec.neg,mht:rec.mht,perQ:rec.perQ,warned:[],last:0,elapsed:rec.elapsed,timeUp:rec.timeUp,past:true,when:rec.when,paper:rec.paper,mw:rec.mw,size:rec.size||(rec.mock&&rec.n>=140?"full":""),sections:rec.mock&&items.length===rec.items.length?rec.mock:undefined};
   gradeInto(T);
   $("#hdrhome").classList.remove("hide");
   renderResult("all");
@@ -689,6 +689,19 @@ function fillSolutions(){
     if(!h){ body.textContent="No written solution is available for this question yet."; return }
     body.classList.remove("muted"); body.innerHTML=h; body.querySelectorAll("a").forEach(a=>{a.target="_blank";a.rel="noopener"}); mathify(body);
   });
+}
+/* Estimated percentile (full mock papers only). No official marks-vs-percentile data exists; this band
+   spans the coaching-site estimates for 2024-26 (Careers360, Shiksha, CollegeDekho, Collegedunia), lowest to highest. */
+const PCT=[[60,62,80],[80,84,90],[90,87,93],[100,90,96],[110,93,96.5],[120,96,97.5],[130,97,98.5],[140,97.3,99],[150,97.5,99.5],[160,99.3,99.8],[170,99.6,99.9],[180,99.8,99.95],[200,99.9,100]];
+function pctAt(m,j){ if(m<=PCT[0][0]) return PCT[0][j]; for(let i=1;i<PCT.length;i++){ const a=PCT[i-1],b=PCT[i]; if(m<=b[0]) return a[j]+(b[j]-a[j])*(m-a[0])/(b[0]-a[0]) } return PCT[PCT.length-1][j] }
+function pctCard(){
+  if(!(T.sections&&T.size==="full"&&T.qs.length>=140&&T.max>0)) return "";
+  const m=Math.max(0,T.score)/T.max*200, lowM=m-(T.mw?5:0);
+  const f=v=>v>=99?(Math.floor(v*10)/10).toFixed(1):String(Math.floor(v));
+  const g=v=>v>=99?(Math.ceil(v*10)/10).toFixed(1):String(Math.ceil(v));
+  const txt = m<60 ? "below ~70" : lowM<60 ? `below 70 – ${g(pctAt(m,2))}` : `~${f(pctAt(lowM,1))} – ${g(pctAt(m,2))}`;
+  return `<div class="card"><h2>Estimated MHT CET percentile</h2><div class="row" style="align-items:baseline;gap:14px"><b style="font-size:26px">${txt}</b><span class="muted">for ${Math.round(m*10)/10} / 200${T.max!==200?` (scaled from ${T.score} / ${T.max})`:""}</span></div>
+    <p class="muted" style="margin:8px 0 0;font-size:13px">A rough guide only. The CET Cell publishes no marks-vs-percentile data, so this range spans the coaching-site estimates (2024–26) from lowest to highest. Real percentiles also depend on your shift.${T.mw?" This paper favoured the most-repeated questions, which makes it easier than a real one, so the low end is stretched further.":""} Previous-year questions you may have seen before can make it read high.</p></div>`;
 }
 function renderResult(filter){
   view="result"; document.body.classList.remove("testing");
@@ -714,6 +727,7 @@ function renderResult(filter){
     ${(()=>{const g=R.filter((r,i)=>T.guess[i]),gr=g.filter(r=>r.st==="ok").length,ga=g.filter(r=>r.st!=="skip").length;return g.length?`<div class="stat"><span class="muted">Guessed</span><b>${g.length}</b></div><div class="stat"><span class="muted">Guesses that were right</span><b>${gr} / ${ga}${ga?" ("+Math.round(gr/ga*100)+"%)":""}</b></div><div class="stat"><span class="muted">Solved properly (right, not guessed)</span><b style="color:var(--ok)">${R.filter((r,i)=>r.st==="ok"&&!T.guess[i]).length}</b></div>`:""})()}
     ${T.perQ>0?`<div class="stat"><span class="muted">Over ${fmt(T.perQ)} limit</span><b>${T.time.filter(x=>x>T.perQ).length}</b></div>`:""}</div>
     <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button>${T.past?'<button id="backpast">← Past tests</button>':""}<button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
+    ${pctCard()}
     <div class="card"><h2>By subject</h2><table><tr><th>Subject</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Accuracy</th></tr>${subjRows}</table></div>
     <div class="card"><h2>By chapter <span class="muted" style="font-weight:400">(weakest first)</span></h2><table><tr><th>Chapter</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th>Right %</th></tr>${chRows}</table></div>
     ${T.sections?`<div class="card"><h2>By section</h2><table><tr><th>Section</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Time used</th></tr>${T.sections.map(c=>{const r=R.slice(c.a,c.b);const sc=r.reduce((t,x)=>t+(x.st==="ok"?x.m:0),0),mx=r.reduce((t,x)=>t+x.m,0);return `<tr><td>${esc(c.name)}${c.timeUp?' <span class="chip bad">time up</span>':""}</td><td class="num">${r.length}</td><td class="num">${r.filter(x=>x.st==="ok").length}</td><td class="num">${r.filter(x=>x.st==="bad").length}</td><td class="num">${r.filter(x=>x.st==="skip").length}</td><td class="num">${sc} / ${mx}</td><td class="num">${fmt(c.used||0)} / ${fmt(c.limit)}</td></tr>`}).join("")}</table></div>`:""}
@@ -748,7 +762,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-1400"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2026.12.24-2105"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
