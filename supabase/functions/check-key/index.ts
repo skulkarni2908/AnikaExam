@@ -49,7 +49,25 @@ Deno.serve(async (req) => {
 
     const apiKey = Deno.env.get("GEMINI_API_KEY");
     if (!apiKey) return json({ error: "GEMINI_API_KEY is not set on the server" }, 500);
-    const models = [Deno.env.get("GEMINI_MODEL"), "gemini-3.8-flash", "gemini-3.7-flash", "gemini-2.5-flash"].filter(Boolean) as string[];
+    // Ask Gemini which models this key can use today, newest "flash" first (model names keep changing).
+    let models: string[] = [];
+    try {
+      const lr = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": apiKey } });
+      if (lr.ok) {
+        const lj = await lr.json();
+        const ver = (n: string) => parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) ?? [])[1] ?? "0");
+        models = (lj.models ?? [])
+          .filter((m: { name: string; supportedGenerationMethods?: string[] }) =>
+            (m.supportedGenerationMethods ?? []).includes("generateContent") &&
+            /gemini-[\d.]+-flash(-\d+)?$/.test(m.name.replace("models/", "")))
+          .map((m: { name: string }) => m.name.replace("models/", ""))
+          .sort((a: string, b: string) => ver(b) - ver(a))
+          .slice(0, 4);
+      }
+    } catch (_) { /* fall back below */ }
+    const pinned = Deno.env.get("GEMINI_MODEL");
+    if (pinned) models.unshift(pinned);
+    if (!models.length) models = ["gemini-flash-latest"];
     let out: { answer?: string; explanation?: string } | null = null, used = "", lastErr = "";
     for (const m of models) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
@@ -60,11 +78,11 @@ Deno.serve(async (req) => {
           generationConfig: { responseMimeType: "application/json", temperature: 0 },
         }),
       });
-      if (!r.ok) { lastErr = `${m}: ${r.status} ${(await r.text()).slice(0, 200)}`; continue; }
+      if (!r.ok) { lastErr += ` | ${m}: ${r.status} ${(await r.text()).replace(/\s+/g," ").slice(0, 120)}`; continue; }
       const j = await r.json();
       const txt = j?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
       try { out = JSON.parse(txt.replace(/^```json|```$/g, "").trim()); used = m; break; }
-      catch { lastErr = `${m}: unreadable reply`; }
+      catch { lastErr += ` | ${m}: unreadable reply`; }
     }
     if (!out) return json({ error: "Gemini did not answer. " + lastErr }, 502);
 
