@@ -1,12 +1,21 @@
-# Supabase free projects pause after about a week with no activity. This reads one tiny row twice a week.
+# Supabase free projects pause when they see "insufficient activity" for 7 days.
+# Twice a week was not enough (warning on 31 Dec 2026), so this runs daily and touches
+# the database, auth and storage each time.
 name: keep-supabase-awake
 on:
-  schedule: [{cron: "17 4 * * 1,4"}]
+  schedule: [{cron: "17 4 * * *"}]
   workflow_dispatch:
 jobs:
   ping:
     runs-on: ubuntu-latest
+    env:
+      URL: https://tajpyyfldnabhjxbpugh.supabase.co
+      KEY: sb_publishable_JLDFJMtCDJs78-vRVJN7xA_J8BObxSb
     steps:
       - run: |
-          curl -fsS "https://tajpyyfldnabhjxbpugh.supabase.co/rest/v1/keepalive?select=id&limit=1" \
-            -H "apikey: sb_publishable_JLDFJMtCDJs78-vRVJN7xA_J8BObxSb"
+          for i in 1 2 3; do
+            curl -fsS "$URL/rest/v1/keepalive?select=id&limit=1" -H "apikey: $KEY"; echo
+            sleep 5
+          done
+          curl -fsS "$URL/auth/v1/settings" -H "apikey: $KEY" -o /dev/null -w "auth %{http_code}\n"
+          curl -sS "$URL/storage/v1/bucket" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -o /dev/null -w "storage %{http_code}\n"
