@@ -730,7 +730,7 @@ function renderResult(filter){
     <div class="stat"><span class="muted">Accuracy (attempted)</span><b>${att?Math.round(ok/att*100):0}%</b></div>
     <div class="stat"><span class="muted">Time used</span><b>${fmt(T.elapsed)}</b></div>
     <div class="stat"><span class="muted">Avg per question</span><b>${fmt(tavg)}</b></div>
-    ${(()=>{const g=R.filter((r,i)=>T.guess[i]),gr=g.filter(r=>r.st==="ok").length,ga=g.filter(r=>r.st!=="skip").length;return g.length?`<div class="stat"><span class="muted">Guessed</span><b>${g.length}</b></div><div class="stat"><span class="muted">Guesses that were right</span><b>${gr} / ${ga}${ga?" ("+Math.round(gr/ga*100)+"%)":""}</b></div><div class="stat"><span class="muted">Solved properly (right, not guessed)</span><b style="color:var(--ok)">${R.filter((r,i)=>r.st==="ok"&&!T.guess[i]).length}</b></div>`:""})()}
+    ${(()=>{const g=R.filter((r,i)=>T.guess[i]),gr=g.filter(r=>r.st==="ok").length,ga=g.filter(r=>r.st!=="skip").length;return g.length?`<div class="stat"><span class="muted">Guessed</span><b>${g.length}</b></div><div class="stat"><span class="muted">Guesses that were right</span><b>${gr} / ${ga}${ga?" ("+Math.round(gr/ga*100)+"%)":""}</b></div>${(()=>{const gm=R.filter((r,i)=>T.guess[i]&&r.st==="ok"), tot=gm.reduce((t,r)=>t+r.m,0), by=SUBJ.map((n,si)=>[n,gm.filter(r=>r.q.subj===si).reduce((t,r)=>t+r.m,0)]).filter(([n,v])=>R.some(r=>SUBJ[r.q.subj]===n));return `<div class="stat"><span class="muted">Marks from guesses</span><b style="color:var(--warn)">${tot} of ${T.score}</b><span class="muted" style="font-size:12px">${by.map(([n,v])=>n+" "+v).join(" · ")}</span></div><div class="stat"><span class="muted">Score without guesses</span><b>${Math.round((T.score-tot)*100)/100} / ${T.max}</b></div>`})()}<div class="stat"><span class="muted">Solved properly (right, not guessed)</span><b style="color:var(--ok)">${R.filter((r,i)=>r.st==="ok"&&!T.guess[i]).length}</b></div>`:""})()}
     ${T.perQ>0?`<div class="stat"><span class="muted">Over ${fmt(T.perQ)} limit</span><b>${T.time.filter(x=>x>T.perQ).length}</b></div>`:""}</div>
     <div class="row" style="margin-top:14px"><button class="pri" id="again">New test</button>${T.past?'<button id="backpast">← Past tests</button>':""}<button id="retry" ${bad+sk?"":"disabled"}>Retake wrong + skipped (${bad+sk})</button></div></div>
     ${pctCard()}
@@ -768,7 +768,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2027.01.01-1130"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2027.01.01-1810"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
