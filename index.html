@@ -721,7 +721,7 @@ function renderResult(filter){
   const tavg = T.time.reduce((a,b)=>a+b,0)/tot;
   const tm=new Map(); R.forEach((r,i)=>{ if(!r.q.ty||r.q.ty==="X") return; const k=r.q.ch+"|"+r.q.ty; const o=tm.get(k)||{q:r.q,n:0,ok:0,bad:0,g:0}; o.n++; if(r.st==="ok"&&!T.guess[i]) o.ok++; if(r.st==="bad") o.bad++; if(T.guess[i]&&r.st==="ok") o.g++; tm.set(k,o) });
   const tyRows=[...tm.values()].sort((a,b)=>(a.ok/a.n)-(b.ok/b.n)).map(o=>`<tr><td>${esc(tyName(o.q))} <span class="muted">· ${esc(CH[o.q.ch].name)}</span></td><td class="num">${o.n}</td><td class="num">${o.ok}</td><td class="num">${o.g}</td><td class="num">${o.bad}</td><td><div class="bar"><i style="width:${Math.round(o.ok/o.n*100)}%"></i></div></td></tr>`).join("");
-  const list = R.map((r,i)=>({r,i})).filter(({r,i})=>filter==="all"||(filter==="wrong"&&r.st==="bad")||(filter==="skip"&&r.st==="skip")||(filter==="ok"&&r.st==="ok")||(filter==="flag"&&flags.has(key(r.q)))||(filter==="guess"&&T.guess[i])||(filter==="lucky"&&T.guess[i]&&r.st==="ok"));
+  const list = R.map((r,i)=>({r,i})).filter(({r,i})=>filter==="all"||(filter==="wrong"&&r.st==="bad")||(filter==="skip"&&r.st==="skip")||(filter==="ok"&&r.st==="ok")||(filter==="flag"&&flags.has(key(r.q)))||(filter==="guess"&&T.guess[i])||(filter==="lucky"&&T.guess[i]&&r.st==="ok")||(filter==="okng"&&!T.guess[i]&&r.st==="ok")||(filter==="badng"&&!T.guess[i]&&r.st==="bad"));
   app.innerHTML = `<div class="card"><h2>${T.past?"Past test":"Result"}${T.past?` <span class="muted" style="font-weight:400">· ${esc(T.when)}</span>`:""} ${T.timeUp?'<span class="chip bad">time up</span>':""}</h2>
     <div class="stats"><div class="stat"><span class="muted">Score</span><b>${T.score} / ${T.max}</b></div>
     <div class="stat"><span class="muted">Correct</span><b style="color:var(--ok)">${ok}</b></div>
@@ -739,7 +739,7 @@ function renderResult(filter){
     ${T.sections?`<div class="card"><h2>By section</h2><table><tr><th>Section</th><th class="num">Qs</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Skipped</th><th class="num">Score</th><th class="num">Time used</th></tr>${T.sections.map(c=>{const r=R.slice(c.a,c.b);const sc=r.reduce((t,x)=>t+(x.st==="ok"?x.m:0),0),mx=r.reduce((t,x)=>t+x.m,0);return `<tr><td>${esc(c.name)}${c.timeUp?' <span class="chip bad">time up</span>':""}</td><td class="num">${r.length}</td><td class="num">${r.filter(x=>x.st==="ok").length}</td><td class="num">${r.filter(x=>x.st==="bad").length}</td><td class="num">${r.filter(x=>x.st==="skip").length}</td><td class="num">${sc} / ${mx}</td><td class="num">${fmt(c.used||0)} / ${fmt(c.limit)}</td></tr>`}).join("")}</table></div>`:""}
     ${tyRows?`<div class="card"><h2>By question type <span class="muted" style="font-weight:400">(weakest first; trial chapters only)</span></h2><table><tr><th>Type</th><th class="num">Qs</th><th class="num">Solved</th><th class="num">Lucky</th><th class="num">Wrong</th><th>Solved %</th></tr>${tyRows}</table></div>`:""}
     <div class="card"><h2>Review</h2><div class="row" style="margin-bottom:12px">
-      ${[["all","All"],["wrong","Wrong"],["skip","Skipped"],["ok","Correct"],["flag","Flagged"],["guess","Guessed"],["lucky","Lucky guesses"]].map(([k,l])=>`<span class="pill ${filter===k?"on":""}" data-f="${k}">${l}</span>`).join("")}
+      ${[["all","All"],["wrong","Wrong"],["skip","Skipped"],["ok","Correct"],["flag","Flagged"],["guess","Guessed"],["lucky","Lucky guesses"],["okng","Correct, not guessed"],["badng","Wrong, not guessed"]].map(([k,l])=>`<span class="pill ${filter===k?"on":""}" data-f="${k}">${l}</span>`).join("")}
       <span class="sp"></span><button class="sm" id="exp" ${flags.size?"":"disabled"}>Export flagged (${flags.size})</button></div>
     ${list.map(({r,i})=>`<div class="rev ${r.st}"><div class="row" style="justify-content:space-between;margin-bottom:8px"><div>
       <b>Q${i+1}</b> <span class="tag">${SUBJ[r.q.subj]}</span><span class="muted">${esc(CH[r.q.ch].name)} · MHT CET ${esc(r.q.tag)}</span>${r.q.ty?` <span class="tag">${esc(tyName(r.q))}</span>`:""}</div>
@@ -749,7 +749,8 @@ function renderResult(filter){
       ${(D.notes||{})[r.q.img.slice(4)]?`<div style="background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 10px;border-radius:6px;margin-top:8px;font-size:14px"><b>Note on this question:</b> ${esc(D.notes[r.q.img.slice(4)])}</div>`:""}
       <details class="sol" data-sol="${esc(r.q.img.slice(4))}" ${r.st!=="ok"||T.guess[i]?"open":""}><summary>Solution</summary><div class="solbody muted">Loading…</div></details>
       <div style="margin-top:8px"><button class="sm" data-flag="${esc(key(r.q))}">${flags.has(key(r.q))?"✓ Flagged as doubtful":"Flag answer as doubtful"}</button><div data-kchk="${esc(key(r.q))}">${checkBox(key(r.q))}</div></div></div>`).join("")||'<p class="muted">Nothing in this view.</p>'}</div>`;
-  app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>renderResult(e.dataset.f));
+  // keep the filter bar exactly where it was on screen (no jump to the top)
+  app.querySelectorAll("[data-f]").forEach(e=>e.onclick=()=>{ const top=e.getBoundingClientRect().top; renderResult(e.dataset.f); const n=app.querySelector(`[data-f="${e.dataset.f}"]`); if(n) window.scrollBy(0,n.getBoundingClientRect().top-top) });
   fillSolutions(); paintChecks(); app.querySelectorAll('.fill').forEach(mathify);
   app.querySelectorAll("[data-flag]").forEach(e=>e.onclick=()=>{ const k=e.dataset.flag; toggleFlag(k); e.textContent=flags.has(k)?"✓ Flagged as doubtful":"Flag answer as doubtful"; paintChecks() });  // update in place: no re-render, no scroll jump
   $("#again").onclick=()=>{window.onbeforeunload=null;renderSetup()};
@@ -768,7 +769,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2027.01.01-2150"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2027.01.01-2200"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
