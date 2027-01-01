@@ -40,6 +40,7 @@ input[type=number],select{font:inherit;padding:7px 9px;border:1px solid var(--li
 .opt{min-width:64px;font-weight:650;font-size:17px;padding:10px 18px}
 .opt.right{background:var(--ok);border-color:var(--ok);color:#fff}.opt.wrong{background:var(--bad);border-color:var(--bad);color:#fff}.opt:disabled{opacity:1;cursor:default}
 .opt.sel{background:var(--pri);border-color:var(--pri);color:#fff}
+.stabs{display:flex;gap:6px;margin:0 0 10px}.stabs button{flex:1;padding:7px 4px;font-weight:600}.stabs button span{display:block;font-weight:400;font-size:12px;opacity:.75}.stabs button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
 .pal{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .st{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 4px;font-weight:700;font-size:13px;color:#fff;position:relative;border:1px solid transparent;box-sizing:border-box}
 .st.nv{background:#eef0f3;color:#333;border-color:#c9ced6;border-radius:4px}
@@ -492,7 +493,7 @@ function startMock(){
     let out=s11.concat(s12); if(out.length<MS.n){ const have=new Set(out); out=out.concat(ord(a.filter(q=>!have.has(q))).slice(0,MS.n-out.length)) }  // top up if a year is short
     return out };
   const ph=take(0), ch=take(1), ma=take(2);
-  const s1=W?byWeight(ph.concat(ch)):ph.concat(ch), s2=W?byWeight(ma):ma;
+  const s1=W?byWeight(ph).concat(byWeight(ch)):ph.concat(ch), s2=W?byWeight(ma):ma;  // Physics then Chemistry, never mixed (separate tabs in the real CBT)
   if(!s1.length||!s2.length) return;
   const qs=s1.concat(s2), lim=MS.min*60;
   T={mock:true,paper:cfg.mockShift||"",mw:W,size:cfg.mockSize,instant:false,qs,guess:qs.map(()=>false),ans:qs.map(()=>null),mark:qs.map(()=>false),time:qs.map(()=>0),i:0,started:Date.now(),limit:0,done:false,neg:0,mht:true,last:Date.now(),warned:qs.map(()=>false),
@@ -598,7 +599,11 @@ function renderTest(){
   $("#hdrinfo").textContent = SC ? "Mock paper · Section "+(T.sec+1)+" of "+T.sections.length+": "+SC.name : T.qs.length+" questions";
   const q=T.qs[T.i];
   (T.visited=T.visited||[])[T.i]=1;
-  const pal = T.qs.map((x,i)=>i<lo||i>=hi?"":`<button data-go="${i}" class="st ${qStatus(i)} ${i===T.i?"cur":""}" title="${STL[qStatus(i)]}${T.guess[i]?" · guessed":""}">${i+1}</button>`).join("");
+  // Sections with more than one subject (Physics + Chemistry) get subject tabs, as in the real CBT: one timer, switch freely.
+  const secSubj=[...new Set(T.qs.slice(lo,hi).map(x=>x.subj))];
+  const tabs = secSubj.length>1;
+  (T.lastIn=T.lastIn||{})[q.subj]=T.i;
+  const pal = T.qs.map((x,i)=>i<lo||i>=hi||(tabs&&x.subj!==q.subj)?"":`<button data-go="${i}" class="st ${qStatus(i)} ${i===T.i?"cur":""}" title="${STL[qStatus(i)]}${T.guess[i]?" · guessed":""}">${i+1}</button>`).join("");
   const answered=T.ans.filter((a,i)=>a&&i>=lo&&i<hi).length;
   app.innerHTML = `<div class="testwrap"><div class="card">
     <div class="row" style="justify-content:space-between"><div><span class="tag">${SUBJ[q.subj]}</span><span class="muted">${esc(CH[q.ch].name)}</span></div><div><span id="qtimer" class="qt muted"></span> &nbsp; <b>Question ${T.i+1}</b> <span class="muted">of ${T.qs.length}</span></div></div>
@@ -610,12 +615,13 @@ function renderTest(){
       <label><input type="checkbox" id="mk" ${T.mark[T.i]?"checked":""}> Mark for review</label><label title="Tick before answering if you are guessing (key G)"><input type="checkbox" id="gs" ${T.guess[T.i]?"checked":""} ${T.instant&&T.ans[T.i]?"disabled":""}> I'm guessing</label><button id="clr" class="sm" ${T.instant&&T.ans[T.i]?"disabled":""}>Clear answer</button></div>
     <p class="muted" style="margin:10px 0 0;font-size:13px">Keys: A–D to answer, G to tick guessing, ← → to move, M to mark${T.instant?", F to flag the key as doubtful":""}.</p>
   </div>
-  <div><div class="card"><h2>${SC?esc(SC.name):"Questions"}</h2><div class="pal">${pal}</div>
+  <div><div class="card"><h2>${SC?esc(SC.name):"Questions"}</h2>${tabs?`<div class="stabs">${secSubj.map(si=>{const idx=T.qs.map((x,i)=>i).filter(i=>i>=lo&&i<hi&&T.qs[i].subj===si);return `<button data-stab="${si}" class="${si===q.subj?"on":""}">${SUBJ[si]} <span>${idx.filter(i=>T.ans[i]).length}/${idx.length}</span></button>`}).join("")}</div>`:""}<div class="pal">${pal}</div>
     ${legend(statusCounts(lo,hi),true)}
     <p style="margin:12px 0 0"><button class="pri" id="submit" style="width:100%">${SC?(T.sec<T.sections.length-1?"Submit section "+(T.sec+1)+" and go on":"Submit paper"):"Submit test"}</button></p></div></div></div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(T.instant&&T.ans[T.i])return;T.ans[T.i]=(T.ans[T.i]===b.dataset.o)?null:b.dataset.o;renderTest()});
   const fl=$("#fl"); if(fl) fl.onclick=()=>{toggleFlag(key(q));stay(renderTest)}; paintChecks(); app.querySelectorAll('.fill').forEach(mathify);
   app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
+  app.querySelectorAll("[data-stab]").forEach(b=>b.onclick=()=>{ const si=+b.dataset.stab; if(si===q.subj) return; const L=(T.lastIn||{})[si]; go(L!=null?L:T.qs.findIndex((x,i)=>i>=lo&&i<hi&&x.subj===si)) });
   $("#prev").onclick=()=>go(T.i-1); $("#next").onclick=()=>go(T.i+1);
   $("#mk").onchange=()=>{T.mark[T.i]=$("#mk").checked;renderTest()};
   $("#gs").onchange=()=>{T.guess[T.i]=$("#gs").checked;renderTest()};
@@ -762,7 +768,7 @@ function renderResult(filter){
 }
 
 renderSetup();
-const APP_VERSION="2026.12.24-2105"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
+const APP_VERSION="2027.01.01-1130"; { const v=document.createElement("div"); v.className="ver"; v.id="appver"; v.textContent="version "+APP_VERSION; document.body.appendChild(v) }
 window.__app = {get T(){return T}, cfg, Q, CH, pool, startTest, finish, pick, startMock, nextSection};
 })();
 </script>
